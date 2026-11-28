@@ -20,7 +20,7 @@
       <li>Access through Tor and I2P</li>
     </ul>
   </description>
-  <launchable type="desktop-id">retroshare.desktop</launchable>
+  <launchable type="desktop-id">retroshare-gui.desktop</launchable>
   <provides>
     <binary>retroshare-gui</binary>
   </provides>
