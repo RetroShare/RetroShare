@@ -215,6 +215,8 @@ endif()
 ################################################################################
 ### install
 
+include(GNUInstallDirs)
+
 install(TARGETS ${PROJECT_NAME}
 	DESTINATION ${CMAKE_INSTALL_BINDIR}
 	COMPONENT retroshare-service
