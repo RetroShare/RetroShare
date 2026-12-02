@@ -44,6 +44,7 @@
 #include <gui/RetroShareLink.h>
 #include <util/imageutil.h>
 #include "gui/common/FilesDefs.h"
+#include "gui/gxs/GxsIdDetails.h"
 
 /* View Page */
 #define VIEW_POST   0
@@ -55,9 +56,13 @@
 
 const int MAXMESSAGESIZE = 199000;
 
-PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGroupId& grpId, const RsGxsId& default_author, QWidget *parent):
+PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted,
+                                               const RsGxsGroupId& grpId,
+                                               const RsGxsId& default_author,
+                                               const RsGxsMessageId& existing_post,
+                                               QWidget *parent):
 	QDialog(parent, Qt::WindowSystemMenuHint | Qt::WindowTitleHint | Qt::WindowMinimizeButtonHint | Qt::WindowMaximizeButtonHint | Qt::WindowCloseButtonHint),
-	mPosted(posted), mGrpId(grpId),
+	mOrigPostId(existing_post), mPosted(posted), mGrpId(grpId),
 	ui(new Ui::PostedCreatePostDialog)
 {
 	ui->setupUi(this);
@@ -69,7 +74,15 @@ PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGrou
 	connect(ui->RichTextEditWidget, SIGNAL(textSizeOk(bool)),ui->postButton, SLOT(setEnabled(bool)));
 
 	ui->headerFrame->setHeaderImage(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/postedlinks.png"));
-	ui->headerFrame->setHeaderText(tr("Create a new Post"));
+	if(!mOrigPostId.isNull())
+	{
+		ui->headerFrame->setHeaderText(tr("Edit Post"));
+		ui->postButton->setText(tr("Update"));
+	}
+	else
+	{
+		ui->headerFrame->setHeaderText(tr("Create a new Post"));
+	}
 
 	setAttribute ( Qt::WA_DeleteOnClose, true );
 
@@ -107,6 +120,9 @@ PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGrou
 
         // should we save the ID in the settings here? I'm not sure we want this.
     }
+    
+    if(!mOrigPostId.isNull())
+        loadOriginalPostInfo();    
 }
 
 PostedCreatePostDialog::~PostedCreatePostDialog()
@@ -117,6 +133,55 @@ PostedCreatePostDialog::~PostedCreatePostDialog()
 	processSettings(false);
 
 	delete ui;
+}
+
+void PostedCreatePostDialog::loadOriginalPostInfo()
+{
+       RsThread::async([this]()
+       {
+               std::vector<RsPostedPost> posts;
+               std::vector<RsGxsComment> comments;
+               std::vector<RsGxsVote> votes;
+
+               if(!rsPosted->getBoardContent(mGrpId, std::set<RsGxsMessageId>({mOrigPostId}),
+                                             posts, comments, votes) || posts.size() != 1)
+               {
+                       std::cerr << "PostedCreatePostDialog::loadOriginalPostInfo: cannot get post data"
+                                 << " for board " << mGrpId << " and post " << mOrigPostId << std::endl;
+                       return;
+               }
+
+               RsQThreadUtils::postToObject([posts,this]()
+               {
+                       const RsPostedPost& post(posts[0]);
+                       
+                       if(post.mMeta.mGroupId != mGrpId || post.mMeta.mMsgId != mOrigPostId)
+                       {
+                               std::cerr << "PostedCreatePostDialog::loadOriginalPostInfo()"
+                                         << " ERROR INVALID post ID or board ID" << std::endl;
+                               return;
+                       }
+
+                       ui->titleEdit->setText(QString::fromUtf8(post.mMeta.mMsgName.c_str()));
+                       ui->RichTextEditWidget->setText(QString::fromUtf8(post.mNotes.c_str()));
+                       ui->linkEdit->setText(QString::fromUtf8(post.mLink.c_str()));
+
+                       if(post.mImage.mData != NULL && post.mImage.mSize > 0)
+                       {
+                               QPixmap pixmap;
+                               GxsIdDetails::loadPixmapFromData(post.mImage.mData, post.mImage.mSize,
+                                                                pixmap, GxsIdDetails::ORIGINAL);
+                               ui->imageLabel->setPixmap(pixmap);
+                               ui->stackedWidgetPicture->setCurrentIndex(IMG_PICTURE);
+                               ui->removeButton->show();
+
+                               // Preserve the original image bytes (could be animated gif/webp)
+                               imagebytes.clear();
+                               imagebytes.append(reinterpret_cast<const char*>(post.mImage.mData),
+                                                 static_cast<int>(post.mImage.mSize));
+                       }
+               }, this);
+       });
 }
 
 void PostedCreatePostDialog::processSettings(bool load)
@@ -178,7 +243,10 @@ void PostedCreatePostDialog::createPost()
 		// send posted image
 		post.mImage.copy((uint8_t *) imagebytes.data(), imagebytes.size());
 	}	
-
+	
+	if(!mOrigPostId.isNull())
+		post.mMeta.mOrigMsgId = mOrigPostId;
+		
 	int msgsize = post.mLink.length() + post.mMeta.mMsgName.length() + post.mNotes.length() + imagebytes.size();
 	if(msgsize > MAXMESSAGESIZE) {
 		QString errormessage = QString(tr("Message is too large.<br />actual size: %1 bytes, maximum size: %2 bytes.")).arg(msgsize).arg(MAXMESSAGESIZE);
@@ -192,11 +260,11 @@ void PostedCreatePostDialog::createPost()
 
         bool res = rsPosted->createPost(post,post_id);
 
-        RsQThreadUtils::postToObject( [res,this]()
-        {
-            if(!res)
-                QMessageBox::information(nullptr,tr("Error while creating post"),tr("An error occurred while creating the post."));
-
+        RsQThreadUtils::postToObject( [res,this]() {
+        if(!res) {
+                QMessageBox::critical(nullptr, tr("Error while creating post"), tr("An error occurred while creating the post."));
+                return;
+        }   
             accept();
         }, this );
     });
