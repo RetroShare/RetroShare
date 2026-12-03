@@ -40,11 +40,14 @@ class ZoomableLabel: public QLabel
     Q_OBJECT
 
 public:
-    ZoomableLabel(QWidget *parent): QLabel(parent),mUseStyleSheet(true),mZoomFactor(1.0),mCenterX(0.0),mCenterY(0.0),mZoomEnabled(true),mClearEnabled(false) {}
+    ZoomableLabel(QWidget *parent): QLabel(parent),mUseStyleSheet(true),mZoomFactor(1.0),mCenterX(0.0),mCenterY(0.0),mZoomEnabled(true),mClearEnabled(false),mFitImage(false) {}
 
     void setPicture(const QPixmap& pix);
     void setEnableZoom(bool b) { mZoomEnabled = b; }
     void setEnableClear(bool b) { mClearEnabled = b; }
+    // When true, the whole picture is shown, scaled to fit inside the label and centered (no cropping).
+    // Useful for logos. When false (default), the picture fills the label and is cropped around its center.
+    void setFitImage(bool b) { mFitImage = b; updateView(); }
     void reset();
     QPixmap extractCroppedScaledPicture() const;
     void updateView();
@@ -82,6 +85,7 @@ protected:
     bool  mMoving;
     bool  mZoomEnabled;
     bool  mClearEnabled;
+    bool  mFitImage;
 };
 
 // Class to paint the thumbnails with title

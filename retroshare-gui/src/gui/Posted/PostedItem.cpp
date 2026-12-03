@@ -513,6 +513,7 @@ void PostedItem::fill()
         int desired_width =  16/9.0 * desired_height; //sqpixmap2.width()*desired_height/(float)sqpixmap2.height();
 
         ui->thumbnailLabel->setFixedSize(desired_width,desired_height);
+        ui->thumbnailLabel->setEnableZoom(false);
 
 		QDateTime qtime = DateTime::DateTimeFromTime_t(mPost.mMeta.mPublishTs);
 		QString timestamp = DateTime::formatDateTime(qtime);
@@ -589,12 +590,12 @@ void PostedItem::fill()
 		else if (urlOkay && (mPost.mImage.mData == NULL))
 		{
 			ui->expandButton->setDisabled(true);
-			ui->thumbnailLabel->setPixmap(FilesDefs::getPixmapFromQtResourcePath(LINK_IMAGE));
+			ui->thumbnailLabel->setPicture(FilesDefs::getPixmapFromQtResourcePath(LINK_IMAGE));
 		}
 		else
 		{
 			ui->expandButton->setDisabled(true);
-			ui->thumbnailLabel->setPixmap(sqpixmap2);
+			ui->thumbnailLabel->setPicture(sqpixmap2);
 		}
 	}
 
