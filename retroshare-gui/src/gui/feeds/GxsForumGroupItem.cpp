@@ -139,6 +139,13 @@ void GxsForumGroupItem::setup()
 	connect(ui->subscribeButton, SIGNAL(clicked()), this, SLOT(subscribeForum()));
 	connect(ui->copyLinkButton, SIGNAL(clicked()), this, SLOT(copyGroupLink()));
 
+	/* Give the logo its final size right away, so that it does not change size when the group is loaded */
+	ui->forumlogo_label->setEnableZoom(false);
+	ui->forumlogo_label->setFitImage(true);	// show the whole logo, centered, without cropping
+	int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
+	ui->forumlogo_label->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
+	ui->forumlogo_label->setPicture(QPixmap());	// empty until the group is loaded, to avoid showing a placeholder that gets replaced
+
 	ui->expandFrame->hide();
 }
 
@@ -207,14 +214,10 @@ void GxsForumGroupItem::fill()
 
 	ui->descLabel->setText(QString::fromUtf8(mGroup.mDescription.c_str()));
 
-    ui->forumlogo_label->setEnableZoom(false);
-    int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
-    ui->forumlogo_label->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
-
     if (IS_GROUP_PUBLISHER(mGroup.mMeta.mSubscribeFlags)) {
-        ui->forumlogo_label->setPixmap(FilesDefs::getPixmapFromQtResourcePath(":/icons/feeds_forum.png"));
+        ui->forumlogo_label->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/forum.png"));
 	} else {
-        ui->forumlogo_label->setPixmap(FilesDefs::getPixmapFromQtResourcePath(":/icons/feeds_forum_default.png"));
+        ui->forumlogo_label->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/forums-default.png"));
 	}
 
 	if (IS_GROUP_SUBSCRIBED(mGroup.mMeta.mSubscribeFlags)) {

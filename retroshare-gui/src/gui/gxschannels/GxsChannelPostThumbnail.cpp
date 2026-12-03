@@ -22,6 +22,7 @@
 
 #include <QWheelEvent>
 #include <QDateTime>
+#include <QPainter>
 
 #include "gui/common/FilesDefs.h"
 #include "gui/gxschannels/GxsChannelPostThumbnail.h"
@@ -238,6 +239,14 @@ void ZoomableLabel::keyPressEvent(QKeyEvent *e)
 
 void ZoomableLabel::reset()
 {
+    if(mFullImage.isNull() || width() <= 0 || height() <= 0)
+    {
+        // Nothing to fit yet (no picture, or the widget has no size yet). The picture
+        // will be fitted again in resizeEvent() once the widget gets its real size.
+        updateView();
+        return;
+    }
+
     mCenterX = mFullImage.width()/2.0;
     mCenterY = mFullImage.height()/2.0;
     mZoomFactor = 1.0/std::max(width() / (float)mFullImage.width(), height()/(float)mFullImage.height());
@@ -356,11 +365,44 @@ void ZoomableLabel::resizeEvent(QResizeEvent *e)
 {
     QLabel::resizeEvent(e);
 
-    updateView();
+    // When zoom is disabled the user cannot move/zoom the picture, so always re-fit it
+    // (centered, filling the label) to the new size. Otherwise keep the user's crop.
+    if(!mZoomEnabled)
+        reset();
+    else
+        updateView();
 }
 
 void ZoomableLabel::updateView()
 {
+    if(mFitImage)
+    {
+        // Show the whole picture, keeping its aspect ratio, centered inside the label.
+        QSize area = contentsRect().size();
+
+        if(mFullImage.isNull() || area.isEmpty())
+        {
+            QLabel::setPixmap(QPixmap());
+            return;
+        }
+
+        qreal dpr = devicePixelRatioF();
+        QPixmap canvas(area * dpr);
+        canvas.setDevicePixelRatio(dpr);
+        canvas.fill(Qt::transparent);
+
+        QPixmap scaled = mFullImage.scaled(area * dpr, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+        scaled.setDevicePixelRatio(dpr);
+
+        QPainter painter(&canvas);
+        painter.drawPixmap(QPointF((area.width()  - scaled.width()/dpr)/2.0,
+                                   (area.height() - scaled.height()/dpr)/2.0), scaled);
+        painter.end();
+
+        QLabel::setPixmap(canvas);
+        return;
+    }
+
     // The new image will be cropped from the original image, using the following rules:
     //   - first the cropped image size is computed
     //   - then center is calculated so that
