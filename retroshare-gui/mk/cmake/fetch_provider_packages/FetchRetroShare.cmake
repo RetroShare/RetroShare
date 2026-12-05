@@ -24,16 +24,12 @@
 # 3.14: FetchContent_MakeAvailable()
 cmake_minimum_required(VERSION 3.14...4.4)
 
-set(FETCH_RetroShare_GIT_TAG "" CACHE STRING
+# TODO: when #361 is merged, tracking origin/master
+set(FETCH_RetroShare_GIT_TAG 395c887582f3f670e4b9ef83e741f6362fb0dc72
+	CACHE STRING
 	"git tag to use for fetching RetroShare"
 )
 mark_as_advanced(FETCH_RetroShare_GIT_TAG)
-if(NOT FETCH_RetroShare_GIT_TAG)
-	# TODO: when #361 is merged, consider tracking origin/master
-	set(FETCH_RetroShare_GIT_TAG
-		395c887582f3f670e4b9ef83e741f6362fb0dc72
-	)
-endif()
 
 set(RS_USE_I2P_SAM3 TRUE)
 

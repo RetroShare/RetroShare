@@ -24,13 +24,10 @@
 # 3.14: FetchContent_MakeAvailable()
 cmake_minimum_required(VERSION 3.14...4.4)
 
-set(FETCH_cmark_GIT_TAG "" CACHE STRING
+set(FETCH_cmark_GIT_TAG origin/master CACHE STRING
 	"git tag to use for fetching cmark"
 )
 mark_as_advanced(FETCH_cmark_GIT_TAG)
-if(NOT FETCH_cmark_GIT_TAG)
-	set(FETCH_cmark_GIT_TAG origin/master)
-endif()
 
 include(FetchContent)
 FetchContent_Declare(cmark

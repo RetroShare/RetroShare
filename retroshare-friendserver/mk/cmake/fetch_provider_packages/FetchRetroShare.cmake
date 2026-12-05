@@ -24,13 +24,10 @@
 # 3.14: FetchContent_MakeAvailable()
 cmake_minimum_required(VERSION 3.14...4.4)
 
-set(FETCH_RetroShare_GIT_TAG "" CACHE STRING
+set(FETCH_RetroShare_GIT_TAG origin/master CACHE STRING
 	"git tag to use for fetching RetroShare"
 )
 mark_as_advanced(FETCH_RetroShare_GIT_TAG)
-if(NOT FETCH_RetroShare_GIT_TAG)
-	set(FETCH_RetroShare_GIT_TAG origin/master)
-endif()
 
 include(FetchContent)
 FetchContent_Declare(RetroShare
