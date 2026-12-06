@@ -103,6 +103,7 @@ __declspec(dllexport) __cdecl BOOL _OPENSSL_isservice(void)
 }
 }
 #endif
+#include "util/WinGraphicsWarmUp.h"
 #endif
 
 #include <util/stringutil.h>
@@ -302,6 +303,11 @@ int main(int argc, char *argv[])
     /* On Windows argv[0] does not always contain the full path, so the real
        one is fetched below through QCoreApplication::applicationFilePath(). */
     QString applicationFilePath = QString::fromLocal8Bit(argv[0]);
+#ifdef Q_OS_WIN
+    /* Qt looks up the graphics adapter when it creates the main window: done
+       here first, in the background (see util/WinGraphicsWarmUp.cpp). */
+    startWinGraphicsWarmUp();
+#endif
 #ifdef WINDOWS_SYS
     // The current directory of the application is changed when using the native dialog on Windows
     // This is a quick fix until libretroshare is using a absolute path in the portable Version

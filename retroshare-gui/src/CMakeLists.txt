@@ -22,6 +22,7 @@ list(
 
 	src/main.cpp 
 	src/rshare.cpp 
+	src/util/WinGraphicsWarmUp.cpp
 
 	src/gui/RsGUIEventManager.cpp 
 	src/gui/AboutDialog.cpp 
@@ -497,6 +498,7 @@ list(
 	src/util/stringutil.h 
 	src/util/RsNetUtil.h 
 	src/util/DateTime.h 
+	src/util/WinGraphicsWarmUp.h
 	src/util/RetroStyleLabel.h 
 	src/util/dllexport.h 
 	src/util/NonCopyable.h 
