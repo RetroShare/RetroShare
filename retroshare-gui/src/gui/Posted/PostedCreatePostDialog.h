@@ -34,11 +34,19 @@ class PostedCreatePostDialog : public QDialog
     Q_OBJECT
 
 public:
-	/*!
-	 * @param tokenQ parent callee token
-	 * @param posted
-	 */
-    explicit PostedCreatePostDialog(RsPosted* posted, const RsGxsGroupId& grpId, const RsGxsId& default_author=RsGxsId(),QWidget *parent = 0);
+       /*!
+        * @param posted        the posted service
+        * @param grpId         the board group id
+        * @param default_author default signing identity
+        * @param existing_post if non-null, the dialog switches to edit mode and
+        *                      creates a new version of the given post
+        * @param parent        parent widget
+        */
+       explicit PostedCreatePostDialog(RsPosted* posted,
+                                       const RsGxsGroupId& grpId,
+                                       const RsGxsId& default_author = RsGxsId(),
+                                       const RsGxsMessageId& existing_post = RsGxsMessageId(),
+                                       QWidget *parent = 0);
 	~PostedCreatePostDialog();
 
 	void setTitle(const QString& title);
@@ -51,6 +59,9 @@ private:
 	QString imagefilename;
 	QByteArray imagebytes;
 
+	RsGxsMessageId mOrigPostId;
+	void loadOriginalPostInfo();
+       
 private slots:
 	void createPost();
 	void addPicture();

@@ -22,6 +22,7 @@
 #define _POSTED_LISTWIDGETWITHMODEL_H
 
 #include <map>
+#include <QPointer>
 
 #include <QStyledItemDelegate>
 
@@ -143,6 +144,7 @@ private slots:
     void switchDisplayMode();
     void updateGroupData();
 	void createMsg();
+	void editPost();
 	void subscribeGroup(bool subscribe);
 	void settingsChanged();
 	void postPostLoad();
@@ -176,6 +178,11 @@ private:
 #ifdef TO_REMOVE
 	std::map<RsGxsGroupId,RsGxsMessageId> mLastSelectedPosts;
 #endif
+	// Tracks the currently open edit dialog (null when none is open).
+	// QPointer is auto-cleared when the dialog is destroyed, so we never
+	// touch a dangling pointer.
+	QPointer<QDialog> mEditDialog;
+
 	RsGxsMessageId mNavigatePendingMsgId;
 
 	/* UI - from Designer */
