@@ -37,10 +37,14 @@
 #include "gui/common/FilesDefs.h"
 
 #include "retroshare/rstor.h"
+#include "retroshare/rsevents.h"
 #include "retroshare/rsidentity.h"
 #include "retroshare/rsinit.h"
 #include "rsserver/rsaccounts.h"
+#include "util/qtthreadsutils.h"
 #include "util/rsrandom.h"
+
+#include <memory>
 
 #include <time.h>
 #include <math.h>
@@ -479,6 +483,64 @@ bool GenCertDialog::importIdentity()
 	}
 }
 
+/* The PGP passphrase cached by genPerson() also signs the first identity of the
+ * new profile, which main.cpp creates once the main window is built: on a slow
+ * machine more than a minute later. Cleared too early, RetroShare asks for the
+ * passphrase again, and while the prompt waits the PGP handler stays locked, so
+ * a GUI call that needs it (an own Retroshare ID) freezes the GUI.
+ * Cleared once that identity is published and at least 30 s passed, the time the
+ * other startup steps were given; at the latest after 5 minutes. */
+static void clearPgpPassphraseOnceIdentityPublished()
+{
+	static const int MINIMUM_MS = 30 * 1000;
+	static const int MAXIMUM_MS = 5 * 60 * 1000;
+
+	struct State
+	{
+		RsEventsHandlerId_t handlerId = 0;
+		bool identityPublished = false;
+		bool minimumElapsed = false;
+		bool cleared = false;
+	};
+	auto state = std::make_shared<State>();
+
+	/* Always on the GUI thread. */
+	auto clear = [state]()
+	{
+		if(state->cleared)
+			return;
+
+		state->cleared = true;
+		if(state->handlerId)
+			rsEvents->unregisterEventsHandler(state->handlerId);
+		RsLoginHelper::clearPgpPassphrase();
+	};
+	auto clearWhenDone = [state, clear]()
+	{
+		if(state->identityPublished && state->minimumElapsed)
+			clear();
+	};
+
+	rsEvents->registerEventsHandler([state, clearWhenDone](std::shared_ptr<const RsEvent> event)
+	{
+		const RsGxsIdentityEvent *e = dynamic_cast<const RsGxsIdentityEvent*>(event.get());
+		if(e && (e->mIdentityEventCode == RsGxsIdentityEventCode::NEW_IDENTITY
+		         || e->mIdentityEventCode == RsGxsIdentityEventCode::UPDATED_IDENTITY))
+			RsQThreadUtils::postToObject([state, clearWhenDone]()
+			{
+				state->identityPublished = true;
+				clearWhenDone();
+			}, qApp);
+	}, state->handlerId, RsEventType::GXS_IDENTITY);
+
+	QTimer::singleShot(MINIMUM_MS, qApp, [state, clearWhenDone]()
+	{
+		state->minimumElapsed = true;
+		clearWhenDone();
+	});
+	QTimer::singleShot(MAXIMUM_MS, qApp, clear);
+}
+
 void GenCertDialog::genPerson()
 {
 	/* Check the data from the GUI. */
@@ -652,10 +714,13 @@ void GenCertDialog::genPerson()
 		RsInit::LoadPassword(sslPasswd);
 		if (RsApplication::loadCertificate(sslId, false)) {
 
-            // Normally we should clear the cached passphrase as soon as possible. However,some other GUI components may still need it at start.
-            // (csoler) This is really bad: we have to guess that 30 secs will be enough. I have no better way to do this.
+            // Normally we should clear the cached passphrase as soon as possible. However, some other GUI components may still need it at start,
+            // and main.cpp signs the first identity of the profile with it once the main window is built.
 
-            QTimer::singleShot(30000, []() { RsLoginHelper::clearPgpPassphrase(); } );
+            if(mGXSNickname.isEmpty())
+                QTimer::singleShot(30000, []() { RsLoginHelper::clearPgpPassphrase(); } );
+            else
+                clearPgpPassphraseOnceIdentityPublished();
 
             accept();
 		}
