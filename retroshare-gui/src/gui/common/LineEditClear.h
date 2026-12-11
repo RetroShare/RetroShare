@@ -62,6 +62,7 @@ protected:
 	void reposButtons();
 	void activateAction(QAction *action);
 	void setFilterButtonIcon(const QIcon &icon);
+	void updateFilterButtonGeometry();
 
 private slots:
 	void updateClearButton(const QString &text);
