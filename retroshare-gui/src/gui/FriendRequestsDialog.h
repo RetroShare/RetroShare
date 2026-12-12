@@ -43,13 +43,18 @@ struct AttemptEntry
 	QString sslId;
 	QString sslCn;
 	QString locator;
-	qint64 timestamp;
+	qint64 timestamp = 0;
 
+	/* Two entries denote the same peer when they share a non-empty
+	 * pgpId or a non-empty sslId. Ids are normalized (null ids are
+	 * stored as empty strings), so this stays symmetric. */
 	bool operator==(const AttemptEntry &other) const
 	{
-		if (!pgpId.isEmpty() && !other.pgpId.isEmpty())
-			return pgpId == other.pgpId;
-		return sslId == other.sslId;
+		if (!pgpId.isEmpty() && !other.pgpId.isEmpty() && pgpId == other.pgpId)
+			return true;
+		if (!sslId.isEmpty() && !other.sslId.isEmpty() && sslId == other.sslId)
+			return true;
+		return false;
 	}
 };
 
@@ -75,17 +80,19 @@ signals:
 private slots:
 	void clearAll();
 	void onItemDestroyed(QObject *obj);
+	void updateCount();
 
 private:
 	void loadStoredRequests();
 	void saveStoredRequests();
+	void saveRejectedPeers();
 	void handleAuthSslEvent(std::shared_ptr<const RsEvent> event);
 	void handleFriendListEvent(std::shared_ptr<const RsEvent> event);
 	void addSecurityItem(const AttemptEntry &entry);
 	bool shouldIgnoreRequest(const AttemptEntry &entry) const;
 	bool isRejected(const AttemptEntry &entry) const;
 	void rememberRejected(const AttemptEntry &entry);
-	void updateCount();
+	void forgetRejected(const AttemptEntry &entry);
 
 	RSFeedWidget *mFeedWidget;
 	QPushButton *mClearAllButton;

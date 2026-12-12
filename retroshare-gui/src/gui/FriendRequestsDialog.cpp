@@ -25,6 +25,11 @@
 #include <QDateTime>
 #include <QVariant>
 #include <QVariantMap>
+#include <QPixmap>
+#include <QMessageBox>
+#include <QJsonArray>
+#include <QJsonDocument>
+#include <QJsonObject>
 
 #include <retroshare/rspeers.h>
 
@@ -34,6 +39,58 @@
 #include "gui/chat/ChatDialog.h"
 #include "settings/rsharesettings.h"
 #include "util/qtthreadsutils.h"
+
+namespace
+{
+
+/* A null RsPeerId/RsPgpId serializes to an all-zero hex string, not "".
+ * Normalize such ids to "" so they never match a real peer; otherwise a
+ * single rejected pgp-only entry would poison the rejected set with the
+ * all-zero id and suppress every other pgp-only entry forever. */
+bool isNullIdString(const QString &id)
+{
+	if (id.isEmpty())
+		return true;
+	for (const QChar &c : id)
+		if (c != QLatin1Char('0'))
+			return false;
+	return true;
+}
+
+QString normalizeIdString(const QString &id)
+{
+	return isNullIdString(id) ? QString() : id;
+}
+
+template<typename IdType>
+QString idToString(const IdType &id)
+{
+	return id.isNull() ? QString() : QString::fromStdString(id.toStdString());
+}
+
+bool hasAnyId(const AttemptEntry &entry)
+{
+	return !entry.pgpId.isEmpty() || !entry.sslId.isEmpty();
+}
+
+/* Fill still-empty fields of @p stored from @p incoming (ids learned on a
+ * later attempt must not be lost, or the entry could resurrect after the
+ * user rejected it and only the stale copy was remembered). */
+void mergeAttempt(AttemptEntry &stored, const AttemptEntry &incoming)
+{
+	if (stored.pgpId.isEmpty() && !incoming.pgpId.isEmpty())
+		stored.pgpId = incoming.pgpId;
+	if (stored.sslId.isEmpty() && !incoming.sslId.isEmpty())
+		stored.sslId = incoming.sslId;
+	if (!incoming.sslCn.isEmpty())
+		stored.sslCn = incoming.sslCn;
+	if (!incoming.locator.isEmpty())
+		stored.locator = incoming.locator;
+	if (incoming.timestamp > stored.timestamp)
+		stored.timestamp = incoming.timestamp;
+}
+
+} /* anonymous namespace */
 
 FriendRequestsDialog::FriendRequestsDialog(QWidget *parent)
     : QWidget(parent), mAuthEventHandlerId(0), mFriendEventHandlerId(0)
@@ -62,7 +119,7 @@ FriendRequestsDialog::FriendRequestsDialog(QWidget *parent)
 	hLayout->addStretch();
 
 	mClearAllButton = new QPushButton(tr("Clear All"), this);
-	mClearAllButton->setToolTip(tr("Remove all friend request entries"));
+	mClearAllButton->setToolTip(tr("Remove all entries and ignore these peers in future"));
 	connect(mClearAllButton, SIGNAL(clicked()), this, SLOT(clearAll()));
 	hLayout->addWidget(mClearAllButton);
 
@@ -97,31 +154,48 @@ FriendRequestsDialog::FriendRequestsDialog(QWidget *parent)
 
 FriendRequestsDialog::~FriendRequestsDialog()
 {
+	/* Disconnect before mItemMap dies: child items are destroyed by the
+	 * QWidget base destructor, after member destruction, and must not
+	 * call back into a half-destroyed dialog. */
+	for (FeedItem *item : mItemMap.keys())
+		disconnect(item, SIGNAL(destroyed(QObject*)), this, SLOT(onItemDestroyed(QObject*)));
+	mItemMap.clear();
+
 	rsEvents->unregisterEventsHandler(mAuthEventHandlerId);
 	rsEvents->unregisterEventsHandler(mFriendEventHandlerId);
 }
 
 bool FriendRequestsDialog::isRejected(const AttemptEntry &entry) const
 {
-	if (!entry.pgpId.isEmpty() && mRejectedPeers.contains(entry.pgpId))
+	if (!isNullIdString(entry.pgpId) && mRejectedPeers.contains(entry.pgpId))
 		return true;
-	if (!entry.sslId.isEmpty() && mRejectedPeers.contains(entry.sslId))
+	if (!isNullIdString(entry.sslId) && mRejectedPeers.contains(entry.sslId))
 		return true;
 	return false;
 }
 
 void FriendRequestsDialog::rememberRejected(const AttemptEntry &entry)
 {
-	if (!entry.pgpId.isEmpty())
+	if (!isNullIdString(entry.pgpId))
 		mRejectedPeers.insert(entry.pgpId);
-	if (!entry.sslId.isEmpty())
+	if (!isNullIdString(entry.sslId))
 		mRejectedPeers.insert(entry.sslId);
+}
+
+void FriendRequestsDialog::forgetRejected(const AttemptEntry &entry)
+{
+	if (!isNullIdString(entry.pgpId))
+		mRejectedPeers.remove(entry.pgpId);
+	if (!isNullIdString(entry.sslId))
+		mRejectedPeers.remove(entry.sslId);
 }
 
 bool FriendRequestsDialog::shouldIgnoreRequest(const AttemptEntry &entry) const
 {
+	/* Without rsPeers we cannot tell; keep the entry and let a later
+	 * friend-list event purge it instead of silently discarding it. */
 	if (!rsPeers)
-		return true;
+		return false;
 
 	RsPgpId pgpId(entry.pgpId.toStdString());
 	RsPeerId sslId(entry.sslId.toStdString());
@@ -132,14 +206,24 @@ bool FriendRequestsDialog::shouldIgnoreRequest(const AttemptEntry &entry) const
 			return true;
 
 		RsPeerDetails gpgDetails;
-		if (rsPeers->getGPGDetails(pgpId, gpgDetails) &&
-		    (gpgDetails.accept_connection || gpgDetails.skip_pgp_signature_validation))
+		if (rsPeers->getGPGDetails(pgpId, gpgDetails) && gpgDetails.accept_connection)
 			return true;
+
+		/* An ssl-only acceptance does not make this a pgp friend, so
+		 * also check the ssl locations associated with this pgp id. */
+		std::list<RsPeerId> sslIds;
+		if (rsPeers->getAssociatedSSLIds(pgpId, sslIds))
+		{
+			for (const RsPeerId &assocSslId : sslIds)
+				if (rsPeers->isFriend(assocSslId) || rsPeers->isSslOnlyFriend(assocSslId))
+					return true;
+		}
 	}
 
 	if (!entry.sslId.isEmpty())
 	{
-		if (sslId == rsPeers->getOwnId() || rsPeers->isFriend(sslId))
+		if (sslId == rsPeers->getOwnId() || rsPeers->isFriend(sslId) ||
+		    rsPeers->isSslOnlyFriend(sslId))
 			return true;
 
 		std::list<RsPeerId> ownSslIds;
@@ -168,22 +252,68 @@ void FriendRequestsDialog::loadStoredRequests()
 {
 	Settings->beginGroup("FriendRequests");
 	QStringList rejected = Settings->value("Rejected").toStringList();
-	QVariantList list = Settings->value("StoredAttempts").toList();
+	QString storedJson = Settings->value("StoredAttemptsJson").toString();
+	QVariantList legacyList;
+	if (storedJson.isEmpty())
+		legacyList = Settings->value("StoredAttempts").toList(); /* pre-JSON format */
 	Settings->endGroup();
 
+	bool changedRejected = false;
 	for (const QString &s : rejected)
+	{
+		if (isNullIdString(s))
+		{
+			changedRejected = true; /* drop poisoned all-zero ids from older builds */
+			continue;
+		}
 		mRejectedPeers.insert(s);
+	}
+
+	QList<AttemptEntry> storedEntries;
+	QJsonParseError parseError;
+	QJsonDocument doc = QJsonDocument::fromJson(storedJson.toUtf8(), &parseError);
+	if (!storedJson.isEmpty() && parseError.error == QJsonParseError::NoError && doc.isArray())
+	{
+		for (const QJsonValue &v : doc.array())
+		{
+			QJsonObject map = v.toObject();
+			AttemptEntry entry;
+			entry.pgpId = normalizeIdString(map["pgpId"].toString());
+			entry.sslId = normalizeIdString(map["sslId"].toString());
+			entry.sslCn = map["sslCn"].toString();
+			entry.locator = map["locator"].toString();
+			entry.timestamp = static_cast<qint64>(map["timestamp"].toDouble());
+			storedEntries.append(entry);
+		}
+	}
+	else
+	{
+		for (const QVariant &v : legacyList)
+		{
+			QVariantMap map = v.toMap();
+			AttemptEntry entry;
+			entry.pgpId = normalizeIdString(map["pgpId"].toString());
+			entry.sslId = normalizeIdString(map["sslId"].toString());
+			entry.sslCn = map["sslCn"].toString();
+			entry.locator = map["locator"].toString();
+			entry.timestamp = map["timestamp"].toLongLong();
+			storedEntries.append(entry);
+		}
+		if (!storedJson.isEmpty())
+			/* Unparsable JSON and no legacy data: entries are lost, but
+			 * the next live event repopulates them. */
+			storedEntries.clear();
+	}
 
 	bool changedStored = false;
-	for (const QVariant &v : list)
+	for (AttemptEntry entry : storedEntries)
 	{
-		QVariantMap map = v.toMap();
-		AttemptEntry entry;
-		entry.pgpId = map["pgpId"].toString();
-		entry.sslId = map["sslId"].toString();
-		entry.sslCn = map["sslCn"].toString();
-		entry.locator = map["locator"].toString();
-		entry.timestamp = map["timestamp"].toLongLong();
+		/* Drop garbage entries (e.g. all-zero ids from older builds) */
+		if (!hasAnyId(entry))
+		{
+			changedStored = true;
+			continue;
+		}
 
 		/* Ignore if rejected */
 		if (isRejected(entry))
@@ -199,14 +329,18 @@ void FriendRequestsDialog::loadStoredRequests()
 			continue;
 		}
 
-		/* Ensure no duplicates */
-		if (!mStoredAttempts.contains(entry))
+		/* Ensure no duplicates, merging ids learned by a later entry */
+		int idx = mStoredAttempts.indexOf(entry);
+		if (idx < 0)
 		{
 			mStoredAttempts.append(entry);
 			addSecurityItem(entry);
 		}
 		else
+		{
+			mergeAttempt(mStoredAttempts[idx], entry);
 			changedStored = true;
+		}
 	}
 
 	/* Scan PGP keyring for non-friend peers who have signed us */
@@ -223,29 +357,31 @@ void FriendRequestsDialog::loadStoredRequests()
 				continue;
 
 			if (pgpId == rsPeers->getGPGOwnId() || !details.hasSignedMe ||
-			    details.accept_connection || details.skip_pgp_signature_validation)
+			    details.accept_connection)
 				continue;
 
-			QString pgpStr = QString::fromStdString(pgpId.toStdString());
-
 			AttemptEntry entry;
-			entry.pgpId = pgpStr;
+			entry.pgpId = idToString(pgpId);
 			entry.sslCn = QString::fromUtf8(details.name.c_str());
 			entry.timestamp = QDateTime::currentDateTime().toMSecsSinceEpoch();
 
-			RsPeerId sslId;
 			std::list<RsPeerId> sslIds;
 			if (rsPeers->getAssociatedSSLIds(pgpId, sslIds) && !sslIds.empty())
-				sslId = sslIds.front();
-			entry.sslId = QString::fromStdString(sslId.toStdString());
+				entry.sslId = idToString(sslIds.front());
 
-			if (isRejected(entry) || shouldIgnoreRequest(entry))
+			if (!hasAnyId(entry) || isRejected(entry) || shouldIgnoreRequest(entry))
 				continue;
 
-			if (!mStoredAttempts.contains(entry))
+			int idx = mStoredAttempts.indexOf(entry);
+			if (idx < 0)
 			{
 				mStoredAttempts.append(entry);
 				addSecurityItem(entry);
+				addedNew = true;
+			}
+			else
+			{
+				mergeAttempt(mStoredAttempts[idx], entry);
 				addedNew = true;
 			}
 		}
@@ -256,25 +392,39 @@ void FriendRequestsDialog::loadStoredRequests()
 	else if (changedStored)
 		saveStoredRequests();
 
+	if (changedRejected)
+		saveRejectedPeers();
+
 	updateCount();
 }
 
 void FriendRequestsDialog::saveStoredRequests()
 {
-	QVariantList list;
+	/* Stored as a JSON string: a QVariantList<QVariantMap> would be an
+	 * opaque binary blob in the settings file, fragile across Qt5/Qt6. */
+	QJsonArray array;
 	for (const AttemptEntry &entry : mStoredAttempts)
 	{
-		QVariantMap map;
+		QJsonObject map;
 		map["pgpId"] = entry.pgpId;
 		map["sslId"] = entry.sslId;
 		map["sslCn"] = entry.sslCn;
 		map["locator"] = entry.locator;
-		map["timestamp"] = entry.timestamp;
-		list.append(map);
+		map["timestamp"] = static_cast<double>(entry.timestamp);
+		array.append(map);
 	}
 
 	Settings->beginGroup("FriendRequests");
-	Settings->setValue("StoredAttempts", list);
+	Settings->setValue("StoredAttemptsJson",
+	    QString::fromUtf8(QJsonDocument(array).toJson(QJsonDocument::Compact)));
+	Settings->remove("StoredAttempts"); /* legacy blob, migrated on load */
+	Settings->endGroup();
+}
+
+void FriendRequestsDialog::saveRejectedPeers()
+{
+	Settings->beginGroup("FriendRequests");
+	Settings->setValue("Rejected", QStringList(mRejectedPeers.values()));
 	Settings->endGroup();
 }
 
@@ -288,28 +438,32 @@ void FriendRequestsDialog::handleAuthSslEvent(std::shared_ptr<const RsEvent> eve
 		if (!pe || pe->mErrorCode != RsAuthSslError::NOT_A_FRIEND)
 			return;
 
-		QString pgpStr = QString::fromStdString(pe->mPgpId.toStdString());
-		QString sslStr = QString::fromStdString(pe->mSslId.toStdString());
-
 		AttemptEntry entry;
-		entry.pgpId = pgpStr;
-		entry.sslId = sslStr;
+		entry.pgpId = idToString(pe->mPgpId);
+		entry.sslId = idToString(pe->mSslId);
 		entry.sslCn = QString::fromUtf8(pe->mSslCn.c_str());
 		entry.locator = QString::fromStdString(pe->mLocator.toString());
 		entry.timestamp = QDateTime::currentDateTime().toMSecsSinceEpoch();
 
-		if (isRejected(entry) || shouldIgnoreRequest(entry))
+		if (!hasAnyId(entry) || isRejected(entry) || shouldIgnoreRequest(entry))
 			return;
 
 		int idx = mStoredAttempts.indexOf(entry);
 		if (idx >= 0)
 		{
-			/* Update existing entry data */
-			mStoredAttempts[idx].timestamp = entry.timestamp;
-			if (!entry.sslCn.isEmpty())
-				mStoredAttempts[idx].sslCn = entry.sslCn;
-			if (!entry.locator.isEmpty())
-				mStoredAttempts[idx].locator = entry.locator;
+			/* Merge into the stored entry and its widget/map copy */
+			mergeAttempt(mStoredAttempts[idx], entry);
+
+			for (auto it = mItemMap.begin(); it != mItemMap.end(); ++it)
+			{
+				if (it.value() == mStoredAttempts[idx])
+				{
+					it.value() = mStoredAttempts[idx];
+					QDateTime dt = QDateTime::fromMSecsSinceEpoch(mStoredAttempts[idx].timestamp);
+					mFeedWidget->setSort(it.key(), FEED_TREEWIDGET_SORTROLE, dt);
+					break;
+				}
+			}
 
 			saveStoredRequests();
 		}
@@ -332,15 +486,23 @@ void FriendRequestsDialog::handleFriendListEvent(std::shared_ptr<const RsEvent> 
 			return;
 
 		bool changed = false;
+		bool rejectedChanged = false;
 		QList<FeedItem *> itemsToRemove;
 
-		for (auto it = mItemMap.begin(); it != mItemMap.end(); ++it)
+		/* Prune accepted peers from the stored list (source of truth),
+		 * and un-reject them so a later unfriend can be seen again. */
+		for (int i = mStoredAttempts.size() - 1; i >= 0; --i)
 		{
-			const AttemptEntry &entry = it.value();
+			const AttemptEntry &entry = mStoredAttempts[i];
 			if (shouldIgnoreRequest(entry))
 			{
-				itemsToRemove.append(it.key());
-				mStoredAttempts.removeAll(entry);
+				for (auto it = mItemMap.begin(); it != mItemMap.end(); ++it)
+					if (it.value() == entry)
+						itemsToRemove.append(it.key());
+
+				forgetRejected(entry);
+				rejectedChanged = true;
+				mStoredAttempts.removeAt(i);
 				changed = true;
 			}
 		}
@@ -348,7 +510,7 @@ void FriendRequestsDialog::handleFriendListEvent(std::shared_ptr<const RsEvent> 
 		for (FeedItem *item : itemsToRemove)
 		{
 			mFeedWidget->removeFeedItem(item);
-			item->close();
+			delete item; /* close() only hides embedded items, leaking them */
 		}
 
 		if (changed)
@@ -356,6 +518,8 @@ void FriendRequestsDialog::handleFriendListEvent(std::shared_ptr<const RsEvent> 
 			saveStoredRequests();
 			updateCount();
 		}
+		if (rejectedChanged)
+			saveRejectedPeers();
 	}, this);
 }
 
@@ -385,15 +549,30 @@ void FriendRequestsDialog::onItemDestroyed(QObject *obj)
 
 void FriendRequestsDialog::clearAll()
 {
+	if (mStoredAttempts.isEmpty())
+		return;
+
+	if (QMessageBox::question(this, tr("Friend Requests"),
+	        tr("Remove all friend requests?\n\nThese peers will be ignored in future unless you add them from the Keyring."),
+	        QMessageBox::Yes | QMessageBox::No, QMessageBox::No) != QMessageBox::Yes)
+		return;
+
 	for (const AttemptEntry &entry : mStoredAttempts)
 		rememberRejected(entry);
-
-	Settings->beginGroup("FriendRequests");
-	Settings->setValue("Rejected", QStringList(mRejectedPeers.values()));
-	Settings->endGroup();
+	saveRejectedPeers();
 
 	mStoredAttempts.clear();
 	saveStoredRequests();
+
+	/* RSFeedWidget::clear() only clears tree items, not the item
+	 * widgets: remove and delete them explicitly (onItemDestroyed
+	 * keeps mItemMap in sync). */
+	for (FeedItem *item : mItemMap.keys())
+	{
+		mFeedWidget->removeFeedItem(item);
+		delete item;
+	}
+	mItemMap.clear();
 
 	mFeedWidget->clear();
 	updateCount();
@@ -406,7 +585,10 @@ int FriendRequestsDialog::pendingRequestCount() const
 
 void FriendRequestsDialog::updateCount()
 {
-	emit requestCountChanged(mFeedWidget->feedItemCount());
+	int count = mFeedWidget->feedItemCount();
+	if (mClearAllButton)
+		mClearAllButton->setEnabled(count > 0);
+	emit requestCountChanged(count);
 }
 
 /* FeedHolder Interface Implementation */
@@ -425,17 +607,17 @@ void FriendRequestsDialog::deleteFeedItem(FeedItem *item, uint32_t /*type*/)
 	{
 		AttemptEntry entry = mItemMap.value(item);
 		rememberRejected(entry);
+		saveRejectedPeers();
 
-		Settings->beginGroup("FriendRequests");
-		Settings->setValue("Rejected", QStringList(mRejectedPeers.values()));
-		Settings->endGroup();
-
-		mStoredAttempts.removeAll(entry);
+		int idx = mStoredAttempts.indexOf(entry);
+		if (idx >= 0)
+			mStoredAttempts.removeAt(idx);
 		saveStoredRequests();
 	}
 
 	mFeedWidget->removeFeedItem(item);
-	item->close();
+	delete item; /* close() only hides embedded items, leaking them */
+	updateCount();
 }
 
 void FriendRequestsDialog::openChat(const RsPeerId &peerId)
