@@ -37,10 +37,13 @@ if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.19)
 else()
 	set(HANDLE_VERSION_RANGE)
 endif()
+
+set(X11_VERSION ${X11_PkgConfig_VERSION})
+
 include(FindPackageHandleStandardArgs)
 find_package_handle_standard_args(X11
 	REQUIRED_VARS X11_PkgConfig_FOUND
-	VERSION_VAR X11_PkgConfig_VERSION
+	VERSION_VAR X11_VERSION
 	${HANDLE_VERSION_RANGE}
 )
 
