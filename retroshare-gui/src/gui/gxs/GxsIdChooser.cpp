@@ -80,13 +80,13 @@ GxsIdChooser::GxsIdChooser(QWidget *parent) :
 	connect(this, SIGNAL(currentIndexChanged(int)), this, SLOT(myCurrentIndexChanged(int)));
 	connect(this, SIGNAL(activated(int)), this, SLOT(indexActivated(int)));
 
-    // also capture identity creation/deletion events so as to update the UI accordingly.
-    // Posted to this widget, not to qApp: Qt drops the call when the chooser is gone (its post window closed
-    // while an identity event was queued, e.g. right after the identity made from that window).
+    // also capture identity creation/deletion events so as to update the UI accordingly
 
     mEventHandlerId = 0;
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) {
         RsQThreadUtils::postToObject( [this,event]() { handleEvent_main_thread(event); }, this) ;}, mEventHandlerId, RsEventType::GXS_IDENTITY );
+    // The calls are posted to this widget, not to qApp: Qt drops them once the chooser is gone (its post window
+    // closed while an identity event was queued, e.g. right after the identity made from that window).
 }
 
 void GxsIdChooser::handleEvent_main_thread(std::shared_ptr<const RsEvent> event)
