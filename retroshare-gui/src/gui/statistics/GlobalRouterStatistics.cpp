@@ -127,15 +127,25 @@ void GlobalRouterStatistics::processSettings(bool bLoad)
     m_bProcessSettings = false;
 }
 
+static void showIdDetails(const QString& id)
+{
+	if (id.isEmpty())
+		return;
+
+	IdDetailsDialog *dialog = new IdDetailsDialog(RsGxsGroupId(id.toStdString()));
+	dialog->show();
+}
+
 void GlobalRouterStatistics::CustomPopupMenu( QPoint )
 {
 	QMenu contextMnu( this );
 	
 	QTreeWidgetItem *item = treeWidget->currentItem();
 	if (item) {
-    contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/info16.png"), tr("Details"), this, SLOT(personDetails()));
-
-  }
+		// The list is rebuilt every 4 s, also while the menu is open: the action keeps the id, not the item.
+		const QString id = item->text(COL_DESTINATION);
+		contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/info16.png"), tr("Details"), [id]() { showIdDetails(id); });
+	}
 
 	contextMnu.exec(QCursor::pos());
 }
@@ -172,7 +182,7 @@ void GlobalRouterStatistics::updateContent()
 
     treeWidget->clear();
 
-    static const QString data_status_string[6] = { "Unkown","Pending","Sent","Receipt OK","Ongoing","Done" } ;
+    static const QString data_status_string[6] = { "Unknown","Pending","Sent","Receipt OK","Ongoing","Done" } ;
     static const QString tunnel_status_string[4] = { "Unmanaged", "Pending", "Ready" } ;
 
     time_t now = time(NULL) ;
@@ -216,15 +226,9 @@ void GlobalRouterStatistics::updateContent()
 void GlobalRouterStatistics::personDetails()
 {
     QTreeWidgetItem *item = treeWidget->currentItem();
-    std::string id = item->text(COL_DESTINATION).toStdString();
 
-    if (id.empty()) {
-        return;
-    }
-    
-    IdDetailsDialog *dialog = new IdDetailsDialog(RsGxsGroupId(id));
-    dialog->show();
-  
+    if (item)
+        showIdDetails(item->text(COL_DESTINATION));
 }
 
 GlobalRouterStatisticsWidget::GlobalRouterStatisticsWidget(QWidget *parent)
