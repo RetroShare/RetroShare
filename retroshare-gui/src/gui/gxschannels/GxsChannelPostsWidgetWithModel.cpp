@@ -21,6 +21,7 @@
 #include <QDateTime>
 #include <QMenu>
 #include <QSignalMapper>
+#include <QPointer>
 #include <QPainter>
 #include <QMessageBox>
 
@@ -903,19 +904,23 @@ void GxsChannelPostsWidgetWithModel::handleEvent_main_thread(std::shared_ptr<con
                 // Fix: Fetch the actual channel status from the back-end instead of blindly toggling the local flag,
                 // which was causing the UI to flip to "Unsubscribed" after a post (since core emits this event
                 // every time group metadata like mLastPost is updated).
-                RsThread::async([this, grpId = groupId()]()
+                // The channel tab can be closed, and this widget deleted, while the channel loads: the result
+                // goes back through qApp and is dropped when the widget is gone.
+                QPointer<GxsChannelPostsWidgetWithModel> self(this);
+
+                RsThread::async([self, grpId = groupId()]()
                 {
                     std::vector<RsGxsChannelGroup> groups;
                     if(rsGxsChannels->getChannelsInfo(std::list<RsGxsGroupId>{ grpId }, groups) && !groups.empty())
                     {
-                        RsQThreadUtils::postToObject( [this, group = groups[0]]()
+                        RsQThreadUtils::postToObject( [self, group = groups[0]]()
                         {
-                            if (group.mMeta.mGroupId == groupId())
+                            if (self && group.mMeta.mGroupId == self->groupId())
                             {
-                                mGroup = group;
-                                insertChannelDetails(mGroup);
+                                self->mGroup = group;
+                                self->insertChannelDetails(self->mGroup);
                             }
-                        }, this);
+                        }, qApp);
                     }
                 });
             }
@@ -935,7 +940,11 @@ void GxsChannelPostsWidgetWithModel::handleEvent_main_thread(std::shared_ptr<con
                 RsDbg() << "Received new message in current channel, msgId=" << e->mChannelMsgId ;
 #endif
 
-                RsThread::async([this,E=*e]()	// dereferencing to make a copy that will survive while e is deleted by the parent thread.
+                // The channel tab can be closed, and this widget deleted, while the post loads: the result goes
+                // back through qApp and is dropped when the widget is gone.
+                QPointer<GxsChannelPostsWidgetWithModel> self(this);
+
+                RsThread::async([self,E=*e]()	// dereferencing to make a copy that will survive while e is deleted by the parent thread.
                 {
                     // 1 - get message data from p3GxsChannels. No need for pointers here, because we send only a single post to postToObject()
                     //     At this point we dont know what kind of msg id we have. It can be a vote, a comment or an actual message.
@@ -955,20 +964,23 @@ void GxsChannelPostsWidgetWithModel::handleEvent_main_thread(std::shared_ptr<con
 
                     // 2 - update the model in the UI thread.
 
-                    RsQThreadUtils::postToObject( [post=posts[0],this]()
+                    RsQThreadUtils::postToObject( [post=posts[0],self]()
                     {
+                        if(!self)
+                            return;
+
                         std::set<RsGxsFile> added_files,removed_files;
 
-                        mChannelPostsModel->updateSinglePost(post,added_files,removed_files);
+                        self->mChannelPostsModel->updateSinglePost(post,added_files,removed_files);
 
                         std::set<ChannelPostFileInfo> added_filesi,removed_filesi;
 
                         for(auto f:added_files) added_filesi.insert(ChannelPostFileInfo(f,post.mMeta.mPublishTs));
                         for(auto f:removed_files) removed_filesi.insert(ChannelPostFileInfo(f,post.mMeta.mPublishTs));
 
-                        mChannelFilesModel->update_files(added_filesi,removed_filesi);
+                        self->mChannelFilesModel->update_files(added_filesi,removed_filesi);
 
-                    },this);
+                    },qApp);
                 });
             }
         }
@@ -1101,50 +1113,58 @@ void GxsChannelPostsWidgetWithModel::updateData(bool update_group_data, bool upd
         return;
     }
 
-    RsThread::async([this,update_group_data,update_posts]()
+    // The channel tab can be closed, and this widget deleted, while the channel loads: the worker uses a copy
+    // of the channel id, and the result goes back through qApp and is dropped when the widget is gone.
+    const RsGxsGroupId channelId = groupId();
+    QPointer<GxsChannelPostsWidgetWithModel> self(this);
+
+    RsThread::async([self,channelId,update_group_data,update_posts]()
     {
         std::vector<RsGxsChannelGroup> groups;
         RsGxsChannelGroup group;
 
-        if(rsGxsChannels->getChannelsInfo(std::list<RsGxsGroupId>{ groupId() }, groups) && groups.size()==1)
+        if(rsGxsChannels->getChannelsInfo(std::list<RsGxsGroupId>{ channelId }, groups) && groups.size()==1)
             group = groups[0];
-        else if(!rsGxsChannels->getDistantSearchResultGroupData(groupId(),group))
+        else if(!rsGxsChannels->getDistantSearchResultGroupData(channelId,group))
         {
-            std::cerr << __PRETTY_FUNCTION__ << " failed to get group data for channel: " << groupId() << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " failed to get group data for channel: " << channelId << std::endl;
             return;
         }
 
-        RsQThreadUtils::postToObject( [this,update_group_data,update_posts,group]()
+        RsQThreadUtils::postToObject( [self,update_group_data,update_posts,group]()
         {
-            if(mGroup.mMeta.mGroupId != group.mMeta.mGroupId) // this prevents any attempt to display the wrong index. Navigate() if needed will use mNavigatePendingMsgId
+            if(!self)
+                return;
+
+            if(self->mGroup.mMeta.mGroupId != group.mMeta.mGroupId) // this prevents any attempt to display the wrong index. Navigate() if needed will use mNavigatePendingMsgId
             {
 #ifdef DEBUG_CHANNEL_POSTS_WIDGET
-                std::cerr << "Old group: " << mGroup.mMeta.mGroupId << ", new group: " << group.mMeta.mGroupId << ". Celaring selection" << std::endl;
+                std::cerr << "Old group: " << self->mGroup.mMeta.mGroupId << ", new group: " << group.mMeta.mGroupId << ". Celaring selection" << std::endl;
 #endif
-                whileBlocking(ui->postsTree->selectionModel())->clear();
-                whileBlocking(ui->commentsDialog)->commentClear();
-                updateCommentsCount(0);
+                whileBlocking(self->ui->postsTree->selectionModel())->clear();
+                whileBlocking(self->ui->commentsDialog)->commentClear();
+                self->updateCommentsCount(0);
             }
 
             if(update_group_data)
             {
-                mGroup = group;
-                insertChannelDetails(mGroup);
+                self->mGroup = group;
+                self->insertChannelDetails(self->mGroup);
             }
 
             if(update_posts)
             {
-                ui->postsTree->setPlaceholderText(tr("Loading..."));
+                self->ui->postsTree->setPlaceholderText(tr("Loading..."));
 
-                mChannelPostsModel->updateChannel(groupId());
+                self->mChannelPostsModel->updateChannel(self->groupId());
 
-                whileBlocking(ui->filterLineEdit)->clear();
-                whileBlocking(ui->showUnread_TB)->setChecked(false);
+                whileBlocking(self->ui->filterLineEdit)->clear();
+                whileBlocking(self->ui->showUnread_TB)->setChecked(false);
             }
 
-            emit groupDataLoaded();
-            emit groupChanged(this);		// signals the parent widget to e.g. update the group tab name
-        } );
+            emit self->groupDataLoaded();
+            emit self->groupChanged(self.data());		// signals the parent widget to e.g. update the group tab name
+        }, qApp );
     });
 }
 
