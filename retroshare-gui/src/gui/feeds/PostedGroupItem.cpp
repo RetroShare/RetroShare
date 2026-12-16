@@ -18,6 +18,8 @@
  *                                                                             *
  *******************************************************************************/
 
+#include <QImage>
+
 #include "PostedGroupItem.h"
 #include "ui_PostedGroupItem.h"
 
@@ -107,6 +109,7 @@ void PostedGroupItem::setup()
 
 	/* Give the logo its final size right away, so that it does not change size when the group is loaded */
 	ui->logoLabel->setEnableZoom(false);
+	ui->logoLabel->setUseStyleSheet(false);	// not clickable: no hover border
 	ui->logoLabel->setFitImage(true);	// show the whole logo, centered, without cropping
 	int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
 	ui->logoLabel->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
@@ -196,9 +199,18 @@ void PostedGroupItem::fill()
 	}
 
 	if (!postedImage.isNull())
+	{
+		// Board has its own logo: fill the whole label with it (scaled/zoomed, cropped around its center)
+		ui->logoLabel->setFitImage(false);
 		ui->logoLabel->setPicture(postedImage);
+	}
 	else
+	{
+		// Default icon: show it whole and centered, without zoom, so that it stays sharp
+		ui->logoLabel->setFitImage(true);
+		ui->logoLabel->setUpscaleImage(false);
 		ui->logoLabel->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/postedlinks.png"));
+	}
 
     if(mGroup.mMeta.mLastPost==0)
         ui->infoLastPost->setText(tr("Never"));

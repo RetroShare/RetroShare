@@ -332,6 +332,8 @@ void ZoomableLabel::enterEvent(QEvent* /*event*/)
 {
     if (mUseStyleSheet) {
         setStyleSheet("QLabel { border: 2px solid #039bd5; }");
+        if(mFitImage)
+            updateView();	// the border changes contentsRect()
     }
 }
 
@@ -339,6 +341,22 @@ void ZoomableLabel::ZoomableLabel::leaveEvent(QEvent* /*event*/)
 {
     if (mUseStyleSheet) {
         setStyleSheet("QLabel { border: 2px solid #CCCCCC; border-radius: 3px; }");
+        if(mFitImage)
+            updateView();	// the border changes contentsRect()
+    }
+}
+
+void ZoomableLabel::setUseStyleSheet(bool b)
+{
+    if(mUseStyleSheet == b)
+        return;
+
+    mUseStyleSheet = b;
+
+    if(!mUseStyleSheet)
+    {
+        setStyleSheet(QString());	// remove any hover border that was already set
+        updateView();
     }
 }
 
@@ -358,8 +376,7 @@ void ZoomableLabel::setPicture(const QPixmap& pix)
     mFullImage = pix;
     setScaledContents(true);
 
-    reset();
-    updateView();
+    reset();	// reset() already calls updateView()
 }
 void ZoomableLabel::resizeEvent(QResizeEvent *e)
 {
@@ -391,7 +408,14 @@ void ZoomableLabel::updateView()
         canvas.setDevicePixelRatio(dpr);
         canvas.fill(Qt::transparent);
 
-        QPixmap scaled = mFullImage.scaled(area * dpr, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+        QSize target = area * dpr;
+
+        // Do not enlarge small pictures when upscaling is disabled: they would only get blurry.
+        if(!mUpscaleImage && mFullImage.width() <= target.width() && mFullImage.height() <= target.height())
+            target = mFullImage.size();
+
+        QPixmap scaled = (target == mFullImage.size()) ? mFullImage
+                                                       : mFullImage.scaled(target, Qt::KeepAspectRatio, Qt::SmoothTransformation);
         scaled.setDevicePixelRatio(dpr);
 
         QPainter painter(&canvas);
@@ -418,7 +442,22 @@ void ZoomableLabel::updateView()
     std::cerr << "               saving crop to pix2.png" << std::endl;
     mFullImage.copy(rect).save("pix2.png","JPG");
 #endif
-    QLabel::setPixmap(mFullImage.copy(rect));
+    QPixmap cropped = mFullImage.copy(rect);
+    QSize area = contentsRect().size();
+
+    if(cropped.isNull() || area.isEmpty())
+    {
+        QLabel::setPixmap(cropped);
+        return;
+    }
+
+    // Scale the cropped part to the label size ourselves, with smooth filtering and taking
+    // the screen's device pixel ratio into account, so that the picture is not pixelated.
+    qreal dpr = devicePixelRatioF();
+    QPixmap scaled = cropped.scaled(area * dpr, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+    scaled.setDevicePixelRatio(dpr);
+
+    QLabel::setPixmap(scaled);
 }
 
 

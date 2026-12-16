@@ -141,6 +141,7 @@ void GxsForumGroupItem::setup()
 
 	/* Give the logo its final size right away, so that it does not change size when the group is loaded */
 	ui->forumlogo_label->setEnableZoom(false);
+	ui->forumlogo_label->setUseStyleSheet(false);	// not clickable: no hover border
 	ui->forumlogo_label->setFitImage(true);	// show the whole logo, centered, without cropping
 	int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
 	ui->forumlogo_label->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
@@ -213,6 +214,9 @@ void GxsForumGroupItem::fill()
 	ui->nameLabel->setText(link.toHtml());
 
 	ui->descLabel->setText(QString::fromUtf8(mGroup.mDescription.c_str()));
+
+    // Forums have no logo of their own, only default icons: never enlarge them, so that they stay sharp
+    ui->forumlogo_label->setUpscaleImage(false);
 
     if (IS_GROUP_PUBLISHER(mGroup.mMeta.mSubscribeFlags)) {
         ui->forumlogo_label->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/forum.png"));
