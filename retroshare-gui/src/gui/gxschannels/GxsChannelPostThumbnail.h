@@ -40,11 +40,19 @@ class ZoomableLabel: public QLabel
     Q_OBJECT
 
 public:
-    ZoomableLabel(QWidget *parent): QLabel(parent),mUseStyleSheet(true),mZoomFactor(1.0),mCenterX(0.0),mCenterY(0.0),mZoomEnabled(true),mClearEnabled(false) {}
+    ZoomableLabel(QWidget *parent): QLabel(parent),mUseStyleSheet(true),mZoomFactor(1.0),mCenterX(0.0),mCenterY(0.0),mZoomEnabled(true),mClearEnabled(false),mFitImage(false),mUpscaleImage(true) {}
 
     void setPicture(const QPixmap& pix);
     void setEnableZoom(bool b) { mZoomEnabled = b; }
     void setEnableClear(bool b) { mClearEnabled = b; }
+    // When true, the whole picture is shown, scaled to fit inside the label and centered (no cropping).
+    // Useful for logos. When false (default), the picture fills the label and is cropped around its center.
+    void setFitImage(bool b) { if(mFitImage == b) return; mFitImage = b; updateView(); }
+    // Only used with setFitImage(true). When false, pictures smaller than the label are shown at their
+    // native size (centered) instead of being enlarged, which avoids blurry upscaled icons. Default: true.
+    void setUpscaleImage(bool b) { if(mUpscaleImage == b) return; mUpscaleImage = b; updateView(); }
+    // When false, the label does not show the blue/grey hover border. Use it for non-interactive pictures (e.g. feed logos).
+    void setUseStyleSheet(bool b);
     void reset();
     QPixmap extractCroppedScaledPicture() const;
     void updateView();
@@ -82,6 +90,8 @@ protected:
     bool  mMoving;
     bool  mZoomEnabled;
     bool  mClearEnabled;
+    bool  mFitImage;
+    bool  mUpscaleImage;
 };
 
 // Class to paint the thumbnails with title
