@@ -65,6 +65,7 @@ void GxsChannelGroupItem::addEventHandler()
                 case RsChannelEventCode::RECEIVED_PUBLISH_KEY:
                     mLoadingStatus = LOADING_STATUS_NO_DATA;
                     mGroup = RsGxsChannelGroup();
+                    update();	// reload the group on next paint
                     break;
                 default:
                     break;
@@ -128,6 +129,14 @@ void GxsChannelGroupItem::setup()
 	connect(ui->subscribeButton, SIGNAL(clicked()), this, SLOT(subscribeChannel()));
 	connect(ui->copyLinkButton, SIGNAL(clicked()), this, SLOT(copyGroupLink()));
 
+	/* Give the logo its final size right away, so that it does not change size when the group is loaded */
+	ui->logoLabel->setEnableZoom(false);
+	ui->logoLabel->setUseStyleSheet(false);	// not clickable: no hover border
+	ui->logoLabel->setFitImage(true);	// show the whole logo, centered, without cropping
+	int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
+	ui->logoLabel->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
+	ui->logoLabel->setPicture(QPixmap());	// empty until the group is loaded, to avoid showing a placeholder that gets replaced
+
 	ui->expandFrame->hide();
 }
 
@@ -168,7 +177,10 @@ void GxsChannelGroupItem::loadGroup()
 			self->mLoadingGroup = false;
 
 			if(ok)
+			{
 				self->mGroup = group;
+				self->update();	// data is here: trigger a paintEvent so that the item gets filled
+			}
 			else
 				self->deferred_update();
 
@@ -193,19 +205,20 @@ void GxsChannelGroupItem::fill()
 	RetroShareLink link = RetroShareLink::createGxsGroupLink(RetroShareLink::TYPE_CHANNEL, mGroup.mMeta.mGroupId, groupName());
 	ui->nameLabel->setText(link.toHtml());
 
-    ui->logoLabel->setEnableZoom(false);
-    int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
-    ui->logoLabel->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
-
     ui->descLabel->setText(QString::fromUtf8(mGroup.mDescription.c_str()));
 
 	if (mGroup.mImage.mData != NULL) {
 		QPixmap chanImage;
 		GxsIdDetails::loadPixmapFromData(mGroup.mImage.mData, mGroup.mImage.mSize, chanImage,GxsIdDetails::ORIGINAL);
 
-        ui->logoLabel->setPixmap(chanImage);
+        // Channel has its own logo: fill the whole label with it (scaled/zoomed, cropped around its center)
+        ui->logoLabel->setFitImage(false);
+        ui->logoLabel->setPicture(chanImage);
 	} else {
-        ui->logoLabel->setPixmap(FilesDefs::getPixmapFromQtResourcePath(":/icons/feeds_channel.png"));
+        // Default icon: show it whole and centered, without zoom, so that it stays sharp
+        ui->logoLabel->setFitImage(true);
+        ui->logoLabel->setUpscaleImage(false);
+        ui->logoLabel->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/channels.png"));
 	}
 
 	if (IS_GROUP_SUBSCRIBED(mGroup.mMeta.mSubscribeFlags)) {
