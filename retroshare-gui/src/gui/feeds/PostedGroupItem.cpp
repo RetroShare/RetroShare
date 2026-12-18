@@ -18,6 +18,7 @@
  *                                                                             *
  *******************************************************************************/
 
+#include <QImage>
 #include <QPointer>
 
 #include "PostedGroupItem.h"
@@ -99,6 +100,14 @@ void PostedGroupItem::setup()
 
     //ui->copyLinkButton->hide(); // No link type at this moment
 
+	/* Give the logo its final size right away, so that it does not change size when the group is loaded */
+	ui->logoLabel->setEnableZoom(false);
+	ui->logoLabel->setUseStyleSheet(false);	// not clickable: no hover border
+	ui->logoLabel->setFitImage(true);	// show the whole logo, centered, without cropping
+	int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
+	ui->logoLabel->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
+	ui->logoLabel->setPicture(QPixmap());	// empty until the group is loaded, to avoid showing a placeholder that gets replaced
+
 	ui->expandFrame->hide();
 }
 
@@ -143,7 +152,10 @@ void PostedGroupItem::loadGroup()
 			self->mLoadingGroup = false;
 
 			if(ok)
+			{
 				self->mGroup = group;
+				self->update();	// data is here: trigger a paintEvent so that the item gets filled
+			}
 			else
 				self->deferred_update();
 
@@ -172,16 +184,31 @@ void PostedGroupItem::fill()
 
 	ui->descLabel->setText(QString::fromUtf8(mGroup.mDescription.c_str()));
 	
-    ui->logoLabel->setEnableZoom(false);
-    int desired_height = QFontMetricsF(font()).height() * ITEM_HEIGHT_FACTOR;
-    ui->logoLabel->setFixedSize(ITEM_PICTURE_FORMAT_RATIO*desired_height,desired_height);
-
-    if (mGroup.mGroupImage.mData != NULL) {
-		QPixmap postedImage;
+	QPixmap postedImage;
+	if (mGroup.mGroupImage.mData != NULL)
 		GxsIdDetails::loadPixmapFromData(mGroup.mGroupImage.mData, mGroup.mGroupImage.mSize, postedImage,GxsIdDetails::ORIGINAL);
-		ui->logoLabel->setPixmap(QPixmap(postedImage));
-	} else {
-		ui->logoLabel->setPixmap(FilesDefs::getPixmapFromQtResourcePath(":/icons/feeds_board.png"));
+
+	/* The board dialog stores its built-in picture (png/posted.png) as the board logo when the user
+	 * did not choose one. Treat it like "no logo", so that the feed shows its default board picture. */
+	if (!postedImage.isNull())
+	{
+		QImage dialogDefault = FilesDefs::getPixmapFromQtResourcePath(":/icons/png/posted.png").toImage().convertToFormat(QImage::Format_ARGB32);
+		if (postedImage.size() == dialogDefault.size() && postedImage.toImage().convertToFormat(QImage::Format_ARGB32) == dialogDefault)
+			postedImage = QPixmap();
+	}
+
+	if (!postedImage.isNull())
+	{
+		// Board has its own logo: fill the whole label with it (scaled/zoomed, cropped around its center)
+		ui->logoLabel->setFitImage(false);
+		ui->logoLabel->setPicture(postedImage);
+	}
+	else
+	{
+		// Default icon: show it whole and centered, without zoom, so that it stays sharp
+		ui->logoLabel->setFitImage(true);
+		ui->logoLabel->setUpscaleImage(false);
+		ui->logoLabel->setPicture(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/postedlinks.png"));
 	}
 
     if(mGroup.mMeta.mLastPost==0)
