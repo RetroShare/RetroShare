@@ -70,6 +70,7 @@ void GxsForumGroupItem::addEventHandler()
                 case RsForumEventCode::MODERATOR_LIST_CHANGED:
                     mLoadingStatus = LOADING_STATUS_NO_DATA;
                     mGroup = RsGxsForumGroup();
+                    update();	// reload the group on next paint
                     break;
                 default:
                     break;
@@ -191,6 +192,7 @@ void GxsForumGroupItem::loadGroup()
 
             mGroup = group;
             mLoadingGroup = false;
+            update();	// data is here: trigger a paintEvent so that the item gets filled
 
 		}, this );
 	});

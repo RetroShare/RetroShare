@@ -189,6 +189,7 @@ void GxsForumMsgItem::loadGroup()
 
             mGroup = group;
             mLoadingGroup = false;
+            update();	// data is here: trigger a paintEvent so that the item gets filled
 
 		}, this );
 	});
@@ -248,6 +249,7 @@ void GxsForumMsgItem::loadMessage()
             mMessage = msg;
             mParentMessage = parent_msg;
             mLoadingMessage = false;
+            update();	// data is here: trigger a paintEvent so that the item gets filled
 
 		}, this );
 	});
