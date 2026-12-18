@@ -63,7 +63,6 @@ void GxsChannelGroupItem::addEventHandler()
                 case RsChannelEventCode::RECEIVED_PUBLISH_KEY:
                     mLoadingStatus = LOADING_STATUS_NO_DATA;
                     mGroup = RsGxsChannelGroup();
-                    update();	// reload the group on next paint
                     break;
                 default:
                     break;
@@ -181,7 +180,6 @@ void GxsChannelGroupItem::loadGroup()
 
             mGroup = group;
             mLoadingGroup = false;
-            update();	// data is here: trigger a paintEvent so that the item gets filled
 
 		}, this );
 	});

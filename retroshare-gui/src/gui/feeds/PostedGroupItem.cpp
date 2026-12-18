@@ -159,7 +159,6 @@ void PostedGroupItem::loadGroup()
 
             mGroup = group;
             mLoadingGroup = false;
-            update();	// data is here: trigger a paintEvent so that the item gets filled
 
 		}, this );
 	});
