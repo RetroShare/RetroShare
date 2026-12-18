@@ -120,6 +120,7 @@ void ChannelPostDelegate::paint(QPainter * painter, const QStyleOptionViewItem &
     // prepare
     painter->save();
     painter->setClipRect(option.rect);
+    painter->setRenderHint(QPainter::SmoothPixmapTransform, true);
 
     RsGxsChannelPost post = index.data(Qt::UserRole).value<RsGxsChannelPost>() ;
 

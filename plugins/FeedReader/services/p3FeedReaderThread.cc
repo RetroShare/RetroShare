@@ -309,11 +309,13 @@ RsFeedReaderErrorState p3FeedReaderThread::download(const RsFeedReaderFeed &feed
 		long responseCode = CURL.responseCode();
 
 		switch (responseCode) {
+		case 0: // Local file
 		case 200:
 			{
 				std::string contentType = CURL.contentType();
 
-				if (isContentType(contentType, "text/xml") ||
+				if (responseCode == 0 || // Local file
+					isContentType(contentType, "text/xml") ||
 					isContentType(contentType, "text/html") ||
 					isContentType(contentType, "application/rss+xml") ||
 					isContentType(contentType, "application/xml") ||

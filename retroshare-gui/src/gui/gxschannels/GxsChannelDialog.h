@@ -59,7 +59,8 @@ protected:
     const std::set<TurtleRequestId> getSearchRequests() const override { return mSearchResults ; }
 	UserNotify *createUserNotify(QObject *parent) override;
 	bool getGroupData(std::list<RsGxsGenericGroupData*>& groupInfo) override;
-	bool getGroupStatistics(const RsGxsGroupId& groupId,GxsGroupStatistic& stat) override;
+	static bool getGroupStatistics(const RsGxsGroupId& groupId,GxsGroupStatistic& stat);
+	GroupStatisticsLoader groupStatisticsLoader() const override { return &getGroupStatistics; }
 
 private slots:
 	void toggleAutoDownload();

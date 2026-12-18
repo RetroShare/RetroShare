@@ -82,7 +82,7 @@ bool IdlePlatform::init()
 	int event_base, error_base;
 #if QT_VERSION >= QT_VERSION_CHECK (6, 0, 0)
     QNativeInterface::QX11Application *nativeInterface = qGuiApp->nativeInterface<QNativeInterface::QX11Application>();
-    if (nativeInterface && XScreenSaverQueryExtension(nativeInterface->display(), &event_base, &error_base)) {
+    if (nativeInterface && nativeInterface->display() && XScreenSaverQueryExtension(nativeInterface->display(), &event_base, &error_base)) {
 #elif QT_VERSION >= QT_VERSION_CHECK(5,0,0)
 	if(QX11Info::isPlatformX11() && XScreenSaverQueryExtension(QX11Info::display(), &event_base, &error_base)) {
 #else
