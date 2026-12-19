@@ -81,12 +81,11 @@ static void fillGxsIdRSTreeWidgetItemCallback(GxsIdDetailsType type, const RsIde
 
 	QPixmap combinedPixmap;
 	if (!icons.empty()) {
-        GxsIdDetails::GenerateCombinedPixmap(combinedPixmap, icons, QFontMetricsF(item->font(item->idColumn())).height()*1.4);
+		// The list may use another font size than the application
+		const QFont font = item->treeWidget() ? item->treeWidget()->font() : item->font(column);
+		GxsIdDetails::GenerateCombinedPixmap(combinedPixmap, icons, QFontMetricsF(font).height()*1.4);
 	}
 	item->setData(column, Qt::DecorationRole, combinedPixmap);
-	if (item->iconTypeMask() == GxsIdDetails::ICON_TYPE_AVATAR)
-		item->setData(column, GxsIdRSTreeWidgetItem::AvatarIconRole,
-		              icons.isEmpty() ? QVariant() : QVariant(icons.first()));
 	item->setAvatar(details.mAvatar);
 }
 

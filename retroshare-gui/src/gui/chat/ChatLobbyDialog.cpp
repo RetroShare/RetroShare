@@ -24,7 +24,6 @@
 #include <QMessageBox>
 #include <QWidgetAction>
 #include <QActionGroup>
-#include <QStyledItemDelegate>
 #include <QEvent>
 
 #include "ChatLobbyDialog.h"
@@ -89,31 +88,6 @@ protected:
 private:
 	QWidget *mParticipantToolbar;
 };
-
-class ParticipantAvatarDelegate : public QStyledItemDelegate
-{
-public:
-	explicit ParticipantAvatarDelegate(QObject *parent)
-	    : QStyledItemDelegate(parent) {}
-
-protected:
-	void initStyleOption(QStyleOptionViewItem *option,
-	                     const QModelIndex &index) const override
-	{
-		QStyledItemDelegate::initStyleOption(option, index);
-
-		// Use the source icon, before the identity item reduces it to a small
-		// combined pixmap, so larger fonts do not magnify that thumbnail.
-		const QIcon avatar = qvariant_cast<QIcon>(
-		        index.data(GxsIdRSTreeWidgetItem::AvatarIconRole));
-		if (!avatar.isNull())
-		{
-			const int size = qRound(option->fontMetrics.height() * 1.4);
-			option->icon = avatar;
-			option->decorationSize = QSize(size, size);
-		}
-	}
-};
 }
 
 /** Default constructor */
@@ -135,9 +109,6 @@ ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::Wi
 	connect(ui.filterLineEdit, SIGNAL(textChanged(QString)), this, SLOT(filterChanged(QString)));
 
 		int S = QFontMetricsF(font()).height() ;
-    ui.participantsList->setItemDelegateForColumn(
-            COLUMN_NAME, new ParticipantAvatarDelegate(ui.participantsList));
-
     ui.participantsList->setColumnCount(COLUMN_COUNT);
     ui.participantsList->setColumnHidden(COLUMN_ACTIVITY,true);
     ui.participantsList->setColumnHidden(COLUMN_ID,true);
@@ -267,14 +238,16 @@ ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::Wi
 	// Both panels use the same spacing below their toolbars. Keep their
 	// toolbar heights equal so the participant list starts at the chat area.
 	ui.toolBarFrame_HL->setAlignment(Qt::AlignVCenter);
-	if (QWidget *chatToolbar = getChatWidget()->findChild<QWidget *>("headerBFrame"))
-		new ParticipantToolbarAlignment(chatToolbar, ui.toolBarFrame);
+	new ParticipantToolbarAlignment(getChatWidget()->getTitleBar(), ui.toolBarFrame);
 
-	// Status icons are smaller than the avatars sized by ParticipantAvatarDelegate.
+	// Status icons are smaller than the avatars. The avatars are drawn again at the new font size.
 	mFontSizeHandler.registerFontSize(ui.participantsList, 1.0f,
 	        [this](QAbstractItemView *view, int) {
 		        ui.participantsList->setColumnWidth(
 		                COLUMN_ICON, qRound(QFontMetricsF(view->font()).height() * 1.3));
+		        for (int i = 0; i < ui.participantsList->topLevelItemCount(); ++i)
+			        if (auto *item = dynamic_cast<GxsIdRSTreeWidgetItem*>(ui.participantsList->topLevelItem(i)))
+				        item->forceUpdate();
 	        });
     
     mEventHandlerId_identity = 0; // Initialize
@@ -682,13 +655,14 @@ void ChatLobbyDialog::updateParticipantsList()
                 // TE: Add Wigdet to participantsList with Checkbox, to mute Participant
 
                 widgetitem = new GxsIdRSTreeWidgetItem(mParticipantCompareRole,GxsIdDetails::ICON_TYPE_AVATAR);
-                widgetitem->setId(it2->first,COLUMN_NAME, true) ;
                 //widgetitem->setText(COLUMN_NAME, participant);
                 // set activity time to the oast so that the peer is marked as inactive
                 widgetitem->setText(COLUMN_ACTIVITY,QString::number(time(NULL) - timeToInactivity));
                 widgetitem->setText(COLUMN_ID,QString::fromStdString(it2->first.toStdString()));
 
                 ui.participantsList->addTopLevelItem(widgetitem);
+                // Once in the list, so that the avatar gets the size of the list font
+                widgetitem->setId(it2->first,COLUMN_NAME, true) ;
             }
             else
                 widgetitem = dynamic_cast<GxsIdRSTreeWidgetItem*>(qlFoundParticipants.at(0));
