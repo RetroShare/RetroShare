@@ -996,6 +996,11 @@ void ChatWidget::focusDialog()
 	ui->chatTextEdit->setFocus();
 }
 
+QWidget* ChatWidget::getTitleBar()
+{
+	return ui->headerBFrame;
+}
+
 QToolButton* ChatWidget::getNotifyButton()
 {
 	if (ui) if (ui->notifyButton) return ui->notifyButton;
