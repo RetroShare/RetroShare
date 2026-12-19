@@ -4,13 +4,18 @@
 <context>
     <name>AWidget</name>
     <message>
-        <location filename="../gui/AboutWidget.cpp" line="+229"/>
+        <location filename="../gui/AboutWidget.cpp" line="+231"/>
         <location line="+2"/>
-        <source>Retroshare version</source>
-        <translation>Retrosharen versio</translation>
+        <source>RetroShare version</source>
+        <translation>RetroShare-versio</translation>
     </message>
     <message>
-        <location line="+4"/>
+        <location line="+5"/>
+        <source>libretroshare version</source>
+        <translation>libretroshare-versio</translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source>version</source>
         <translation>-versio</translation>
     </message>
@@ -49,12 +54,7 @@
         <translation>Kopioi tiedot</translation>
     </message>
     <message>
-        <location line="+24"/>
-        <source>close</source>
-        <translation>sulje</translation>
-    </message>
-    <message>
-        <location filename="../gui/AboutWidget.cpp" line="-148"/>
+        <location filename="../gui/AboutWidget.cpp" line="-150"/>
         <source>Max score: %1</source>
         <translation>Maksimipisteet: %1</translation>
     </message>
@@ -79,7 +79,7 @@
         <translation>Pidä hauskaa ;-)</translation>
     </message>
     <message>
-        <location line="+793"/>
+        <location line="+802"/>
         <source>Only Hidden Node</source>
         <translation>Ainoastaan piilotettu solmu</translation>
     </message>
@@ -223,57 +223,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Quality:</source>
-        <translation type="unfinished">Laatu:</translation>
+        <translation>Laatu:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vain upotettuna (&lt;50Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Share Original Images</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaa alkuperäiset kuvat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Copy Original Images (extra disk space)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi alkuperäiset kuvat (vie lisää levytilaa)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation type="unfinished">Muuta kuvien kokoa (&lt; 10Mb) {200K?}</translation>
+        <translation>Muuta kuvien kokoa (&lt; 200Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation type="unfinished">Muuta kuvien kokoa (&lt; 1Mb)</translation>
+        <translation>Muuta kuvien kokoa (&lt; 1Mb)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Caption:</source>
-        <translation type="unfinished">Kuvateksti:</translation>
+        <translation>Kuvateksti:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Photographer:</source>
-        <translation type="unfinished">Valokuvaaja:</translation>
+        <translation>Valokuvaaja:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Where:</source>
-        <translation type="unfinished">Missä:</translation>
+        <translation>Missä:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>When:</source>
-        <translation type="unfinished"></translation>
+        <translation>Milloin:</translation>
     </message>
 </context>
 <context>
@@ -281,37 +281,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumGroupDialog.cpp" line="+81"/>
         <source>Create New Album</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo uusi albumi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation type="unfinished">Luo</translation>
+        <translation>Luo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Album</source>
-        <translation type="unfinished">Albumi</translation>
+        <translation>Albumi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit ALbum</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa albumia</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Album</source>
-        <translation type="unfinished"></translation>
+        <translation>Päivitä albumi</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Album Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää albumin ylläpitäjiä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Album Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse albumin ylläpitäjät</translation>
     </message>
 </context>
 <context>
@@ -358,7 +358,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>AppearancePage</name>
     <message>
-        <location filename="../gui/settings/AppearancePage.ui" line="+44"/>
+        <location filename="../gui/settings/AppearancePage.ui" line="+30"/>
         <source>Language</source>
         <translation>Kieli</translation>
     </message>
@@ -368,12 +368,22 @@ p, li { white-space: pre-wrap; }
         <translation>Valitse Retrosharessa käytettävä kieli</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+13"/>
         <source>(Needs restart)</source>
         <translation>(Vaatii uudelleenkäynnistyksen)</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+24"/>
+        <source>Date Format</source>
+        <translation>Päivämäärän muoto</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Choose the date display format</source>
+        <translation>Valitse päivämäärän näyttömuoto</translation>
+    </message>
+    <message>
+        <location line="+385"/>
         <source>Style</source>
         <translation>Tyyli</translation>
     </message>
@@ -393,7 +403,7 @@ p, li { white-space: pre-wrap; }
         <translation>Ulkoasu</translation>
     </message>
     <message>
-        <location filename="../gui/settings/AppearancePage.ui" line="+54"/>
+        <location filename="../gui/settings/AppearancePage.ui" line="-393"/>
         <source>Tool Bar</source>
         <translation>Työkalupalkki</translation>
     </message>
@@ -423,7 +433,7 @@ p, li { white-space: pre-wrap; }
         <translation>Valitse työkalupainikkeiden tyyli.</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+8"/>
         <source>Icon Size = 8x8</source>
         <translation>Kuvakkeiden koko = 8x8</translation>
     </message>
@@ -448,7 +458,17 @@ p, li { white-space: pre-wrap; }
         <translation>Kuvakkeiden koko = 128x128</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+40"/>
+        <source>Fonts</source>
+        <translation>Fontit</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Minimum font size </source>
+        <translation>Fonttikoko vähintään </translation>
+    </message>
+    <message>
+        <location line="+48"/>
         <source>Status Bar</source>
         <translation>Tilarivi</translation>
     </message>
@@ -523,7 +543,7 @@ p, li { white-space: pre-wrap; }
         <translation>Ota ilmaisinalueen työkaluvihje pois käytöstä</translation>
     </message>
     <message>
-        <location line="-225"/>
+        <location line="-281"/>
         <source>Main page items:</source>
         <translation>Pääsivun nimikkeet:</translation>
     </message>
@@ -538,9 +558,24 @@ p, li { white-space: pre-wrap; }
         <translation>Nimikeluettelo</translation>
     </message>
     <message>
-        <location line="+104"/>
+        <location line="+91"/>
         <source>Icon Size = 32x32</source>
         <translation>Kuvakkeiden koko = 32x32</translation>
+    </message>
+    <message>
+        <location filename="../gui/settings/AppearancePage.cpp" line="+100"/>
+        <source>System Default</source>
+        <translation>Järjestelmän oletus</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>ISO 8601</source>
+        <translation>ISO 8601</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Text</source>
+        <translation>Teksti</translation>
     </message>
 </context>
 <context>
@@ -584,12 +619,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/AspectRatioPixmapLabel.cpp" line="+78"/>
         <source>Save image</source>
-        <translation type="unfinished">Tallenna kuva</translation>
+        <translation>Tallenna kuva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi kuva</translation>
     </message>
 </context>
 <context>
@@ -620,7 +655,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+52"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstimerkintä</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -630,7 +665,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Browse...</source>
-        <translation type="unfinished"></translation>
+        <translation>Selaa...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -638,30 +673,30 @@ p, li { white-space: pre-wrap; }
         <translation>Poista</translation>
     </message>
     <message>
-        <location filename="../gui/common/AvatarDialog.cpp" line="+62"/>
+        <location filename="../gui/common/AvatarDialog.cpp" line="+64"/>
         <source>Set your Avatar picture</source>
         <translation>Aseta avatarkuvasi</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Import image</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuo kuva</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvatiedostot (*.jpg *.png);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use the mouse to zoom and adjust the image for your avatar.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoomaa ja säädä avatar-kuvaa hiirellä.</translation>
     </message>
 </context>
 <context>
     <name>AvatarWidget</name>
     <message>
-        <location filename="../gui/common/AvatarWidget.cpp" line="+159"/>
+        <location filename="../gui/common/AvatarWidget.cpp" line="+172"/>
         <source>Click to change your avatar</source>
         <translation>Paina vaihtaaksesi avatarkuvasi</translation>
     </message>
@@ -669,7 +704,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>BWGraphSource</name>
     <message>
-        <location filename="../gui/statistics/BWGraph.cpp" line="+405"/>
+        <location filename="../gui/statistics/BWGraph.cpp" line="+425"/>
         <source>KB/s</source>
         <translation>kt/s</translation>
     </message>
@@ -677,7 +712,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>BWListDelegate</name>
     <message>
-        <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+61"/>
+        <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+62"/>
         <source>N/A</source>
         <translation>Ei sovellu</translation>
     </message>
@@ -692,22 +727,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+47"/>
         <source>PushButton</source>
-        <translation type="unfinished"></translation>
+        <translation>Painike</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Ylös</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Alas</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Clears the graph</source>
-        <translation type="unfinished"></translation>
+        <translation>Tyhjentää kaavion</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -717,7 +752,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstimerkintä</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -745,7 +780,7 @@ p, li { white-space: pre-wrap; }
         <translation>% näkyvä</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/BandwidthGraphWindow.cpp" line="+195"/>
+        <location filename="../gui/statistics/BandwidthGraphWindow.cpp" line="+189"/>
         <source>Since:</source>
         <translation>Alkaen:</translation>
     </message>
@@ -790,75 +825,75 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Yhteisöllinen tiedostonhallinta&lt;/span&gt;: alla olevassa luettelossa ovat tiedostot, jotka haluat estää &lt;span style=&quot; font-weight:600;&quot;&gt;paikallisessa&lt;/span&gt; verkossasi: et välitä näihin tiedostoihin liittyviä hakutuloksia tai dataa ystävillesi. Luettelo jaetaan turvallisesti ystäviesi kanssa, elleivät he poista valintaa kohdasta &amp;quot;Luota ystäviini ei-toivotun sisällön estämisessä&amp;quot;. Tällä toiminnolla tiedostoa ei voi piilottaa kaikkialta, ellei merkittävä osa saman verkon käyttäjistä päätä estää sitä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filename</source>
-        <translation type="unfinished">Tiedostonimi</translation>
+        <translation>Tiedostonimi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiiviste</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Size</source>
-        <translation type="unfinished">Koko</translation>
+        <translation>Koko</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Banned since...</source>
-        <translation type="unfinished"></translation>
+        <translation>Estetty lähtien...</translation>
     </message>
     <message>
-        <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+64"/>
+        <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+65"/>
         <source>Remove</source>
-        <translation type="unfinished">Poista</translation>
+        <translation>Poista</translation>
     </message>
 </context>
 <context>
     <name>BoardPostDisplayWidgetBase</name>
     <message>
-        <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+66"/>
+        <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+69"/>
         <source>Comment</source>
-        <translation type="unfinished">Kommentti</translation>
+        <translation>Kommentti</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>1 comment</source>
-        <translation type="unfinished"></translation>
+        <translation>1 kommentti</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 comments</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kommenttia</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No comments yet. Click to add one.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei vielä kommentteja. Lisää kommentti napsauttamalla.</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Loading</source>
-        <translation type="unfinished">Ladataan</translation>
+        <translation>Ladataan</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+10"/>
         <source>ago</source>
-        <translation type="unfinished"></translation>
+        <translation>sitten</translation>
     </message>
 </context>
 <context>
@@ -866,57 +901,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_card.ui" line="+118"/>
         <source>Vote up</source>
-        <translation type="unfinished">Äänestä ylös</translation>
+        <translation>Äänestä ylös</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation type="unfinished">Äänestä alas</translation>
+        <translation>Äänestä alas</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Posted by</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisija</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation type="unfinished">Vaihda viestin tila luetuksi tai päinvastoin</translation>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation type="unfinished">Uusi</translation>
+        <translation>Uusi</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>PictureLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvamerkintä</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstimerkintä</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Comments</source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation type="unfinished">Jaa</translation>
+        <translation>Jaa</translation>
     </message>
 </context>
 <context>
@@ -924,67 +959,67 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_compact.ui" line="+118"/>
         <source>Vote up</source>
-        <translation type="unfinished">Äänestä ylös</translation>
+        <translation>Äänestä ylös</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation type="unfinished">Äänestä alas</translation>
+        <translation>Äänestä alas</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Click to view picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä kuva napsauttamalla</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PictureLabel_compact</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvamerkintä_kompakti</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Posted by</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisija</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Comments</source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Expand</source>
-        <translation type="unfinished">Laajenna</translation>
+        <translation>Laajenna</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation type="unfinished">Jaa</translation>
+        <translation>Jaa</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Toggle Message Read Status</source>
-        <translation type="unfinished">Vaihda viestin tila luetuksi tai päinvastoin</translation>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation type="unfinished">Uusi</translation>
+        <translation>Uusi</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstimerkintä</translation>
     </message>
 </context>
 <context>
@@ -992,78 +1027,127 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.ui" line="+67"/>
         <source>I like this</source>
-        <translation type="unfinished">Pidän tästä</translation>
+        <translation>Pidän tästä</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation type="unfinished">En pidä tästä</translation>
+        <translation>En pidä tästä</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation type="unfinished">Vaihda viestin tila luetuksi tai päinvastoin</translation>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi kommentti</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+564"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
         <source>Expand</source>
-        <translation type="unfinished">Laajenna</translation>
+        <translation>Laajenna</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation type="unfinished">Merkitse luetuksi ja poista kohde</translation>
+        <translation>Merkitse luetuksi ja poista kohde</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation type="unfinished">Poista kohde</translation>
+        <translation>Poista kohde</translation>
     </message>
     <message>
         <location line="+198"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Comm value</source>
-        <translation type="unfinished"></translation>
+        <translation>Kommentin arvo</translation>
     </message>
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="-116"/>
         <source>Comment</source>
-        <translation type="unfinished">Kommentti</translation>
+        <translation>Kommentti</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit </translation>
     </message>
     <message>
         <location line="+106"/>
         <source>Hide</source>
-        <translation type="unfinished">Piilota</translation>
+        <translation>Piilota</translation>
+    </message>
+</context>
+<context>
+    <name>BoardsPostItem</name>
+    <message>
+        <location filename="../gui/feeds/BoardsPostItem.ui" line="+122"/>
+        <source>New</source>
+        <translation>Uusi</translation>
+    </message>
+    <message>
+        <location line="+58"/>
+        <source>Comments</source>
+        <translation>Kommentit</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <source>Expand</source>
+        <translation>Laajenna</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Set as read and remove item</source>
+        <translation>Merkitse luetuksi ja poista kohde</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Remove Item</source>
+        <translation>Poista kohde</translation>
+    </message>
+    <message>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <source>Loading...</source>
+        <translation>Ladataan...</translation>
+    </message>
+    <message>
+        <location line="+193"/>
+        <source>Board</source>
+        <translation>Keskustelupalsta</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Post</source>
+        <translation>Julkaisu</translation>
+    </message>
+    <message>
+        <location line="+178"/>
+        <source>Hide</source>
+        <translation>Piilota</translation>
     </message>
 </context>
 <context>
@@ -1080,66 +1164,136 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+5"/>
-        <source>In (KB/s)</source>
-        <translation>Tuleva (kB/s)</translation>
+        <source>In (kB/s)</source>
+        <translation>Saapuva (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>InMax (KB/s)</source>
-        <translation>TulevaMax (kB/s)</translation>
+        <source>Total In</source>
+        <translation>Saapunut yhteensä</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>InQueue</source>
-        <translation>TulevaJono</translation>
+        <source>InMax (kB/s)</source>
+        <translation>Saapuva enimmäisnopeus (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>InAllocated (KB/s)</source>
-        <translation>TulevaMyönnetty (kB/s)</translation>
+        <source>InQueue items</source>
+        <translation>Saapuvan jonon kohteet</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>Allocated Sent</source>
-        <translation>Lähteville myönnetty</translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Out (KB/s)</source>
+        <source>Out (kB/s)</source>
         <translation>Lähtevä (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>OutMax (KB/s)</source>
-        <translation>LähteväMax (kB/s)</translation>
+        <source>Total Out</source>
+        <translation>Lähtevää yhteensä</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>OutQueue</source>
-        <translation>LähteväJono</translation>
+        <source>OutMax (kB/s)</source>
+        <translation>Lähtevä enimmäisnopeus (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>OutAllowed (KB/s)</source>
-        <translation>LähteväSallittu (kB/s)</translation>
+        <source>OutAllowed (kB/s)</source>
+        <translation>Sallittu lähetysnopeus (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
-        <source>Allowed Recvd</source>
-        <translation>Sallittu vastaanotettu</translation>
+        <source>OutQueue items</source>
+        <translation>Lähtevän jonon kohteet</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+182"/>
-        <source>TOTALS</source>
-        <translation>YHTEENSÄ</translation>
+        <location line="+5"/>
+        <source>OutQueue bytes</source>
+        <translation>Lähtevän jonon tavut</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Drain (s)</source>
+        <translation>Tyhjennysaika (s)</translation>
+    </message>
+    <message>
+        <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
+        <source>The name of this peer.</source>
+        <translation>Tämän vertaisen nimi.</translation>
     </message>
     <message>
         <location line="+1"/>
+        <source>The unique RetroShare Peer ID for this peer.</source>
+        <translation>Tämän vertaisen yksilöllinen RetroShare-vertaistunnus.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Current real-time download speed from this peer.</source>
+        <translation>Tämän vertaisen nykyinen reaaliaikainen latausnopeus.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Maximum download speed currently allocated to this peer. This value is passed to the peer.</source>
+        <translation>Tälle vertaiselle tällä hetkellä varattu enimmäislatausnopeus. Tämä arvo välitetään vertaiselle.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Number of incoming data packets waiting to be processed.</source>
+        <translation>Käsittelyä odottavien saapuvien datapakettien määrä.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Current real-time upload speed to this peer.</source>
+        <translation>Nykyinen reaaliaikainen lähetysnopeus tälle vertaiselle.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Maximum upload speed currently allocated to this peer.</source>
+        <translation>Tälle vertaiselle tällä hetkellä varattu enimmäislähetysnopeus.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Upload limit requested by the remote peer (their own InMax).</source>
+        <translation>Etävertaisen pyytämä lähetysraja (sen oma InMax).</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Number of data packets waiting to be sent to this peer.</source>
+        <translation>Tälle vertaiselle lähetystä odottavien datapakettien määrä.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Total size of data currently buffered in the output queue.</source>
+        <translation>Lähtöjonossa tällä hetkellä puskuroidun datan kokonaismäärä.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Estimated time to empty the current output queue at the current speed.</source>
+        <translation>Arvioitu aika nykyisen lähtöjonon tyhjentämiseen nykyisellä nopeudella.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Total data received during this session. For the Totals row, this includes traffic from disconnected peers.</source>
+        <translation>Tämän istunnon aikana vastaanotetun datan kokonaismäärä. Yhteensä-rivillä mukana on myös yhteyskatkon jälkeen poistuneilta vertaisilta kertynyt liikenne.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Total data sent during this session. For the Totals row, this includes traffic from disconnected peers.</source>
+        <translation>Tämän istunnon aikana lähetetyn datan kokonaismäärä. Yhteensä-rivillä mukana on myös yhteyskatkon jälkeen poistuneilta vertaisilta kertynyt liikenne.</translation>
+    </message>
+    <message>
+        <location line="+73"/>
         <source>Totals</source>
         <translation>Yhteensä</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/BwCtrlWindow.ui" line="-69"/>
+        <location line="+1"/>
+        <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
+        <translation>Aktiivisten vertaisten yhteenlasketut tiedot. Huomautus: Saapuvan ja lähtevän datan kokonaismäärissä on mukana myös aiempien vertaisten liikenne.</translation>
+    </message>
+    <message>
+        <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
         <source>Form</source>
         <translation>Lomake</translation>
     </message>
@@ -1204,12 +1358,90 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation type="unfinished">Oletus</translation>
+        <translation>Oletus</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Dark</source>
-        <translation type="unfinished"></translation>
+        <translation>Tumma</translation>
+    </message>
+</context>
+<context>
+    <name>CalDialog</name>
+    <message>
+        <location filename="../gui/unfinished/CalDialog.ui" line="+14"/>
+        <source>Form</source>
+        <translation>Lomake</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Local Calendars</source>
+        <translation>Paikalliset kalenterit</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Shared Calendar List</source>
+        <translation>Jaettujen kalenterien luettelo</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>Share Details</source>
+        <translation>Jaon tiedot</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Name:</source>
+        <translation>Nimi:</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Location:</source>
+        <translation>Sijainti:</translation>
+    </message>
+    <message>
+        <location line="+46"/>
+        <source>...</source>
+        <translation>...</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Status:</source>
+        <translation>Tila:</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Private</source>
+        <translation>Yksityinen</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Public</source>
+        <translation>Julkinen</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Allow List:</source>
+        <translation>Sallittujen luettelo:</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>&lt;Disabled&gt;</source>
+        <translation>&lt;Ei käytössä&gt;</translation>
+    </message>
+    <message>
+        <location line="+28"/>
+        <source>Add</source>
+        <translation>Lisää</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Remove</source>
+        <translation>Poista</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Peer Calendars</source>
+        <translation>Vertaiskalenterit</translation>
     </message>
 </context>
 <context>
@@ -1232,20 +1464,20 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"/>
         <source>Load Emoticons</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa hymiöt</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Downloads</source>
-        <translation type="unfinished">Lataukset</translation>
+        <translation>Lataukset</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Maximum Auto Download Size (in GBs)</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattisen latauksen enimmäiskoko (Gt)</translation>
     </message>
     <message>
-        <location filename="../gui/settings/ChannelPage.cpp" line="+34"/>
+        <location filename="../gui/settings/ChannelPage.cpp" line="+33"/>
         <source>Open each channel in a new tab</source>
         <translation>Avaa jokainen kanava uuteen välilehteen</translation>
     </message>
@@ -1253,14 +1485,14 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>ChannelPostDelegate</name>
     <message>
-        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+232"/>
+        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+282"/>
         <source>files</source>
-        <translation type="unfinished"></translation>
+        <translation>tiedostoa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>file</source>
-        <translation type="unfinished"></translation>
+        <translation>tiedosto</translation>
     </message>
 </context>
 <context>
@@ -1270,76 +1502,82 @@ p, li { white-space: pre-wrap; }
         <source>Use mouse to center and zoom
 into the image, so as to
  crop it for your post.</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskitä ja zoomaa kuvaa hiirellä
+ja rajaa se julkaisua varten.</translation>
     </message>
 </context>
 <context>
     <name>ChannelsCommentsItem</name>
     <message>
-        <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+63"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+204"/>
         <source>I like this</source>
-        <translation type="unfinished">Pidän tästä</translation>
+        <translation>Pidän tästä</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation type="unfinished">En pidä tästä</translation>
+        <translation>En pidä tästä</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation type="unfinished">Vaihda viestin tila luetuksi tai päinvastoin</translation>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi kommentti</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+479"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
         <source>Expand</source>
-        <translation type="unfinished">Laajenna</translation>
+        <translation>Laajenna</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation type="unfinished">Merkitse luetuksi ja poista kohde</translation>
+        <translation>Merkitse luetuksi ja poista kohde</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation type="unfinished">Poista kohde</translation>
+        <translation>Poista kohde</translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="-262"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="-24"/>
+        <source>New Comment from </source>
+        <translation>Uusi kommentti käyttäjältä </translation>
+    </message>
+    <message>
+        <location line="+80"/>
         <source>Comm value</source>
-        <translation type="unfinished"></translation>
+        <translation>Kommentin arvo</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-8"/>
         <source>Hide</source>
-        <translation type="unfinished">Piilota</translation>
+        <translation>Piilota</translation>
     </message>
 </context>
 <context>
@@ -1355,7 +1593,7 @@ into the image, so as to
         <translation>Vaihda nimimerkki</translation>
     </message>
     <message>
-        <location filename="../gui/chat/ChatLobbyDialog.cpp" line="+94"/>
+        <location filename="../gui/chat/ChatLobbyDialog.cpp" line="+96"/>
         <source>Mute participant</source>
         <translation>Mykistä osanottaja</translation>
     </message>
@@ -1385,7 +1623,7 @@ into the image, so as to
         <translation>Kutsu ystäviä keskusteluhuoneeseen</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+80"/>
         <source>Invite friends</source>
         <translation>Kutsu ystäviä</translation>
     </message>
@@ -1400,12 +1638,12 @@ into the image, so as to
         <translation>Aihe: %1</translation>
     </message>
     <message>
-        <location line="+490"/>
+        <location line="+526"/>
         <source>%1 changed his name to: %2</source>
         <translation>%1 vaihtoi nimekseen %2</translation>
     </message>
     <message>
-        <location line="-235"/>
+        <location line="-265"/>
         <source>Right click to mute/unmute participants&lt;br/&gt;Double click to address this person&lt;br/&gt;</source>
         <translation>Käytä hiiren oikeaa painiketta mykistääksesi osanottajan tai päinvastoin&lt;br/&gt;Tuplaklikkaa kohdistaaksesi viestisi tietylle henkilölle&lt;br/&gt;</translation>
     </message>
@@ -1420,7 +1658,7 @@ into the image, so as to
         <translation> sekuntia</translation>
     </message>
     <message>
-        <location line="-555"/>
+        <location line="-566"/>
         <source>Start private chat</source>
         <translation>Aloita yksityinen keskustelu</translation>
     </message>
@@ -1450,18 +1688,18 @@ into the image, so as to
         <translation>Poistu keskusteluhuoneesta (lopeta tilaus)</translation>
     </message>
     <message>
-        <location line="+197"/>
+        <location line="+202"/>
         <source>Welcome to chat room %1</source>
         <translation>Tervetuloa keskusteluhuoneeseen %1</translation>
     </message>
     <message>
-        <location line="+164"/>
+        <location line="+169"/>
         <location line="+2"/>
         <source>Room chat</source>
         <translation>Keskusteluhuone</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+192"/>
         <source>Decryption failed.</source>
         <translation>Salauksen purkaminen epäonnistui.</translation>
     </message>
@@ -1496,13 +1734,13 @@ into the image, so as to
         <translation>Etäistä keskustelua ei kyetä aloittamaan:</translation>
     </message>
     <message>
-        <location line="+101"/>
+        <location line="+130"/>
         <source>%1 has left the room.</source>
         <translation>%1 poistui huoneesta.</translation>
     </message>
     <message>
         <location line="+0"/>
-        <location line="+5"/>
+        <location line="+6"/>
         <location line="+21"/>
         <source>Chat room management</source>
         <translation>Keskusteluhuoneen hallinta</translation>
@@ -1525,12 +1763,12 @@ into the image, so as to
     <message>
         <location line="+75"/>
         <source>Redock to Main window</source>
-        <translation type="unfinished"></translation>
+        <translation>Telakoi takaisin pääikkunaan</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Undock to a new window</source>
-        <translation type="unfinished"></translation>
+        <translation>Irrota uuteen ikkunaan</translation>
     </message>
 </context>
 <context>
@@ -1544,29 +1782,29 @@ into the image, so as to
 <context>
     <name>ChatLobbyUserNotify</name>
     <message>
-        <location filename="../gui/chat/ChatLobbyUserNotify.cpp" line="+42"/>
+        <location filename="../gui/chat/ChatLobbyUserNotify.cpp" line="+41"/>
         <source>Chats</source>
         <translation>Keskustelut</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>You have %1 mentions</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 mainintaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 maininta</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 mainintaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 maininta</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1584,13 +1822,13 @@ into the image, so as to
 <context>
     <name>ChatLobbyWidget</name>
     <message>
-        <location filename="../gui/ChatLobbyWidget.cpp" line="+133"/>
-        <location line="+71"/>
+        <location filename="../gui/ChatLobbyWidget.cpp" line="+162"/>
+        <location line="+78"/>
         <source>Name</source>
         <translation>Nimi</translation>
     </message>
     <message>
-        <location line="-70"/>
+        <location line="-77"/>
         <source>Count</source>
         <translation>Lkm</translation>
     </message>
@@ -1600,7 +1838,7 @@ into the image, so as to
         <translation>Aihe</translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+173"/>
         <source>Create chat room</source>
         <translation>Luo keskusteluhuone</translation>
     </message>
@@ -1642,7 +1880,7 @@ into the image, so as to
     <message>
         <location line="+46"/>
         <source>You&apos;re subscribed to this chat room; Double click to show window and chat.</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet tilannut tämän keskusteluhuoneen. Avaa ikkuna ja keskustelu kaksoisnapsauttamalla.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1690,25 +1928,25 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>[Ei aihetta]</translation>
     </message>
     <message>
-        <location line="-226"/>
-        <location line="+756"/>
+        <location line="-236"/>
+        <location line="+766"/>
         <source>Private</source>
         <translation>Yksityinen</translation>
     </message>
     <message>
-        <location line="-749"/>
-        <location line="+559"/>
+        <location line="-759"/>
+        <location line="+569"/>
         <location line="+190"/>
         <source>Public</source>
         <translation>Julkinen</translation>
     </message>
     <message>
-        <location line="-705"/>
+        <location line="-708"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can&apos;t see it, unless you   invite them with &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Keskusteluhuoneet&lt;/h1&gt;&lt;p&gt;Keskusteluhuoneet toimivat pitkälti IRC:n tapaan. Niissä voit keskustella anonyymisti monien ihmisten kanssa ilman, että sinun tarvitsee lisätä heitä ystäviksi.&lt;/p&gt;&lt;p&gt;Keskusteluhuone voi olla julkinen (ystäväsi näkevät sen) tai yksityinen (ystäväsi eivät näe sitä, ellet kutsu heitä mukaan kuvakkeella &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;). Kun sinut on kutsuttu yksityiseen huoneeseen, näet sen, kun ystäväsi käyttävät sitä.&lt;/p&gt;&lt;p&gt;Vasemmalla olevassa luettelossa näkyvät keskusteluaulat, joissa ystäväsi ovat mukana. Voit joko&lt;ul&gt;&lt;li&gt;luoda uuden keskusteluhuoneen napsauttamalla hiiren oikealla painikkeella&lt;/li&gt;&lt;li&gt;siirtyä keskusteluhuoneeseen, keskustella siellä ja näyttää sen ystävillesi kaksoisnapsauttamalla huonetta&lt;/li&gt;&lt;/ul&gt;Huomautus: Jotta keskusteluhuoneet toimisivat oikein, tietokoneesi kellonajan on oltava oikea. Tarkista siis järjestelmäkellosi!&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+706"/>
+        <location line="+709"/>
         <source>Anonymous IDs accepted</source>
         <translation>Nimettömät tunnisteet hyväksytty</translation>
     </message>
@@ -1728,12 +1966,12 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Hae keskusteluauloista</translation>
     </message>
     <message>
-        <location filename="../gui/ChatLobbyWidget.cpp" line="-151"/>
+        <location filename="../gui/ChatLobbyWidget.cpp" line="-154"/>
         <source>Search Name</source>
         <translation>Hae nimeä</translation>
     </message>
     <message>
-        <location line="+162"/>
+        <location line="+165"/>
         <source>Columns</source>
         <translation>Sarakkeet</translation>
     </message>
@@ -1745,12 +1983,12 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="+87"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Luo uusi keskusteluhuone&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+85"/>
+        <location line="+80"/>
         <source>Chat Room info</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskusteluhuoneen tiedot</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -1803,30 +2041,30 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Ei nimettömiä tunnisteita</translation>
     </message>
     <message>
-        <location line="-731"/>
+        <location line="-734"/>
         <location line="+3"/>
         <source>Show</source>
         <translation>Näytä</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-50"/>
         <source>Private Subscribed</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilattu yksityinen</translation>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+571"/>
+        <location line="+581"/>
         <source>Public Subscribed</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilattu julkinen</translation>
     </message>
     <message>
-        <location line="-538"/>
+        <location line="-541"/>
         <location line="+3"/>
         <source>column</source>
         <translation> sarake</translation>
     </message>
     <message>
-        <location filename="../gui/ChatLobbyWidget.h" line="+65"/>
+        <location filename="../gui/ChatLobbyWidget.h" line="+66"/>
         <source>Chats</source>
         <translation>Keskustelut</translation>
     </message>
@@ -1870,7 +2108,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Peru</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/ChatMsgItem.cpp" line="+230"/>
+        <location filename="../gui/feeds/ChatMsgItem.cpp" line="+250"/>
         <source>Quick Message</source>
         <translation>Pikaviesti</translation>
     </message>
@@ -1879,7 +2117,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <name>ChatPage</name>
     <message>
         <location filename="../gui/settings/ChatPage.ui" line="+21"/>
-        <location line="+1184"/>
+        <location line="+1201"/>
         <source>General</source>
         <translation>Yleiset</translation>
     </message>
@@ -1894,7 +2132,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Ei kukaan</translation>
     </message>
     <message>
-        <location line="-401"/>
+        <location line="-418"/>
         <source>Enable custom fonts</source>
         <translation>Käytä omia kirjasimia</translation>
     </message>
@@ -1916,7 +2154,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="-294"/>
         <source>General settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleiset asetukset</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1939,7 +2177,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Lataa upotetut kuvat</translation>
     </message>
     <message>
-        <location line="+459"/>
+        <location line="+469"/>
         <source>Blink tab icon</source>
         <translation>Vilkuta välilehtikuvaketta</translation>
     </message>
@@ -1949,7 +2187,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Älä lähetä kirjoittamista koskevia ilmoituksia</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+213"/>
         <source>Open Window for new chat</source>
         <translation>Avaa ikkuna uutta keskustelua varten</translation>
     </message>
@@ -1969,7 +2207,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Vilkuta ikkuna- tai välilehtikuvaketta</translation>
     </message>
     <message>
-        <location line="-476"/>
+        <location line="-493"/>
         <source>Change Chat Font</source>
         <translation>Vaihda keskustelun kirjasin</translation>
     </message>
@@ -1979,7 +2217,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Keskustelun kirjasin:</translation>
     </message>
     <message>
-        <location line="+631"/>
+        <location line="+648"/>
         <source>History</source>
         <translation>Historia</translation>
     </message>
@@ -2003,7 +2241,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Yksityinen keskustelu</translation>
     </message>
     <message>
-        <location filename="../gui/settings/ChatPage.cpp" line="+519"/>
+        <location filename="../gui/settings/ChatPage.cpp" line="+528"/>
         <source>Choose your default font for Chat.</source>
         <translation>Valitse oletuskirjasin keskustelulle.</translation>
     </message>
@@ -2073,116 +2311,126 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Käytössä:</translation>
     </message>
     <message>
-        <location line="-862"/>
+        <location line="-879"/>
         <source>Search</source>
-        <translation type="unfinished">Haku</translation>
+        <translation>Haku</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>When focus on text browser after showing chat room</source>
-        <translation type="unfinished"></translation>
+        <translation>Kun tekstikenttä saa kohdistuksen keskusteluhuoneen avaamisen jälkeen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Shrink text edit field when not needed</source>
-        <translation type="unfinished"></translation>
+        <translation>Pienennä tekstikenttää, kun sitä ei tarvita</translation>
     </message>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Fontit</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+92"/>
+        <source>Enable custom font color</source>
+        <translation>Ota mukautettu fontin väri käyttöön</translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>Minimum displayed font size</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytettävän fonttikoon vähimmäisarvo</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>If your system is set up correctly, this next square should measure 1 cm.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jos järjestelmäsi asetukset ovat oikein, seuraavan neliön sivun pitäisi olla 1 cm.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>This next square is scaled accordingly to your system font size.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seuraavan neliön koko määräytyy järjestelmäsi fonttikoon mukaan.</translation>
     </message>
     <message>
         <location line="+65"/>
-        <location line="+478"/>
+        <location line="+485"/>
         <source>Chat rooms</source>
-        <translation type="unfinished">Keskusteluhuoneet</translation>
+        <translation>Keskusteluhuoneet</translation>
     </message>
     <message>
-        <location line="-470"/>
+        <location line="-477"/>
         <source>Checked, if the identity and the text above occurrences must be in the same case to trigger count.</source>
-        <translation type="unfinished"></translation>
+        <translation>Valittuna identiteetin ja yllä olevan tekstin kirjainkoon on vastattava, jotta osuma lasketaan.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Case sensitive search</source>
-        <translation type="unfinished"></translation>
+        <translation>Kirjainkoon huomioiva haku</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Default identity for chat rooms:</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskusteluhuoneiden oletusidentiteetti:</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+28"/>
+        <source>Hide join/leave messages</source>
+        <translation>Piilota liittymis- ja poistumisviestit</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Count all unread messages</source>
-        <translation type="unfinished">Laske lukemattomat viestit</translation>
+        <translation>Laske lukemattomat viestit</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Count occurrences of my current identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Laske nykyisen identiteettini esiintymät</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Count occurrences of any of the following texts (separate by newlines):</source>
-        <translation type="unfinished"></translation>
+        <translation>Laske seuraavien tekstien esiintymät (erottele rivinvaihdoilla):</translation>
     </message>
     <message>
         <location line="+66"/>
         <location line="+202"/>
         <location line="+451"/>
         <source>Author:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekijä:</translation>
     </message>
     <message>
         <location line="-629"/>
         <location line="+208"/>
         <location line="+451"/>
         <source>Description:</source>
-        <translation type="unfinished">Kuvaus:</translation>
+        <translation>Kuvaus:</translation>
     </message>
     <message>
         <location line="-605"/>
         <source>Accept chat from:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hyväksy viestit lähettäjiltä:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Contacts only</source>
-        <translation type="unfinished"></translation>
+        <translation>Vain yhteystiedot</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+137"/>
         <source>Enable Emoticons</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota hymiöt käyttöön</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation type="unfinished">Kuulutus</translation>
+        <translation>Kuulutus</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Node-to-node chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Solmujen välinen keskustelu</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -2197,7 +2445,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="+74"/>
         <source>Distant chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäkeskustelu</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -2205,7 +2453,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
         <translation>Varastoinnin enimmäisaika, päivinä (0=pidä kaikki):</translation>
     </message>
     <message>
-        <location line="-1043"/>
+        <location line="-1060"/>
         <source>Case sensitive</source>
         <translation>Huomioi kirjainkoko</translation>
     </message>
@@ -2278,7 +2526,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
 <context>
     <name>ChatStyle</name>
     <message>
-        <location filename="../gui/chat/ChatStyle.cpp" line="+514"/>
+        <location filename="../gui/chat/ChatStyle.cpp" line="+515"/>
         <source>Standard style for group chat</source>
         <translation>Vakiotyyli ryhmäkeskustelulle</translation>
     </message>
@@ -2319,29 +2567,29 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
 <context>
     <name>ChatUserNotify</name>
     <message>
-        <location filename="../gui/chat/ChatUserNotify.cpp" line="+71"/>
+        <location filename="../gui/chat/ChatUserNotify.cpp" line="+93"/>
         <source>Private Chat</source>
         <translation>Yksityinen keskustelu</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>You have %1 mentions</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 mainintaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 maininta</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 mainintaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 maininta</translation>
     </message>
 </context>
 <context>
@@ -2354,12 +2602,12 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="+207"/>
         <source>Insert sticker</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää tarra</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Set font &amp; color</source>
-        <translation type="unfinished"></translation>
+        <translation>Aseta fontti ja väri</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -2384,7 +2632,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="-616"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Keskusteluvalikko&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+412"/>
@@ -2470,7 +2718,7 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="+9"/>
         <source>Import sticker</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuo tarra</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2496,15 +2744,15 @@ Kaksoisnapauta huonetta siirtyäksesi keskustelemaan.</translation>
     <message>
         <location line="+12"/>
         <source>Send as CommonMark</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetä CommonMark-muodossa</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Text will be formatted using CommonMark.</source>
-        <translation type="unfinished"></translation>
+        <translation>Teksti muotoillaan CommonMarkin mukaisesti.</translation>
     </message>
     <message>
-        <location filename="../gui/chat/ChatWidget.cpp" line="+1230"/>
+        <location filename="../gui/chat/ChatWidget.cpp" line="+1263"/>
         <source>is typing...</source>
         <translation>kirjoittaa...</translation>
     </message>
@@ -2523,7 +2771,7 @@ after HTML conversion.</source>
 iso HTML-muuntamisen jälkeen.</translation>
     </message>
     <message>
-        <location line="+274"/>
+        <location line="+273"/>
         <source>Choose your font.</source>
         <translation>Valitse kirjasin.</translation>
     </message>
@@ -2543,7 +2791,7 @@ iso HTML-muuntamisen jälkeen.</translation>
         <translation>Lataa kuvatiedosto</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+87"/>
         <source>Save as...</source>
         <translation>Tallenna nimellä...</translation>
     </message>
@@ -2553,7 +2801,7 @@ iso HTML-muuntamisen jälkeen.</translation>
         <translation>Tekstitiedosto (*.txt );;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+74"/>
         <source>appears to be Offline.</source>
         <translation>näyttää olevan poissa linjoilta.</translation>
     </message>
@@ -2600,7 +2848,7 @@ iso HTML-muuntamisen jälkeen.</translation>
         <translation>Älä lopeta värittämistä, kun X kohdetta löydetty (vaatii konetehoa)</translation>
     </message>
     <message>
-        <location filename="../gui/chat/ChatWidget.cpp" line="-1730"/>
+        <location filename="../gui/chat/ChatWidget.cpp" line="-1765"/>
         <source>&lt;b&gt;Find Previous &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</source>
         <translation>&lt;b&gt;Hae edellinen &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</translation>
     </message>
@@ -2636,12 +2884,12 @@ iso HTML-muuntamisen jälkeen.</translation>
     </message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+11"/>
-        <location line="+1350"/>
+        <location line="+1380"/>
         <source>&lt;b&gt;Mark this selected text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</source>
         <translation>&lt;b&gt;Merkitse tämä valittu teksti&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation>
     </message>
     <message>
-        <location line="-867"/>
+        <location line="-870"/>
         <source>Person id: </source>
         <translation>Henkilön tunniste:</translation>
     </message>
@@ -2653,7 +2901,7 @@ Double click on it to add his name on text writer.</source>
 Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</translation>
     </message>
     <message>
-        <location line="+468"/>
+        <location line="+471"/>
         <source> Unsigned</source>
         <translation>Allekirjoittamaton</translation>
     </message>
@@ -2678,7 +2926,7 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
         <translation>Kirjoita viesti tähän</translation>
     </message>
     <message>
-        <location filename="../gui/chat/ChatWidget.cpp" line="-1363"/>
+        <location filename="../gui/chat/ChatWidget.cpp" line="-1393"/>
         <source>Don&apos;t stop to color after</source>
         <translation>Älä lopeta värittämistä jälkeen</translation>
     </message>
@@ -2894,38 +3142,38 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="-102"/>
         <source>Retroshare ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-tunnus</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tämä Retroshare-tunnus sisältää:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;li&gt; &lt;b&gt;onion-osoitteen&lt;/b&gt; ja &lt;b&gt;portin&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;li&gt;&lt;b&gt;IP-osoitteen&lt;/b&gt; ja &lt;b&gt;portin&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;IP-osoite&lt;/b&gt; ja &lt;b&gt;portti&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Voit käyttää tätä Retroshare-tunnusta uusien ystävien hankkimiseen. Lähetä se sähköpostitse tai anna se henkilökohtaisesti.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -2980,7 +3228,7 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="+59"/>
         <source>Connectivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Yhteydet</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -2996,12 +3244,12 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="+18"/>
         <source>short format</source>
-        <translation type="unfinished"></translation>
+        <translation>lyhyt muoto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include IP history</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä IP-historia</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-104"/>
@@ -3161,37 +3409,37 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="-694"/>
         <source>Please paste below your friend&apos;s Retroshare ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä ystäväsi Retroshare-tunnus alle</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Paste ID of your friend from Clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä ystäväsi tunnus leikepöydältä</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Open</source>
-        <translation type="unfinished">Avaa</translation>
+        <translation>Avaa</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Please, paste your friend&apos;s Retroshare ID into the box below</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä ystäväsi Retroshare-tunnus alla olevaan kenttään</translation>
     </message>
     <message>
         <location line="+501"/>
         <source>Signers:</source>
-        <translation type="unfinished"></translation>
+        <translation>Allekirjoittajat:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Known IP:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnettu IP-osoite:</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3226,7 +3474,7 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="+60"/>
         <source>Profile ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin tunnus:</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -3241,7 +3489,7 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
     <message>
         <location line="+432"/>
         <source>To accept the Friend Request, click the Accept button.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hyväksy ystäväpyyntö napsauttamalla Hyväksy-painiketta.</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-123"/>
@@ -3290,12 +3538,12 @@ Kaksoisnapsauta sitä lisätäksesi hänen nimensä tekstinkirjoittajaan.</trans
         <translation>Varmenteen lataus epäonnistui</translation>
     </message>
     <message>
-        <location line="+254"/>
+        <location line="+259"/>
         <source>Not a valid Retroshare certificate!</source>
         <translation>Ei kelvollinen Retroshare-varmenne!</translation>
     </message>
     <message>
-        <location line="-806"/>
+        <location line="-811"/>
         <source>RetroShare Invitation</source>
         <translation>Retroshare-kutsu</translation>
     </message>
@@ -3327,7 +3575,7 @@ Varoitus: Tiedostonsiirto-asetuksissa Salli suora lataus on asetettu Ei.</transl
         <location line="+38"/>
         <location line="+16"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Hyväksy</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -3372,76 +3620,47 @@ Varoitus: Tiedostonsiirto-asetuksissa Salli suora lataus on asetettu Ei.</transl
     <message>
         <location line="+233"/>
         <source>Profile password needed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin salasana tarvitaan.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Identiteetin luominen epäonnistui</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiiliisi linkitettyä identiteettiä ei voi luoda ilman profiilisi salasanaa.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Signature failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Allekirjoitus epäonnistui</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation type="unfinished"></translation>
+        <translation>Allekirjoitus epäonnistui. Poista avaimen allekirjoitus -valintaruudun valinta, jos haluat lisätä ystäviä allekirjoittamatta ystävien varmennetta.</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+132"/>
         <source>Valid Retroshare ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelvollinen Retroshare-tunnus</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Valid certificate</source>
-        <translation type="unfinished"></translation>
+        <translation>Kelvollinen varmenne</translation>
     </message>
     <message>
         <location line="+42"/>
-        <location line="+19"/>
-        <location line="+20"/>
         <source>RetroShare Certificate (*.rsc );;All Files (*)</source>
         <translation>Retrosharen varmenne (*.rsc );;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location line="-39"/>
-        <location line="+19"/>
+        <location line="+0"/>
         <source>Select Certificate</source>
         <translation>Valitse varmenne</translation>
-    </message>
-    <message>
-        <location line="+16"/>
-        <source>Sorry, create certificate failed</source>
-        <translation>Varmenteen luominen epäonnistui</translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>Please choose a filename</source>
-        <translation>Ole hyvä ja valitse tiedostonimi</translation>
-    </message>
-    <message>
-        <location line="+8"/>
-        <source>Certificate file successfully created</source>
-        <translation>Varmennetiedosto luotiin</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <location line="+4"/>
-        <source>Sorry, certificate file creation failed</source>
-        <translation>Varmennetiedoston luominen epäonnistui</translation>
-    </message>
-    <message>
-        <location line="+88"/>
-        <source>*** None ***</source>
-        <translation>*** Ei mitään ***</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.ui" line="-263"/>
@@ -3479,7 +3698,7 @@ Varoitus: Tiedostonsiirto-asetuksissa Salli suora lataus on asetettu Ei.</transl
         <translation>Lisää avain avainnippuun</translation>
     </message>
     <message>
-        <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-615"/>
+        <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-479"/>
         <source>This key is already in your keyring</source>
         <translation>Tämä avain on jo avainnipussasi</translation>
     </message>
@@ -3517,7 +3736,7 @@ vaikkette ystävystyisikään.</translation>
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you&apos;re downloading the file.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend&apos;s file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare tarkistaa ystäväluettelosi säännöllisesti ja etsii sieltä jaettavissa olevia tiedostoja, jotka vastaavat siirtojasi, jotta suora siirto voidaan muodostaa. Tällöin ystäväsi tietää, että lataat tiedostoa.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Voit estää tämän toiminnan vain tämän ystävän kohdalla poistamalla tämän valintaruudun valinnan. Voit silti tehdä suoran siirron, jos pyydät sitä erikseen, esimerkiksi lataamalla tiedoston ystäväsi tiedostoluettelosta. Tätä asetusta käytetään kaikkiin solmuihin, joilla on sama profiiliavain.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -3617,7 +3836,7 @@ vaikkette ystävystyisikään.</translation>
     <message>
         <location line="+132"/>
         <source>Status</source>
-        <translation type="unfinished">Tila</translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4057,7 +4276,7 @@ p, li { white-space: pre-wrap; }
     <name>CreateCircleDialog</name>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+54"/>
-        <location filename="../gui/Circles/CreateCircleDialog.cpp" line="+169"/>
+        <location filename="../gui/Circles/CreateCircleDialog.cpp" line="+170"/>
         <location line="+89"/>
         <location line="+16"/>
         <source>Circle Details</source>
@@ -4086,7 +4305,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Only &amp;visible to members of:</source>
-        <translation type="unfinished"></translation>
+        <translation>Näkyvissä vain seuraavan ryhmän jäsenille:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -4096,12 +4315,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>Profile</source>
-        <translation type="unfinished">Profiili</translation>
+        <translation>Profiili</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Signed by friend node</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystävän solmun allekirjoittama</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4111,7 +4330,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -4199,19 +4418,21 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Circle created</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmä luotu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your new circle has been created:
    Name: %1
    Id: %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi ryhmäsi on luotu:
+   Nimi: %1
+   Tunnus: %2.</translation>
     </message>
     <message>
         <location line="+247"/>
         <source>[Unknown]</source>
-        <translation type="unfinished">[Tuntematon]</translation>
+        <translation>[Tuntematon]</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+91"/>
@@ -4248,7 +4469,7 @@ p, li { white-space: pre-wrap; }
         <location line="+145"/>
         <location line="+61"/>
         <source>[Anonymous Id]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Anonyymi tunnus]</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4337,7 +4558,7 @@ p, li { white-space: pre-wrap; }
     <name>CreateGxsChannelMsg</name>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="+17"/>
-        <location filename="../gui/gxschannels/CreateGxsChannelMsg.cpp" line="+66"/>
+        <location filename="../gui/gxschannels/CreateGxsChannelMsg.cpp" line="+67"/>
         <source>New Channel Post</source>
         <translation>Uusi kirjoitus kanavalle</translation>
     </message>
@@ -4349,42 +4570,59 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
-        <location line="+89"/>
+        <location line="+58"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Liitteet:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Laske uusien tiedostojen tiivisteet vetämällä ja pudottamalla ne tai käyttämällä Lisää tiedostoja -painiketta.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Kopioi ja liitä RetroShare-linkkejä jaetuista tiedostoistasi&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In &apos;Auto&apos; mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Valitse kuvasuhteen asetustapa. Automaattitilassa sopivin kuvasuhde valitaan puolestasi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Auto</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattinen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1:1</source>
-        <translation type="unfinished">1:1</translation>
+        <translation>1:1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>3:4</source>
-        <translation type="unfinished">3:4</translation>
+        <translation>3:4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>16:9</source>
-        <translation type="unfinished">16:9</translation>
+        <translation>16:9</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Poista esikatselukuva&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -4392,24 +4630,7 @@ p, li { white-space: pre-wrap; }
         <translation>Kirjoitus kanavalle:</translation>
     </message>
     <message>
-        <location line="-121"/>
-        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Liitetiedostot:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Vedä ja pudota ja paina Lisää tiedostoja -painiketta uusien tiedostojen hash-arvojen laskemiseksi.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Kopioi ja liitä Retroshare-linkkejä jaetuista tiedostoistasi.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location line="+18"/>
+        <location line="-103"/>
         <source>Add Channel Thumbnail</source>
         <translation>Lisää kanavan näytekuva</translation>
     </message>
@@ -4428,27 +4649,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-116"/>
         <source>Title</source>
-        <translation type="unfinished">Otsikko</translation>
+        <translation>Otsikko</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Piilota&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää tiedosto&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Liitä RetroShare-linkkejä leikepöydältä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Poista tiedosto&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4489,7 +4710,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+128"/>
         <source>Attachments (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitteet (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4505,27 +4726,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-242"/>
         <source>This file already in this post:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä tiedosto on jo tässä julkaisussa:</translation>
     </message>
     <message>
         <location line="+218"/>
         <source>Post refers to non shared files</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisussa on viittaus tiedostoihin, joita ei jaeta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This post contains files that you are currently not sharing. Do you still want to post?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä julkaisu sisältää tiedostoja, joita et tällä hetkellä jaa. Haluatko silti julkaista sen?</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Post refers to temporary shared files</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisussa on viittaus tilapäisesti jaettuihin tiedostoihin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files will only be shared for 30 days. Think about adding them to a shared directory.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seuraavia tiedostoja jaetaan vain 30 päivän ajan. Harkitse niiden lisäämistä jaettuun kansioon.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4535,22 +4756,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Cannot publish post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisua ei voi julkaista</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+11"/>
         <source>Load thumbnail picture</source>
         <translation>Lataa näytekuva</translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+123"/>
         <source>Show</source>
-        <translation type="unfinished">Näytä</translation>
+        <translation>Näytä</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide</source>
-        <translation type="unfinished">Piilota</translation>
+        <translation>Piilota</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="-469"/>
@@ -4558,7 +4779,7 @@ p, li { white-space: pre-wrap; }
         <translation>Luo massatietoja</translation>
     </message>
     <message>
-        <location filename="../gui/gxschannels/CreateGxsChannelMsg.cpp" line="-722"/>
+        <location filename="../gui/gxschannels/CreateGxsChannelMsg.cpp" line="-729"/>
         <source>You are about to add files you&apos;re not actually sharing. Do you still want this to happen?</source>
         <translation>Olet aikeissa lisätä tiedostoja, joita et todellisuudessa jaa. Haluatko silti tehdä tämän?</translation>
     </message>
@@ -4570,17 +4791,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation type="unfinished">Päivitä</translation>
+        <translation>Päivitä</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Close this window?</source>
-        <translation type="unfinished"></translation>
+        <translation>Suljetaanko tämä ikkuna?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation type="unfinished"></translation>
+        <translation>Haluatko varmasti hylätä julkaisusi?</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4597,12 +4818,25 @@ p, li { white-space: pre-wrap; }
         <translation>Lähetä viesti foorumiin</translation>
     </message>
     <message>
-        <location line="+96"/>
+        <location line="+103"/>
         <source>Forum</source>
         <translation>Foorumi</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+26"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+44"/>
         <source>Attach File</source>
         <translation>Liitä tiedosto</translation>
     </message>
@@ -4612,23 +4846,14 @@ p, li { white-space: pre-wrap; }
         <translation>Allekirjoita viesti</translation>
     </message>
     <message>
-        <location line="-150"/>
+        <location line="-145"/>
         <source>Forum Post</source>
         <translation>Foorumiviesti</translation>
     </message>
     <message>
-        <location line="+21"/>
-        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
-p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8.25pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+93"/>
+        <location line="+109"/>
         <source>Attach a Picture</source>
-        <translation type="unfinished">Liitä kuva</translation>
+        <translation>Liitä kuva</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4643,12 +4868,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="+0"/>
@@ -4663,52 +4888,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Update</source>
-        <translation type="unfinished">Päivitä</translation>
+        <translation>Päivitä</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Teksti</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>No Forum</source>
         <translation>Ei foorumia</translation>
     </message>
     <message>
-        <location line="+131"/>
+        <location line="+139"/>
         <source>In Reply to</source>
         <translation>Vastauksena</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Title</source>
-        <translation type="unfinished">Otsikko</translation>
+        <translation>Otsikko</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>HTML-muunnoksen jälkeen jäljellä on %1 merkkiä.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Viesti ylittää sallitun pituuden %1 merkillä HTML-muunnoksen jälkeen.</translation>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+54"/>
+        <location line="+56"/>
         <location line="+7"/>
         <source>RetroShare</source>
         <translation>Retroshare</translation>
     </message>
     <message>
-        <location line="-61"/>
+        <location line="-63"/>
         <source>Please set a Forum Subject and Forum Message</source>
         <translation>Ole hyvä ja aseta foorumin aihe ja foorumiviesti</translation>
     </message>
     <message>
-        <location line="+61"/>
+        <location line="+63"/>
         <source>Please choose Signing Id, it is required</source>
         <translation>Valitse allekirjoitustunniste, se on pakollinen</translation>
     </message>
@@ -4732,10 +4957,10 @@ Haluatko hävittää tämän viestin?</translation>
     <message>
         <location line="+9"/>
         <source>Load Picture File</source>
-        <translation type="unfinished">Lataa kuvatiedosto</translation>
+        <translation>Lataa kuvatiedosto</translation>
     </message>
     <message>
-        <location line="+72"/>
+        <location line="+86"/>
         <source>No compatible ID for this forum</source>
         <translation>Ei yhteensopiva tunniste tälle foorumille</translation>
     </message>
@@ -4746,7 +4971,7 @@ Haluatko hävittää tämän viestin?</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.ui" line="-44"/>
-        <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="-149"/>
+        <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="-163"/>
         <source>Generate mass data</source>
         <translation>Luo massatietoja</translation>
     </message>
@@ -4756,7 +4981,7 @@ Haluatko hävittää tämän viestin?</translation>
         <translation>Haluatko todella luoda %1 viestiä?</translation>
     </message>
     <message>
-        <location filename="../gui/gxsforums/CreateGxsForumMsg.ui" line="-236"/>
+        <location filename="../gui/gxsforums/CreateGxsForumMsg.ui" line="-231"/>
         <source>Post as</source>
         <translation>Lähetä</translation>
     </message>
@@ -4771,17 +4996,17 @@ Haluatko hävittää tämän viestin?</translation>
     <message>
         <location filename="../gui/chat/CreateLobbyDialog.ui" line="+50"/>
         <source>A chat room is a decentralized and anonymous chat group. All participants receive all messages. Once the room is created you can invite other friend nodes with invite button on top right.</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskusteluhuone on hajautettu ja anonyymi keskusteluryhmä. Kaikki osallistujat saavat kaikki viestit. Kun huone on luotu, voit kutsua muita ystäviesi solmuja oikeassa yläkulmassa olevalla kutsupainikkeella.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Room name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Huoneen nimi:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Room topic:</source>
-        <translation type="unfinished"></translation>
+        <translation>Huoneen aihe:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -4801,17 +5026,17 @@ Haluatko hävittää tämän viestin?</translation>
     <message>
         <location line="+11"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer&apos;s node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jos otat tämän asetuksen käyttöön, huoneeseen voivat liittyä ja siellä keskustella vain PGP-allekirjoitetuilla tunnuksilla. Tämä rajoitus estää anonyymia roskapostitusta, koska ainakin jotkut huoneen osallistujista pystyvät paikantamaan roskapostittajan solmun.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Create</source>
-        <translation type="unfinished">Luo</translation>
+        <translation>Luo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -4858,79 +5083,74 @@ Haluatko hävittää tämän viestin?</translation>
 <context>
     <name>CryptoPage</name>
     <message>
-        <location filename="../gui/settings/CryptoPage.ui" line="+217"/>
+        <location filename="../gui/settings/CryptoPage.ui" line="+496"/>
         <source>Public Information</source>
         <translation>Julkiset tiedot</translation>
     </message>
     <message>
-        <location line="+208"/>
+        <location line="-29"/>
         <source>Name:</source>
         <translation>Nimi:</translation>
     </message>
     <message>
-        <location line="-237"/>
+        <location line="-393"/>
         <source>Location:</source>
         <translation>Sijainti:</translation>
     </message>
     <message>
-        <location line="-112"/>
+        <location line="-19"/>
         <source>Location ID:</source>
         <translation>Sijaintitunniste:</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+345"/>
         <source>Software Version:</source>
         <translation>Ohjelmiston versio:</translation>
     </message>
     <message>
-        <location line="-98"/>
+        <location line="-71"/>
         <source>Online since:</source>
         <translation>Linjoilla alkaen:</translation>
     </message>
     <message>
-        <location line="-145"/>
+        <location line="-248"/>
         <source>Retroshare ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-tunnus:</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+210"/>
         <source>Statistics:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilastot:</translation>
     </message>
     <message>
-        <location line="+87"/>
+        <location line="-96"/>
         <source>Export Profile:</source>
-        <translation type="unfinished"></translation>
+        <translation>Vie profiili:</translation>
     </message>
     <message>
-        <location line="+130"/>
-        <source>Export</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+26"/>
+        <location line="-7"/>
         <source>Show statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä tilastot</translation>
     </message>
     <message>
-        <location line="+35"/>
+        <location line="-9"/>
         <source>Other Information</source>
         <translation>Muita tietoja</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+157"/>
         <source>Profile path:</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin polku:</translation>
     </message>
     <message>
-        <location line="+73"/>
+        <location line="-220"/>
         <source>Profile</source>
-        <translation type="unfinished">Profiili</translation>
+        <translation>Profiili</translation>
     </message>
     <message>
-        <location line="+166"/>
+        <location line="+468"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä asetus sisältää kaikki profiiliavaimesi allekirjoitukset. Allekirjoitukset eivät ole pakollisia, vaan niiden avulla voit ilmaista luottamuksesi tiettyyn profiiliin.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4938,19 +5158,19 @@ Haluatko hävittää tämän viestin?</translation>
         <translation>Sisällytä allekirjoitukset</translation>
     </message>
     <message>
-        <location filename="../gui/settings/CryptoPage.cpp" line="+83"/>
+        <location filename="../gui/settings/CryptoPage.cpp" line="+85"/>
         <source>Export Identity</source>
-        <translation type="unfinished">Vie henkilöllisyys</translation>
+        <translation>Vie henkilöllisyys</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>RetroShare Identity files (*.asc)</source>
-        <translation type="unfinished">Retrosharen henkilöllisyystiedostot (*.asc)</translation>
+        <translation>Retrosharen henkilöllisyystiedostot (*.asc)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Identity saved</source>
-        <translation type="unfinished">Henkilöllisyys tallennettu</translation>
+        <translation>Henkilöllisyys tallennettu</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -4959,7 +5179,7 @@ It is encrypted
 
 You can now copy it to another computer
 and use the import button to load it</source>
-        <translation type="unfinished">Henkilöllisyytesi on tallennettu
+        <translation>Henkilöllisyytesi on tallennettu
 Se on salattu
 
 Voit nyt kopioida sen toiselle koneelle
@@ -4968,15 +5188,25 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+2"/>
         <source>Identity not saved</source>
-        <translation type="unfinished">Henkilöllisyyttä ei tallennettu</translation>
+        <translation>Henkilöllisyyttä ei tallennettu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your identity was not saved. An error occurred.</source>
-        <translation type="unfinished">Henkilöllisyyttäsi ei tallennettu. Tapahtui virhe.</translation>
+        <translation>Henkilöllisyyttäsi ei tallennettu. Tapahtui virhe.</translation>
     </message>
     <message>
-        <location line="+92"/>
+        <location line="+22"/>
+        <source>RetroShare version:</source>
+        <translation>RetroShare-versio:</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>libretroshare version:</source>
+        <translation>libretroshare-versio:</translation>
+    </message>
+    <message>
+        <location line="+74"/>
         <source>A RetroShare link with your Public Key is copied to Clipboard, paste and send it to your friend via email or some other way</source>
         <translation>Retroshare-linkki, joka sisältää julkisen avaimesi kopioitiin leikepöydälle. Voit liittää sen esim. sähköpostiviestiin tai muulla keinoin lähettää sen ystävällesi.</translation>
     </message>
@@ -5001,7 +5231,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <translation>Julkinen avaimesi kopioitiin leikepöydälle. Liitä ja lähetä se ystävällesi sähköpostilla tai muulla tavoin</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+27"/>
         <source>Save as...</source>
         <translation>Tallenna nimellä...</translation>
     </message>
@@ -5011,51 +5241,66 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <translation>Retrosharen varmenne (*.rsc );;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../gui/settings/CryptoPage.ui" line="-442"/>
-        <location line="+348"/>
+        <location filename="../gui/settings/CryptoPage.ui" line="-225"/>
+        <location line="+51"/>
         <location line="+35"/>
         <source>TextLabel</source>
         <translation>TekstiMerkki</translation>
     </message>
     <message>
-        <location line="-457"/>
+        <location line="-304"/>
         <source>PGP fingerprint:</source>
         <translation>PGP-sormenjälki:</translation>
     </message>
     <message>
-        <location line="+409"/>
-        <source>PGP Id :</source>
-        <translation>PGP tunniste:</translation>
-    </message>
-    <message>
-        <location line="-116"/>
+        <location line="+92"/>
         <source>Friend nodes:</source>
         <translation>Ystäväsolmut:</translation>
     </message>
     <message>
-        <location line="-105"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <location line="+38"/>
+        <source>PGP Id:</source>
+        <translation>PGP-tunnus:</translation>
     </message>
     <message>
-        <location line="+335"/>
+        <location line="+7"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Vie profiiliavaimesi tällä painikkeella. Voit sitten tuoda sen toiselle tietokoneelle ja luoda uuden solmun samalla profiililla. Kun lisäät uuteen solmuun myös nykyiset ystäväsi, he tunnistavat uuden solmun automaattisesti ystäväkseen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Export profile</source>
+        <translation>Vie profiili</translation>
+    </message>
+    <message>
+        <location line="+221"/>
+        <source>Export Friendslist:</source>
+        <translation>Vie ystävälista:</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Export friends list</source>
+        <translation>Vie ystävälista</translation>
+    </message>
+    <message>
+        <location line="+82"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lyhyt muoto sisältää vain profiilin sormenjäljen, ja tunnistautuminen perustuu solmun tunnukseen (SSL-avaimen tunnukseen). Jos valitset vanhan, pitkän muodon, varmenne sisältää koko profiilin julkisen avaimen. Ystävystyminen toimii periaatteessa samalla tavalla kummallakin menetelmällä, sillä yhteyden muodostamisen jälkeen julkiset profiiliavaimet vaihdetaan ja tarkistetaan sormenjälkeä vasten.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Short format</source>
-        <translation type="unfinished"></translation>
+        <translation>Lyhyt muoto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP-historia on luettelo ajan mittaan käyttämistäsi IP-osoitteista. Sen sisällyttäminen voi auttaa ystäviäsi saamaan yhteyden sinuun. Tietosuojasyistä tämä on valinnaista.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Include IP history</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä IP-historia</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5065,7 +5310,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tallentaa profiilisi avainparin tiedostoon. Näin voit luoda uuden solmun samalle profiilille tuomalla avainparin toiselle tietokoneelle. Ystävät, jotka jo hyväksyvät yhteyksiä sinulta, hyväksyvät automaattisesti yhteydet myös uudesta solmusta, kun olet lisännyt heidät itse. Avaimesi viedään salattuna, ja uuden profiilin luomiseen tarvitaan kirjautumissalasanasi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5096,7 +5341,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;Retroshare uses Bittorrent&apos;s DHT as a proxy for connexions. It does not &quot;store&quot; your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Retroshare käyttää Bittorrentin DHT:tä yhteyksien välitykseen. Se ei ”tallenna” IP-osoitettasi DHT:hen. 				                        Sen sijaan luotetut solmusi voivat DHT:n kautta tavoittaa sinut käsitellessään tavallisia DHT-pyyntöjä. 												Tilapiste muuttuu vihreäksi heti, kun Retroshare saa DHT-vastauksen yhdeltä luotetuista solmuistasi.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -5128,7 +5373,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
 <context>
     <name>DLListDelegate</name>
     <message>
-        <location filename="../gui/FileTransfer/DLListDelegate.cpp" line="+43"/>
+        <location filename="../gui/FileTransfer/DLListDelegate.cpp" line="+45"/>
         <source>B</source>
         <translation>B</translation>
     </message>
@@ -5402,7 +5647,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+3"/>
         <source>Restarting</source>
-        <translation type="unfinished"></translation>
+        <translation>Käynnistetään uudelleen</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5802,9 +6047,93 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     </message>
 </context>
 <context>
+    <name>ExampleDialog</name>
+    <message>
+        <location filename="../gui/unfinished/ExampleDialog.ui" line="+543"/>
+        <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Ystävät&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>#</source>
+        <translation>#</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Status</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Person</source>
+        <translation>Henkilö</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Auto Connect</source>
+        <translation>Yhdistä automaattisesti</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Trust Level</source>
+        <translation>Luottamustaso</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Peer Address</source>
+        <translation>Vertaisen osoite</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Last Contact</source>
+        <translation>Viimeisin kontakti</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Organization</source>
+        <translation>Organisaatio</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Location</source>
+        <translation>Sijainti</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Country</source>
+        <translation>Maa</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Person Id</source>
+        <translation>Henkilötunnus</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Auth Code</source>
+        <translation>Varmennuskoodi</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/ExampleDialog.cpp" line="+95"/>
+        <source>Vote Up</source>
+        <translation>Äänestä ylös</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Vote Down</source>
+        <translation>Äänestä alas</translation>
+    </message>
+</context>
+<context>
     <name>ExprParamElement</name>
     <message>
-        <location filename="../gui/advsearch/guiexprelement.cpp" line="+356"/>
+        <location filename="../gui/advsearch/guiexprelement.cpp" line="+360"/>
         <location line="+13"/>
         <location line="+136"/>
         <source>to</source>
@@ -5819,7 +6148,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+20"/>
         <location line="+70"/>
         <source>yyyy-MM-dd</source>
-        <translation type="unfinished"></translation>
+        <translation>yyyy-MM-dd</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -5851,6 +6180,14 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+25"/>
         <source>Delete this expression</source>
         <translation>Poista tämä lauseke</translation>
+    </message>
+</context>
+<context>
+    <name>FTTunnelsListDelegate</name>
+    <message>
+        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+71"/>
+        <source>N/A</source>
+        <translation>Ei saatavilla</translation>
     </message>
 </context>
 <context>
@@ -5909,7 +6246,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
 <context>
     <name>FileTransferInfoWidget</name>
     <message>
-        <location filename="../gui/FileTransfer/FileTransferInfoWidget.cpp" line="+137"/>
+        <location filename="../gui/FileTransfer/FileTransferInfoWidget.cpp" line="+144"/>
         <source>Chunk map</source>
         <translation>Palojen kartta</translation>
     </message>
@@ -5929,7 +6266,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <translation>Saatavuuskartta (%1 aktiivisia lähteitä)</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+28"/>
         <source>File info</source>
         <translation>Tietoja tiedostosta</translation>
     </message>
@@ -6083,18 +6420,18 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation type="unfinished"></translation>
+        <translation>APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation type="unfinished"></translation>
+        <translation>DLL </translation>
     </message>
 </context>
 <context>
     <name>FlatStyle_RDM</name>
     <message>
-        <location filename="../gui/RemoteDirModel.cpp" line="+978"/>
+        <location filename="../gui/RemoteDirModel.cpp" line="+1036"/>
         <source>Friends Directories</source>
         <translation>Ystävien hakemistot</translation>
     </message>
@@ -6135,6 +6472,11 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     </message>
     <message>
         <location line="+2"/>
+        <source>Uploaded</source>
+        <translation>Ladattu</translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Column %1</source>
         <translation>Sarake %1</translation>
     </message>
@@ -6142,6 +6484,194 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+3"/>
         <source>Row %1</source>
         <translation>Rivi %1</translation>
+    </message>
+</context>
+<context>
+    <name>Form</name>
+    <message>
+        <location filename="../gui/unfinished/LibraryDialog.ui" line="+14"/>
+        <source>Form</source>
+        <translation>Lomake</translation>
+    </message>
+    <message>
+        <location line="+64"/>
+        <source>Manage the physical folders in your library.</source>
+        <translation>Hallinnoi kirjastosi fyysisiä kansioita.</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Share Files</source>
+        <translation>Jaa tiedostoja</translation>
+    </message>
+    <message>
+        <location line="+60"/>
+        <source>Shares</source>
+        <translation>Jaot</translation>
+    </message>
+    <message>
+        <location line="+50"/>
+        <location line="+24"/>
+        <source>Organiser</source>
+        <translation>Järjestäjä</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>All Files</source>
+        <translation>Kaikki tiedostot</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Favorites</source>
+        <translation>Suosikit</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Ghost Files</source>
+        <translation>Haamutiedostot</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>My Applications</source>
+        <translation>Omat sovellukset</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All Applications</source>
+        <translation>Kaikki sovellukset</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>My eBooks</source>
+        <translation>Omat e-kirjat</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All eBooks</source>
+        <translation>Kaikki e-kirjat</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>My Documents</source>
+        <translation>Omat asiakirjat</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All Documents</source>
+        <translation>Kaikki asiakirjat</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>My Images</source>
+        <translation>Omat kuvat</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All Images</source>
+        <translation>Kaikki kuvat</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>My Music</source>
+        <translation>Oma musiikki</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All Music</source>
+        <translation>Kaikki musiikki</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>By Album</source>
+        <translation>Albumin mukaan</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>By Artist</source>
+        <translation>Artistin mukaan</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>By Genre</source>
+        <translation>Tyylilajin mukaan</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>My Video</source>
+        <translation>Omat videot</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>All Video</source>
+        <translation>Kaikki videot</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Films</source>
+        <translation>Elokuvat</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Music Videos</source>
+        <translation>Musiikkivideot</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>TV Shows</source>
+        <translation>TV-ohjelmat</translation>
+    </message>
+    <message>
+        <location line="+78"/>
+        <location line="+344"/>
+        <source>Search</source>
+        <translation>Haku</translation>
+    </message>
+    <message>
+        <location line="-294"/>
+        <location line="+147"/>
+        <source>Tile View</source>
+        <translation>Ruudukkonäkymä</translation>
+    </message>
+    <message>
+        <location line="-124"/>
+        <location line="+144"/>
+        <source>Show Details</source>
+        <translation>Näytä tiedot</translation>
+    </message>
+    <message>
+        <location line="-118"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Jaettujen kansioideni selaaminen&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+74"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Selaaminen järjestelijän avulla&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+105"/>
+        <source>Create Album</source>
+        <translation>Luo albumi</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Delete Album</source>
+        <translation>Poista albumi</translation>
     </message>
 </context>
 <context>
@@ -6179,12 +6709,12 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="+30"/>
         <source>Minimum font size</source>
-        <translation type="unfinished">Kirjasin vähimmäiskoko</translation>
+        <translation>Kirjasin vähimmäiskoko</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Minimum text contrast</source>
-        <translation type="unfinished">Tekstin vähimmäiskontrasti</translation>
+        <translation>Tekstin vähimmäiskontrasti</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -6207,7 +6737,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location filename="../gui/common/FriendList.ui" line="+84"/>
         <source>Friends</source>
-        <translation type="unfinished">Ystävät</translation>
+        <translation>Ystävät</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6559,7 +7089,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Vahvista ystäväpyyntö</translation>
     </message>
     <message>
-        <location filename="../gui/toaster/FriendRequestToaster.cpp" line="+51"/>
+        <location filename="../gui/toaster/FriendRequestToaster.cpp" line="+52"/>
         <source>wants to be friend with you on RetroShare</source>
         <translation>haluaa olla ystäväsi Retrosharessa</translation>
     </message>
@@ -6572,7 +7102,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
 <context>
     <name>FriendSelectionWidget</name>
     <message>
-        <location filename="../gui/common/FriendSelectionWidget.cpp" line="+108"/>
+        <location filename="../gui/common/FriendSelectionWidget.cpp" line="+104"/>
         <source>Sort by state</source>
         <translation>Lajittele tilan perusteella</translation>
     </message>
@@ -6592,7 +7122,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Hae ystäviä</translation>
     </message>
     <message>
-        <location line="+776"/>
+        <location line="+790"/>
         <source>Mark all</source>
         <translation>Merkitse kaikki</translation>
     </message>
@@ -6608,115 +7138,116 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location filename="../gui/FriendServerControl.ui" line="+19"/>
         <source>Server onion address:</source>
-        <translation type="unfinished"></translation>
+        <translation>Palvelimen onion-osoite:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kirjoita tähän sinulle annettu ystäväpalvelimen onion-osoite. Osoite tarkistetaan automaattisesti syöttämisen jälkeen, ja vihreä piste ilmaisee, että palvelin on online-tilassa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Onion address of the friend server</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväpalvelimen onion-osoite</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Palvelimen tiedonsiirtoportti. Palvelimen osoite on yleensä muotoa somestring.onion:port. Portti on kaksoispisteen &amp;quot;:&amp;quot; jälkeen tuleva numero.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Retroshare passphrase:</source>
-        <translation type="unfinished"></translation>
+        <translation>Retrosharen tunnuslause:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare-kirjautumisen tunnuslausetta tarvitaan, jotta tietojenvaihto ystäväpalvelimen kanssa on turvallista.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your retroshare passphrase</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-tunnuslauseesi</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>On/Off</source>
-        <translation type="unfinished"></translation>
+        <translation>Päällä/Pois</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation type="unfinished"></translation>
+        <translation>Pyydettävät ystävät: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Auto accept received certificates as friends</source>
-        <translation type="unfinished"></translation>
+        <translation>Hyväksy vastaanotetut varmenteet automaattisesti ystäviksi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Auto-accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattinen hyväksyntä</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Solmun tunnus</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Address</source>
-        <translation type="unfinished">Osoite</translation>
+        <translation>Osoite</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation type="unfinished">Tila</translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation type="unfinished"></translation>
+        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ystäväpalvelin&lt;/h1&gt;                                                     &lt;p&gt;Tässä asetuspaneelissa voit määrittää ystäväpalvelimen onion-osoitteen.                                                               Retroshare ottaa yhteyden palvelimeen nimettömästi Tor-verkon kautta                                                           ja hankkii sen avulla ennalta määritetyn määrän ystäviä.&lt;/p&gt;                                                                               &lt;p&gt;Ystäväpalvelin toimittaa uusia ystäviä, kunnes määritetty määrä täyttyy.                                                  Jos lisäät ystäviä itse, ystäväpalvelin voi käydä tarpeettomaksi,                                             jolloin voit säästää kaistanleveyttä poistamalla sen käytöstä. Kun poistat sen käytöstä, nykyiset ystäväsi säilyvät.&lt;/p&gt;                                                                                      &lt;p&gt;Ystäväpalvelin tietää vain vertaisverkkotunnuksesi ja profiilisi julkisen avaimen. Se ei tiedä IP-osoitettasi.&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Make friend</source>
-        <translation type="unfinished">Ystävysty</translation>
+        <translation>Ystävysty</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Missing profile passphrase.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin tunnuslause puuttuu.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilisi tunnuslause puuttuu. Kirjoita se alla olevaan kenttään ennen kuin otat ystäväpalvelimen käyttöön.</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Trying to contact friend server
 This may take up to 1 min.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yritetään ottaa yhteyttä ystäväpalvelimeen
+Tämä voi kestää jopa minuutin.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Friend server is currently reachable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväpalvelimeen saadaan tällä hetkellä yhteys.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation type="unfinished">Välityspalvelin ei ole käytössä tai on rikki.
+        <translation>Välityspalvelin ei ole käytössä tai on rikki.
 Ovatko kaikki palvelut päällä ja käynnissä??
 Tarkista myös porttisi!</translation>
     </message>
@@ -6730,7 +7261,7 @@ Tarkista myös porttisi!</translation>
     </message>
     <message>
         <location line="+74"/>
-        <location filename="../gui/FriendsDialog.cpp" line="+78"/>
+        <location filename="../gui/FriendsDialog.cpp" line="+75"/>
         <source>Broadcast</source>
         <translation>Kuulutus</translation>
     </message>
@@ -6813,12 +7344,12 @@ Tarkista myös porttisi!</translation>
         <translation>Palauta oletuskirjasin</translation>
     </message>
     <message>
-        <location filename="../gui/FriendsDialog.cpp" line="+22"/>
+        <location filename="../gui/FriendsDialog.cpp" line="+59"/>
         <source>Keyring</source>
         <translation>Avainnippu</translation>
     </message>
     <message>
-        <location line="-26"/>
+        <location line="-63"/>
         <source>Retroshare broadcast chat: messages are sent to all connected friends.</source>
         <translation>Retrosharen kuulutus: viestit lähetetään kaikille linjoilla oleville ystäville.</translation>
     </message>
@@ -6829,9 +7360,9 @@ Tarkista myös porttisi!</translation>
         <translation>Verkko</translation>
     </message>
     <message>
-        <location filename="../gui/FriendsDialog.cpp" line="+23"/>
+        <location filename="../gui/FriendsDialog.cpp" line="+60"/>
         <source>Friend Server</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväpalvelin</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6841,12 +7372,180 @@ Tarkista myös porttisi!</translation>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Verkko&lt;/h1&gt;&lt;p&gt;Verkko-välilehdellä näkyvät Retrosharen ystäväsolmut eli naapurisi Retroshare-solmut, jotka ovat yhteydessä sinuun.&lt;/p&gt;&lt;p&gt;Voit ryhmitellä solmuja, jotta voit hallita tietojen käyttöoikeuksia tarkemmin. Voit esimerkiksi sallia vain joidenkin solmujen nähdä osan tiedostoistasi.&lt;/p&gt;&lt;p&gt;Oikealla on kolme hyödyllistä välilehteä:   &lt;ul&gt;    &lt;li&gt;Lähetys kaikille lähettää viestin kerralla kaikille yhteydessä oleville solmuille&lt;/li&gt;    &lt;li&gt;Paikallisverkon kaavio näyttää ympärilläsi olevan verkon löytötietojen perusteella&lt;/li&gt;    &lt;li&gt;Avainrengas sisältää keräämäsi solmuavaimet, jotka ystäväsolmusi ovat yleensä välittäneet sinulle&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+130"/>
+        <location line="+131"/>
         <source>Set your status message here.</source>
         <translation>Aseta tilaviestisi tähän.</translation>
+    </message>
+</context>
+<context>
+    <name>GamesDialog</name>
+    <message>
+        <location filename="../gui/unfinished/GamesDialog.ui" line="+13"/>
+        <source>Form</source>
+        <translation>Lomake</translation>
+    </message>
+    <message>
+        <location line="+28"/>
+        <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Pelien käynnistin&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+34"/>
+        <source>Game:</source>
+        <translation>Peli:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>GameType: 0. Want to Add your Game here?</source>
+        <translation>Pelityyppi: 0. Haluatko lisätä pelisi tänne?</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>GameType: 1. Get In Touch with the developers</source>
+        <translation>Pelityyppi: 1. Ota yhteyttä kehittäjiin</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>GameType: 2.</source>
+        <translation>Pelityyppi: 2.</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Title / Comment</source>
+        <translation>Otsikko / kommentti</translation>
+    </message>
+    <message>
+        <location line="+32"/>
+        <source>Create New Game</source>
+        <translation>Luo uusi peli</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Invite All Friends</source>
+        <translation>Kutsu kaikki ystävät</translation>
+    </message>
+    <message>
+        <location line="+32"/>
+        <source>Game Type</source>
+        <translation>Pelityyppi</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Server</source>
+        <translation>Palvelin</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Status</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Comment</source>
+        <translation>Kommentti</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>GameID</source>
+        <translation>Pelin tunnus</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Player</source>
+        <translation>Pelaaja</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <location line="+42"/>
+        <source>Invite</source>
+        <translation>Kutsu</translation>
+    </message>
+    <message>
+        <location line="-37"/>
+        <source>Interested</source>
+        <translation>Kiinnostunut</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Accept</source>
+        <translation>Hyväksy</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Delete</source>
+        <translation>Poista</translation>
+    </message>
+    <message>
+        <location line="+32"/>
+        <location line="+16"/>
+        <source>Move Player</source>
+        <translation>Siirrä pelaaja</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Play Game</source>
+        <translation>Pelaa peliä</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/GamesDialog.cpp" line="+329"/>
+        <source>Cancel Game</source>
+        <translation>Peru peli</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <source>Add to Invite List</source>
+        <translation>Lisää kutsuttavien luetteloon</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Remove from Invite List</source>
+        <translation>Poista kutsuttavien luettelosta</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <location line="+15"/>
+        <source>Interested in Playing</source>
+        <translation>Kiinnostunut pelaamaan</translation>
+    </message>
+    <message>
+        <location line="-13"/>
+        <source>Not Interested in Game</source>
+        <translation>Ei kiinnosta peli</translation>
+    </message>
+    <message>
+        <location line="+15"/>
+        <location line="+30"/>
+        <source>Not Interested</source>
+        <translation>Ei kiinnosta</translation>
+    </message>
+    <message>
+        <location line="-17"/>
+        <source>Confirm Peer in Game</source>
+        <translation>Vahvista vertaiskäyttäjä peliin</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Remove Peer from Game</source>
+        <translation>Poista vertaiskäyttäjä pelistä</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Interested in Game</source>
+        <translation>Kiinnostunut pelistä</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Quit Game</source>
+        <translation>Poistu pelistä</translation>
     </message>
 </context>
 <context>
@@ -6857,19 +7556,19 @@ Tarkista myös porttisi!</translation>
         <translation>Luo uusi profiili</translation>
     </message>
     <message>
-        <location filename="../gui/GenCertDialog.cpp" line="+175"/>
+        <location filename="../gui/GenCertDialog.cpp" line="+174"/>
         <source>Password</source>
         <translation>Salasana</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>SAMv3 support is not available</source>
-        <translation type="unfinished"></translation>
+        <translation>SAMv3-tuki ei ole käytettävissä</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>I2P instance address with SAMv3 enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P-instanssin osoite, jossa SAMv3 on käytössä</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -6903,7 +7602,7 @@ Tarkista myös porttisi!</translation>
         <translation>Solmukenttä on pakollinen ja vähintään 3 merkkiä</translation>
     </message>
     <message>
-        <location line="+121"/>
+        <location line="+123"/>
         <source>Failed to generate your new certificate, maybe PGP password is wrong!</source>
         <translation>Uuden varmenteesi luonti epäonnistui, ehkä PGP-salasanasi oli väärin!</translation>
     </message>
@@ -6934,29 +7633,29 @@ Tarkista myös porttisi!</translation>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sinun solmunimesi määrittää Retroshare-instanssin, joka&lt;/p&gt;&lt;p&gt;tulee toimimaan tässä tietokoneessa&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/GenCertDialog.cpp" line="-499"/>
+        <location filename="../gui/GenCertDialog.cpp" line="-501"/>
         <source>Node name</source>
         <translation>Solmun nimi</translation>
     </message>
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-210"/>
         <source>Node type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Solmun tyyppi:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Hidden node (over Tor)</source>
-        <translation type="unfinished"></translation>
+        <translation>Piilotettu solmu (Tor-verkon kautta)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hidden node (Tor/I2P - Manually configured)</source>
-        <translation type="unfinished"></translation>
+        <translation>Piilotettu solmu (Tor/I2P – määritetty manuaalisesti)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>advanced options</source>
-        <translation type="unfinished"></translation>
+        <translation>lisäasetukset</translation>
     </message>
     <message>
         <location line="+221"/>
@@ -6971,7 +7670,7 @@ Tarkista myös porttisi!</translation>
     <message>
         <location line="+20"/>
         <source>Use existing profile...</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä olemassa olevaa profiilia...</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -6981,7 +7680,7 @@ Tarkista myös porttisi!</translation>
     <message>
         <location line="+45"/>
         <source>Use I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä I2P:tä</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -7096,27 +7795,27 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     <message>
         <location line="+107"/>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;IP-osoitteesi näkyy vain luotetuille solmuille. Voit muodostaa yhteyden myös piilotettuihin solmuihin, jos Tor on käynnissä laitteellasi. Paras valinta yhteydenpitoon luotettavien ystävien kanssa.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;IP-osoitteesi on piilotettu. Kaikki liikenne kulkee Tor-verkon kautta. Paras valinta, jos et halua luottaa ystäväsolmuille IP-osoitettasi.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Piilotettu solmu on tarkoitettu vain edistyneille käyttäjille. Sen avulla voit käyttää muita välityspalvelinratkaisuja, kuten I2P:tä.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;p&gt;Anna tähän vahva salasana. Salasanaa tarvitaan Retroshare-solmun käynnistämiseen, ja se suojaa kaikkia tietojasi.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;p&gt;Anna yllä valitun profiilin nykyinen salasana.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -7176,12 +7875,12 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     <message>
         <location line="+11"/>
         <source>Tor is not available</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor ei ole käytettävissä</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No Tor executable has been found on your system. You need to install Tor before creating a hidden identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Järjestelmästäsi ei löytynyt Tor-ohjelmaa. Sinun on asennettava Tor ennen piilotetun identiteetin luomista.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7192,12 +7891,12 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     </message>
     <message>
         <location line="-20"/>
-        <location line="+111"/>
+        <location line="+113"/>
         <source>Profile generation failure</source>
         <translation>Profiilin luonti epäonnistui</translation>
     </message>
     <message>
-        <location line="-110"/>
+        <location line="-112"/>
         <source>Missing PGP certificate</source>
         <translation>Puuttuva PGP-varmenne</translation>
     </message>
@@ -7261,16 +7960,21 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     </message>
     <message>
         <location line="+12"/>
-        <source>When checked, this instance receives new parameters (like RsLink or RsFile) and avoid new one.</source>
-        <translation>Kun rastitettu tämä instanssi vastaanottaa uudet parametrit (kuten RsLink tai RsFile) ja välttää uuden luomisen.</translation>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kun tämä asetus on valittuna, tämä Retroshare-instanssi voi vastaanottaa käyttöjärjestelmältäsi pyyntöjä Retroshare-kokoelmatiedostojen avaamiseksi ja latauslinkkien käsittelemiseksi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
-        <source>Use Local Server to get new arguments.</source>
-        <translation>Käytä paikallista palvelinta uusien argumenttien saamiseksi.</translation>
+        <source>Accept operating systems calls</source>
+        <translation>Hyväksy käyttöjärjestelmän kutsut</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+48"/>
+        <source>Never</source>
+        <translation>Ei koskaan</translation>
+    </message>
+    <message>
+        <location line="-32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Asenna Retroshare paketinhallintaohjelmalla saadaksesi&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -7291,6 +7995,11 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     </message>
     <message>
         <location line="+7"/>
+        <source>Maximum time without keyboard or mouse activity before your status is set to &quot;Inactive&quot;. Set to 0 (Never) to disable this feature.</source>
+        <translation>Kuinka kauan näppäimistöä tai hiirtä voidaan käyttää olematta ennen kuin tilaksesi asetetaan ”Ei aktiivinen”. Poista ominaisuus käytöstä asettamalla arvoksi 0 (Ei koskaan).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
         <source> seconds</source>
         <translation> sekuntia</translation>
     </message>
@@ -7317,7 +8026,7 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
     <message>
         <location line="+8"/>
         <source>No Qt-compatible system tray was found on this system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tästä järjestelmästä ei löytynyt Qt-yhteensopivaa ilmoitusaluekuvaketta.</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -7341,7 +8050,7 @@ ja käyttää tuo-painiketta sen lataamiseen</translation>
         <translation>Yleiset</translation>
     </message>
     <message>
-        <location filename="../gui/settings/GeneralPage.ui" line="-92"/>
+        <location filename="../gui/settings/GeneralPage.ui" line="-95"/>
         <source>Minimize to Tray Icon</source>
         <translation>Pienennä ilmaisinalueelle</translation>
     </message>
@@ -7387,7 +8096,16 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;RetroShare ei ole mitään ilman ystäviäsi. Aloita prosessi napsauttamalla painiketta.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Lähetä ystävillesi sähköpostitse kutsu, jossa on &amp;quot;ID Certificate&amp;quot; -varmenteesi.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Muista pyytää myös heidän kutsunsa takaisin... &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Voitte muodostaa yhteyden vain, jos olette lisänneet toisenne ystäviksi.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+76"/>
@@ -7398,7 +8116,13 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Paste your Friends&apos; &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Kun ystäväsi lähettävät sinulle kutsunsa, avaa Lisää ystäviä -ikkuna napsauttamalla.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Liitä ystäviesi &amp;quot;ID Certificate&amp;quot; -varmenteet ikkunaan ja lisää heidät ystäviksi.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -7417,7 +8141,21 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Olkaa verkossa samaan aikaan ystäviesi kanssa, niin RetroShare yhdistää teidät automaattisesti!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Asiakasohjelmasi on löydettävä RetroShare-verkko ennen yhteyksien muodostamista.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Tämä kestää 5–30 minuuttia, kun käynnistät RetroSharen ensimmäistä kertaa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;DHT-ilmaisin (tilapalkissa) muuttuu vihreäksi, kun yhteyksien muodostaminen onnistuu.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Muutaman minuutin kuluttua NAT-ilmaisin (myös tilapalkissa) muuttuu keltaiseksi tai vihreäksi.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Jos se pysyy punaisena, palomuurisi estää yhteyksien muodostamista, mikä hankaloittaa RetroSharen toimintaa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Lisätietoja yhteyden muodostamisesta löydät Lisäohjeita-osiosta.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -7439,7 +8177,19 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If none of this makes sense to you, don&apos;t worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Voit parantaa RetroSharen suorituskykyä avaamalla ulkoisen portin. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Tämä nopeuttaa yhteyksiä ja mahdollistaa sen, että useammat ihmiset voivat muodostaa yhteyden sinuun. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Helpoin tapa tehdä tämä on ottaa UPnP käyttöön langattomassa tukiasemassa tai reitittimessä.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Reitittimet ovat erilaisia, joten selvitä reitittimesi malli ja etsi internetistä ohjeet.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Jos tämä tuntuu hankalalta, älä huoli – RetroShare toimii silti.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -7464,7 +8214,22 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Onko RetroSharen käytön aloittaminen hankalaa?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;1) Tutustu FAQ-wikiin. Se on hieman vanhentunut, mutta yritämme päivittää sitä.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;2) Tutustu verkkokeskusteluihin. Esitä kysymyksiä ja keskustele ominaisuuksista.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;3) Kokeile RetroSharen sisäisiä keskustelufoorumeita &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;	- Ne tulevat käyttöön, kun olet yhteydessä ystäviisi.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) Jos et vieläkään pääse eteenpäin, lähetä meille sähköpostia.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Nauti RetroSharen käytöstä!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -7542,12 +8307,12 @@ p, li { white-space: pre-wrap; }
         <translation>Palaute Retrosharelle</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+46"/>
         <source>RetroShare Support</source>
         <translation>Retrosharen tuki</translation>
     </message>
     <message>
-        <location line="-184"/>
+        <location line="-97"/>
         <source>It has many features, including built-in chat, messaging,</source>
         <translation>Sillä on monia ominaisuuksia, mukaan lukien keskustelu, viestit,</translation>
     </message>
@@ -7597,12 +8362,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Receive time</source>
-        <translation type="unfinished"></translation>
+        <translation>Vastaanottoaika</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetysaika</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -7625,7 +8390,7 @@ p, li { white-space: pre-wrap; }
         <translation>Haarautumiskerroin</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/GlobalRouterStatistics.cpp" line="+132"/>
+        <location filename="../gui/statistics/GlobalRouterStatistics.cpp" line="+136"/>
         <source>Details</source>
         <translation>Tiedot</translation>
     </message>
@@ -7648,7 +8413,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>GlobalRouterStatisticsWidget</name>
     <message>
-        <location line="+102"/>
+        <location line="+100"/>
         <source>Managed keys</source>
         <translation>Hallitut avaimet</translation>
     </message>
@@ -7799,6 +8564,14 @@ p, li { white-space: pre-wrap; }
     </message>
 </context>
 <context>
+    <name>GroupListView</name>
+    <message>
+        <location filename="../gui/People/GroupListView.cpp" line="+359"/>
+        <source>Anonymous</source>
+        <translation>Nimetön</translation>
+    </message>
+</context>
+<context>
     <name>GroupShareKey</name>
     <message>
         <location filename="../gui/gxs/GxsGroupShareKey.cpp" line="+41"/>
@@ -7823,12 +8596,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"/>
         <source>Share board admin permissions</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaa keskustelupalstan ylläpito-oikeudet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to edit the board. Select them in the list below. Note: it is not possible to revoke Board admin permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Voit antaa ystävillesi oikeuden muokata keskustelupalstaa. Valitse heidät alla olevasta luettelosta. Huomautus: keskustelupalstan ylläpito-oikeuksia ei voi peruuttaa.</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -7862,24 +8635,24 @@ p, li { white-space: pre-wrap; }
         <location line="-37"/>
         <location line="+7"/>
         <location line="+31"/>
-        <location line="+319"/>
+        <location line="+335"/>
         <source>Description</source>
         <translation>Kuvaus</translation>
     </message>
     <message>
-        <location line="-355"/>
+        <location line="-371"/>
         <source>Number of Unread message</source>
-        <translation type="unfinished"></translation>
+        <translation>Lukemattomien viestien määrä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Friend&apos;s Posts</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystävien julkaisut</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Search Score</source>
-        <translation type="unfinished"></translation>
+        <translation>Haun osuvuus</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -7889,10 +8662,10 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Search entire network...</source>
-        <translation type="unfinished"></translation>
+        <translation>Hae koko verkosta...</translation>
     </message>
     <message>
-        <location line="+295"/>
+        <location line="+311"/>
         <source>You are admin (modify names and description using Edit menu)</source>
         <translation>Olet ylläpitäjä (muokkaa nimiä ja kuvaksia käyttäen Muokkaa-valikkoa)</translation>
     </message>
@@ -7904,36 +8677,43 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"/>
         <source>Id</source>
-        <translation type="unfinished">Tunniste</translation>
+        <translation>Tunniste</translation>
     </message>
     <message>
-        <location line="-354"/>
-        <location line="+339"/>
+        <location line="+15"/>
+        <source>This object has been created and stored 
+in a format that is no longer supported. Please &quot;edit&quot; it 
+and press &quot;Update&quot; to re-sign it in the new format.</source>
+        <translation>Tämä kohde on luotu ja tallennettu muodossa, jota ei enää tueta. Avaa se muokattavaksi ja paina &quot;Päivitä&quot;, jotta se allekirjoitetaan uudelleen uudessa muodossa.</translation>
+    </message>
+    <message>
+        <location line="-385"/>
+        <location line="+355"/>
         <location line="+2"/>
         <source>Last Post</source>
         <translation>Viimeisin viesti</translation>
     </message>
     <message>
-        <location line="-352"/>
+        <location line="-368"/>
         <location line="+7"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popularity</source>
-        <translation type="unfinished">Suosio</translation>
+        <translation>Suosio</translation>
     </message>
     <message>
-        <location line="+307"/>
-        <location line="+33"/>
+        <location line="+322"/>
+        <location line="+34"/>
         <source>Never</source>
         <translation>Ei koskaan</translation>
     </message>
     <message>
-        <location filename="../gui/common/GroupTreeWidget.ui" line="+103"/>
+        <location filename="../gui/common/GroupTreeWidget.ui" line="+98"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hakee yhdellä hakusanalla saavutettavissa olevasta verkosta.&lt;/p&gt;&lt;p&gt;Ystävien solmujen jo tarjoamia kohteita ei näytetä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"/>
@@ -8040,47 +8820,9 @@ p, li { white-space: pre-wrap; }
     </message>
 </context>
 <context>
-    <name>GxsAuthenticatedTunnelsDialog</name>
-    <message>
-        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+418"/>
-        <source>Authenticated tunnels:</source>
-        <translation type="unfinished">Varmennetut tunnelit:</translation>
-    </message>
-    <message>
-        <location line="+7"/>
-        <source>Tunnel ID: %1</source>
-        <translation type="unfinished">Tunnelitunniste: %1</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>from: %1 (%2)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>to: %1 (%2)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>status: %1</source>
-        <translation type="unfinished">tila: %1</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>total sent: %1 bytes</source>
-        <translation type="unfinished">lähetetty yhteensä: %1 tavua</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>total recv: %1 bytes</source>
-        <translation type="unfinished">vastaanotettu yhteensä: %1 tavua</translation>
-    </message>
-</context>
-<context>
     <name>GxsChannelDialog</name>
     <message>
-        <location filename="../gui/gxschannels/GxsChannelDialog.cpp" line="+160"/>
+        <location filename="../gui/gxschannels/GxsChannelDialog.cpp" line="+163"/>
         <location filename="../gui/gxschannels/GxsChannelDialog.h" line="+39"/>
         <source>Channels</source>
         <translation>Kanavat</translation>
@@ -8103,7 +8845,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-61"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel&apos;s creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable &quot;Allow Comments&quot; if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kanavat&lt;/h1&gt;&lt;p&gt;Kanavilla voit julkaista sisältöä (esim. elokuvia ja musiikkia), joka leviää verkossa.&lt;/p&gt;&lt;p&gt;Näet, mitä kanavia ystäväsi seuraavat, ja välität automaattisesti seuraamasi kanavat ystävillesi. Näin hyvät kanavat saavat lisää näkyvyyttä verkossa.&lt;/p&gt;&lt;p&gt;Vain kanavan luoja voi julkaista kanavalla. Muut verkon vertaiskäyttäjät voivat ainoastaan lukea sen sisältöä, ellei kanava ole yksityinen. Voit kuitenkin jakaa julkaisu- tai lukuoikeudet ystäviesi RetroShare-solmujen kanssa.&lt;/p&gt;&lt;p&gt;Kanavan voi tehdä anonyymiksi tai liittää siihen RetroShare-identiteetin, jotta lukijat voivat tarvittaessa ottaa sinuun yhteyttä. Ota käyttöön &quot;Salli kommentit&quot;, jos haluat käyttäjien voivan kommentoida julkaisujasi.&lt;/p&gt;&lt;p&gt;Kanavien julkaisuja säilytetään %2 päivää, ja niitä synkronoidaan viimeisten %3 päivän ajalta, ellet muuta asetusta.&lt;/p&gt;&lt;p&gt;Käyttövinkki: säädä pikkukuvanäkymän kuvien kokoa pitämällä Control-näppäintä painettuna ja käyttämällä hiiren rullaa.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8168,7 +8910,7 @@ p, li { white-space: pre-wrap; }
         <location line="+49"/>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="+102"/>
         <source>Play</source>
-        <translation type="unfinished">Toista</translation>
+        <translation>Toista</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="-47"/>
@@ -8178,7 +8920,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+45"/>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaa tiedosto</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -8213,12 +8955,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+49"/>
         <source>Play File</source>
-        <translation type="unfinished">Toista tiedosto</translation>
+        <translation>Toista tiedosto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File %1 does not exist at location.</source>
-        <translation type="unfinished">Tiedostoa %1 ei löydy sijainnista.</translation>
+        <translation>Tiedostoa %1 ei löydy sijainnista.</translation>
     </message>
 </context>
 <context>
@@ -8262,33 +9004,33 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>GxsChannelGroupItem</name>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+227"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin toiminta</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+14"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstikenttä</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe this Channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilaa tämä kanava</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation type="unfinished">Aloita tilaus</translation>
+        <translation>Aloita tilaus</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+231"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -8298,7 +9040,7 @@ p, li { white-space: pre-wrap; }
         <translation>Poista kohde</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+71"/>
         <source>Channel Description</source>
         <translation>Kanavan kuvaus</translation>
     </message>
@@ -8310,17 +9052,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+97"/>
         <source>Publish permission received for channel: </source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisuoikeus saatu kanavalle: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi kanava: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never</source>
-        <translation type="unfinished">Ei koskaan</translation>
+        <translation>Ei koskaan</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -8352,13 +9094,12 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+638"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
         <source>Play</source>
         <translation>Toista</translation>
     </message>
     <message>
         <location line="+7"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-67"/>
         <source>Comments</source>
         <translation>Kommentit</translation>
     </message>
@@ -8380,11 +9121,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation type="unfinished">Lopeta tilaus</translation>
+        <translation>Lopeta tilaus</translation>
     </message>
     <message>
         <location line="+29"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+228"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+143"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -8399,17 +9140,17 @@ p, li { white-space: pre-wrap; }
         <translation>Poista kohde</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-308"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-275"/>
         <source>Channel Feed</source>
         <translation>Kanavan syöte</translation>
     </message>
     <message>
-        <location line="+117"/>
+        <location line="+102"/>
         <source>Files</source>
         <translation>Tiedostot</translation>
     </message>
     <message>
-        <location line="+183"/>
+        <location line="+165"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -8424,13 +9165,7 @@ p, li { white-space: pre-wrap; }
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-357"/>
-        <location line="+142"/>
-        <source>Comment</source>
-        <translation>Kommentti</translation>
-    </message>
-    <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.ui" line="+7"/>
+        <location line="+7"/>
         <source>I like this</source>
         <translation>Pidän tästä</translation>
     </message>
@@ -8440,24 +9175,19 @@ p, li { white-space: pre-wrap; }
         <translation>En pidä tästä</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-380"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+242"/>
-        <source>Comments </source>
-        <translation>Kommentit</translation>
-    </message>
-    <message>
-        <location line="+58"/>
+        <location line="+196"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
-        <location line="+112"/>
+        <location line="+97"/>
         <source>File</source>
-        <translation type="unfinished">Tiedosto</translation>
+        <translation>Tiedosto</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -8480,34 +9210,34 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.ui" line="+97"/>
         <source>Post to Channel</source>
-        <translation type="unfinished">Lähetä viesti kanavalle</translation>
+        <translation>Lähetä viesti kanavalle</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+218"/>
+        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+251"/>
         <source>Add new post</source>
-        <translation type="unfinished">Lisää uusi kirjoitus</translation>
+        <translation>Lisää uusi kirjoitus</translation>
     </message>
     <message>
         <location line="+39"/>
         <location line="+10"/>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Search channels</source>
-        <translation type="unfinished">Hae kanavia</translation>
+        <translation>Hae kanavia</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Channel details</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavan tiedot</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Channel title</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavan nimi</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -8515,18 +9245,18 @@ p, li { white-space: pre-wrap; }
         <location line="+16"/>
         <location line="+42"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Distribution:</source>
-        <translation type="unfinished">Jakelu:</translation>
+        <translation>Jakelu:</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sisältää kaikki julkaisut, kommentit ja äänet. Tätä lukua päivitetään sitä mukaa, kun uusia ystäviä yhdistyy. Paikallisten tietojen ja ystävillä olevien tietojen välinen ero voi tarkoittaa, että saat vanhempia julkaisuja pidentämällä synkronointijaksoa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-74"/>
@@ -8534,307 +9264,317 @@ p, li { white-space: pre-wrap; }
         <location line="+64"/>
         <location line="+33"/>
         <source>unknown</source>
-        <translation type="unfinished">tuntematon</translation>
+        <translation>tuntematon</translation>
     </message>
     <message>
         <location line="-107"/>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sisältää julkaisut, julkaisujen kommentit ja kommenttien äänet.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last activity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin toiminta:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation type="unfinished">Ylläpitäjä:</translation>
+        <translation>Ylläpitäjä:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Items (locally / at friends):</source>
-        <translation type="unfinished"></translation>
+        <translation>Kohteita (paikallisesti / ystävillä):</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Created:</source>
-        <translation type="unfinished"></translation>
+        <translation>Luotu:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Sync period:</source>
-        <translation type="unfinished"></translation>
+        <translation>Synkronointijakso:</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Posts</source>
-        <translation type="unfinished">Viestejä</translation>
+        <translation>Viestejä</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Näytä julkaisu napsauttamalla. &lt;/p&gt;&lt;p&gt;Zoomaa tai palauta koko &lt;/p&gt;&lt;p&gt;painamalla Ctrl-näppäintä ja vierittämällä hiiren rullaa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Details</source>
-        <translation type="unfinished">Tiedot</translation>
+        <translation>Tiedot</translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+87"/>
         <source>Files</source>
-        <translation type="unfinished">Tiedostot</translation>
+        <translation>Tiedostot</translation>
     </message>
     <message>
         <location line="-61"/>
-        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+538"/>
+        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+559"/>
         <source>Comments</source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All files</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaikki tiedostot</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Feeds</source>
-        <translation type="unfinished">Syötteet</translation>
+        <translation>Syötteet</translation>
     </message>
     <message>
-        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-610"/>
-        <location line="+287"/>
+        <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-631"/>
+        <location line="+280"/>
         <source>Click to switch to list view</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaihda luettelonäkymään napsauttamalla</translation>
     </message>
     <message>
-        <location line="-282"/>
+        <location line="-275"/>
         <source>Show unread posts only</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä vain lukemattomat julkaisut</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>No files in this post, or no post selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Tässä julkaisussa ei ole tiedostoja tai julkaisua ei ole valittu</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No files in the channel, or no channel selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavalla ei ole tiedostoja tai kanavaa ei ole valittu</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>No text to display</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei näytettävää tekstiä</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search...</source>
-        <translation type="unfinished"></translation>
+        <translation>Haku...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No posts available in this channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Tällä kanavalla ei ole julkaisuja</translation>
     </message>
     <message>
-        <location line="+139"/>
+        <location line="+132"/>
         <source>Switch to list view</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaihda luettelonäkymään</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Switch to grid view</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaihda ruudukkonäkymään</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Download files</source>
-        <translation type="unfinished">Lataa tiedostot</translation>
+        <translation>Lataa tiedostot</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as unread</source>
-        <translation type="unfinished">Merkitse lukemattomaksi</translation>
+        <translation>Merkitse lukemattomaksi</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit</source>
-        <translation type="unfinished">Muokkaa</translation>
+        <translation>Muokkaa</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Click to switch to grid view</source>
-        <translation type="unfinished"></translation>
+        <translation>Vaihda ruudukkonäkymään napsauttamalla</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Link creation error</source>
-        <translation type="unfinished"></translation>
+        <translation>Linkin luontivirhe</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished"></translation>
+        <translation>Linkkiä ei voitu luoda: </translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Download this file:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa tämä tiedosto:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Download All these %1 files:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa kaikki nämä %1 tiedostoa:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Totaling: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Yhteensä: %1</translation>
     </message>
     <message>
-        <location line="+221"/>
+        <location line="+249"/>
         <source>Comments (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kommentit (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location line="+54"/>
         <source>No posts available in this channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tällä kanavalla ei ole julkaisuja.</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>[No name]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei nimeä]</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+42"/>
         <source>Never</source>
-        <translation type="unfinished">Ei koskaan</translation>
+        <translation>Ei koskaan</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation type="unfinished">5 päivää</translation>
+        <translation>5 päivää</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation type="unfinished">2 viikkoa</translation>
+        <translation>2 viikkoa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation type="unfinished">1 kuukausi</translation>
+        <translation>1 kuukausi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation type="unfinished"></translation>
+        <translation>3 kuukautta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation type="unfinished"></translation>
+        <translation>6 kuukautta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation type="unfinished">1 vuosi</translation>
+        <translation>1 vuosi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>3 years</source>
+        <translation>3 vuotta</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>5 years</source>
+        <translation>5 vuotta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation type="unfinished"></translation>
+        <translation>määrittelemättömäksi ajaksi</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation type="unfinished">Tuntematon</translation>
+        <translation>Tuntematon</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Public</source>
-        <translation type="unfinished">Julkinen</translation>
+        <translation>Julkinen</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation type="unfinished">Rajoitettu piirin jäseniin &quot;</translation>
+        <translation>Rajoitettu piirin jäseniin &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Rajoitettu piirin jäseniin</translation>
+        <translation>Rajoitettu piirin jäseniin </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation type="unfinished">Vain silmillesi</translation>
+        <translation>Vain sinulle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation type="unfinished">Sinä ja ystäväsolmusi</translation>
+        <translation>Sinä ja ystäväsolmusi</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+11"/>
         <source>Copy Retroshare link</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Subscribed</source>
-        <translation type="unfinished">Tilattu</translation>
+        <translation>Tilattu</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Subscribe</source>
-        <translation type="unfinished">Aloita tilaus</translation>
+        <translation>Aloita tilaus</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Channel info missing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavan tiedot puuttuvat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To subscribe, first request the channel information by right-clicking Request Data in the search results.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilataksesi kanavan pyydä ensin sen tiedot napsauttamalla hakutulosta hiiren oikealla painikkeella ja valitsemalla Pyydä tietoja.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Channel info requested...</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavan tietoja pyydetään...</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No Channel Selected</source>
-        <translation type="unfinished">Ei kanavaa valittuna</translation>
+        <translation>Ei kanavaa valittuna</translation>
     </message>
     <message>
-        <location line="+59"/>
+        <location line="+84"/>
         <source>Disable Auto-Download</source>
-        <translation type="unfinished">Ota automaattinen lataus pois käytöstä</translation>
+        <translation>Ota automaattinen lataus pois käytöstä</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Enable Auto-Download</source>
-        <translation type="unfinished">Ota käyttöön automaattinen lataus</translation>
+        <translation>Ota käyttöön automaattinen lataus</translation>
     </message>
 </context>
 <context>
@@ -8850,23 +9590,23 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/GxsCircleItem.ui" line="+173"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Circle name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Piirin nimi:</translation>
     </message>
     <message>
         <location line="+51"/>
-        <location filename="../gui/feeds/GxsCircleItem.cpp" line="+114"/>
+        <location filename="../gui/feeds/GxsCircleItem.cpp" line="+113"/>
         <source>Accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Hyväksy</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Revoke</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -8887,27 +9627,27 @@ p, li { white-space: pre-wrap; }
         <location line="+1"/>
         <location line="+54"/>
         <source>Revoke membership</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru jäsenyys</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>You received a membership request a circle you&apos;re administrating:</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet saanut jäsenyyspyynnön hallinnoimastasi piiristä:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Grant membership</source>
-        <translation type="unfinished">Myönnä jäsenyys</translation>
+        <translation>Myönnä jäsenyys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Grant membership to this circle, for this identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Myönnä tälle identiteetille jäsenyys tässä piirissä</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You received an invitation to join this circle:</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet saanut kutsun liittyä tähän piiriin:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -8917,52 +9657,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation type="unfinished"></translation>
+        <translation> on poistunut tästä piiristä.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished"></translation>
+        <translation> jonka kutsuit, on liittynyt hallinnoimaasi piiriin.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Revoke membership for that identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru kyseisen identiteetin jäsenyys</translation>
     </message>
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation type="unfinished"></translation>
+        <translation> on liittynyt tähän piiriin.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Your identity %1 has been revoked from this circle.</source>
-        <translation type="unfinished"></translation>
+        <translation>Identiteettisi %1 on poistettu tästä piiristä.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership request</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru jäsenyyspyyntö</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership request from that circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru jäsenyyspyyntösi kyseiseen piiriin</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your identity %1 as been accepted in this circle.</source>
-        <translation type="unfinished"></translation>
+        <translation>Identiteettisi %1 on hyväksytty tähän piiriin.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru jäsenyys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership from that circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Peru jäsenyytesi kyseisessä piirissä</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -8988,7 +9728,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;lajittele&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9055,7 +9795,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>GxsCommentTreeWidget</name>
     <message>
-        <location filename="../gui/gxs/GxsCommentTreeWidget.cpp" line="+333"/>
+        <location filename="../gui/gxs/GxsCommentTreeWidget.cpp" line="+334"/>
         <source>Reply to Comment</source>
         <translation>Vastaa kommenttiin</translation>
     </message>
@@ -9082,17 +9822,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Show Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä kirjoittaja</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Cannot vote</source>
-        <translation type="unfinished"></translation>
+        <translation>Äänestäminen ei onnistu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation type="unfinished"></translation>
+        <translation>Virhe äänestettäessä: </translation>
     </message>
 </context>
 <context>
@@ -9109,47 +9849,51 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Kirjoita uusi kommentti&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Type in your comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Kirjoita kommenttisi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Post as:</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise nimellä:</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
         <source>Reply to Comment</source>
-        <translation type="unfinished">Vastaa kommenttiin</translation>
+        <translation>Vastaa kommenttiin</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Replying to</source>
-        <translation type="unfinished"></translation>
+        <translation>Vastaus käyttäjälle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Type your reply</source>
-        <translation type="unfinished"></translation>
+        <translation>Kirjoita vastauksesi</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -9166,12 +9910,12 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+19"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>HTML-muunnoksen jälkeen jäljellä on %1 merkkiä.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Viesti ylittää sallitun merkkimäärän %1 HTML-muunnoksen jälkeen.</translation>
     </message>
 </context>
 <context>
@@ -9179,7 +9923,7 @@ kuin voit kommentoida</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"/>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Lisää tähän jokin identiteeteistäsi, jotta muut voivat lähettää palautetta ja jotta sinulla on myös moderaattorin oikeudet keskustelufoorumilla. Voit myös jättää kentän tyhjäksi, jolloin foorumia ylläpidetään anonyymisti.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9204,7 +9948,7 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+4"/>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation type="unfinished"></translation>
+        <translation>Foorumin moderaattorit voivat muokata ja poistaa muiden viestejä sekä kiinnittää niitä.</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -9215,23 +9959,23 @@ kuin voit kommentoida</translation>
 <context>
     <name>GxsForumGroupItem</name>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.ui" line="+232"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.ui" line="+176"/>
         <source>Subscribe to Forum</source>
         <translation>Tilaa foorumi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation type="unfinished">Aloita tilaus</translation>
+        <translation>Aloita tilaus</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare link</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi RetroShare-linkki</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+289"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -9241,34 +9985,34 @@ kuin voit kommentoida</translation>
         <translation>Poista kohde</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+102"/>
         <source>Forum Description</source>
         <translation>Foorumin kuvaus</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Moderator list</source>
-        <translation type="unfinished"></translation>
+        <translation>Moderaattoriluettelo</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+103"/>
+        <location line="+100"/>
         <source>Moderator list changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Moderaattoriluetteloa muutettu</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Forum updated</source>
-        <translation type="unfinished"></translation>
+        <translation>Foorumi päivitetty</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9297,11 +10041,11 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation type="unfinished">Lopeta tilaus</translation>
+        <translation>Lopeta tilaus</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+448"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -9321,17 +10065,17 @@ kuin voit kommentoida</translation>
         <translation>Vastauksena:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-328"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+239"/>
+        <location line="+165"/>
         <source>Forum Feed</source>
         <translation>Foorumisyöte</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+70"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -9351,24 +10095,24 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+97"/>
         <source>Threaded</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketjutettu</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+20"/>
         <location line="+20"/>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Flat</source>
-        <translation type="unfinished"></translation>
+        <translation>Yhtenäinen</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Latest post in thread</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketjun uusin viesti</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -9381,19 +10125,19 @@ kuin voit kommentoida</translation>
         <translation>Uusi viestiketju</translation>
     </message>
     <message>
-        <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="+316"/>
-        <location line="+481"/>
+        <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="+328"/>
+        <location line="+506"/>
         <source>Title</source>
         <translation>Otsikko</translation>
     </message>
     <message>
-        <location line="-480"/>
-        <location line="+492"/>
+        <location line="-505"/>
+        <location line="+517"/>
         <source>Date</source>
         <translation>Päiväys</translation>
     </message>
     <message>
-        <location line="-491"/>
+        <location line="-516"/>
         <source>Author</source>
         <translation>Kirjoittaja</translation>
     </message>
@@ -9405,12 +10149,12 @@ kuin voit kommentoida</translation>
     <message>
         <location line="-29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tyhjennä valittu ketju napsauttamalla tästä ja näytä lisää tietoja tästä foorumista.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forum Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Foorumin nimi</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -9430,7 +10174,7 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+23"/>
         <source>Next unread message</source>
-        <translation type="unfinished"></translation>
+        <translation>Seuraava lukematon viesti</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -9453,28 +10197,28 @@ kuin voit kommentoida</translation>
         <translation>Hae kirjoittajaa</translation>
     </message>
     <message>
-        <location line="+190"/>
+        <location line="+211"/>
         <source>No name</source>
         <translation>Ei nimeä</translation>
     </message>
     <message>
-        <location line="-220"/>
-        <location line="+339"/>
+        <location line="-241"/>
+        <location line="+364"/>
         <source>Reply</source>
         <translation>Vastaa</translation>
     </message>
     <message>
-        <location line="-257"/>
+        <location line="-286"/>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Kun tilaat foorumin, saat näkyviin                                             tilaamiesi ystävien saatavilla olevat viestit, ja foorumi tulee                                             näkyviin kaikille muillekin ystävillesi.&lt;/p&gt;&lt;p&gt;Voit myöhemmin peruuttaa tilauksen vasemmalla olevan foorumiluettelon pikavalikosta.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+128"/>
+        <location line="+153"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+150"/>
+        <location line="+154"/>
         <source>Start New Thread</source>
         <translation>Aloita uusi viestiketju</translation>
     </message>
@@ -9517,7 +10261,7 @@ kuin voit kommentoida</translation>
         <translation>Piilota</translation>
     </message>
     <message>
-        <location line="+189"/>
+        <location line="+191"/>
         <source>[unknown]</source>
         <translation>[tuntematon]</translation>
     </message>
@@ -9547,15 +10291,15 @@ kuin voit kommentoida</translation>
         <translation>Vain silmillesi</translation>
     </message>
     <message>
-        <location line="-287"/>
-        <location line="+293"/>
+        <location line="-289"/>
+        <location line="+295"/>
         <source>Distribution</source>
-        <translation type="unfinished"></translation>
+        <translation>Jakelu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation type="unfinished"></translation>
+        <translation>Omistaja</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9585,30 +10329,29 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+10"/>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämän viestin kirjoittaja (tunnus %1) on estetty. Nimi: %2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages from this author are not forwarded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämän kirjoittajan viestejä ei välitetä eteenpäin.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People&apos;s tab.</source>
-        <translation type="unfinished"></translation>
+        <translation>Voit pakottaa viestit näkymään ja välittymään eteenpäin määrittämällä kyseiselle tunnukselle toisen arvion Henkilöt-välilehdellä.</translation>
     </message>
     <message>
-        <location line="+285"/>
+        <location line="+288"/>
         <location line="+32"/>
         <location line="+20"/>
         <location line="+72"/>
-        <location line="+45"/>
-        <location line="+25"/>
+        <location line="+42"/>
         <source>RetroShare</source>
         <translation>Retroshare</translation>
     </message>
     <message>
-        <location line="-194"/>
+        <location line="-166"/>
         <source>No Forum Selected!</source>
         <translation>Ei valittua foorumia!</translation>
     </message>
@@ -9620,35 +10363,34 @@ kuin voit kommentoida</translation>
     </message>
     <message>
         <location line="+72"/>
-        <location line="+45"/>
-        <location line="+25"/>
+        <location line="+42"/>
         <source>You cant reply to an Anonymous Author</source>
         <translation>Et voi vastata nimettömälle kirjoittajalle</translation>
     </message>
     <message>
-        <location line="-179"/>
+        <location line="-151"/>
         <source>Original Message</source>
         <translation>Alkuperäinen viesti</translation>
     </message>
     <message>
-        <location line="-1332"/>
+        <location line="-1362"/>
         <source>New thread</source>
         <translation>Uusi viestiketju</translation>
     </message>
     <message>
-        <location line="+331"/>
+        <location line="+356"/>
         <source>Edit</source>
         <translation>Muokkaa</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Un-pin this post</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista viestin kiinnitys</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pin this post up</source>
-        <translation type="unfinished"></translation>
+        <translation>Kiinnitä tämä viesti</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9684,7 +10426,7 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+13"/>
         <source>Expand subtree</source>
-        <translation type="unfinished"></translation>
+        <translation>Laajenna alipuuta</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -9699,22 +10441,22 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+21"/>
         <source>Show column</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä sarake</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Read</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettu</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show text from banned persons</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä estettyjen henkilöiden tekstit</translation>
     </message>
     <message>
-        <location line="+156"/>
+        <location line="+158"/>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Ladataan...&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -9729,7 +10471,7 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+3"/>
         <source>[None]&lt;br/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei mitään]&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9750,51 +10492,52 @@ kuin voit kommentoida</translation>
     <message>
         <location line="+1"/>
         <source>Storage</source>
-        <translation type="unfinished"></translation>
+        <translation>Tallennustila</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last seen at friends:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nähty viimeksi kavereiden luona:</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Moderators</source>
-        <translation type="unfinished"></translation>
+        <translation>Valvojat</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Missing Message:
 This message is missing. You should receive it later.</source>
-        <translation type="unfinished"></translation>
+        <translation>Puuttuva viesti:
+Tämä viesti puuttuu. Saat sen myöhemmin.</translation>
     </message>
     <message>
-        <location line="+636"/>
+        <location line="+632"/>
         <source>No result.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei tuloksia.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation type="unfinished"></translation>
+        <translation>Löytyi %1 tulosta.</translation>
     </message>
     <message>
-        <location line="+159"/>
+        <location line="+180"/>
         <source>Failed to retrieve this message. Is the database currently overloaded?</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin hakeminen epäonnistui. Onko tietokanta tällä hetkellä ylikuormittunut?</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No data for this message. Is the database corrupted?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tälle viestille ei ole tietoja. Onko tietokanta vioittunut?</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>More than one entry for this message. Is the database corrupted?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tälle viestille löytyi useampi kuin yksi tietue. Onko tietokanta vioittunut?</translation>
     </message>
     <message>
-        <location line="-838"/>
+        <location line="-855"/>
         <source>(Latest) </source>
         <translation>(Viimeisin) </translation>
     </message>
@@ -9804,7 +10547,7 @@ This message is missing. You should receive it later.</source>
         <translation>(Vanha)</translation>
     </message>
     <message>
-        <location line="+403"/>
+        <location line="+406"/>
         <source>From</source>
         <translation>Lähettäjä</translation>
     </message>
@@ -9824,7 +10567,7 @@ This message is missing. You should receive it later.</source>
         <translation>%1, %2 kirjoitti:</translation>
     </message>
     <message>
-        <location line="-577"/>
+        <location line="-580"/>
         <source>Forum name</source>
         <translation>Foorumin nimi</translation>
     </message>
@@ -9860,9 +10603,9 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>GxsForumsDialog</name>
     <message>
-        <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+128"/>
+        <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Foorumit&lt;/h1&gt;&lt;p&gt;Retrosharen foorumit muistuttavat internetfoorumeita, mutta toimivat hajautetusti.&lt;/p&gt;&lt;p&gt;Näet foorumit, joihin kaverisi ovat liittyneet, ja välität tilaamiasi foorumeita kavereillesi. Näin kiinnostavat foorumit leviävät automaattisesti verkostossa.&lt;/p&gt;&lt;p&gt;Foorumiviestit säilytetään %2 päivän ajan, ja ne synkronoidaan viimeisten %3 päivän ajalta, ellet muuta asetuksia.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -9927,9 +10670,9 @@ This message is missing. You should receive it later.</source>
     </message>
     <message>
         <location line="+21"/>
-        <location filename="../gui/gxs/GxsGroupDialog.cpp" line="+105"/>
+        <location filename="../gui/gxs/GxsGroupDialog.cpp" line="+107"/>
         <location line="+159"/>
-        <location line="+253"/>
+        <location line="+256"/>
         <source>Public</source>
         <translation>Julkinen</translation>
     </message>
@@ -10012,14 +10755,14 @@ This message is missing. You should receive it later.</source>
         <translation>Roskapostin esto:</translation>
     </message>
     <message>
-        <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-392"/>
+        <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"/>
         <source>All People</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaikki henkilöt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Omat yhteystiedot</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10028,12 +10771,12 @@ This message is missing. You should receive it later.</source>
     </message>
     <message>
         <location line="+140"/>
-        <location line="+253"/>
+        <location line="+256"/>
         <source>Restricted to circle:</source>
         <translation>Rajoitettu piiriin:</translation>
     </message>
     <message>
-        <location line="-247"/>
+        <location line="-250"/>
         <source>Limited to your friends</source>
         <translation>Rajattu ystäviisi</translation>
     </message>
@@ -10050,13 +10793,13 @@ This message is missing. You should receive it later.</source>
     </message>
     <message>
         <location line="+17"/>
-        <location line="+386"/>
+        <location line="+389"/>
         <source>Message tracking</source>
         <translation>Viestiseuranta</translation>
     </message>
     <message>
-        <location line="-385"/>
-        <location line="+387"/>
+        <location line="-388"/>
+        <location line="+390"/>
         <source>PGP signature required</source>
         <translation>PGP-allekirjoitus vaaditaan</translation>
     </message>
@@ -10074,7 +10817,7 @@ This message is missing. You should receive it later.</source>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmämetatietojen valmistelu epäonnistui: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10090,7 +10833,7 @@ This message is missing. You should receive it later.</source>
         <location line="+4"/>
         <location line="+169"/>
         <source>[None]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei mitään]</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -10098,7 +10841,7 @@ This message is missing. You should receive it later.</source>
         <translation>Lataa ryhmän logo</translation>
     </message>
     <message>
-        <location line="-608"/>
+        <location line="-611"/>
         <source>Submit Group Changes</source>
         <translation>Vahvista ryhmän muutokset</translation>
     </message>
@@ -10160,32 +10903,32 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-272"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää logo napsauttamalla&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tätä identiteettiä voi käyttää palautteen lähettämiseen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Add moderators</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää valvojia</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation type="unfinished"></translation>
+        <translation>Pakollinen</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Encrypted &amp;Msgs</source>
-        <translation type="unfinished"></translation>
+        <translation>Salatut viestit</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tässä yhdistelmäruudussa voit valita, miten viestejä käsitellään julkaisijan solmun mukaan.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Kaikki sallitaan&lt;/span&gt;: kaikkia viestejä käsitellään samalla tavalla.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Suosi muiden kuin allekirjoitettujen tunnisteiden viestejä vähemmän&lt;/span&gt;: nimettömiltä tunnisteilta vaaditaan mainearvo 0.4, jotta viestit vastaanotetaan tai välitetään eteenpäin.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Suosi muiden kuin allekirjoitettujen tunnisteiden ja tuntemattomista solmuista peräisin olevien tunnisteiden viestejä vähemmän&lt;/span&gt;: nimettömiltä tunnisteilta ja tuntemattomien Retroshare-solmujen allekirjoittamilta tunnisteilta vaaditaan mainearvo 0.4, jotta viestit vastaanotetaan tai välitetään eteenpäin.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10205,7 +10948,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+201"/>
         <source>Author:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kirjoittaja:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -10221,22 +10964,22 @@ This message is missing. You should receive it later.</source>
         <location line="+59"/>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"/>
         <source>Moderators:</source>
-        <translation type="unfinished"></translation>
+        <translation>Valvojat:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Luotu</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create</source>
-        <translation type="unfinished">Luo</translation>
+        <translation>Luo</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -10247,7 +10990,7 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>GxsGroupFrameDialog</name>
     <message>
-        <location filename="../gui/gxs/GxsGroupFrameDialog.ui" line="+102"/>
+        <location filename="../gui/gxs/GxsGroupFrameDialog.ui" line="+101"/>
         <source>Loading</source>
         <translation>Ladataan</translation>
     </message>
@@ -10267,7 +11010,7 @@ This message is missing. You should receive it later.</source>
         <translation>Tulostuksen esikatselu</translation>
     </message>
     <message>
-        <location filename="../gui/gxs/GxsGroupFrameDialog.cpp" line="+449"/>
+        <location filename="../gui/gxs/GxsGroupFrameDialog.cpp" line="+454"/>
         <source>Unsubscribe</source>
         <translation>Lopeta tilaus</translation>
     </message>
@@ -10284,17 +11027,17 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-24"/>
         <source>Remove this search</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista tämä haku</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove all searches</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista kaikki haut</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Request data</source>
-        <translation type="unfinished"></translation>
+        <translation>Pyydä tietoja</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -10307,74 +11050,86 @@ This message is missing. You should receive it later.</source>
         <translation>Muokkaa tietoja</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+9"/>
         <source>Synchronise posts of last...</source>
         <translation>Ajantasaista viestit ajalta...</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+10"/>
-        <source> 5 days</source>
-        <translation>5 päivää</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> 2 weeks</source>
-        <translation>2 viikkoa</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> 1 month</source>
-        <translation>1 kuukausi</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> 3 months</source>
-        <translation>3 kuukautta</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> 6 months</source>
-        <translation>6 kuukautta</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> 1 year  </source>
-        <translation>1 vuosi</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <location line="+10"/>
-        <source> Indefinitly</source>
-        <translation>Toistaiseksi</translation>
-    </message>
-    <message>
-        <location line="-7"/>
+        <location line="+12"/>
         <source>Store posts for at most...</source>
         <translation>Tallenna viestit enimmäkseen...</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+13"/>
         <source>Share publish permissions...</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaa julkaisuoikeudet...</translation>
     </message>
     <message>
-        <location line="+761"/>
+        <location line="+725"/>
         <source>Search for</source>
-        <translation type="unfinished"></translation>
+        <translation>Hae</translation>
     </message>
     <message>
-        <location line="-756"/>
+        <location line="-720"/>
         <source>Copy RetroShare Link</source>
         <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="-29"/>
+        <location line="+12"/>
+        <source>5 days</source>
+        <translation>5 päivää</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>2 weeks</source>
+        <translation>2 viikkoa</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>1 month</source>
+        <translation>1 kuukausi</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>3 months</source>
+        <translation>3 kuukautta</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>6 months</source>
+        <translation>6 kuukautta</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>1 year</source>
+        <translation>1 vuosi</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>3 years</source>
+        <translation>3 vuotta</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>5 years</source>
+        <translation>5 vuotta</translation>
+    </message>
+    <message>
+        <location line="-11"/>
+        <location line="+12"/>
+        <source>Indefinitly</source>
+        <translation>Määrittelemättömäksi ajaksi</translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>Mark all as read</source>
         <translation>Merkitse kaikki luetuiksi</translation>
     </message>
@@ -10384,7 +11139,7 @@ This message is missing. You should receive it later.</source>
         <translation>Merkitse kaikki lukemattomiksi</translation>
     </message>
     <message>
-        <location line="+452"/>
+        <location line="+453"/>
         <source>AUTHD</source>
         <translation>VAHVST</translation>
     </message>
@@ -10392,7 +11147,7 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>GxsIdChooser</name>
     <message>
-        <location filename="../gui/gxs/GxsIdChooser.cpp" line="+271"/>
+        <location filename="../gui/gxs/GxsIdChooser.cpp" line="+316"/>
         <source>No Signature</source>
         <translation>Ei allekirjoitusta</translation>
     </message>
@@ -10405,7 +11160,7 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>GxsIdDetails</name>
     <message>
-        <location filename="../gui/gxs/GxsIdDetails.cpp" line="+1001"/>
+        <location filename="../gui/gxs/GxsIdDetails.cpp" line="+1169"/>
         <source>Not found</source>
         <translation>Ei löydy</translation>
     </message>
@@ -10424,17 +11179,17 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-130"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>[None]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei mitään]</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>[Nobody]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei ketään]</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -10449,7 +11204,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+5"/>
         <source>Node</source>
-        <translation type="unfinished">Solmu</translation>
+        <translation>Solmu</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -10462,7 +11217,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsIdLabel.cpp" line="+64"/>
         <source>[Nobody]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei ketään]</translation>
     </message>
 </context>
 <context>
@@ -10470,7 +11225,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation type="unfinished">Reitittimen tilastot</translation>
+        <translation>Reitittimen tilastot</translation>
     </message>
 </context>
 <context>
@@ -10478,47 +11233,47 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation type="unfinished"></translation>
+        <translation>Identiteettejä yhteensä: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Usage types</source>
-        <translation type="unfinished"></translation>
+        <translation>Käyttötyypit</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Usage per service</source>
-        <translation type="unfinished"></translation>
+        <translation>Käyttö palveluittain</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Identity age (in weeks):</source>
-        <translation type="unfinished"></translation>
+        <translation>Identiteetin ikä (viikkoina):</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeksi käytetty (tuntia sitten): </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>Managed keys</source>
-        <translation type="unfinished">Hallitut avaimet</translation>
+        <translation>Hallitut avaimet</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation type="unfinished"> : Palvelun tunniste =</translation>
+        <translation> : Palvelun tunniste =</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Routing matrix  (</source>
-        <translation type="unfinished">Reititysmatriisi (</translation>
+        <translation>Reititysmatriisi (</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>[Unknown identity]</source>
-        <translation type="unfinished">[Tuntematon henkilöllisyys]</translation>
+        <translation>[Tuntematon henkilöllisyys]</translation>
     </message>
 </context>
 <context>
@@ -10526,7 +11281,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.cpp" line="+218"/>
         <source>[Unknown]</source>
-        <translation type="unfinished">[Tuntematon]</translation>
+        <translation>[Tuntematon]</translation>
     </message>
 </context>
 <context>
@@ -10534,7 +11289,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsMessageFramePostWidget.cpp" line="+54"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -10545,29 +11300,54 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>GxsNetTunnelsDialog</name>
     <message>
-        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+161"/>
+        <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+337"/>
         <source>Random Bias: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Satunnaisuuden painotus: %1</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <source>GXS Groups:</source>
-        <translation type="unfinished"></translation>
+        <location line="+42"/>
+        <source> (No Peer information available)</source>
+        <translation> (Vertaisesta ei ole tietoja)</translation>
     </message>
     <message>
-        <location line="+4"/>
-        <source>Service: %1 (%2) - Group ID: %3,	 policy: %4, 	status: %5, 	last contact: %6</source>
-        <translation type="unfinished"></translation>
+        <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
+        <source>Router Statistics</source>
+        <translation>Reitittimen tilastot</translation>
     </message>
     <message>
-        <location line="+19"/>
-        <source>Peer: %1:	status: %2/%3, 	last contact: %4, 	Master key: %5.</source>
-        <translation type="unfinished"></translation>
+        <location line="+6"/>
+        <source>GXS Groups</source>
+        <translation>GXS-ryhmät</translation>
     </message>
     <message>
-        <location line="+9"/>
-        <source>Peer: %1: no information available</source>
-        <translation type="unfinished"></translation>
+        <location line="+13"/>
+        <source>Service</source>
+        <translation>Palvelu</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Group ID / Master Key</source>
+        <translation>Ryhmän tunnus / pääavain</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Policy</source>
+        <translation>Käytäntö</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Status</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Last contact</source>
+        <translation>Viimeisin yhteydenotto</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>TextLabel</source>
+        <translation>Tekstimerkintä</translation>
     </message>
 </context>
 <context>
@@ -10578,7 +11358,17 @@ This message is missing. You should receive it later.</source>
         <translation>Reitittimen tilastot</translation>
     </message>
     <message>
-        <location line="+12"/>
+        <location line="+21"/>
+        <source>Refresh the transport statistics</source>
+        <translation>Päivitä liikennetilastot</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Refresh</source>
+        <translation>Päivitä</translation>
+    </message>
+    <message>
+        <location line="+15"/>
         <source>GroupBox</source>
         <translation>Ryhmälaatikko</translation>
     </message>
@@ -10610,7 +11400,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetysaika</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -10620,12 +11410,12 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+41"/>
         <source>Publish TS</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise TS</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation type="unfinished"></translation>
+        <translation>Viestien määrä </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -10635,7 +11425,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+10"/>
         <source>Destination ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Kohteen tunnus</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10663,13 +11453,13 @@ This message is missing. You should receive it later.</source>
         <translation>Suosio</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+150"/>
+        <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+162"/>
         <location line="+13"/>
         <source>View details</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä tiedot</translation>
     </message>
     <message>
-        <location line="+31"/>
+        <location line="+48"/>
         <source>Unknown Peer</source>
         <translation>Tuntematon vertainen</translation>
     </message>
@@ -10716,19 +11506,14 @@ This message is missing. You should receive it later.</source>
 <context>
     <name>HashingStatus</name>
     <message>
-        <location filename="../gui/statusbar/hashingstatus.cpp" line="+78"/>
-        <source>Examining shared files...</source>
-        <translation type="unfinished">Tarkastellaan jaettuja tiedostoja...</translation>
-    </message>
-    <message>
-        <location line="+5"/>
+        <location filename="../gui/statusbar/hashingstatus.cpp" line="+137"/>
         <source>Hashing file</source>
-        <translation type="unfinished">Luodaan tiivistettä (hash) tiedostolle</translation>
+        <translation>Luodaan tiivistettä (hash) tiedostolle</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+15"/>
         <source>Saving file index...</source>
-        <translation type="unfinished">Tallennetaan tiedostoluetteloa...</translation>
+        <translation>Tallennetaan tiedostoluetteloa...</translation>
     </message>
 </context>
 <context>
@@ -10924,7 +11709,22 @@ p, li { white-space: pre-wrap; }
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;RetroShare on avoimen lähdekoodin, monialustainen, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;yksityinen ja turvallinen hajautettu viestintäalusta.	&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Sen avulla voit jakaa turvallisesti ystäviesi kanssa, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;käyttäen luottamusverkkoa vertaisten tunnistamiseen ja OpenSSL:ää kaiken viestinnän salaamiseen. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;RetroShare tarjoaa tiedostojen jakamisen, keskustelun, viestit ja kanavat&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Hyödyllisiä ulkoisia linkkejä lisätietoihin:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot; align=&quot;justify&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshare.cc/&quot;&gt;&lt;span style=&quot; font-size:12pt; text-decoration: underline; color:#007af4;&quot;&gt;Retrosharen verkkosivu&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retrosharedocs.readthedocs.io/en/latest/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Wiki&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retrosharen projektisivu&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare-tiimin blogi&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare-kehittäjien Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10957,7 +11757,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;German: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Polish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroSharen käännökset:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://retroshare.sourceforge.net/wiki/index.php/Translation&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;http://retroshare.sourceforge.net/wiki/index.php/Translation&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroSharen verkkosivuston kääntäjät:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Ruotsi: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Saksa: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Puola: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -11024,34 +11837,43 @@ p, li { white-space: pre-wrap; }
         <translation>Lomake</translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+121"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kopioi RetroShare-tunnisteesi leikepöydälle&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+100"/>
+        <source>Open Source cross-platform, 
+private and secure decentralized communication platform.
+</source>
+        <translation>Avoimen lähdekoodin monialustainen, 
+yksityinen ja turvallinen hajautettu viestintäalusta.
+</translation>
+    </message>
+    <message>
+        <location line="+60"/>
         <source>Add friend</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää ystävä</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+22"/>
         <source>Did you receive a Retroshare ID from a friend?</source>
-        <translation type="unfinished"></translation>
+        <translation>Saitko Retroshare-tunnisteen ystävältä?</translation>
     </message>
     <message>
-        <location line="+85"/>
+        <location line="+80"/>
         <source>Do you need help with Retroshare?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarvitsetko apua Retrosharen kanssa?</translation>
     </message>
     <message>
-        <location line="-254"/>
+        <location line="-239"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jaa RetroShare-tunnisteesi&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä on Retroshare-tunnisteesi. Kopioi ja jaa se ystäviesi kanssa!</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11060,21 +11882,12 @@ p, li { white-space: pre-wrap; }
         <translation>...</translation>
     </message>
     <message>
-        <location line="+102"/>
-        <source>Open Source cross-platform, 
-private and secure decentralized communication platform.
-</source>
-        <translation>Avoimen lähdekoodin alustariippumaton, 
-yksityinen ja turvallinen hajautettu viestintäalusta.
-</translation>
-    </message>
-    <message>
-        <location line="+134"/>
+        <location line="+226"/>
         <source>Open Web Help</source>
         <translation>Avaa verkkotuki (englanniksi)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+172"/>
+        <location filename="../gui/HomePage.cpp" line="+205"/>
         <source>Copy your Cert to Clipboard</source>
         <translation>Kopioi varmenteesi leikepöydälle</translation>
     </message>
@@ -11084,12 +11897,12 @@ yksityinen ja turvallinen hajautettu viestintäalusta.
         <translation>Tallenna varmenteesi tiedostoon</translation>
     </message>
     <message>
-        <location line="-109"/>
+        <location line="-112"/>
         <source>Send via Email</source>
         <translation>Lähetä sähköpostitse</translation>
     </message>
     <message>
-        <location line="-6"/>
+        <location line="+21"/>
         <source>Invite via WebMail</source>
         <translation>Kutsu sähköpostin kautta</translation>
     </message>
@@ -11099,66 +11912,73 @@ yksityinen ja turvallinen hajautettu viestintäalusta.
         <translation>Suosittele ystäviä toisilleen</translation>
     </message>
     <message>
-        <location line="+6"/>
-        <source>Copy your Retroshare ID to Clipboard</source>
-        <translation type="unfinished"></translation>
+        <location line="+3"/>
+        <source>Save to File</source>
+        <translation>Tallenna tiedostoon</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+6"/>
+        <source>Copy your Retroshare ID to Clipboard</source>
+        <translation>Kopioi Retroshare-tunnisteesi leikepöydälle</translation>
+    </message>
+    <message>
+        <location line="+22"/>
         <source>Include current local IP</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä nykyinen paikallinen IP</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include current external IP</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä nykyinen ulkoinen IP</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include my DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä DNS-nimeni</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include all IPs history</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä koko IP-historia</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you&apos;ll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends&apos; Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for &quot;Retroshare chat servers&quot; (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Tervetuloa Retroshareen!&lt;/h1&gt;&lt;p&gt;Sinun täytyy &lt;b&gt;ystävystyä&lt;/b&gt;! Kun olet luonut ystäväverkoston tai liittynyt olemassa olevaan verkkoon,   voit vaihtaa tiedostoja, keskustella, kirjoittaa foorumeille jne. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Kopioi tätä varten Retroshare-tunnisteesi tältä sivulta ja lähetä se ystävillesi, ja lisää ystäviesi Retroshare-tunnisteet.&lt;/p&gt;&lt;p&gt;Toinen vaihtoehto on hakea internetistä &quot;Retroshare chat servers&quot; (itsenäisesti ylläpidettyjä). Näiden palvelimien avulla voit vaihtaa   Retroshare-tunnisteen erillisen Retroshare-solmun kanssa, jonka kautta   voit tavata muita ihmisiä nimettömästi.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+70"/>
+        <location line="+72"/>
         <source>Include all your known IPs</source>
-        <translation type="unfinished"></translation>
+        <translation>Sisällytä kaikki tunnetut IP-osoitteesi</translation>
     </message>
     <message>
-        <location line="-109"/>
+        <location line="-111"/>
         <source>Use old certificate format</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä vanhaa varmennemuotoa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Displays the certificate format used up to version 0.6.5
 Old Retroshare nodes will not understand the
 new short format</source>
-        <translation type="unfinished"></translation>
+        <translation>Näyttää versioon 0.6.5 asti käytetyn varmennemuodon
+Vanhat Retroshare-solmut eivät ymmärrä
+uutta lyhyttä muotoa</translation>
     </message>
     <message>
-        <location line="+99"/>
+        <location line="+101"/>
         <source>Use new (short) certificate format</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä uutta (lyhyttä) varmennemuotoa</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>Your Retroshare certificate is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-varmenteesi on kopioitu leikepöydälle. Liitä ja lähetä se ystävällesi sähköpostilla tai muulla tavalla</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your Retroshare ID is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-tunnisteesi on kopioitu leikepöydälle. Liitä ja lähetä se ystävällesi sähköpostilla tai muulla tavalla</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11176,7 +11996,7 @@ new short format</source>
         <translation>Retroshare varmenne (*.rsc );;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+46"/>
+        <location filename="../gui/HomePage.h" line="+47"/>
         <source>Home</source>
         <translation>Koti</translation>
     </message>
@@ -11184,7 +12004,7 @@ new short format</source>
 <context>
     <name>IdDetailsDialog</name>
     <message>
-        <location filename="../gui/Identity/IdDetailsDialog.cpp" line="+87"/>
+        <location filename="../gui/Identity/IdDetailsDialog.cpp" line="+88"/>
         <source>Person Details</source>
         <translation>Henkilön tiedot</translation>
     </message>
@@ -11288,7 +12108,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Created :</source>
-        <translation type="unfinished"></translation>
+        <translation>Luotu :</translation>
     </message>
     <message>
         <location line="-24"/>
@@ -11436,29 +12256,22 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>IdDialog</name>
     <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="+177"/>
-        <location line="+103"/>
-        <location line="+1322"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="+337"/>
         <source>All</source>
         <translation>Kaikki</translation>
     </message>
     <message>
-        <location line="-1255"/>
+        <location line="+1987"/>
         <source>Reputation</source>
         <translation>Maine</translation>
     </message>
     <message>
-        <location line="-2"/>
-        <source>Search</source>
-        <translation>Haku</translation>
-    </message>
-    <message>
-        <location line="+1376"/>
+        <location line="-601"/>
         <source>Anonymous Id</source>
         <translation>Nimetön tunniste</translation>
     </message>
     <message>
-        <location line="-1390"/>
+        <location line="-1334"/>
         <source>Create new Identity</source>
         <translation>Luo uusi henkilöllisyys</translation>
     </message>
@@ -11468,42 +12281,32 @@ p, li { white-space: pre-wrap; }
         <translation>Luo uusi piiri</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.ui" line="+249"/>
-        <source>Persons</source>
-        <translation>Henkilöt</translation>
-    </message>
-    <message>
-        <location line="+18"/>
-        <source>Votes</source>
-        <translation>Ääniä</translation>
-    </message>
-    <message>
-        <location line="+24"/>
+        <location filename="../gui/Identity/IdDialog.ui" line="+260"/>
         <source>Person</source>
         <translation>Henkilö</translation>
     </message>
     <message>
-        <location line="+212"/>
+        <location line="+611"/>
         <source>Close</source>
         <translation>Sulje</translation>
     </message>
     <message>
-        <location line="+263"/>
+        <location line="-362"/>
         <source>Ban-option:</source>
         <translation>Pannaus-vaihtoehto:</translation>
     </message>
     <message>
-        <location line="-146"/>
+        <location line="-20"/>
         <source>Auto-Ban all identities signed by the same node</source>
         <translation>Automaattisesti pannaa kaikki henkilöllisyydet, jotka ovat saman solmun allekirjoittamia</translation>
     </message>
     <message>
-        <location line="-41"/>
+        <location line="+76"/>
         <source>Friend votes:</source>
         <translation>Ystävän äänet:</translation>
     </message>
     <message>
-        <location line="+358"/>
+        <location line="-180"/>
         <source>Positive votes</source>
         <translation>Myönteisiä ääniä</translation>
     </message>
@@ -11519,39 +12322,44 @@ p, li { white-space: pre-wrap; }
         <translation>Kielteisiä ääniä</translation>
     </message>
     <message>
-        <location line="-291"/>
+        <location line="+132"/>
         <source>Created on :</source>
-        <translation type="unfinished"></translation>
+        <translation>Luotu :</translation>
     </message>
     <message>
-        <location line="-64"/>
+        <location line="-66"/>
         <source>Auto-Ban profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattinen profiilin porttikielto</translation>
     </message>
     <message>
-        <location line="+150"/>
+        <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend&apos;s positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Oma mielipiteesi henkilöllisyydestä määrää sen näkyvyyden sinulle ja ystäväsolmuillesi. Mielipiteesi jaetaan ystävien kesken ja sitä käytetään maineen laskemiseen: Jos mielipiteesi henkilöllisyydestä on neutraali, maine on ystävien myönteisten ja kielteisten mielipiteiden erotus. Muuten maineen määrää oma mielipiteesi.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Kokonaispistemäärää käytetään keskusteluhuoneissa, foorumeilla ja kanavilla päätettäessä, mitä kullekin henkilöllisyydelle tehdään. Kun kokonaispistemäärä on alle -1, henkilöllisyys asetetaan pannaan, mikä estää kaikkien tämän henkilöllisyyden kirjoittamien viestien ja foorumien/kanavien välittämisen kumpaankin suuntaan. Joillakin foorumeilla on myös erityisiä roskapostinestoasetuksia, jotka vaativat ei-negatiivisen maineen, mikä tekee niistä herkempiä huonoille mielipiteille. Pannaan asetetut henkilöllisyydet menettävät vähitellen aktiivisuutensa ja lopulta katoavat (5 päivän kuluttua).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Voit muuttaa raja-arvoja ja henkilöllisyyksien poistamiseen johtavaa toimettomuusaikaa kohdassa asetukset -&amp;gt; ihmiset. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+84"/>
+        <location line="-291"/>
         <source>Edit Identity</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa henkilöllisyyttä</translation>
     </message>
     <message>
-        <location line="+151"/>
+        <location line="-153"/>
+        <source>Search...</source>
+        <translation>Hae...</translation>
+    </message>
+    <message>
+        <location line="+721"/>
         <source>Usage statistics</source>
         <translation>Käyttötilastot</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+34"/>
         <location line="+48"/>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-67"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-69"/>
         <source>Circles</source>
         <translation>Piirit</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+17"/>
         <source>Circle name</source>
         <translation>Piirin nimi</translation>
     </message>
@@ -11573,7 +12381,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <location line="+3"/>
-        <location filename="../gui/Identity/IdDialog.cpp" line="+2015"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="+2168"/>
         <source>Edit identity</source>
         <translation>Muokkaa henkilöllisyyttä</translation>
     </message>
@@ -11594,78 +12402,63 @@ p, li { white-space: pre-wrap; }
         <translation>Käynnistää etäisen keskustelun vertaisen kanssa</translation>
     </message>
     <message>
-        <location line="-407"/>
+        <location line="-491"/>
         <source>Owner node ID :</source>
         <translation>Omistajasolmun tunniste:</translation>
     </message>
     <message>
-        <location line="-58"/>
-        <source>Identity name :</source>
-        <translation>Henkilöllisyyden nimi:</translation>
-    </message>
-    <message>
-        <location line="-587"/>
+        <location line="-444"/>
         <source>()</source>
         <translation>()</translation>
     </message>
     <message>
-        <location line="+147"/>
-        <source>Identity ID</source>
-        <translation>Henkilöllisyystunniste</translation>
-    </message>
-    <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-31"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-29"/>
         <source>Send message</source>
         <translation>Lähetä viesti</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.ui" line="+319"/>
-        <source>Identity info</source>
-        <translation>Henkilöllisyyden tiedot</translation>
-    </message>
-    <message>
-        <location line="+128"/>
+        <location filename="../gui/Identity/IdDialog.ui" line="+423"/>
         <source>Identity ID :</source>
         <translation>Henkilöllisyystunniste:</translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+142"/>
         <source>Owner node name :</source>
         <translation>Omistajasolmun nimi:</translation>
     </message>
     <message>
-        <location line="-569"/>
+        <location line="-478"/>
         <source>Create new...</source>
         <translation>Luo uusi...</translation>
     </message>
     <message>
-        <location line="+535"/>
+        <location line="+381"/>
         <source>Type:</source>
         <translation>Tyyppi:</translation>
     </message>
     <message>
-        <location line="+139"/>
+        <location line="-231"/>
         <source>Send Invite</source>
         <translation>Lähetä kutsu</translation>
     </message>
     <message>
-        <location line="-156"/>
+        <location line="+155"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Naapurisolmujen mielipiteiden keskiarvo tästä henkilöllisyydestä. Kielteinen on huono,&lt;/p&gt;&lt;p&gt;myönteinen on hyvä. Nolla on neutraali.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="-41"/>
+        <location line="+93"/>
         <source>Your opinion:</source>
         <translation>Sinun mielipiteesi:</translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location line="+40"/>
         <source>Negative</source>
         <translation>Kielteinen</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-405"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-617"/>
         <source>Neutral</source>
         <translation>Neutraali</translation>
     </message>
@@ -11676,49 +12469,27 @@ p, li { white-space: pre-wrap; }
         <translation>Myönteinen</translation>
     </message>
     <message>
-        <location line="-144"/>
+        <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends&apos;.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kokonaismainepisteytys, mukaan laskien sinun sekä ystäviesi.&lt;/p&gt;&lt;p&gt;Kielteinen on huono, myönteinen on hyvä. Nolla on neutraali. Jos pisteytys on liian alhainen,&lt;/p&gt;&lt;p&gt;henkilöllisyys merkitään huonoksi, ja tullaan suodattamaan pois foorumeilta, keskusteluauloista,&lt;/p&gt;&lt;p&gt;kanavilta, jne.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+40"/>
         <source>Overall:</source>
         <translation>Yhteensä:</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-1519"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-1461"/>
         <source>Anonymous</source>
         <translation>Nimetön</translation>
     </message>
     <message>
-        <location line="+37"/>
-        <source>ID</source>
-        <translation>Tunniste</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>Search ID</source>
-        <translation>Hae tunnistetta</translation>
-    </message>
-    <message>
-        <location line="+1085"/>
+        <location line="+1170"/>
         <source>This identity is owned by you</source>
         <translation>Tämä henkilöllisyys on sinun omistamasi</translation>
     </message>
     <message>
-        <location line="-1267"/>
-        <location line="+1431"/>
-        <source>My own identities</source>
-        <translation>Minun henkilöllisyyteni</translation>
-    </message>
-    <message>
-        <location line="-1421"/>
-        <location line="+1419"/>
-        <source>My contacts</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="-1325"/>
+        <location line="-1211"/>
         <source>Show Items</source>
         <translation>Näytä kohteet</translation>
     </message>
@@ -11733,22 +12504,22 @@ p, li { white-space: pre-wrap; }
         <translation>Linkitetty solmuuni</translation>
     </message>
     <message>
-        <location line="+93"/>
+        <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Henkilöllisyydet&lt;/h1&gt;&lt;p&gt;Tällä välilehdellä voit luoda ja muokata &lt;b&gt;pseudonimisiä henkilöllisyyksiä&lt;/b&gt; ja &lt;b&gt;piirejä&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Henkilöllisyyksiä&lt;/b&gt; käytetään tietojesi turvalliseen tunnistamiseen: viestien allekirjoittamiseen keskusteluhuoneissa, foorumi- ja kanavajulkaisuissa,   palautteen vastaanottamiseen Retrosharen sisäisellä sähköpostijärjestelmällä, kommenttien kirjoittamiseen   kanavajulkaisuihin, keskusteluun suojattujen tunnelien kautta jne.&lt;/p&gt;&lt;p&gt;Henkilöllisyydet voidaan halutessa &lt;b&gt;allekirjoittaa&lt;/b&gt; Retroshare-solmusi varmenteella.   Allekirjoitettuihin henkilöllisyyksiin on helpompi luottaa, mutta ne on helppo yhdistää solmusi IP-osoitteeseen.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Nimettömät henkilöllisyydet&lt;/b&gt; mahdollistavat nimettömän vuorovaikutuksen muiden käyttäjien kanssa. Niitä ei voi   väärentää, mutta kukaan ei voi todistaa, kenelle henkilöllisyys todella kuuluu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Piirit&lt;/b&gt; ovat henkilöllisyyksien (nimettömien tai allekirjoitettujen) ryhmiä, jotka jaetaan etäältä verkon yli. Niillä voidaan   rajoittaa foorumien, kanavien jne. näkyvyyttä. &lt;/p&gt;&lt;p&gt;&lt;b&gt;Piiri&lt;/b&gt; voidaan rajoittaa toiseen piiriin, jolloin sen näkyvyys rajoittuu kyseisen piirin jäseniin,   tai jopa itseensä, jolloin se näkyy vain kutsutuille jäsenille.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+268"/>
+        <location line="+298"/>
         <source>Other circles</source>
         <translation>Muut piirit</translation>
     </message>
     <message>
-        <location line="+8"/>
+        <location line="+7"/>
         <source>Circles I belong to</source>
         <translation>Piirit joihin kuulun</translation>
     </message>
     <message>
-        <location line="+40"/>
+        <location line="+39"/>
         <source>Circle ID: </source>
         <translation>Piiri tunniste:</translation>
     </message>
@@ -11790,7 +12561,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation type="unfinished"></translation>
+        <translation>Jakelu: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -11800,7 +12571,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>unsubscribed (Only receive invite list). Last seen: %1 days ago.</source>
-        <translation type="unfinished"></translation>
+        <translation>ei tilattu (vastaanottaa vain kutsulistan). Viimeksi nähty: %1 päivää sitten.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -11823,7 +12594,7 @@ p, li { white-space: pre-wrap; }
         <translation>Ei jäsen (ei ole pääsyä tälle piirille rajoitettuun dataan)</translation>
     </message>
     <message>
-        <location line="+105"/>
+        <location line="+110"/>
         <source>Identity ID: </source>
         <translation>Henkilöllisyystunniste:</translation>
     </message>
@@ -11853,7 +12624,7 @@ p, li { white-space: pre-wrap; }
         <translation>tuntematon</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+30"/>
         <source>Invited</source>
         <translation>Kutsuttu</translation>
     </message>
@@ -11868,7 +12639,7 @@ p, li { white-space: pre-wrap; }
         <translation>Jäsen</translation>
     </message>
     <message>
-        <location line="+187"/>
+        <location line="+188"/>
         <source>Edit Circle</source>
         <translation>Muokkaa piiriä</translation>
     </message>
@@ -11878,7 +12649,12 @@ p, li { white-space: pre-wrap; }
         <translation>Katso tiedot</translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+11"/>
+        <source>Copy retroshare link</source>
+        <translation>Kopioi retroshare-linkki</translation>
+    </message>
+    <message>
+        <location line="+32"/>
         <source>Request subscription</source>
         <translation>Pyydä tilaus</translation>
     </message>
@@ -11916,7 +12692,7 @@ p, li { white-space: pre-wrap; }
         <translation>Myönnä jäsenyys</translation>
     </message>
     <message>
-        <location line="+231"/>
+        <location line="+242"/>
         <source>
 This identity has a unsecure fingerprint (It&apos;s probably quite old).
 You should get rid of it now and use a new one.
@@ -11928,12 +12704,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="+39"/>
-        <location line="+232"/>
+        <location line="+129"/>
         <source>[Unknown node]</source>
         <translation>[Tuntematon solmu]</translation>
     </message>
     <message>
-        <location line="-227"/>
+        <location line="-124"/>
         <location line="+1"/>
         <source>Unverified signature from node </source>
         <translation>Vahvistamaton allekirjoitus solmulta</translation>
@@ -11945,7 +12721,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Tarkistamaton allekirjoitus</translation>
     </message>
     <message>
-        <location line="+186"/>
+        <location line="+83"/>
         <source> [unverified]</source>
         <translation> [vahvistamaton]</translation>
     </message>
@@ -11970,108 +12746,99 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Nimetön henkilöllisyys</translation>
     </message>
     <message>
-        <location line="+120"/>
+        <location line="+117"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation type="unfinished"></translation>
+        <translation>GxsMail-kirjoittaja </translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>GxsCircles</source>
+        <translation>GxsCircles</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Wire</source>
+        <translation>Wire</translation>
     </message>
     <message>
         <location line="+4"/>
-        <source>GxsCircles</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+3"/>
         <source>Unknown (service=</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuntematon (palvelu=</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+18"/>
         <source>Message signature creation in group %1 of service %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin allekirjoituksen luonti palvelun %2 ryhmässä %1</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+9"/>
         <source>Group author for group %1 in service %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmän %1 ryhmäkirjoittaja palvelussa %2</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="+21"/>
         <source>Vote/comment</source>
-        <translation type="unfinished"></translation>
+        <translation>Ääni/kommentti</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <source>Vote</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
+        <location line="-12"/>
+        <location line="+12"/>
         <source>Message</source>
-        <translation type="unfinished">Viesti</translation>
+        <translation>Viesti</translation>
     </message>
     <message>
-        <location line="+2"/>
-        <source>%1 in %2 service</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+8"/>
+        <location line="+11"/>
         <source>Message in chat room %1</source>
         <translation>Viesti keskusteluhuoneessa %1</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Received from GXS sync.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vastaanotettu GXS-synkronoinnista.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend node identity received through discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväsolmun henkilöllisyys vastaanotettu löytämisen kautta.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Generic signature creation (e.g. chat room message, global router,...).</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleinen allekirjoituksen luonti (esim. keskusteluhuoneen viesti, globaali reititin,...).</translation>
     </message>
     <message>
-        <location line="+8"/>
-        <source>Membership verification in circle &quot;%1&quot; (%2).</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
+        <location line="+27"/>
         <source>Membership verification in circle (ID=%1).</source>
-        <translation type="unfinished"></translation>
+        <translation>Jäsenyyden tarkistus piirissä (ID=%1).</translation>
     </message>
     <message>
-        <location line="+357"/>
+        <location line="+525"/>
+        <location line="+26"/>
         <source>information</source>
         <translation>tietoa</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="-26"/>
         <source>This identity link was copied to your clipboard. Paste it in a mail, or a message to transmit the identity to someone.</source>
         <translation>Tämä henkilöllisyyslinkki kopioitiin leikepöydältäsi. Liitä se sähköpostiin tai viestiin lähettääksesi henkilöllisyyden jollekin.</translation>
     </message>
     <message>
-        <location line="-84"/>
-        <location line="+21"/>
+        <location line="-68"/>
         <source>Copy identity to clipboard</source>
         <translation>Kopioi henkilöllisyys leikepöydälle</translation>
     </message>
     <message>
-        <location line="-1957"/>
+        <location line="-2093"/>
         <source>Banned</source>
         <translation>Pannassa</translation>
     </message>
     <message>
-        <location line="+1498"/>
+        <location line="+1440"/>
         <source> positive </source>
         <translation>positiviinen</translation>
     </message>
@@ -12121,7 +12888,9 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Keskustelu</translation>
     </message>
     <message>
-        <location line="+15"/>
+        <location line="-979"/>
+        <location line="+43"/>
+        <location line="+952"/>
         <source>[Unknown]</source>
         <translation>[Tuntematon]</translation>
     </message>
@@ -12141,7 +12910,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Kirjoittajan allekirjoituksen luonti palvelussa %1</translation>
     </message>
     <message>
-        <location line="+38"/>
+        <location line="+39"/>
+        <source>%2 in %3 service %1</source>
+        <translation>%2 kohteessa %3, palvelu %1</translation>
+    </message>
+    <message>
+        <location line="+12"/>
         <source>Distant message signature validation.</source>
         <translation>Etäisen viestin allekirjoituksen vahvistaminen.</translation>
     </message>
@@ -12176,17 +12950,44 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Yleinen salauksen purku.</translation>
     </message>
     <message>
-        <location line="+277"/>
+        <location line="+22"/>
+        <source>Membership verification in circle %1.</source>
+        <translation>Jäsenyyden tarkistus piirissä %1.</translation>
+    </message>
+    <message>
+        <location line="+259"/>
+        <source>Do you really want to delete this identity?
+This cannot be undone.</source>
+        <translation>Haluatko varmasti poistaa tämän henkilöllisyyden?
+Tätä ei voi perua.</translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Id</source>
+        <translation>Tunniste</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Owner Id</source>
+        <translation>Omistajan tunniste</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Owner Name</source>
+        <translation>Omistajan nimi</translation>
+    </message>
+    <message>
+        <location line="+145"/>
         <source>Add to Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää yhteystietoihin</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location line="+3"/>
         <source>Remove from Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista yhteystiedoista</translation>
     </message>
     <message>
-        <location line="+5"/>
+        <location line="+8"/>
         <source>Set positive opinion</source>
         <translation>Aseta myönteinen mielipide</translation>
     </message>
@@ -12201,7 +13002,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Aseta kielteinen mielipide</translation>
     </message>
     <message>
-        <location line="+133"/>
+        <location line="+83"/>
+        <source>This circle link was copied to your clipboard.</source>
+        <translation>Tämän piirin linkki kopioitiin leikepöydälle.</translation>
+    </message>
+    <message>
+        <location line="+77"/>
         <source>Distant chat cannot work</source>
         <translation>Etäinen keskustelu ei toimi</translation>
     </message>
@@ -12213,34 +13019,34 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+11"/>
         <source>Too many identities</source>
-        <translation type="unfinished"></translation>
+        <translation>Liian monta henkilöllisyyttä</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Viestin lähettämistä yli 20 henkilölle kerralla ei suositella. Tietojen laajamittainen levitys (myös ystäväkutsut) hoituu paljon tehokkaammin foorumeilla. Napsauta OK jatkaaksesi silti.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+23"/>
+        <location line="+18"/>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
         <translation>Hei,&lt;br&gt;haluan olla ystäväsi Retrosharessa.&lt;br&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.ui" line="-580"/>
-        <location line="+237"/>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-1959"/>
-        <location filename="../gui/Identity/IdDialog.h" line="+48"/>
+        <location filename="../gui/Identity/IdDialog.ui" line="-602"/>
+        <location line="+358"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-2108"/>
+        <location filename="../gui/Identity/IdDialog.h" line="+54"/>
         <source>People</source>
         <translation>Ihmiset</translation>
     </message>
     <message>
-        <location line="+507"/>
+        <location line="-146"/>
         <source>Your Avatar</source>
         <extracomment>Click here to change your avatar</extracomment>
         <translation>Sinun avatar</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-182"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-209"/>
         <source>Linked to neighbor nodes</source>
         <translation>Linkitetty naapurisolmuihin</translation>
     </message>
@@ -12250,7 +13056,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Linkitetty etäisiin solmuihin</translation>
     </message>
     <message>
-        <location line="+1451"/>
+        <location line="+1396"/>
         <source>Linked to a friend Retroshare node</source>
         <translation>Linkitetty ystävä Retroshare-solmuun</translation>
     </message>
@@ -12265,7 +13071,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Linkitetty tuntemattomaan Retroshare-solmuun</translation>
     </message>
     <message>
-        <location line="+460"/>
+        <location line="+669"/>
         <source>Chat with this person</source>
         <translation>Keskustele henkilön kanssa</translation>
     </message>
@@ -12275,17 +13081,17 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Keskustelu henkilön kanssa...</translation>
     </message>
     <message>
-        <location line="+175"/>
+        <location line="+202"/>
         <source>Distant chat refused with this person.</source>
         <translation>Tämä henkilö torjui etäisen keskustelun</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.ui" line="-231"/>
+        <location filename="../gui/Identity/IdDialog.ui" line="+225"/>
         <source>Last used:</source>
         <translation>Viimeksi käytetty:</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-608"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-847"/>
         <source>+50 Known PGP</source>
         <translation>+50 tiedettyä PGP:tä</translation>
     </message>
@@ -12300,17 +13106,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>+5 nimetöntä tunnistetta</translation>
     </message>
     <message>
-        <location line="+280"/>
-        <source>Do you really want to delete this identity?</source>
-        <translation>Haluatko todella poistaa tämän henkilöllisyyden?</translation>
-    </message>
-    <message>
-        <location filename="../gui/Identity/IdDialog.ui" line="-354"/>
-        <source>Owned by</source>
-        <translation>Omistama</translation>
-    </message>
-    <message>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-608"/>
+        <location line="-222"/>
         <source>Node name:</source>
         <translation>Solmun nimi:</translation>
     </message>
@@ -12320,7 +13116,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Solmun tunniste :</translation>
     </message>
     <message>
-        <location line="+607"/>
+        <location line="+687"/>
         <source>Really delete?</source>
         <translation>Tuhotaanko?</translation>
     </message>
@@ -12358,26 +13154,26 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Nimimerkki</translation>
     </message>
     <message>
-        <location filename="../gui/Identity/IdEditDialog.cpp" line="+131"/>
+        <location filename="../gui/Identity/IdEditDialog.cpp" line="+132"/>
         <source>Import image</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuo kuva</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvatiedostot (*.jpg *.png);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+141"/>
         <source>No Avatar chosen. A default image will be automatically displayed from your new identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Avataria ei valittu. Uudelle henkilöllisyydellesi näytetään automaattisesti oletuskuva.</translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+95"/>
         <source>Use the mouse to zoom and adjust the image for your avatar. Hit Del to remove it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoomaa ja sovita avatarisi kuva hiirellä. Poista se painamalla Del.</translation>
     </message>
     <message>
         <location line="-84"/>
@@ -12406,7 +13202,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="-119"/>
         <source>No avatar chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>Avataria ei valittu</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -12417,13 +13213,13 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation type="unfinished">Päivitä</translation>
+        <translation>Päivitä</translation>
     </message>
     <message>
         <location line="+353"/>
         <location line="+74"/>
         <source>Profile password needed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin salasana tarvitaan.</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -12431,43 +13227,43 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <location line="+3"/>
         <location line="+55"/>
         <source>Identity creation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyden luonti epäonnistui</translation>
     </message>
     <message>
         <location line="-74"/>
         <location line="+74"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiiliisi linkitettyä henkilöllisyyttä ei voi luoda ilman profiilisi salasanaa.</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Identity creation success</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyys luotu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your new identity was successfuly created, its ID is %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi henkilöllisyytesi luotiin onnistuneesti, sen tunniste on %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Cannot create identity. Something went wrong.</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyttä ei voi luoda. Jokin meni vikaan.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cannot create identity. Something went wrong. Check your profile password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyttä ei voi luoda. Jokin meni vikaan. Tarkista profiilisi salasana.</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Identity update failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyden päivitys epäonnistui</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot update identity. Something went wrong. Check your profile password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyttä ei voi päivittää. Jokin meni vikaan. Tarkista profiilisi salasana.</translation>
     </message>
     <message>
         <location line="-410"/>
@@ -12497,12 +13293,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+182"/>
         <source>Choose image...</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse kuva...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation type="unfinished">Poista</translation>
+        <translation>Poista</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -12521,7 +13317,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <location line="+14"/>
         <location line="+14"/>
         <source>RM</source>
-        <translation type="unfinished"></translation>
+        <translation>RM</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -12531,12 +13327,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+61"/>
         <source>Create</source>
-        <translation type="unfinished">Luo</translation>
+        <translation>Luo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Peruuta</translation>
     </message>
     <message>
         <location line="-210"/>
@@ -12585,18 +13381,18 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+75"/>
         <source>Positive votes</source>
-        <translation type="unfinished">Myönteisiä ääniä</translation>
+        <translation>Myönteisiä ääniä</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Negative votes</source>
-        <translation type="unfinished">Kielteisiä ääniä</translation>
+        <translation>Kielteisiä ääniä</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12629,7 +13425,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="+58"/>
-        <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="+387"/>
+        <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="+402"/>
         <source>Copy</source>
         <translation>Kopioi</translation>
     </message>
@@ -12639,12 +13435,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Poista</translation>
     </message>
     <message>
-        <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-291"/>
+        <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-305"/>
         <source>%1 &apos;s Message History</source>
-        <translation type="unfinished"></translation>
+        <translation>Käyttäjän %1 viestihistoria</translation>
     </message>
     <message>
-        <location line="+290"/>
+        <location line="+304"/>
         <source>Mark all</source>
         <translation>Merkitse kaikki</translation>
     </message>
@@ -12661,7 +13457,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+4"/>
         <source>Quote</source>
-        <translation type="unfinished">Lainaa</translation>
+        <translation>Lainaa</translation>
     </message>
 </context>
 <context>
@@ -12675,12 +13471,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="-7"/>
         <source>Save Picture File</source>
-        <translation type="unfinished"></translation>
+        <translation>Tallenna kuvatiedosto</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pictures (*.png *.xpm *.jpg)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvat (*.png *.xpm *.jpg)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -12690,7 +13486,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+33"/>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi kuva</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -12704,99 +13500,99 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location filename="../gui/settings/JsonApiPage.ui" line="+14"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>JSON API Server</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON API -palvelin</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable RetroShare JSON API Server</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota RetroSharen JSON API -palvelin käyttöön</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Port:</source>
-        <translation type="unfinished">Portti:</translation>
+        <translation>Portti:</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Listen Address:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuunteluosoite:</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Status:</source>
-        <translation type="unfinished">Tila:</translation>
+        <translation>Tila:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>127.0.0.1</source>
-        <translation type="unfinished">127.0.0.1</translation>
+        <translation>127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Token:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunniste:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tunnisteiden muodon tulee olla &amp;quot;käyttäjä:salasana&amp;quot;, jossa sekä käyttäjä että salasana ovat aakkosnumeerisia merkkijonoja.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add</source>
-        <translation type="unfinished">Lisää</translation>
+        <translation>Lisää</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation type="unfinished">Poista</translation>
+        <translation>Poista</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Authenticated Tokens:</source>
-        <translation type="unfinished"></translation>
+        <translation>Todennetut tunnisteet:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Registered services:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rekisteröidyt palvelut:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota asetukset käyttöön</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"/>
         <source>JSON API</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON API</translation>
     </message>
     <message>
-        <location filename="../gui/settings/JsonApiPage.cc" line="+91"/>
+        <location filename="../gui/settings/JsonApiPage.cc" line="+93"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you&apos;re doing, you shouldn&apos;t need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Verkkokäyttöliittymä&lt;/h1&gt;       &lt;p&gt;Retroshare tarjoaa JSON API:n, jonka avulla muut ohjelmat voivat viestiä sen ytimen kanssa tunnisteilla hallituilla HTTP-pyynnöillä osoitteeseen http://localhost:[portti].         Katso Retrosharen dokumentaatiosta, miten tätä ominaisuutta käytetään. &lt;/p&gt;        &lt;p&gt;Ellet tiedä mitä teet, sinun ei pitäisi tarvita muuttaa mitään tällä sivulla.        Esimerkiksi verkkokäyttöliittymä rekisteröi automaattisesti oman tunnisteensa JSON API:in, ja se näkyy         todennettujen tunnisteiden luettelossa, kun otat sen käyttöön.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
     <name>LocalSharedFilesDialog</name>
     <message>
-        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="+281"/>
-        <location line="+1010"/>
+        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="+352"/>
+        <location line="+1127"/>
         <source>Open File</source>
         <translation>Avaa tiedosto</translation>
     </message>
     <message>
-        <location line="-1008"/>
+        <location line="-1125"/>
         <source>Open Folder</source>
         <translation>Avaa kansio</translation>
     </message>
     <message>
-        <location line="+234"/>
+        <location line="+252"/>
         <source>Checking...</source>
         <translation>Tarkistaa...</translation>
     </message>
@@ -12806,7 +13602,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Tarkista tiedostot</translation>
     </message>
     <message>
-        <location line="+650"/>
+        <location line="+724"/>
+        <source>Retroshare Collection</source>
+        <translation>Retroshare-kokoelma</translation>
+    </message>
+    <message>
+        <location line="+25"/>
         <source>Recommend in a message to...</source>
         <translation>Suosittele viestissä vastaanottajalle...</translation>
     </message>
@@ -12825,16 +13626,11 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <source>Set command for opening this file</source>
         <translation>Määritä komento tämän tiedoston avaamiseksi</translation>
     </message>
-    <message>
-        <location line="-152"/>
-        <source>Collection</source>
-        <translation>Kokoelma</translation>
-    </message>
 </context>
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../gui/MainWindow.ui" line="+143"/>
+        <location filename="../gui/MainWindow.ui" line="+138"/>
         <source>Add Friend</source>
         <translation>Lisää ystävä</translation>
     </message>
@@ -12850,7 +13646,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location filename="../gui/MainWindow.cpp" line="+649"/>
+        <location filename="../gui/MainWindow.cpp" line="+676"/>
         <location line="+59"/>
         <source>Options</source>
         <translation>Asetukset</translation>
@@ -12872,7 +13668,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="+9"/>
-        <location filename="../gui/MainWindow.cpp" line="-178"/>
+        <location filename="../gui/MainWindow.cpp" line="-161"/>
         <source>Quit</source>
         <translation>Lopeta</translation>
     </message>
@@ -12883,35 +13679,17 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Ohjattu nopea käynnistys</translation>
     </message>
     <message>
-        <location filename="../gui/MainWindow.cpp" line="-316"/>
+        <location filename="../gui/MainWindow.cpp" line="-339"/>
         <source>RetroShare %1 a secure decentralized communication platform</source>
         <translation>Retroshare %1 turvallinen hajautettu viestintäalusta</translation>
     </message>
     <message>
-        <location line="+302"/>
+        <location line="+325"/>
         <source>Unfinished</source>
         <translation>Kesken</translation>
     </message>
     <message>
-        <location line="+93"/>
-        <source>Low disk space warning</source>
-        <translation>Varoitus: levytila vähissä</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>MB). 
-
- RetroShare will now safely suspend any disk access to this directory. 
-
- Please make some free space and click Ok.</source>
-        <translation>MB). 
-
- Retroshare pysäyttää nyt turvallisesti kaiken tähän hakemistoon tulevan dataliikenteen.
-
- Ole hyvä ja vapauta tilaa ja paina Ok.</translation>
-    </message>
-    <message>
-        <location line="+11"/>
+        <location line="+88"/>
         <source>Show/Hide</source>
         <translation>Piilota/Näytä</translation>
     </message>
@@ -12978,20 +13756,21 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+32"/>
         <source>Close window</source>
-        <translation type="unfinished"></translation>
+        <translation>Sulje ikkuna</translation>
     </message>
     <message>
-        <location line="+127"/>
+        <location line="+184"/>
         <source>%1 new message</source>
         <translation>%1 uusi viesti</translation>
     </message>
     <message>
-        <location line="+0"/>
+        <location line="-33"/>
+        <location line="+33"/>
         <source>%1 new messages</source>
         <translation>%1 kpl uusia viestejä</translation>
     </message>
     <message>
-        <location line="+52"/>
+        <location line="+62"/>
         <source>Down: %1 (kB/s)</source>
         <translation>Lataus: %1 (kB/s)</translation>
     </message>
@@ -13011,17 +13790,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>%1 ystävää yhdistettynä</translation>
     </message>
     <message>
-        <location line="+367"/>
+        <location line="+406"/>
         <source>Do you really want to exit RetroShare ?</source>
         <translation>Haluatko todella poistua Retrosharesta?</translation>
     </message>
     <message>
-        <location line="+21"/>
-        <source>Internal Error</source>
-        <translation>Sisäinen virhe</translation>
-    </message>
-    <message>
-        <location line="+29"/>
+        <location line="+126"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -13031,7 +13805,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Näytä</translation>
     </message>
     <message>
-        <location line="+277"/>
+        <location line="+278"/>
         <source>Make sure this link has not been forged to drag you to a malicious website.</source>
         <translation>Varmista, että tämä linkki ei ole huijaus, joka johtaa haitalliselle sivustolle.</translation>
     </message>
@@ -13043,17 +13817,17 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+1"/>
         <source>Never ask me again</source>
-        <translation type="unfinished"></translation>
+        <translation>Älä kysy enää</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved only for this session.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä tallennetaan vain tätä istuntoa varten.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved permanently. You&apos;ll need to clean RetroShare.conf to revert.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä tallennetaan pysyvästi. Palauttaaksesi sen sinun täytyy siivota RetroShare.conf.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -13076,7 +13850,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Palveluiden käyttöoikeudet</translation>
     </message>
     <message>
-        <location filename="../gui/MainWindow.cpp" line="-970"/>
+        <location filename="../gui/MainWindow.cpp" line="-1153"/>
         <location line="+64"/>
         <source>Statistics</source>
         <translation>Tilastot</translation>
@@ -13087,17 +13861,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
         <translation>Näytä verkkokäyttöliittymä</translation>
     </message>
     <message>
-        <location line="-29"/>
-        <source>The disk space in your</source>
-        <translation>Levytila hakemistossa </translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>directory is running low (current limit is</source>
-        <translation>on käymässä vähiin (tämänhetkinen raja on </translation>
-    </message>
-    <message>
-        <location line="+635"/>
+        <location line="+712"/>
         <source>Really quit ?</source>
         <translation>Lopeta?</translation>
     </message>
@@ -13106,7 +13870,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <name>MessageComposer</name>
     <message>
         <location filename="../gui/msgs/MessageComposer.ui" line="+14"/>
-        <location filename="../gui/msgs/MessageComposer.cpp" line="+900"/>
+        <location filename="../gui/msgs/MessageComposer.cpp" line="+922"/>
         <source>Compose</source>
         <translation>Kirjoita viesti</translation>
     </message>
@@ -13208,7 +13972,7 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="-82"/>
-        <location filename="../gui/msgs/MessageComposer.cpp" line="-500"/>
+        <location filename="../gui/msgs/MessageComposer.cpp" line="-505"/>
         <source>Tags</source>
         <translation>Merkkaukset</translation>
     </message>
@@ -13335,10 +14099,10 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     <message>
         <location line="+1"/>
         <source>My contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Yhteystietoni</translation>
     </message>
     <message>
-        <location line="+309"/>
+        <location line="+314"/>
         <source>Hello,&lt;br&gt;I recommend a good friend of mine; you can trust them too when you trust me. &lt;br&gt;</source>
         <translation>Hei,&lt;br&gt;suosittelen ystävääni; voit luottaa häneen, kuten luotat minuun.&lt;br&gt;</translation>
     </message>
@@ -13364,12 +14128,12 @@ Näitä henkilöllisyyksien tuki lakkaa pian.</translation>
     </message>
     <message>
         <location line="+12"/>
-        <location line="+1808"/>
+        <location line="+1813"/>
         <source>Save Message</source>
         <translation>Tallenna viesti</translation>
     </message>
     <message>
-        <location line="-1807"/>
+        <location line="-1812"/>
         <source>Message has not been Sent.
 Do you want to save message to draft box?</source>
         <translation>Viestiä ei ole lähetetty.
@@ -13383,12 +14147,12 @@ Haluatko tallentaa viestin luonnoslaatikkoon?</translation>
     <message>
         <location line="+492"/>
         <source>Will not reply</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei vastata</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no point in replying to a notification message!</source>
-        <translation type="unfinished"></translation>
+        <translation>Ilmoitusviestiin vastaamisessa ei ole järkeä!</translation>
     </message>
     <message>
         <location line="+887"/>
@@ -13604,7 +14368,7 @@ Haluatko tallentaa viestin luonnoslaatikkoon?</translation>
     </message>
     <message>
         <location line="+0"/>
-        <location line="+24"/>
+        <location line="+29"/>
         <source>HTML-Files (*.htm *.html);;All Files (*)</source>
         <translation>HTML-tiedostot (*.htm *.html);;Kaikki tiedostot (*)</translation>
     </message>
@@ -13653,22 +14417,22 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+8"/>
         <source>Invite message</source>
-        <translation type="unfinished"></translation>
+        <translation>Kutsuviesti</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Message Size: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin koko: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>HTML-muunnoksen jälkeen jäljellä on %1 merkkiä.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Tämä viesti on %1 merkkiä liian suuri HTML-muunnoksen jälkeen.</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -13687,58 +14451,58 @@ Haluatko tallentaa viestin?</translation>
         <translation>Lähettäjä:</translation>
     </message>
     <message>
-        <location filename="../gui/msgs/MessageComposer.cpp" line="-2608"/>
+        <location filename="../gui/msgs/MessageComposer.cpp" line="-2618"/>
         <source>Friend Nodes</source>
         <translation>Ystäväsolmut</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>Bullet list (disc)</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelo (kiekko)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bullet list (circle)</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelo (ympyrä)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bullet list (square)</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelo (neliö)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (decimal)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (desimaalit)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (alpha lower)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (pienet kirjaimet)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (alpha upper)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (isot kirjaimet)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (roman lower)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (pienet roomalaiset)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (roman upper)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (isot roomalaiset)</translation>
     </message>
     <message>
-        <location line="+351"/>
-        <location line="+2271"/>
+        <location line="+356"/>
+        <location line="+2276"/>
         <source>Thanks, &lt;br&gt;</source>
         <translation>Kiitos, &lt;br&gt;</translation>
     </message>
     <message>
-        <location line="-1257"/>
+        <location line="-1262"/>
         <source>Distant identity:</source>
         <translation>Etäinen henkilöllisyys:</translation>
     </message>
@@ -13761,7 +14525,7 @@ Haluatko tallentaa viestin?</translation>
 <context>
     <name>MessagePage</name>
     <message>
-        <location filename="../gui/settings/MessagePage.ui" line="+30"/>
+        <location filename="../gui/settings/MessagePage.ui" line="+156"/>
         <source>Everyone</source>
         <translation>Jokainen</translation>
     </message>
@@ -13781,7 +14545,7 @@ Haluatko tallentaa viestin?</translation>
         <translation>Hyväksy salatut etäiset viestit</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-145"/>
         <source>Reading</source>
         <translation>Lukeminen</translation>
     </message>
@@ -13791,17 +14555,17 @@ Haluatko tallentaa viestin?</translation>
         <translation>Aseta viesti luetuksi aktivoitaessa</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+23"/>
         <source>Open messages in</source>
         <translation>Avaa viestit</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="-9"/>
         <source>Load Emoticons</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa hymiöt</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+24"/>
         <source>Tags</source>
         <translation>Merkkaukset</translation>
     </message>
@@ -13831,7 +14595,22 @@ Haluatko tallentaa viestin?</translation>
         <translation>Oletus</translation>
     </message>
     <message>
-        <location filename="../gui/settings/MessagePage.cpp" line="+49"/>
+        <location line="+51"/>
+        <source>Fonts</source>
+        <translation>Kirjasimet</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Minimum font size </source>
+        <translation>Kirjasimen vähimmäiskoko </translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Font size</source>
+        <translation>Kirjasinkoko</translation>
+    </message>
+    <message>
+        <location filename="../gui/settings/MessagePage.cpp" line="+55"/>
         <source>A new tab</source>
         <translation>Uudessa välilehdessä</translation>
     </message>
@@ -13841,17 +14620,17 @@ Haluatko tallentaa viestin?</translation>
         <translation>Uudessa ikkunassa</translation>
     </message>
     <message>
-        <location line="+161"/>
+        <location line="+167"/>
         <source>Edit Tag</source>
         <translation>Muokkaa merkkausta</translation>
     </message>
     <message>
-        <location filename="../gui/settings/MessagePage.ui" line="-145"/>
+        <location filename="../gui/settings/MessagePage.ui" line="-68"/>
         <source>Distant messages:</source>
         <translation>Etäiset viestit:</translation>
     </message>
     <message>
-        <location line="+62"/>
+        <location line="-107"/>
         <source>Load embedded images</source>
         <translation>Lataa upotetut kuvat</translation>
     </message>
@@ -13872,35 +14651,35 @@ Haluatko tallentaa viestin?</translation>
 <context>
     <name>MessageUserNotify</name>
     <message>
-        <location filename="../gui/msgs/MessageUserNotify.cpp" line="+44"/>
+        <location filename="../gui/msgs/MessageUserNotify.cpp" line="+43"/>
         <source>Message</source>
         <translation>Viesti</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>You have %1 new mails</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 uutta postia</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new mail</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 uusi posti</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new mails</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 uutta postia</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 new mail</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 uusi posti</translation>
     </message>
 </context>
 <context>
     <name>MessageWidget</name>
     <message>
-        <location filename="../gui/msgs/MessageWidget.ui" line="+695"/>
+        <location filename="../gui/msgs/MessageWidget.ui" line="+654"/>
         <source>Recommended Files</source>
         <translation>Suositellut tiedostot</translation>
     </message>
@@ -13910,84 +14689,84 @@ Haluatko tallentaa viestin?</translation>
         <translation>Lataa kaikki suositellut tiedostot</translation>
     </message>
     <message>
-        <location line="-534"/>
+        <location line="-508"/>
         <source>Subject:</source>
         <translation>Aihe:</translation>
     </message>
     <message>
-        <location line="+184"/>
+        <location line="+158"/>
         <source>From:</source>
         <translation>Lähettäjä:</translation>
     </message>
     <message>
-        <location line="-118"/>
+        <location line="-107"/>
         <source>To:</source>
         <translation>Vastaanottaja:</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-35"/>
         <source>Cc:</source>
         <translation>Kopio:</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="+19"/>
         <source>Bcc:</source>
         <translation>Piilokopio:</translation>
     </message>
     <message>
-        <location line="-66"/>
+        <location line="-51"/>
         <source>Tags:</source>
         <translation>Merkkaukset:</translation>
     </message>
     <message>
-        <location line="-131"/>
+        <location line="-126"/>
         <source>Reply</source>
-        <translation type="unfinished">Vastaa</translation>
+        <translation>Vastaa</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Vastaa kaikille&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reply all</source>
-        <translation type="unfinished">Vastaa kaikille</translation>
+        <translation>Vastaa kaikille</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Välitä valittu viesti&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward</source>
-        <translation type="unfinished">Eteenpäin</translation>
+        <translation>Välitä</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete</source>
-        <translation type="unfinished">Tuhoa</translation>
+        <translation>Poista</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää toimintoja&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>More</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää</translation>
     </message>
     <message>
-        <location line="+446"/>
+        <location line="+410"/>
         <source>Send Invite</source>
         <translation>Lähetä kutsu</translation>
     </message>
     <message>
         <location line="+115"/>
         <source>Message Size:</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin koko:</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -14018,21 +14797,21 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+5"/>
         <source>Save as</source>
-        <translation type="unfinished"></translation>
+        <translation>Tallenna nimellä</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Buttons Text Beside Icon</source>
-        <translation type="unfinished">Painikkeet tekstillä kuvakkeen vieressä</translation>
+        <translation>Painikkeet tekstillä kuvakkeen vieressä</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Buttons Icon only</source>
-        <translation type="unfinished"></translation>
+        <translation>Painikkeissa vain kuvake</translation>
     </message>
     <message>
-        <location filename="../gui/msgs/MessageWidget.cpp" line="+79"/>
+        <location filename="../gui/msgs/MessageWidget.cpp" line="+80"/>
         <source>Confirm %1 as friend</source>
         <translation>Hyväksy %1 ystäväksesi</translation>
     </message>
@@ -14044,10 +14823,10 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+78"/>
         <source>View source</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä lähde</translation>
     </message>
     <message>
-        <location line="+191"/>
+        <location line="+193"/>
         <source>No subject</source>
         <translation>Ei aihetta</translation>
     </message>
@@ -14059,41 +14838,41 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+222"/>
         <source>You got an invite to make friend! You may accept this request.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sait ystäväkutsun! Voit hyväksyä tämän pyynnön.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>You got an invite to make friend! You may accept this request and send your own Certificate back</source>
-        <translation type="unfinished"></translation>
+        <translation>Sait ystäväkutsun! Voit hyväksyä tämän pyynnön ja lähettää oman varmenteesi takaisin</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>more</source>
-        <translation type="unfinished"></translation>
+        <translation>lisää</translation>
     </message>
     <message>
-        <location line="+290"/>
+        <location line="+295"/>
         <source>Document source</source>
-        <translation type="unfinished"></translation>
+        <translation>Asiakirjan lähde</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show less</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä vähemmän</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show more</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä enemmän</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.ui" line="-67"/>
-        <location filename="../gui/msgs/MessageWidget.cpp" line="-600"/>
+        <location filename="../gui/msgs/MessageWidget.cpp" line="-605"/>
         <source>Download all</source>
         <translation>Lataa kaikki</translation>
     </message>
@@ -14113,12 +14892,12 @@ Haluatko tallentaa viestin?</translation>
         <translation>HTML-tiedostot (*.htm *.html);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
-        <location line="-635"/>
+        <location line="-637"/>
         <source>Load images always for this message</source>
         <translation>Lataa kuvat aina tämän viestin osalta</translation>
     </message>
     <message>
-        <location line="+211"/>
+        <location line="+213"/>
         <source>Hide the attachment pane</source>
         <translation>Piilota liitteet-näkymä</translation>
     </message>
@@ -14153,7 +14932,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+26"/>
         <location line="+3"/>
-        <location filename="../gui/msgs/MessageWindow.cpp" line="+60"/>
+        <location filename="../gui/msgs/MessageWindow.cpp" line="+62"/>
         <source>Tags</source>
         <translation>Merkkaukset</translation>
     </message>
@@ -14218,7 +14997,7 @@ Haluatko tallentaa viestin?</translation>
     <name>MessagesDialog</name>
     <message>
         <location filename="../gui/msgs/MessagesDialog.ui" line="+104"/>
-        <location filename="../gui/msgs/MessagesDialog.cpp" line="+774"/>
+        <location filename="../gui/msgs/MessagesDialog.cpp" line="+798"/>
         <source>New Message</source>
         <translation>Uusi viesti</translation>
     </message>
@@ -14228,16 +15007,16 @@ Haluatko tallentaa viestin?</translation>
         <translation>Kirjoita viesti</translation>
     </message>
     <message>
-        <location line="+194"/>
+        <location line="+184"/>
         <location line="+3"/>
-        <location filename="../gui/msgs/MessagesDialog.cpp" line="-575"/>
+        <location filename="../gui/msgs/MessagesDialog.cpp" line="-594"/>
         <location line="+47"/>
         <source>Tags</source>
         <translation>Merkkaukset</translation>
     </message>
     <message>
-        <location line="-152"/>
-        <location filename="../gui/msgs/MessagesDialog.cpp" line="+1139"/>
+        <location line="-147"/>
+        <location filename="../gui/msgs/MessagesDialog.cpp" line="+1160"/>
         <location line="+10"/>
         <source>Inbox</source>
         <translation>Saapuneet</translation>
@@ -14267,17 +15046,17 @@ Haluatko tallentaa viestin?</translation>
         <translation>Roskat</translation>
     </message>
     <message>
-        <location line="+88"/>
+        <location line="+83"/>
         <source>Total Inbox:</source>
         <translation>Saapuneet yhteensä:</translation>
     </message>
     <message>
-        <location line="-41"/>
+        <location line="-36"/>
         <source>Quick View</source>
         <translation>Pikanäkymä</translation>
     </message>
     <message>
-        <location line="+186"/>
+        <location line="+176"/>
         <location line="+3"/>
         <source>Print...</source>
         <translation>Tulosta...</translation>
@@ -14308,7 +15087,7 @@ Haluatko tallentaa viestin?</translation>
         <translation>Välitä viesti</translation>
     </message>
     <message>
-        <location filename="../gui/msgs/MessagesDialog.cpp" line="-1258"/>
+        <location filename="../gui/msgs/MessagesDialog.cpp" line="-1279"/>
         <source>Subject</source>
         <translation>Aihe</translation>
     </message>
@@ -14340,7 +15119,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+1"/>
         <source>Search To</source>
-        <translation type="unfinished"></translation>
+        <translation>Hae vastaanottajista</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14370,12 +15149,12 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+65"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people&apos;s Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel&apos;s owner.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Viestit&lt;/h1&gt;&lt;p&gt;Retrosharella on oma sisäinen sähköpostijärjestelmä. Voit lähettää ja vastaanottaa sähköposteja yhdistettyjen ystäväsolmujen kanssa.&lt;/p&gt;&lt;p&gt;Viestejä voi lähettää myös muiden ihmisten henkilöllisyyksille globaalin reititysjärjestelmän avulla. Nämä viestit   ovat aina salattuja ja allekirjoitettuja, ja välisolmut välittävät niitä, kunnes ne saavuttavat lopullisen määränpäänsä. &lt;/p&gt;&lt;p&gt;Etäviestit pysyvät Lähtevät-kansiossa, kunnes vastaanottokuittaus on saatu.&lt;/p&gt;&lt;p&gt;Yleensä voit käyttää viestejä suositellaksesi tiedostoja ystävillesi liittämällä tiedostolinkkejä,   suositellaksesi ystäväsolmuja toisille ystäväsolmuille verkkosi vahvistamiseksi tai lähettääksesi palautetta   kanavan omistajalle.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+249"/>
+        <location line="+268"/>
         <source>Starred</source>
-        <translation type="unfinished"></translation>
+        <translation>Tähdellä merkityt</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -14385,12 +15164,12 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+10"/>
         <source>Spam</source>
-        <translation type="unfinished"></translation>
+        <translation>Roskaposti</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Attachment</source>
-        <translation type="unfinished"></translation>
+        <translation>Liite</translation>
     </message>
     <message>
         <location line="+136"/>
@@ -14420,7 +15199,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+5"/>
         <source>Mark as Junk</source>
-        <translation type="unfinished"></translation>
+        <translation>Merkitse roskapostiksi</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -14450,7 +15229,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+20"/>
         <source>Show in People</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä Ihmisissä</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -14460,32 +15239,32 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+94"/>
         <source>No message available in your %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kansiossa %1 ei ole viestejä.</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunnistetta %1 käyttäviä viestejä ei ole.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No %1 message available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei %1-viestejä.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No starred message available. Stars let you give messages a special status to make them easier to find. To star a message, click on the light gray star beside any message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tähdellä merkittyjä viestejä ei ole. Tähdillä voit antaa viesteille erityisen tilan, jotta ne on helpompi löytää. Merkitse viesti tähdellä napsauttamalla sen vieressä olevaa vaaleanharmaata tähteä.</translation>
     </message>
     <message>
-        <location line="+204"/>
+        <location line="+206"/>
         <source>Deletion is not recommended</source>
-        <translation type="unfinished"></translation>
+        <translation>Poistamista ei suositella</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Messages in this box are automatically deleted when received. Manually deleting a message does not guaranty that the message will not be delivered. Messages that cannot be delivered will however stay here indefinitly. Do you want to proceed and delete?</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämän kansion viestit poistetaan automaattisesti, kun ne vastaanotetaan. Viestin poistaminen käsin ei takaa, ettei viestiä toimiteta. Viestit, joita ei voida toimittaa, pysyvät kuitenkin täällä toistaiseksi. Haluatko jatkaa ja poistaa?</translation>
     </message>
     <message>
         <location line="+239"/>
@@ -14496,15 +15275,15 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+223"/>
         <source>No Box selected.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kansiota ei valittu.</translation>
     </message>
     <message>
-        <location line="-1463"/>
+        <location line="-1484"/>
         <source>To</source>
         <translation>Vastaanottaja</translation>
     </message>
     <message>
-        <location line="+1160"/>
+        <location line="+1181"/>
         <location line="+4"/>
         <location line="+4"/>
         <location line="+4"/>
@@ -14513,7 +15292,7 @@ Haluatko tallentaa viestin?</translation>
         <translation>Yhteensä:</translation>
     </message>
     <message>
-        <location filename="../gui/msgs/MessagesDialog.h" line="+52"/>
+        <location filename="../gui/msgs/MessagesDialog.h" line="+53"/>
         <source>Mail</source>
         <translation>Posti</translation>
     </message>
@@ -14526,7 +15305,7 @@ Haluatko tallentaa viestin?</translation>
         <translation>Retrosharen pikaviestin</translation>
     </message>
     <message>
-        <location filename="../gui/MessengerWindow.cpp" line="+115"/>
+        <location filename="../gui/MessengerWindow.cpp" line="+132"/>
         <source>Add a Friend</source>
         <translation>Lisää ystävä</translation>
     </message>
@@ -14541,12 +15320,12 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location filename="../gui/common/MimeTextEdit.cpp" line="+253"/>
         <source>Save image</source>
-        <translation type="unfinished">Tallenna kuva</translation>
+        <translation>Tallenna kuva</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi kuva</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -14603,7 +15382,7 @@ Haluatko tallentaa viestin?</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/MsgItem.cpp" line="+312"/>
+        <location filename="../gui/feeds/MsgItem.cpp" line="+315"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -14615,7 +15394,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location filename="../gui/feeds/MsgItem.cpp" line="-136"/>
         <source>from</source>
-        <translation type="unfinished">alkaen</translation>
+        <translation>lähettäjä</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -14625,7 +15404,7 @@ Haluatko tallentaa viestin?</translation>
     <message>
         <location line="+9"/>
         <source>This message invites you to make friend! You may accept this request.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä viesti kutsuu sinut ystäväksi! Voit hyväksyä tämän pyynnön.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -14707,6 +15486,14 @@ Haluatko tallentaa viestin?</translation>
     </message>
 </context>
 <context>
+    <name>NetTunnelsListDelegate</name>
+    <message>
+        <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-310"/>
+        <source>N/A</source>
+        <translation>Ei saatavilla</translation>
+    </message>
+</context>
+<context>
     <name>NetworkDialog</name>
     <message>
         <location filename="../gui/NetworkDialog.ui" line="+19"/>
@@ -14719,12 +15506,7 @@ Haluatko tallentaa viestin?</translation>
         <translation>Hae verkosta</translation>
     </message>
     <message>
-        <location filename="../gui/NetworkDialog.cpp" line="+93"/>
-        <source>Name</source>
-        <translation>Nimi</translation>
-    </message>
-    <message>
-        <location filename="../gui/NetworkDialog.ui" line="+49"/>
+        <location line="+49"/>
         <source>Clear</source>
         <translation>Tyhjennä</translation>
     </message>
@@ -14784,19 +15566,14 @@ Haluatko tallentaa viestin?</translation>
         <translation>Luo uusi profiili</translation>
     </message>
     <message>
-        <location filename="../gui/NetworkDialog.cpp" line="+1"/>
-        <source>Peer ID</source>
-        <translation>Vertaisen tunniste</translation>
-    </message>
-    <message>
-        <location line="+30"/>
+        <location filename="../gui/NetworkDialog.cpp" line="+117"/>
         <source>Remove unused keys...</source>
         <translation>Poista käyttämättömät avaimet...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove this key</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista tämä avain</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -14820,7 +15597,8 @@ Poisto voi epäonnistua, jos koneessasi on käynnissä useita Retroshareja saman
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet valinnut muiden joukosta %1 hyväksyttyä vertaista,
+ Haluatko varmasti poistaa heidät ystävistä?</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -14864,17 +15642,7 @@ Avainippusi varmuuskopioitiin tiedostoon ennen poistoa.
         <translation>Luotetut avaimet ainoastaan</translation>
     </message>
     <message>
-        <location filename="../gui/NetworkDialog.cpp" line="-133"/>
-        <source>Search name</source>
-        <translation>Hae nimeä</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Search peer ID</source>
-        <translation>Hae vertaisen tunnistetta</translation>
-    </message>
-    <message>
-        <location line="+28"/>
+        <location filename="../gui/NetworkDialog.cpp" line="-104"/>
         <source>Profile details...</source>
         <translation>Profiilin tiedot...</translation>
     </message>
@@ -14914,236 +15682,239 @@ Raportoitu virhe:</translation>
 <context>
     <name>NewFriendList</name>
     <message>
-        <location filename="../gui/common/NewFriendList.ui" line="+83"/>
+        <location filename="../gui/common/NewFriendList.ui" line="+78"/>
         <source>Offline Friends</source>
-        <translation type="unfinished"></translation>
+        <translation>Offline-ystävät</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Offline Friends</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä offline-ystävät</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status</source>
-        <translation type="unfinished">Tila</translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä tila</translation>
     </message>
     <message>
         <location line="+8"/>
-        <location filename="../gui/common/NewFriendList.cpp" line="+690"/>
+        <location filename="../gui/common/NewFriendList.cpp" line="+722"/>
         <source>Groups</source>
-        <translation type="unfinished">Ryhmät</translation>
+        <translation>Ryhmät</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show groups</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä ryhmät</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>export friendlist</source>
-        <translation type="unfinished">vie ystäväluettelo</translation>
+        <translation>vie ystäväluettelo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>export your friendlist including groups</source>
-        <translation type="unfinished">vie ystäväluettelo mukaan lukien ryhmät</translation>
+        <translation>vie ystäväluettelo mukaan lukien ryhmät</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>import friendlist</source>
-        <translation type="unfinished">tuo ystäväluettelo</translation>
+        <translation>tuo ystäväluettelo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>import your friendlist including groups</source>
-        <translation type="unfinished">tuo ystäväluettelo mukaan lukien ryhmät</translation>
+        <translation>tuo ystäväluettelo mukaan lukien ryhmät</translation>
     </message>
     <message>
-        <location filename="../gui/common/NewFriendList.cpp" line="-496"/>
-        <location line="+28"/>
+        <location line="+8"/>
+        <source>Status icons</source>
+        <translation>Tilakuvakkeet</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Show status icons</source>
+        <translation>Näytä tilakuvakkeet</translation>
+    </message>
+    <message>
+        <location filename="../gui/common/NewFriendList.cpp" line="-500"/>
         <source>Search</source>
-        <translation type="unfinished">Haku</translation>
+        <translation>Haku</translation>
     </message>
     <message>
-        <location line="+1"/>
-        <location line="+144"/>
+        <location line="+173"/>
         <source>ID</source>
-        <translation type="unfinished">Tunniste</translation>
+        <translation>Tunniste</translation>
     </message>
     <message>
-        <location line="-144"/>
-        <source>Search ID</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
+        <location line="-145"/>
         <source>Online friends on top</source>
-        <translation type="unfinished"></translation>
+        <translation>Online-ystävät ylimpänä</translation>
     </message>
     <message>
-        <location line="+82"/>
+        <location line="+83"/>
         <source>Show Items</source>
-        <translation type="unfinished">Näytä kohteet</translation>
+        <translation>Näytä kohteet</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+48"/>
         <source>Last contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin yhteys</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
-        <location line="+251"/>
+        <location line="+255"/>
         <source>Group</source>
-        <translation type="unfinished">Ryhmä</translation>
+        <translation>Ryhmä</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend</source>
-        <translation type="unfinished">Ystävä</translation>
+        <translation>Ystävä</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node</source>
-        <translation type="unfinished">Solmu</translation>
+        <translation>Solmu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>UNKNOWN TYPE</source>
-        <translation type="unfinished"></translation>
+        <translation>TUNTEMATON TYYPPI</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Edit Group</source>
-        <translation type="unfinished">Muokkaa ryhmää</translation>
+        <translation>Muokkaa ryhmää</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Group</source>
-        <translation type="unfinished">Poista ryhmä</translation>
+        <translation>Poista ryhmä</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile details</source>
-        <translation type="unfinished">Profiilin tiedot</translation>
+        <translation>Profiilin tiedot</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Deny connections</source>
-        <translation type="unfinished">Torju yhteydet</translation>
+        <translation>Torju yhteydet</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add to group</source>
-        <translation type="unfinished">Lisää ryhmään</translation>
+        <translation>Lisää ryhmään</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Move to group</source>
-        <translation type="unfinished">Siirrä ryhmään</translation>
+        <translation>Siirrä ryhmään</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Create new group</source>
-        <translation type="unfinished">Luo uusi ryhmä</translation>
+        <translation>Luo uusi ryhmä</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation type="unfinished"></translation>
+        <translation>Poista ryhmästä </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove from all groups</source>
-        <translation type="unfinished">Poista kaikista ryhmistä</translation>
+        <translation>Poista kaikista ryhmistä</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chat</source>
-        <translation type="unfinished">Keskustelu</translation>
+        <translation>Keskustelu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send message to this node</source>
-        <translation type="unfinished">Lähetä viesti tälle solmulle</translation>
+        <translation>Lähetä viesti tälle solmulle</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node details</source>
-        <translation type="unfinished">Solmun tiedot</translation>
+        <translation>Solmun tiedot</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Recommend this node to...</source>
-        <translation type="unfinished">Suosittele tätä solmua...</translation>
+        <translation>Suosittele tätä solmua...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Attempt to connect</source>
-        <translation type="unfinished">Yritä muodostaa yhteys</translation>
+        <translation>Yritä muodostaa yhteys</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy certificate link</source>
-        <translation type="unfinished">Kopioi varmennelinkki</translation>
+        <translation>Kopioi varmennelinkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove Friend Node</source>
-        <translation type="unfinished">Poista ystäväsolmu</translation>
+        <translation>Poista ystäväsolmu</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Paste certificate link</source>
-        <translation type="unfinished">Liitä varmennelinkki</translation>
+        <translation>Liitä varmennelinkki</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Expand all</source>
-        <translation type="unfinished">Laajenna kaikki</translation>
+        <translation>Laajenna kaikki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collapse all</source>
-        <translation type="unfinished">Kutista kaikki</translation>
+        <translation>Kutista kaikki</translation>
     </message>
     <message>
         <location line="+236"/>
         <source>Do you want to remove this node?</source>
-        <translation type="unfinished">Haluatko poistaa tämän solmun?</translation>
+        <translation>Haluatko poistaa tämän solmun?</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Do you want to remove this Friend?</source>
-        <translation type="unfinished">Haluatko poistaa tämän ystävän?</translation>
+        <translation>Haluatko poistaa tämän ystävän?</translation>
     </message>
     <message>
-        <location line="+235"/>
+        <location line="+229"/>
         <location line="+18"/>
         <source>Done!</source>
-        <translation type="unfinished">Valmis!</translation>
+        <translation>Valmis!</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Ystäväluettelosi on tallennettu:
+        <translation>Ystäväluettelosi on tallennettu:
 </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">
+        <translation>
 (muista, että tiedosto on salaamaton!)</translation>
     </message>
     <message>
@@ -15151,62 +15922,62 @@ Raportoitu virhe:</translation>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Ystäväluettelosi tuotiin:
+        <translation>Ystäväluettelosi tuotiin:
 </translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Done - but errors happened!</source>
-        <translation type="unfinished">Valmis - mutta virheitä tapahtui!</translation>
+        <translation>Valmis - mutta virheitä tapahtui!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">
+        <translation>
 ainakin yksi vertainen jäi lisäämättä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">
+        <translation>
 ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Select file for importing your friendlist from</source>
-        <translation type="unfinished">Valitse tiedosto, josta ystäväluettelosi tuodaan</translation>
+        <translation>Valitse tiedosto, josta ystäväluettelosi tuodaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+7"/>
         <source>XML File (*.xml);;All Files (*)</source>
-        <translation type="unfinished">XML-tiedosto (*.xml);;Kaikki tiedostot (*)</translation>
+        <translation>XML-tiedosto (*.xml);;Kaikki tiedostot (*)</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Select a file for exporting your friendlist to</source>
-        <translation type="unfinished">Valitse tiedosto, johon ystäväluettelosi viedään</translation>
+        <translation>Valitse tiedosto, johon ystäväluettelosi viedään</translation>
     </message>
     <message>
         <location line="+30"/>
-        <location line="+116"/>
+        <location line="+120"/>
         <source>Error</source>
-        <translation type="unfinished">Virhe</translation>
+        <translation>Virhe</translation>
     </message>
     <message>
-        <location line="-115"/>
+        <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">Tiedostoon ei voi kirjoittaa!
+        <translation>Tiedostoon ei voi kirjoittaa!
 </translation>
     </message>
     <message>
-        <location line="+116"/>
+        <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">Tiedostoa ei voi lukea!
+        <translation>Tiedostoa ei voi lukea!
 </translation>
     </message>
 </context>
@@ -15243,7 +16014,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location filename="../gui/NewsFeed.ui" line="+79"/>
         <source>Activity Stream</source>
-        <translation type="unfinished"></translation>
+        <translation>Toimintavirta</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -15256,7 +16027,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Poista kaikki</translation>
     </message>
     <message>
-        <location filename="../gui/NewsFeed.cpp" line="+104"/>
+        <location filename="../gui/NewsFeed.cpp" line="+115"/>
         <source>Newest on top</source>
         <translation>Uusin ylimmäisenä</translation>
     </message>
@@ -15267,13 +16038,13 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     </message>
     <message>
         <location line="+11"/>
-        <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Toimintasyöte&lt;/h1&gt;&lt;p&gt;Toimintasyöte näyttää verkkosi viimeisimmät tapahtumat vastaanottoajan mukaan järjestettyinä.   Näin saat yhteenvedon ystäviesi toiminnasta.   Voit määrittää näytettävät tapahtumat painamalla &lt;b&gt;Asetukset&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Näytettäviä tapahtumia ovat:   &lt;ul&gt;    &lt;li&gt;Yhteysyritykset (hyödyllisiä uusien ihmisten kanssa ystävystymiseen ja sen seuraamiseen, kuka yrittää tavoittaa sinut)&lt;/li&gt;    &lt;li&gt;Kanavien, foorumien ja keskustelupalstojen julkaisut&lt;/li&gt;    &lt;li&gt;Piirien jäsenyyspyynnöt ja kutsut&lt;/li&gt;    &lt;li&gt;Uudet kanavat, foorumit ja keskustelupalstat, joita voit tilata&lt;/li&gt;    &lt;li&gt;Kanavien ja keskustelupalstojen kommentit&lt;/li&gt;    &lt;li&gt;Uudet postiviestit&lt;/li&gt;    &lt;li&gt;Ystäviesi yksityisviestit&lt;/li&gt;    &lt;li&gt;Uudet Wire-pulssit ja maininnat&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/NewsFeed.h" line="+71"/>
+        <location filename="../gui/NewsFeed.h" line="+74"/>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Toiminta</translation>
     </message>
 </context>
 <context>
@@ -15281,22 +16052,22 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location filename="../gui/feeds/NewsFeedUserNotify.cpp" line="+52"/>
         <source>You have %1 logged events</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 kirjattua tapahtumaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 logged event</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 kirjattu tapahtuma</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 logged events</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kirjattua tapahtumaa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 logged event</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 kirjattu tapahtuma</translation>
     </message>
 </context>
 <context>
@@ -15319,7 +16090,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location line="+7"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstat</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15327,7 +16098,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Blogit</translation>
     </message>
     <message>
-        <location line="+42"/>
+        <location line="+56"/>
         <location line="+253"/>
         <source>Test</source>
         <translation>Test</translation>
@@ -15359,12 +16130,12 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Yhteys ystävään</translation>
     </message>
     <message>
-        <location line="-104"/>
+        <location line="-111"/>
         <source>Ip security</source>
         <translation>IP-tietoturva</translation>
     </message>
     <message>
-        <location line="-63"/>
+        <location line="-70"/>
         <source>Friend Connected</source>
         <translation>Ystävä linjoilla</translation>
     </message>
@@ -15376,10 +16147,15 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location line="-36"/>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Toiminta</translation>
     </message>
     <message>
         <location line="+71"/>
+        <source>Wire</source>
+        <translation>Wire</translation>
+    </message>
+    <message>
+        <location line="+7"/>
         <source>Mails</source>
         <translation>Postit</translation>
     </message>
@@ -15390,13 +16166,18 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     </message>
     <message>
         <location line="+7"/>
-        <location line="+52"/>
+        <location line="+59"/>
         <location line="+101"/>
         <source>Friend Requests</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväpyynnöt</translation>
     </message>
     <message>
-        <location line="-35"/>
+        <location line="-146"/>
+        <source>Non-Retroshare connections</source>
+        <translation>Muut kuin Retroshare-yhteydet</translation>
+    </message>
+    <message>
+        <location line="+111"/>
         <source>New Message</source>
         <translation>Uusi viesti</translation>
     </message>
@@ -15418,7 +16199,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
     <message>
         <location line="+45"/>
         <source>Toaster position</source>
-        <translation type="unfinished"></translation>
+        <translation>Ilmoitusten sijainti</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -15461,12 +16242,12 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Vilkuta</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+88"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </source>
         <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ilmoita&lt;/h1&gt; 		  &lt;p&gt;Retroshare ilmoittaa uusista tapahtumista verkossasi.         		  Käyttötavoistasi riippuen saatat haluta ottaa käyttöön tai pois käytöstä joitakin    		  ilmoituksia. Tämä osio on sitä varten!&lt;/p&gt;                        		  </translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+125"/>
         <source>Top Left</source>
         <translation>Ylävasen</translation>
     </message>
@@ -15486,7 +16267,7 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <translation>Alaoikea</translation>
     </message>
     <message>
-        <location filename="../gui/settings/NotifyPage.h" line="+83"/>
+        <location filename="../gui/settings/NotifyPage.h" line="+85"/>
         <source>Notify</source>
         <translation>Huomauta</translation>
     </message>
@@ -15504,77 +16285,6 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <location line="+229"/>
         <source>Systray</source>
         <translation>Ilmaisinalue</translation>
-    </message>
-</context>
-<context>
-    <name>NotifyQt</name>
-    <message>
-        <location filename="../gui/notifyqt.cpp" line="+229"/>
-        <source>Passphrase required</source>
-        <translation>Salasana vaadittu</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>You need to sign your node&apos;s certificate.</source>
-        <translation>Sinun täytyy allekirjoittaa solmusi varmenne.</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>You need to sign your forum/chatrooms identity.</source>
-        <translation>Sinun täytyy allekirjoittaa foorumisi/keskusteluhuoneitteisi henkilöllisyys.</translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Wrong password !</source>
-        <translation>Väärä salasana!</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>Please enter your Retroshare passphrase</source>
-        <translation>Anna Retroshare salasanasi:</translation>
-    </message>
-    <message>
-        <location line="+45"/>
-        <source>Unregistered plugin/executable</source>
-        <translation>Rekisteröimätön lisäosa/suoritettava tiedosto</translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation>Retroshare on havainnut rekisteröimättömän lisäosan. Tämä voi tapahtua kahdesta syystä:&lt;UL&gt;&lt;LI&gt;Retrosharen käynnistystiedosto on muuttunut.&lt;/LI&gt;&lt;LI&gt;Lisäosa on muuttunut&lt;/LI&gt;&lt;/UL&gt;Paina Kyllä hyväksyäksesi lisäosan tai Ei estääksesi sen. Voit muuttaa asetuksen myöhemmin menemällä Asetukset -&gt; Lisäosat, ja käynnistämällä RS:n uudelleen.</translation>
-    </message>
-    <message>
-        <location line="+146"/>
-        <source>Please check your system clock.</source>
-        <translation>Tarkista järjestelmän kello.</translation>
-    </message>
-    <message>
-        <location line="+440"/>
-        <source>Test</source>
-        <translation>Test</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>This is a test.</source>
-        <translation>This is a test.</translation>
-    </message>
-    <message>
-        <location line="+17"/>
-        <location line="+296"/>
-        <source>Unknown title</source>
-        <translation>Tuntematon otsikko</translation>
-    </message>
-    <message>
-        <location line="-472"/>
-        <location line="+176"/>
-        <location line="+296"/>
-        <source>Encrypted message</source>
-        <translation>Salattu viesti</translation>
-    </message>
-    <message>
-        <location line="-756"/>
-        <source>For the chat lobbies to work properly, the time of your computer needs to be correct. Please check that this is the case (A possible time shift of several minutes was detected with your friends).</source>
-        <translation>Keskusteluaulojen toiminnan varmistamiseksi tietokoneesi ajan on oltava oikeassa. Tarkista, että näin on (mahdollinen useiden minuuttien aikasiirtymä havaittiin ystävilläsi). </translation>
     </message>
 </context>
 <context>
@@ -15628,6 +16338,24 @@ ainakin yksi vertainen jäi lisäämättä ryhmään</translation>
         <location line="+5"/>
         <source>Turtle routing disabled!</source>
         <translation>Turtle-reititin kytketty pois!</translation>
+    </message>
+</context>
+<context>
+    <name>OutQueueStatisticsWidget</name>
+    <message>
+        <location filename="../gui/statistics/OutQueueStatistics.cpp" line="+89"/>
+        <source>Outqueue statistics</source>
+        <translation>Lähtevän jonon tilastot</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>By priority:</source>
+        <translation>Prioriteetin mukaan:</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>By service :</source>
+        <translation>Palvelun mukaan :</translation>
     </message>
 </context>
 <context>
@@ -15728,7 +16456,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Friend options</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväasetukset</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15738,7 +16466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-223"/>
         <source>Keysigning:</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaimen allekirjoitus:</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -15753,7 +16481,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Napsauta tätä, jos haluat solmusi hyväksyvän yhteydet tällä PGP-avaimella todennettuihin Retroshare-solmuihin. Tämä tehdään automaattisesti, kun vaihdat Retroshare-varmenteen jonkun kanssa. Ystävystymiseen on parempi vaihtaa varmenteita kuin hyväksyä yhteyksiä tietystä avaimesta, koska varmenne sisältää myös hyödyllisiä yhteystietoja (IP, DNS, SSL-tunnisteet jne.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -15763,7 +16491,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>Below is the node&apos;s profile key in PGP ASCII format. It identifies all nodes of the same profile. A &quot;Retroshare certificate&quot; that you can exchange in order to make friends, is in the the &quot;details&quot; of each separate node.</source>
-        <translation type="unfinished"></translation>
+        <translation>Alla on solmun profiiliavain PGP ASCII -muodossa. Se tunnistaa kaikki saman profiilin solmut. &quot;Retroshare-varmenne&quot;, jota voit vaihtaa ystävystyäksesi, löytyy kunkin solmun &quot;tiedoista&quot;.</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -15788,7 +16516,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä asetus antaa ladata automaattisesti tiedoston, jota suositellaan tästä profiilista tulevassa viestissä (esim. kun viestin kirjoittaja on tähän profiiliin kuuluva allekirjoitettu henkilöllisyys). Tällä voi esimerkiksi lähettää tiedostoja omien solmujesi välillä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -15904,17 +16632,17 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="+67"/>
         <source>Profile password needed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin salasana tarvitaan.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyyden luonti epäonnistui</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profiiliisi linkitettyä henkilöllisyyttä ei voi luoda ilman profiilisi salasanaa.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15924,7 +16652,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="+0"/>
         <source>Check the password!</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkista salasana!</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -15975,7 +16703,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     </message>
     <message>
         <location line="+42"/>
-        <location filename="../gui/feeds/PeerItem.cpp" line="+254"/>
+        <location filename="../gui/feeds/PeerItem.cpp" line="+255"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -16030,7 +16758,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
         <translation>Kirjoita viesti</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PeerItem.cpp" line="-162"/>
+        <location filename="../gui/feeds/PeerItem.cpp" line="-146"/>
         <source>Friend</source>
         <translation>Ystävä</translation>
     </message>
@@ -16042,7 +16770,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="+3"/>
         <source>Connection refused by peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertainen kieltäytyi yhteydestä</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16063,7 +16791,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuntematon vertainen</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16075,10 +16803,10 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
         <location line="+1"/>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation type="unfinished">Tuntematon</translation>
+        <translation>Tuntematon</translation>
     </message>
     <message>
-        <location line="+106"/>
+        <location line="+90"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -16126,7 +16854,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
         <translation>Sisäinen</translation>
     </message>
     <message>
-        <location filename="../gui/People/PeopleDialog.cpp" line="+464"/>
+        <location filename="../gui/People/PeopleDialog.cpp" line="+465"/>
         <source>Chat with this person</source>
         <translation>Keskustele henkilön kanssa</translation>
     </message>
@@ -16138,22 +16866,22 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="-28"/>
         <source>Invite to Circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Kutsu piiriin</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Send message</source>
-        <translation type="unfinished">Lähetä viesti</translation>
+        <translation>Lähetä viesti</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Send invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähetä kutsu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Add to Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää yhteystietoihin</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16191,17 +16919,17 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jokaisella yhteystietoluettelosi henkilöllä on automaattisesti myönteinen mielipide, jos sitä ei ole asetettu. Tämä nostaa automaattisesti käytettyjen solmujen mainetta. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>use &quot;positive&quot; as the default opinion for contacts (instead of neutral)</source>
-        <translation type="unfinished"></translation>
+        <translation>käytä yhteystiedoille oletusmielipiteenä &quot;myönteistä&quot; (neutraalin sijaan)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Automatically add identities owned by friend nodes to my contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää ystäväsolmujen omistamat henkilöllisyydet automaattisesti yhteystietoihini</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -16211,7 +16939,7 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kun henkilöllisyys saa enemmän kielteisiä kuin myönteisiä ääniä, sen tila muuttuu &amp;quot;Neutraalista&amp;quot; tilaan &amp;quot;Kielteinen (ystäviesi mukaan)&amp;quot;. Oletuksena yhden äänen ero riittää, mutta voit vaikeuttaa tätä valitsemalla tässä suuremman luvun.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16225,8 +16953,8 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     </message>
     <message>
         <location line="+13"/>
-        <source>Delete banned identities after (0 means indefinitely):</source>
-        <translation>Poista pannatut henkilöllisyydet jälkeen (0 tarkoittaa loputtomasti)</translation>
+        <source>Delete banned identities after (0 means never):</source>
+        <translation>Poista pannaan asetetut henkilöllisyydet tämän ajan jälkeen (0 = ei koskaan):</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16265,37 +16993,37 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location line="-52"/>
         <source>Album / Photo Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Albumin / valokuvan nimi</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Details</source>
-        <translation type="unfinished">Tiedot</translation>
+        <translation>Tiedot</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>50 %</source>
-        <translation type="unfinished"></translation>
+        <translation>50 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>75 %</source>
-        <translation type="unfinished"></translation>
+        <translation>75 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>100 %</source>
-        <translation type="unfinished"></translation>
+        <translation>100 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>200 %</source>
-        <translation type="unfinished"></translation>
+        <translation>200 %</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Comments</source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -16325,7 +17053,152 @@ Varoitus: Tiedostonsiirto-asetuksissa estit Salli suora latauksen valitsemalla E
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"/>
         <source>Album</source>
-        <translation type="unfinished">Albumi</translation>
+        <translation>Albumi</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"/>
+        <source>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Valokuvanäkymä&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+38"/>
+        <source>Peer</source>
+        <translation>Vertainen</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Slideshow</source>
+        <translation>Diaesitys</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Photo</source>
+        <translation>Valokuva</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>Thumb Image</source>
+        <translation>Pikkukuva</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Image Name</source>
+        <translation>Kuvan nimi</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <location line="+138"/>
+        <source>Comment</source>
+        <translation>Kommentti</translation>
+    </message>
+    <message>
+        <location line="-133"/>
+        <location line="+103"/>
+        <source>Date</source>
+        <translation>Päiväys</translation>
+    </message>
+    <message>
+        <location line="-98"/>
+        <location line="+108"/>
+        <source>Location</source>
+        <translation>Sijainti</translation>
+    </message>
+    <message>
+        <location line="-103"/>
+        <source>Size</source>
+        <translation>Koko</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>PeerId</source>
+        <translation>Vertaistunniste</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>PhotoId</source>
+        <translation>Valokuvatunniste</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+3"/>
+        <source>Add Photo(s)</source>
+        <translation>Lisää valokuva(t)</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Add Photo SlideShow</source>
+        <translation>Lisää diaesitys</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Update Details</source>
+        <translation>Päivitä tiedot</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Photo </source>
+        <translation>Valokuva </translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Description</source>
+        <translation>Kuvaus</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/PhotoDialog.cpp" line="+137"/>
+        <source>Insert Show Lists</source>
+        <translation>Lisää esitysluettelot</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Open</source>
+        <translation>Avaa</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Remove</source>
+        <translation>Poista</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Excellent</source>
+        <translation>Erinomainen</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Good</source>
+        <translation>Hyvä</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Average</source>
+        <translation>Keskiverto</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Below avarage</source>
+        <translation>Keskivertoa heikompi</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Bad</source>
+        <translation>Huono</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Unrated</source>
+        <translation>Arvostelematon</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Rating</source>
+        <translation>Arvostelu</translation>
     </message>
 </context>
 <context>
@@ -16395,12 +17268,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Edit Album Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa albumin tietoja</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Edit Album Photos</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa albumin valokuvia</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16447,7 +17320,125 @@ yrität muokata sitä!</translation>
     <message>
         <location filename="../gui/PhotoShare/PhotoShare.h" line="+56"/>
         <source>Photo Albums</source>
-        <translation type="unfinished"></translation>
+        <translation>Valokuva-albumit</translation>
+    </message>
+</context>
+<context>
+    <name>PhotoShow</name>
+    <message>
+        <location filename="../gui/unfinished/PhotoShow.ui" line="+14"/>
+        <source>Photo Show</source>
+        <translation>Valokuvaesitys</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Date:</source>
+        <translation>Päiväys:</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Location:</source>
+        <translation>Sijainti:</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Comment:</source>
+        <translation>Kommentti:</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Display Size:</source>
+        <translation>Näyttökoko:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>320 x 320</source>
+        <translation>320 x 320</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>640 x 640</source>
+        <translation>640 x 640</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Full Size</source>
+        <translation>Täysi koko</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Play Rate:</source>
+        <translation>Toistonopeus:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>1 Sec</source>
+        <translation>1 s</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>2 Sec</source>
+        <translation>2 s</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>5 Sec</source>
+        <translation>5 s</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>10 Sec</source>
+        <translation>10 s</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>20 Sec</source>
+        <translation>20 s</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>1 Min</source>
+        <translation>1 min</translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Edit Photo Details</source>
+        <translation>Muokkaa valokuvan tietoja</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Save Photo</source>
+        <translation>Tallenna valokuva</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>No Photo Selected</source>
+        <translation>Valokuvaa ei valittu</translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Back</source>
+        <translation>Takaisin</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Start</source>
+        <translation>Käynnistä</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Play </source>
+        <translation>Toista </translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Pause</source>
+        <translation>Tauko</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Forward</source>
+        <translation>Välitä</translation>
     </message>
 </context>
 <context>
@@ -16509,50 +17500,65 @@ yrität muokata sitä!</translation>
     <message>
         <location filename="../gui/Posted/PhotoView.ui" line="+14"/>
         <source>Photo View</source>
-        <translation type="unfinished"></translation>
+        <translation>Valokuvanäkymä</translation>
     </message>
     <message>
-        <location line="+18"/>
-        <location line="+112"/>
-        <location line="+13"/>
+        <location line="+17"/>
+        <location line="+121"/>
+        <location line="+12"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
-        <location line="-45"/>
+        <location line="-63"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Edellinen&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+20"/>
         <source>Posted by</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähettäjä</translation>
     </message>
     <message>
-        <location line="+58"/>
+        <location line="+55"/>
         <source>ago</source>
-        <translation type="unfinished"></translation>
+        <translation>sitten</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy RetroShare link</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi RetroShare-linkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Share</source>
-        <translation type="unfinished">Jaa</translation>
+        <translation>Jaa</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PhotoView.cpp" line="+101"/>
+        <location line="+19"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seuraava&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>&gt;</source>
+        <translation>&gt;</translation>
+    </message>
+    <message>
+        <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
         <source>information</source>
-        <translation type="unfinished">tietoa</translation>
+        <translation>tietoa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-linkki kopioitiin leikepöydälle.</translation>
     </message>
 </context>
 <context>
     <name>PluginFrame</name>
     <message>
-        <location filename="../gui/PluginManagerWidget.cpp" line="+61"/>
+        <location filename="../gui/PluginManagerWidget.cpp" line="+63"/>
         <source>Remove</source>
         <translation>Poista</translation>
     </message>
@@ -16651,7 +17657,7 @@ p, li { white-space: pre-wrap; }
         <translation>Virhe: kohde &apos;%1&apos; ei voi luoda vimpainta</translation>
     </message>
     <message>
-        <location line="+83"/>
+        <location line="+84"/>
         <source>Error: failed to remove file %1 (uninstalling plugin &apos;%2&apos;)</source>
         <translation>Virhe: tiedoston %1 poistaminen epäonnistui (poistetaan liitännäistä &apos;%2&apos;)</translation>
     </message>
@@ -16666,12 +17672,12 @@ p, li { white-space: pre-wrap; }
         <translation>Virhe (asennus): liitännäistiedostoa %1 ei ole olemassa</translation>
     </message>
     <message>
-        <location line="-98"/>
+        <location line="-99"/>
         <source>Error: no plugin with name &apos;%1&apos; found</source>
         <translation>Virhe: lisäosaa &apos;%1&apos; ei löydy</translation>
     </message>
     <message>
-        <location line="+122"/>
+        <location line="+123"/>
         <source>Error: can&apos;t copy %1 to %2</source>
         <translation>Virhe: ei voi kopioida %1 %2</translation>
     </message>
@@ -16684,7 +17690,7 @@ p, li { white-space: pre-wrap; }
         <translation>Asenna uusi lisäosa...</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+54"/>
         <source>Open Plugin to install</source>
         <translation>Avaa asennettava lisäosa</translation>
     </message>
@@ -16694,7 +17700,7 @@ p, li { white-space: pre-wrap; }
         <translation>Lisäosat (*.so *.dll)</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+24"/>
         <source>Widget for plugin %1 not found on plugins frame</source>
         <translation>Vimpainta lisäosalle %1 ei löydy</translation>
     </message>
@@ -16733,7 +17739,7 @@ p, li { white-space: pre-wrap; }
         <translation>Tyhjennä offline-viestit</translation>
     </message>
     <message>
-        <location filename="../gui/chat/PopupChatDialog.cpp" line="+152"/>
+        <location filename="../gui/chat/PopupChatDialog.cpp" line="+171"/>
         <source>Hide Avatar</source>
         <translation>Piilota avatar</translation>
     </message>
@@ -16780,59 +17786,96 @@ p, li { white-space: pre-wrap; }
         <translation>Aseta ikkuna päällimmäiseksi</translation>
     </message>
     <message>
-        <location filename="../gui/chat/PopupChatWindow.cpp" line="+105"/>
+        <location filename="../gui/chat/PopupChatWindow.cpp" line="+107"/>
         <source>Ban this person (Sets negative opinion)</source>
-        <translation type="unfinished">Estä tämä henkilö (antaa kielteisen mielipiteen)</translation>
+        <translation>Estä tämä henkilö (antaa kielteisen mielipiteen)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give neutral opinion</source>
-        <translation type="unfinished">Anna neutraali mielipide</translation>
+        <translation>Anna neutraali mielipide</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give positive opinion</source>
-        <translation type="unfinished">Anna myönteinen mielipide</translation>
+        <translation>Anna myönteinen mielipide</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Choose window color...</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse ikkunan väri...</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+2"/>
         <source>Dock window</source>
-        <translation type="unfinished"></translation>
+        <translation>Telakoi ikkuna</translation>
     </message>
 </context>
 <context>
     <name>PopupDistantChatDialog</name>
     <message>
-        <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="+118"/>
+        <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="+123"/>
+        <location line="+46"/>
         <source>Remote status unknown.</source>
         <translation>Ulkoinen tila tuntematon.</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="-55"/>
+        <location line="+13"/>
+        <location line="+45"/>
         <source>Can&apos;t send message immediately, because there is no tunnel available.</source>
         <translation>Viestiä ei voida lähettää välittömästi, koska tunnelia ei ole saatavilla.</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location line="+1"/>
-        <source>Your partner closed the conversation.</source>
-        <translation type="unfinished"></translation>
+        <location line="-74"/>
+        <source>End-to-end encrypted conversation established</source>
+        <translation>Päästä päähän salattu keskustelu muodostettu</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+12"/>
+        <source>Tunnel is being established. Please wait...</source>
+        <translation>Tunnelia muodostetaan. Odota...</translation>
+    </message>
+    <message>
+        <location line="+47"/>
+        <source>Connexion refused.</source>
+        <translation>Yhteys hylättiin.</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <location line="+2"/>
+        <source>The distant peer refuses distant chat.</source>
+        <translation>Etävertainen kieltäytyy etäkeskustelusta.</translation>
+    </message>
+    <message>
+        <location line="-1"/>
+        <location line="+24"/>
+        <location line="+30"/>
+        <source>Chat status</source>
+        <translation>Keskustelun tila</translation>
+    </message>
+    <message>
+        <location line="-33"/>
+        <location line="+1"/>
+        <location line="+3"/>
+        <source>Your partner closed the conversation.</source>
+        <translation>Keskustelukumppanisi sulki keskustelun.</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Tunnel is secured. You can talk!</source>
+        <translation>Tunneli on suojattu. Voit keskustella!</translation>
+    </message>
+    <message>
+        <location line="+29"/>
         <source>Closing this window will end the conversation. Unsent messages will be dropped.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämän ikkunan sulkeminen lopettaa keskustelun. Lähettämättömät viestit hylätään.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Close conversation?</source>
-        <translation type="unfinished"></translation>
+        <translation>Suljetaanko keskustelu?</translation>
     </message>
 </context>
 <context>
@@ -16840,102 +17883,102 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCardView.ui" line="+146"/>
         <source>Posted by</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähettäjä</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation type="unfinished">Vaihda viestin tila luetuksi tai päinvastoin</translation>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation type="unfinished">Uusi</translation>
+        <translation>Uusi</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Vote up</source>
-        <translation type="unfinished">Äänestä ylös</translation>
+        <translation>Äänestä ylös</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation type="unfinished">Äänestä alas</translation>
+        <translation>Äänestä alas</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"/>
-        <location filename="../gui/Posted/PostedCardView.cpp" line="+305"/>
+        <location filename="../gui/Posted/PostedCardView.cpp" line="+323"/>
         <source>Comments</source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share</source>
-        <translation type="unfinished">Jaa</translation>
+        <translation>Jaa</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Set as read and remove item</source>
-        <translation type="unfinished">Merkitse luetuksi ja poista kohde</translation>
+        <translation>Merkitse luetuksi ja poista kohde</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation type="unfinished">Poista kohde</translation>
+        <translation>Poista kohde</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>PictureLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>PictureLabel</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PostedCardView.cpp" line="-246"/>
-        <location line="+251"/>
+        <location filename="../gui/Posted/PostedCardView.cpp" line="-261"/>
+        <location line="+266"/>
         <source>Comment</source>
-        <translation type="unfinished">Kommentti</translation>
+        <translation>Kommentti</translation>
     </message>
     <message>
-        <location line="-247"/>
+        <location line="-262"/>
         <source>Comments </source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit </translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Loading</source>
-        <translation type="unfinished">Ladataan</translation>
+        <translation>Ladataan</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation type="unfinished">Näytä kirjoittaja Ihmiset-välilehdellä</translation>
+        <translation>Näytä kirjoittaja Ihmiset-välilehdellä</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
     <name>PostedCreatePostDialog</name>
     <message>
-        <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+69"/>
+        <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+73"/>
         <source>Create a new Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo uusi julkaisu</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -16950,124 +17993,158 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"/>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation type="unfinished"></translation>
+        <translation>Viesti on liian suuri.&lt;br /&gt;todellinen koko: %1 tavua, enimmäiskoko: %2 tavua.</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+17"/>
         <source>Error while creating post</source>
-        <translation type="unfinished"></translation>
+        <translation>Virhe julkaisua luotaessa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>An error occurred while creating the post.</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisua luotaessa tapahtui virhe.</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+28"/>
         <source>Load Picture File</source>
-        <translation type="unfinished">Lataa kuvatiedosto</translation>
+        <translation>Lataa kuvatiedosto</translation>
     </message>
     <message>
-        <location line="+22"/>
+        <location line="+10"/>
+        <source>Image Too Large</source>
+        <translation>Kuva on liian suuri</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Animated images must be under 194KB. This image is %1KB.
+
+Please use a smaller animated image or a static image instead.</source>
+        <translation>Animoitujen kuvien on oltava alle 194KB. Tämä kuva on %1KB.
+
+Käytä pienempää animoitua kuvaa tai pysäytyskuvaa.</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Invalid Image</source>
+        <translation>Virheellinen kuva</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The selected animated image is corrupted or invalid.</source>
+        <translation>Valittu animoitu kuva on vioittunut tai virheellinen.</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Error</source>
+        <translation>Virhe</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Could not read animated image file.</source>
+        <translation>Animoitua kuvatiedostoa ei voitu lukea.</translation>
+    </message>
+    <message>
+        <location line="+28"/>
         <location line="+3"/>
         <source>Post image</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisun kuva</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation type="unfinished"></translation>
+        <translation>Haluatko jakaa alkuperäisen kuvan ja linkittää siihen?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet jo lisännyt linkin.&lt;br /&gt;Haluatko korvata sen?</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>No clipboard image found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Leikepöydältä ei löytynyt kuvaa.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no image data in the clipboard to paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Leikepöydällä ei ole liitettävää kuvadataa</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Close this window?</source>
-        <translation type="unfinished"></translation>
+        <translation>Suljetaanko tämä ikkuna?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation type="unfinished"></translation>
+        <translation>Haluatko varmasti hylätä julkaisusi?</translation>
     </message>
     <message>
-        <location line="-196"/>
+        <location line="-245"/>
         <source>Please add a Title</source>
         <translation>Ole hyvä ja lisää otsikko</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.ui" line="+14"/>
         <source>Create a Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo julkaisu</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Preview</source>
-        <translation type="unfinished">Esikatselu</translation>
+        <translation>Esikatselu</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Add Picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää kuva</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Post size is limited to 32 KB, pictures will be downscaled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaisun koko on rajoitettu 32 kilotavuun, kuvia pienennetään.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste image from clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä kuva leikepöydältä</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste Picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä kuva</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Remove image</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista kuva</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Url</source>
-        <translation type="unfinished"></translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Post as</source>
-        <translation type="unfinished">Lähetä</translation>
+        <translation>Lähettäjänä</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+28"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Image</source>
-        <translation type="unfinished">Kuva</translation>
+        <translation>Kuva</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>You are submitting a post. The key to a successful submission is interesting content and a descriptive title.</source>
-        <translation type="unfinished"></translation>
+        <translation>Olet lähettämässä julkaisua. Onnistuneen julkaisun avain on kiinnostava sisältö ja kuvaava otsikko.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -17083,48 +18160,48 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>PostedDialog</name>
     <message>
-        <location filename="../gui/Posted/PostedDialog.cpp" line="+101"/>
+        <location filename="../gui/Posted/PostedDialog.cpp" line="+106"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Keskustelupalstat&lt;/h1&gt;&lt;p&gt;Keskustelupalstat-palvelun avulla voit jakaa kuvia, blogikirjoituksia ja internetlinkkejä, jotka leviävät Retroshare-solmujen kesken kuten foorumit ja   kanavat&lt;/p&gt;&lt;p&gt;Tilaajat voivat kommentoida julkaisuja. Nostojärjestelmä antaa myös mahdollisuuden   korostaa tärkeitä linkkejä.&lt;/p&gt;&lt;p&gt;Jaettaville linkeille ei ole rajoituksia. Ole varovainen napsauttaessasi niitä.&lt;/p&gt;&lt;p&gt;Keskustelupalstoja säilytetään %2 päivää ja synkronoidaan viimeisten %3 päivän ajalta, ellet muuta tätä.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Create Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo keskustelupalsta</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Omat keskustelupalstat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribed Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilatut keskustelupalstat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Popular Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Suositut keskustelupalstat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Muut keskustelupalstat</translation>
     </message>
 </context>
 <context>
     <name>PostedGroupDialog</name>
     <message>
-        <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+76"/>
+        <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+75"/>
         <source>Create New Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo uusi keskustelupalsta</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -17134,40 +18211,40 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalsta</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa keskustelupalstaa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Päivitä keskustelupalsta</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Board Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää keskustelupalstan ylläpitäjiä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Board Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse keskustelupalstan ylläpitäjät</translation>
     </message>
 </context>
 <context>
     <name>PostedGroupItem</name>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.ui" line="+225"/>
+        <location filename="../gui/feeds/PostedGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin toiminta</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -17177,16 +18254,16 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation type="unfinished">Aloita tilaus</translation>
+        <translation>Aloita tilaus</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+220"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -17196,24 +18273,24 @@ p, li { white-space: pre-wrap; }
         <translation>Poista kohde</translation>
     </message>
     <message>
-        <location line="+33"/>
+        <location line="+71"/>
         <source>Board Description</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstan kuvaus</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ladataan...</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+97"/>
         <source>Never</source>
-        <translation type="unfinished">Ei koskaan</translation>
+        <translation>Ei koskaan</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>New Board</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi keskustelupalsta</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -17229,49 +18306,49 @@ p, li { white-space: pre-wrap; }
         <translation>0</translation>
     </message>
     <message>
-        <location line="+371"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+630"/>
+        <location line="+370"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
         <source>Comments</source>
         <translation>Kommentit</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PostedItem.cpp" line="-215"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="-213"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation type="unfinished">Näytä kirjoittaja Ihmiset-välilehdellä</translation>
+        <translation>Näytä kirjoittaja Ihmiset-välilehdellä</translation>
     </message>
     <message>
         <location line="+60"/>
-        <location line="+157"/>
+        <location line="+155"/>
         <source>Comment</source>
         <translation>Kommentti</translation>
     </message>
     <message>
-        <location line="-153"/>
+        <location line="-151"/>
         <source>Comments </source>
-        <translation type="unfinished">Kommentit</translation>
+        <translation>Kommentit </translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Tämän viestin kirjoittaja (tunnisteella %1) on pannassa.&lt;/b&gt;</translation>
     </message>
     <message>
-        <location line="+80"/>
+        <location line="+78"/>
         <source>Click to view Picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Napsauta nähdäksesi kuvan</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Hide</source>
-        <translation type="unfinished">Piilota</translation>
+        <translation>Piilota</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PostedItem.ui" line="-396"/>
+        <location filename="../gui/Posted/PostedItem.ui" line="-395"/>
         <source>Vote up</source>
         <translation>Äänestä ylös</translation>
     </message>
@@ -17281,7 +18358,7 @@ p, li { white-space: pre-wrap; }
         <translation>Äänestä alas</translation>
     </message>
     <message>
-        <location line="+431"/>
+        <location line="+430"/>
         <source>Set as read and remove item</source>
         <translation>Merkitse luetuksi ja poista kohde</translation>
     </message>
@@ -17303,18 +18380,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Posted by</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähettäjä</translation>
     </message>
     <message>
         <location line="+87"/>
         <location filename="../gui/Posted/PostedItem.cpp" line="+6"/>
         <source>Expand</source>
-        <translation type="unfinished">Laajenna</translation>
+        <translation>Laajenna</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -17324,12 +18401,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+56"/>
         <source>Share</source>
-        <translation type="unfinished">Jaa</translation>
+        <translation>Jaa</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Notes</source>
-        <translation type="unfinished">Huomiot</translation>
+        <translation>Huomiot</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -17339,12 +18416,172 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+49"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PostedItem.cpp" line="-342"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="-340"/>
         <source>Loading</source>
         <translation>Ladataan</translation>
+    </message>
+</context>
+<context>
+    <name>PostedListWidget</name>
+    <message>
+        <location filename="../gui/Posted/PostedListWidget.ui" line="+14"/>
+        <source>Form</source>
+        <translation>Lomake</translation>
+    </message>
+    <message>
+        <location line="+74"/>
+        <source>Create Post</source>
+        <translation>Luo julkaisu</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Valitse lajittelu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Hot</source>
+        <translation>Suosittu</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>New</source>
+        <translation>Uusi</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Top</source>
+        <translation>Parhaat</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source>Classic view</source>
+        <translation>Perinteinen näkymä</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Card View</source>
+        <translation>Korttinäkymä</translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Previous</source>
+        <translation>Edellinen</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>1-10</source>
+        <translation>1-10</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Next</source>
+        <translation>Seur.</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Äänestettäessä käytettävä oletushenkilöllisyys&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+37"/>
+        <source>Board Details</source>
+        <translation>Keskustelupalstan tiedot</translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>Popularity</source>
+        <translation>Suosio</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>0</source>
+        <translation>0</translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>Posts</source>
+        <translation>Viestejä</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Created</source>
+        <translation>Luotu</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location line="+20"/>
+        <location line="+23"/>
+        <source>unknown</source>
+        <translation>tuntematon</translation>
+    </message>
+    <message>
+        <location line="-30"/>
+        <source>Administrator:</source>
+        <translation>Ylläpitäjä:</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Distribution:</source>
+        <translation>Jakelu:</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Last Post:</source>
+        <translation>Viimeisin julkaisu:</translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>TextLabel</source>
+        <translation>TextLabel</translation>
+    </message>
+    <message>
+        <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"/>
+        <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
+        <translation>&lt;p&gt;Linkkien tilaaminen kerää tilaamiltasi ystäviltä 	                                        saatavilla olevat julkaisut ja tekee 	                                        linkit näkyviksi kaikille muille ystäville.&lt;/p&gt;&lt;p&gt;Voit myöhemmin lopettaa tilauksen vasemmalla olevan linkkiluettelon pikavalikosta.&lt;/p&gt;</translation>
+    </message>
+    <message>
+        <location line="+238"/>
+        <source>RetroShare</source>
+        <translation>Retroshare</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Please create or choose a default identity to use for voting</source>
+        <translation>Luo tai valitse äänestyksessä käytettävä oletushenkilöllisyys</translation>
+    </message>
+    <message>
+        <location line="+88"/>
+        <source>Never</source>
+        <translation>Ei koskaan</translation>
+    </message>
+    <message>
+        <location line="+24"/>
+        <source>Public</source>
+        <translation>Julkinen</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Restricted to members of circle &quot;</source>
+        <translation>Rajoitettu piirin jäseniin &quot;</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Restricted to members of circle </source>
+        <translation>Rajoitettu piirin jäseniin </translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Your eyes only</source>
+        <translation>Vain sinulle</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>You and your friend nodes</source>
+        <translation>Sinä ja ystäväsolmusi</translation>
     </message>
 </context>
 <context>
@@ -17352,37 +18589,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.ui" line="+14"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Details</source>
-        <translation type="unfinished">Tiedot</translation>
+        <translation>Tiedot</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Board Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstan tiedot</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Datakohteiden (mukaan lukien julkaisut, kommentit ja äänet) enimmäismäärä ystäväsolmuissa.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Items (at friends):</source>
-        <translation type="unfinished"></translation>
+        <translation>Kohteet (ystävillä):</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation type="unfinished">Ylläpitäjä:</translation>
+        <translation>Ylläpitäjä:</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -17390,271 +18627,276 @@ p, li { white-space: pre-wrap; }
         <location line="+88"/>
         <location line="+46"/>
         <source>unknown</source>
-        <translation type="unfinished">tuntematon</translation>
+        <translation>tuntematon</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Distribution:</source>
-        <translation type="unfinished">Jakelu:</translation>
+        <translation>Jakelu:</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>Last activity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin toiminta:</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Luotu</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Popularity:</source>
-        <translation type="unfinished"></translation>
+        <translation>Suosio:</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>Sync period:</source>
-        <translation type="unfinished"></translation>
+        <translation>Synkronointijakso:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Number of subscribed friend nodes</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilanneiden ystäväsolmujen määrä</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>Posts</source>
-        <translation type="unfinished">Viestejä</translation>
+        <translation>Viestejä</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Create Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo julkaisu</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Valitse lajittelu&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>New</source>
-        <translation type="unfinished">Uusi</translation>
+        <translation>Uusi</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation type="unfinished">Ylimmäiseksi</translation>
+        <translation>Parhaat</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Hot</source>
-        <translation type="unfinished">Suosittu</translation>
+        <translation>Suosittu</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Search</source>
-        <translation type="unfinished">Haku</translation>
+        <translation>Haku</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Classic view</source>
-        <translation type="unfinished"></translation>
+        <translation>Perinteinen näkymä</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation type="unfinished">Edellinen</translation>
+        <translation>Edellinen</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation type="unfinished">1-10</translation>
+        <translation>1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation type="unfinished">Seur.</translation>
+        <translation>Seur.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Äänestettäessä käytettävä oletushenkilöllisyys&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+266"/>
+        <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"/>
         <source>No files in this post, or no post selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Tässä julkaisussa ei ole tiedostoja tai julkaisua ei ole valittu</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>No posts available in this board</source>
-        <translation type="unfinished"></translation>
+        <translation>Tällä keskustelupalstalla ei ole julkaisuja</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Click to switch to card view</source>
-        <translation type="unfinished"></translation>
+        <translation>Napsauta vaihtaaksesi korttinäkymään</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Click to switch to compact view</source>
-        <translation type="unfinished"></translation>
+        <translation>Napsauta vaihtaaksesi tiiviiseen näkymään</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Empty</source>
-        <translation type="unfinished">Tyhjä</translation>
+        <translation>Tyhjä</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Copy RetroShare Link</source>
-        <translation type="unfinished">Kopioi Retroshare-linkki</translation>
+        <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Copy http Link</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi http-linkki</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show author in People tab</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä kirjoittaja Ihmiset-välilehdellä</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Edit</source>
-        <translation type="unfinished">Muokkaa</translation>
+        <translation>Muokkaa</translation>
     </message>
     <message>
         <location line="+127"/>
         <location line="+32"/>
         <source>information</source>
-        <translation type="unfinished">tietoa</translation>
+        <translation>tietoa</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>Retroshare-linkki kopioitiin leikepöydälle.</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+32"/>
         <source>Link creation error</source>
-        <translation type="unfinished"></translation>
+        <translation>Linkin luontivirhe</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished"></translation>
+        <translation>Linkkiä ei voitu luoda: </translation>
     </message>
     <message>
         <location line="+318"/>
         <source>[No name]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Nimetön]</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Subscribed</source>
-        <translation type="unfinished">Tilattu</translation>
+        <translation>Tilattu</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribe</source>
-        <translation type="unfinished">Aloita tilaus</translation>
+        <translation>Aloita tilaus</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Never</source>
-        <translation type="unfinished">Ei koskaan</translation>
+        <translation>Ei koskaan</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation type="unfinished">5 päivää</translation>
+        <translation>5 päivää</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation type="unfinished">2 viikkoa</translation>
+        <translation>2 viikkoa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation type="unfinished">1 kuukausi</translation>
+        <translation>1 kuukausi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation type="unfinished"></translation>
+        <translation>3 kuukautta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation type="unfinished"></translation>
+        <translation>6 kuukautta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation type="unfinished">1 vuosi</translation>
+        <translation>1 vuosi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>3 years</source>
+        <translation>3 vuotta</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>5 years</source>
+        <translation>5 vuotta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation type="unfinished"></translation>
+        <translation>toistaiseksi</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation type="unfinished">Tuntematon</translation>
+        <translation>Tuntematon</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Public</source>
-        <translation type="unfinished">Julkinen</translation>
+        <translation>Julkinen</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation type="unfinished">Rajoitettu piirin jäseniin &quot;</translation>
+        <translation>Rajoitettu piirin jäseniin &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Rajoitettu piirin jäseniin</translation>
+        <translation>Rajoitettu piirin jäseniin </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation type="unfinished">Vain silmillesi</translation>
+        <translation>Vain sinulle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation type="unfinished">Sinä ja ystäväsolmusi</translation>
+        <translation>Sinä ja ystäväsolmusi</translation>
     </message>
     <message>
-        <location line="+181"/>
-        <source>No Channel Selected</source>
-        <translation type="unfinished">Ei kanavaa valittuna</translation>
-    </message>
-    <message>
-        <location line="+67"/>
+        <location line="+62"/>
         <source>Could not vote</source>
-        <translation type="unfinished"></translation>
+        <translation>Äänestys epäonnistui</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation type="unfinished"></translation>
+        <translation>Äänestettäessä tapahtui virhe: </translation>
     </message>
 </context>
 <context>
@@ -17667,12 +18909,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/PostedPage.cpp" line="+33"/>
         <source>Open each board in a new tab</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaa jokainen keskustelupalsta uudessa välilehdessä</translation>
     </message>
     <message>
         <location filename="../gui/settings/PostedPage.h" line="+43"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstat</translation>
     </message>
 </context>
 <context>
@@ -17680,22 +18922,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"/>
         <source>Board Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstan julkaisu</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>You have %1 new board posts</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 uutta keskustelupalstan julkaisua</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new board post</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 uusi keskustelupalstan julkaisu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new board post</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 uusi keskustelupalstan julkaisu</translation>
     </message>
 </context>
 <context>
@@ -17737,6 +18979,105 @@ p, li { white-space: pre-wrap; }
     </message>
 </context>
 <context>
+    <name>ProfileEdit</name>
+    <message>
+        <location filename="../gui/unfinished/profile/ProfileEdit.ui" line="+14"/>
+        <source>Profile Edit</source>
+        <translation>Profiilin muokkaus</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>Profile</source>
+        <translation>Profiili</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Category</source>
+        <translation>Luokka</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Thoughts</source>
+        <translation>Ajatuksia</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Edit Profile Category</source>
+        <translation>Muokkaa profiilin luokkaa</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Birthday</source>
+        <translation>Syntymäpäivä</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>School</source>
+        <translation>Koulu</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>University</source>
+        <translation>Yliopisto</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Phone Number</source>
+        <translation>Puhelinnumero</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Favourite Books</source>
+        <translation>Suosikkikirjat</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Favourite Music</source>
+        <translation>Suosikkimusiikki</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Favourite Films</source>
+        <translation>Suosikkielokuvat</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>or Custom Entry</source>
+        <translation>tai oma merkintä</translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>Add Entry</source>
+        <translation>Lisää merkintä</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <location line="+11"/>
+        <source>Move</source>
+        <translation>Siirrä</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <source>Close Editor</source>
+        <translation>Sulje muokkain</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/profile/ProfileEdit.cpp" line="+49"/>
+        <source>Remove Profile Entry</source>
+        <translation>Poista profiilimerkintä</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Move Profile Entry Up</source>
+        <translation>Siirrä profiilimerkintää ylös</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Move Profile Entry Down</source>
+        <translation>Siirrä profiilimerkintää alas</translation>
+    </message>
+</context>
+<context>
     <name>ProfileManager</name>
     <message>
         <location filename="../gui/profile/ProfileManager.ui" line="+23"/>
@@ -17755,7 +19096,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Valitse alla olevasta luettelosta Retroshare-solmun avain käytettäväksi toisella tietokoneella ja paina &amp;quot;Vie valittu avain&amp;quot;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Luodaksesi uuden sijainnin toiselle tietokoneelle valitse kirjautumisikkunassa henkilöllisyyksien hallinta. Sieltä voit tuoda avaintiedoston ja luoda avaimelle uuden sijainnin. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Uuden solmun luominen samalla avaimella antaa ystäväsolmujesi hyväksyä sinut automaattisesti.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -17861,6 +19210,119 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location filename="../gui/profile/ProfileManager.cpp" line="-12"/>
         <source>You can use it now to create a new node.</source>
         <translation>Voit käyttää sitä nyt luodaksesi uuden solmun.</translation>
+    </message>
+</context>
+<context>
+    <name>ProfileView</name>
+    <message>
+        <location filename="../gui/unfinished/profile/ProfileView.ui" line="+14"/>
+        <source>Profile View</source>
+        <translation>Profiilinäkymä</translation>
+    </message>
+    <message>
+        <location line="+46"/>
+        <location line="+183"/>
+        <source>Name</source>
+        <translation>Nimi</translation>
+    </message>
+    <message>
+        <location line="-165"/>
+        <source>Peer ID</source>
+        <translation>Vertaisen tunniste</translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Last Post:</source>
+        <translation>Viimeisin julkaisu:</translation>
+    </message>
+    <message>
+        <location line="+42"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profiili&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+24"/>
+        <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"/>
+        <source>Edit Profile</source>
+        <translation>Muokkaa profiilia</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <source>Category</source>
+        <translation>Luokka</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Thoughts</source>
+        <translation>Ajatuksia</translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Favourite Files</source>
+        <translation>Suosikkitiedostot</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Size</source>
+        <translation>Koko</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Hash</source>
+        <translation>Tiiviste</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Close Profile</source>
+        <translation>Sulje profiili</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/profile/ProfileView.cpp" line="-22"/>
+        <source>Clear Photo</source>
+        <translation>Poista valokuva</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Change Photo</source>
+        <translation>Vaihda valokuva</translation>
+    </message>
+    <message>
+        <location line="+40"/>
+        <source>Remove Favourite</source>
+        <translation>Poista suosikeista</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Clear Favourites</source>
+        <translation>Tyhjennä suosikit</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Download File</source>
+        <translation>Lataa tiedosto</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Download All</source>
+        <translation>Lataa kaikki</translation>
+    </message>
+    <message>
+        <location line="+62"/>
+        <source>RetroShare</source>
+        <translation>Retroshare</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Error : cannot get peer details.</source>
+        <translation>Virhe : vertaisen tietoja ei saada.</translation>
     </message>
 </context>
 <context>
@@ -17983,58 +19445,58 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location line="-308"/>
         <source>GroupLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>GroupLabel</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>IDLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>IDLabel</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>From:</source>
-        <translation type="unfinished">Lähettäjä:</translation>
+        <translation>Lähettäjä:</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Head</source>
-        <translation type="unfinished"></translation>
+        <translation>Otsake</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Head Shot</source>
-        <translation type="unfinished"></translation>
+        <translation>Otsakekuva</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation type="unfinished"></translation>
+        <translation>Vastauksen tunnelma: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No Sentiment</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei tunnelmaa</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation type="unfinished">Myönteinen</translation>
+        <translation>Myönteinen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Neutral</source>
-        <translation type="unfinished">Neutraali</translation>
+        <translation>Neutraali</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation type="unfinished">Kielteinen</translation>
+        <translation>Kielteinen</translation>
     </message>
     <message>
         <location line="+35"/>
-        <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+172"/>
+        <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+178"/>
         <source>Whats happening?</source>
-        <translation type="unfinished"></translation>
+        <translation>Mitä tapahtuu?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -18046,27 +19508,27 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+4"/>
         <location line="+4"/>
         <source>Drag and Drop Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Vedä ja pudota kuva</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove all images</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista kaikki kuvat</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Clear Display As</source>
-        <translation type="unfinished"></translation>
+        <translation>Tyhjennä &quot;Näytä nimellä&quot;</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Add Picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää kuva</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -18076,42 +19538,47 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Reply to Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Vastaa pulssiin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pulse your reply</source>
-        <translation type="unfinished"></translation>
+        <translation>Pulssita vastauksesi</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Republish Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise pulssi uudelleen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Like Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Tykkää pulssista</translation>
     </message>
     <message>
-        <location line="+357"/>
+        <location line="+17"/>
+        <source>Loading...</source>
+        <translation>Ladataan...</translation>
+    </message>
+    <message>
+        <location line="+371"/>
         <source>Hide Pictures</source>
-        <translation type="unfinished"></translation>
+        <translation>Piilota kuvat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Pictures</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää kuvia</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Load Picture File</source>
-        <translation type="unfinished">Lataa kuvatiedosto</translation>
+        <translation>Lataa kuvatiedosto</translation>
     </message>
 </context>
 <context>
@@ -18119,7 +19586,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location filename="../gui/TheWire/PulseMessage.ui" line="+14"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -18127,7 +19594,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+19"/>
         <location line="+19"/>
         <source>Click to view picture</source>
-        <translation type="unfinished"></translation>
+        <translation>Napsauta nähdäksesi kuvan</translation>
     </message>
     <message>
         <location line="-54"/>
@@ -18135,7 +19602,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <location line="+19"/>
         <location line="+19"/>
         <source>Image</source>
-        <translation type="unfinished">Kuva</translation>
+        <translation>Kuva</translation>
     </message>
 </context>
 <context>
@@ -18143,74 +19610,84 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"/>
         <source>icn</source>
-        <translation type="unfinished"></translation>
+        <translation>icn</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>retweeted</source>
-        <translation type="unfinished"></translation>
+        <translation>jakoi uudelleen</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>REPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>VASTAA</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation type="unfinished"></translation>
+        <translation>JULKAISE UUDELLEEN</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation type="unfinished"></translation>
+        <translation>TYKKÄÄ</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation type="unfinished"></translation>
+        <translation>NÄYTÄ</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation type="unfinished"></translation>
+        <translation>SEURAA</translation>
     </message>
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation type="unfinished"></translation>
+        <translation> vastaustilastoja varten </translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="+35"/>
+        <source>Toggle Message Read Status</source>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>New</source>
+        <translation>Uusi</translation>
+    </message>
+    <message>
+        <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  13. huhtik. ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+37"/>
+        <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Otsake&lt;/p&gt;&lt;p&gt;kuva&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Vastaus käyttäjälle @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -18218,197 +19695,233 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
     <message>
         <location filename="../gui/TheWire/PulseTopLevel.ui" line="+123"/>
         <source>retweeted</source>
-        <translation type="unfinished"></translation>
+        <translation>jakoi uudelleen</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>open Parent Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>avaa ylempi pulssi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW PARENT</source>
-        <translation type="unfinished"></translation>
+        <translation>NÄYTÄ YLEMPI</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>follow Parent Group</source>
-        <translation type="unfinished"></translation>
+        <translation>seuraa ylempää ryhmää</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
-        <location line="+79"/>
+        <location line="+86"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+19"/>
+        <location line="+96"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+32"/>
+        <location line="-19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Otsake&lt;/p&gt;&lt;p&gt;kuva&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="-106"/>
         <source>open Group</source>
-        <translation type="unfinished"></translation>
+        <translation>avaa ryhmä</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW GROUP</source>
-        <translation type="unfinished"></translation>
+        <translation>NÄYTÄ RYHMÄ</translation>
     </message>
     <message>
-        <location line="+41"/>
+        <location line="+71"/>
+        <source>Toggle Message Read Status</source>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
+    </message>
+    <message>
+        <location line="+58"/>
+        <source>New</source>
+        <translation>Uusi</translation>
+    </message>
+    <message>
+        <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3.58 · 13. huhtik. 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Vastaukset&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Uudelleenjulkaisut&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Tykkäykset&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>REPLY</source>
-        <translation type="unfinished"></translation>
+        <translation>VASTAA</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation type="unfinished"></translation>
+        <translation>JULKAISE UUDELLEEN</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation type="unfinished"></translation>
+        <translation>TYKKÄÄ</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation type="unfinished"></translation>
+        <translation>NÄYTÄ</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+47"/>
+        <source>COPY LINK</source>
+        <translation>KOPIOI LINKKI</translation>
+    </message>
+    <message>
+        <location line="+70"/>
         <source>FOLLOW</source>
-        <translation type="unfinished"></translation>
+        <translation>SEURAA</translation>
     </message>
 </context>
 <context>
     <name>PulseViewGroup</name>
     <message>
-        <location filename="../gui/TheWire/PulseViewGroup.ui" line="+104"/>
+        <location filename="../gui/TheWire/PulseViewGroup.ui" line="+116"/>
         <source>headshot</source>
-        <translation type="unfinished"></translation>
+        <translation>profiilikuva</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+136"/>
+        <location line="+157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3.58 · 13. huhtik. 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation type="unfinished"></translation>
+        <translation>Sijainti</translation>
     </message>
     <message>
-        <location line="-43"/>
+        <location line="-64"/>
         <source>Edit profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa profiilia</translation>
     </message>
     <message>
-        <location line="+62"/>
+        <location line="+14"/>
+        <source>COPY LINK</source>
+        <translation>KOPIOI LINKKI</translation>
+    </message>
+    <message>
+        <location line="+69"/>
         <source>Tag Line</source>
-        <translation type="unfinished"></translation>
+        <translation>Iskulause</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+34"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulssit&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Vastaukset&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Uudelleenjulkaisut&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Tykkäykset&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <location line="+34"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="-27"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Seurattavat&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+34"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Seuraajat&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>FOLLOW</source>
-        <translation type="unfinished"></translation>
+        <translation>SEURAA</translation>
     </message>
 </context>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../gui/MainWindow.cpp" line="+325"/>
-        <location filename="../gui/RetroShareLink.cpp" line="+1642"/>
+        <location filename="../gui/MainWindow.cpp" line="+402"/>
+        <location filename="../gui/RetroShareLink.cpp" line="+1790"/>
         <source>Confirmation</source>
         <translation>Vahvistus</translation>
     </message>
@@ -18418,7 +19931,7 @@ ja käyttää &quot;Tuo&quot;-painiketta ladataksesi sen</translation>
         <translation>Haluatko, että järjestelmäsi käsittelee linkin?</translation>
     </message>
     <message>
-        <location filename="../gui/RetroShareLink.cpp" line="-737"/>
+        <location filename="../gui/RetroShareLink.cpp" line="-810"/>
         <source>Click to add this RetroShare cert to your PGP keyring
 and open the Make Friend Wizard.
 </source>
@@ -18427,7 +19940,7 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
 </translation>
     </message>
     <message>
-        <location line="+733"/>
+        <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
         <translation>Varoitus: Retroshare on pyytämässä järjestelmääsi avaamaan tämän tiedoston.</translation>
     </message>
@@ -18437,7 +19950,7 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
         <translation>Ennen kuin teet niin, varmista ettei tämä tiedosto sisällä haitallista suoritettavaa koodia.</translation>
     </message>
     <message>
-        <location line="+78"/>
+        <location line="+79"/>
         <source>Identity added to People</source>
         <translation>Henkilöllisyys lisätty Ihmisiin</translation>
     </message>
@@ -18457,7 +19970,7 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
         <translation>Henkilöllisyyttä ei lisätty Ihmisiin. Jokin virhe tapahtui. Linkki on todennäköisesti vioittunut.</translation>
     </message>
     <message>
-        <location line="+85"/>
+        <location line="+101"/>
         <source>%1 of %2 RetroShare link processed.</source>
         <translation>%1 Retroshare-linkistä käsitelty, %2 jäljellä.</translation>
     </message>
@@ -18567,6 +20080,26 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
         <translation>Kanavaviestejä ei löydetty</translation>
     </message>
     <message>
+        <location line="+7"/>
+        <source>Wire not found</source>
+        <translation>Wireä ei löytynyt</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Wires not found</source>
+        <translation>Wirejä ei löytynyt</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Wire message not found</source>
+        <translation>Wire-viestiä ei löytynyt</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Wire messages not found</source>
+        <translation>Wire-viestejä ei löytynyt</translation>
+    </message>
+    <message>
         <location line="+17"/>
         <source>Posted not found</source>
         <translation>Lähetettyä ei löytynyt</translation>
@@ -18587,12 +20120,12 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
         <translation>Vastaanottajaa ei hyväksytty</translation>
     </message>
     <message>
-        <location line="-932"/>
+        <location line="-1032"/>
         <source>Click to browse/download this file collection</source>
         <translation>Napsauta selataksesi/ladataksesi tämän tiedostokokoelman</translation>
     </message>
     <message>
-        <location line="+163"/>
+        <location line="+185"/>
         <source>%1 (%2)</source>
         <translation>%1 (%2)</translation>
     </message>
@@ -18607,7 +20140,7 @@ ja avataksesi aputoiminnon ystävän lisäämiseksi
         <translation>%1 (%2 tiedostoa, %3)</translation>
     </message>
     <message>
-        <location line="+743"/>
+        <location line="+821"/>
         <source>Recipients not accepted</source>
         <translation>Vastaanottajia ei hyväksytty</translation>
     </message>
@@ -18649,22 +20182,7 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>Tulos</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="+1388"/>
-        <source>Unable to make path</source>
-        <translation>Polun luominen epäonnistui</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>Unable to make path:</source>
-        <translation>Polun luominen epäonnistui:</translation>
-    </message>
-    <message>
-        <location filename="../gui/common/RsCollection.cpp" line="+306"/>
-        <source>Failed to process collection file</source>
-        <translation>Kokoelmatiedoston käsittely epäonnistui</translation>
-    </message>
-    <message>
-        <location filename="../gui/elastic/elnode.cpp" line="+370"/>
+        <location filename="../gui/elastic/elnode.cpp" line="+376"/>
         <source>Deny friend</source>
         <translation>Torju ystävä</translation>
     </message>
@@ -18675,6 +20193,7 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
     </message>
     <message>
         <location line="+2"/>
+        <location filename="../gui/People/IdentityItem.cpp" line="+124"/>
         <source>Peer details</source>
         <translation>Vertaisen tiedot</translation>
     </message>
@@ -18684,7 +20203,17 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>Tiedostopyyntö peruttu</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="+269"/>
+        <location filename="../main.cpp" line="+137"/>
+        <source>Retroshare commandline arguments</source>
+        <translation>Retrosharen komentoriviparametrit</translation>
+    </message>
+    <message>
+        <location line="+258"/>
+        <source>Display this help</source>
+        <translation>Näytä tämä ohje</translation>
+    </message>
+    <message>
+        <location line="+52"/>
         <source>This version of RetroShare is using OpenPGP-SDK. As a side effect, it&apos;s not using the system shared PGP keyring, but has it&apos;s own keyring shared by all RetroShare instances. &lt;br&gt;&lt;br&gt;You do not appear to have such a keyring, although PGP keys are mentioned by existing RetroShare accounts, probably because you just changed to this new version of the software.</source>
         <translation>Tämä Retrosharen versio käyttää OpenPGP-SDK:ta. Tämän takia se ei käytä järjestelmäjaettua PGP-avainketjua, vaan sillä on oma avainketjunsa jaettuna kaikkien käynnissä olevien Retrosharejen kanssa.&lt;br&gt;&lt;br&gt;Sinulla ei näytä olevan tällaista avainketjua, vaikka olemassaolevissa Retroshare-tileissä mainitaan PGP-avaimet. Tämä johtuu todennäköisesti siitä, että siirryit juuri ohjelman uudempaan versioon.</translation>
     </message>
@@ -18694,13 +20223,13 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>Valitse:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ok&lt;/b&gt; kopioidaksesi olemassaolevan avainnipun gnupg:stä (varmin tapa) &lt;/li&gt;&lt;li&gt;&lt;b&gt;Sulje tallentamatta&lt;/b&gt; aloittaaksesi tyhjästä uudella avainnipulla (ohjelma pyytää sinua luomaan uuden PGP-avaimen tai tuomaan aiemmin tallennetun PGP-avainparin). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Peru&lt;/b&gt; lopettaaksesi ja takoaksesi avainnipun itse (tarvitset PGP-taitoja)&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location line="+31"/>
-        <location line="+79"/>
+        <location line="+33"/>
+        <location line="+90"/>
         <source>RetroShare</source>
         <translation>Retroshare</translation>
     </message>
     <message>
-        <location line="-72"/>
+        <location line="-83"/>
         <source>Initialization failed. Wrong or missing installation of PGP.</source>
         <translation>Käynnistys epäonnistui. Väärä tai puuttuva PGP:n asennus.</translation>
     </message>
@@ -18710,14 +20239,14 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>Odottamaton virhe. Ole hyvä ja raportoi &apos;RsInit::InitRetroShare unexpected return code %1&apos;.</translation>
     </message>
     <message>
-        <location line="+67"/>
+        <location line="+78"/>
         <source>An unexpected error occured. Please report &apos;RsInit::InitRetroShare unexpected return code %1&apos;.</source>
         <translation>Odottamaton virhe. Ole hyvä ja raportoi &apos;RsInit::InitRetroShare unexpected return code %1&apos;.</translation>
     </message>
     <message>
-        <location line="+34"/>
+        <location line="+35"/>
         <source>Cannot start Tor Manager!</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-hallintaa ei voi käynnistää!</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -18731,14 +20260,16 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
     <message>
         <location line="+16"/>
         <source>Cannot start Tor</source>
-        <translation type="unfinished"></translation>
+        <translation>Toria ei voi käynnistää</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Sorry but Tor cannot be started on your system!
 
 The error reported is:&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitettavasti Toria ei voi käynnistää järjestelmässäsi!
+
+Ilmoitettu virhe:&quot;</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -18751,7 +20282,7 @@ The error reported is:&quot;</source>
         <translation>Piilotetun palvelun käynnistäminen ei ollut mahdollista.</translation>
     </message>
     <message>
-        <location filename="../rshare.cpp" line="+962"/>
+        <location filename="../rshare.cpp" line="+632"/>
         <location line="+7"/>
         <source>Multiple instances</source>
         <translation>Useita instansseja</translation>
@@ -18777,56 +20308,45 @@ Lukitustiedosto:
     <message>
         <location line="+5"/>
         <source>Old certificate</source>
-        <translation type="unfinished"></translation>
+        <translation>Vanha varmenne</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This node uses old certificate settings that are considered too weak by your current OpenSSL library version. You need to create a new node possibly using the same profile.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä solmu käyttää vanhoja varmenneasetuksia, joita nykyinen OpenSSL-kirjastoversiosi pitää liian heikkoina. Sinun täytyy luoda uusi solmu, mahdollisesti samalla profiililla.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor error</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-virhe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot run/configure Tor. Make sure it is installed on your system.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toria ei voi suorittaa/määrittää. Varmista, että se on asennettu järjestelmääsi.</translation>
     </message>
     <message>
-        <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-42"/>
+        <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
         <source>Distant peer has closed the chat</source>
         <translation>Etäinen vertainen sulki keskustelun.</translation>
     </message>
     <message>
-        <location line="+11"/>
+        <location line="+13"/>
         <source>Tunnel is pending</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunneli odottaa</translation>
     </message>
     <message>
-        <location line="+3"/>
+        <location line="+7"/>
         <source>(some undelivered messages)</source>
-        <translation type="unfinished"></translation>
+        <translation>(joitakin viestejä toimittamatta)</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="+12"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation type="unfinished"></translation>
+        <translation>Päästä päähän salattu keskustelu muodostettu</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollection.cpp" line="+0"/>
-        <source>The collection file %1 could not be opened.
-Reported error is: 
-
-%2</source>
-        <translation>Kokoelmatiedostoa %1 ei kyetty avaamaan.
-Virhe: 
-
-%2</translation>
-    </message>
-    <message>
-        <location filename="../gui/RetroShareLink.cpp" line="-978"/>
+        <location filename="../gui/RetroShareLink.cpp" line="-1078"/>
         <source>Click to send a private message to %1 (%2).</source>
         <translation>Lähetä yksityinen viesti henkilölle %1 (%2) painamalla tätä.</translation>
     </message>
@@ -18836,7 +20356,7 @@ Virhe:
         <translation>%1 (%2, ylimääräinen - lähde mukana)</translation>
     </message>
     <message>
-        <location line="+200"/>
+        <location line="+222"/>
         <source>Click this link to send a private message to %1 (%2)</source>
         <translation>Painamalla tätä linkkiä voit lähettää yksityisen viestin henkilölle %1 (%2)</translation>
     </message>
@@ -18846,29 +20366,29 @@ Virhe:
         <translation>Retrosharen varmenne (%1, @%2)</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/RttStatistics.cpp" line="+88"/>
+        <location filename="../gui/statistics/RttStatistics.cpp" line="+203"/>
         <source>secs</source>
         <translation>sekuntia</translation>
     </message>
     <message>
         <location filename="../gui/statistics/turtlegraph.h" line="+36"/>
         <source>TR up</source>
-        <translation type="unfinished"></translation>
+        <translation>TR ylös</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>TR dn</source>
-        <translation type="unfinished"></translation>
+        <translation>TR alas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Data up</source>
-        <translation type="unfinished"></translation>
+        <translation>Data ylös</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Data dn</source>
-        <translation type="unfinished"></translation>
+        <translation>Data alas</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18876,7 +20396,7 @@ Virhe:
         <translation>Datan lähetys</translation>
     </message>
     <message>
-        <location filename="../main.cpp" line="-320"/>
+        <location filename="../main.cpp" line="-379"/>
         <source>You appear to have nodes associated to DSA keys:</source>
         <translation>Sinulla näyttäisi olevan solmuja kytkettynä DSA-avaimiin:</translation>
     </message>
@@ -18886,7 +20406,7 @@ Virhe:
         <translation>Retroshare ei tällä hetkellä tue DSA-avaimia. Et voi käyttää näitä solmuja. Olemme pahoillamme. </translation>
     </message>
     <message>
-        <location filename="../gui/ChatLobbyWidget.cpp" line="+228"/>
+        <location filename="../gui/ChatLobbyWidget.cpp" line="+231"/>
         <source>enabled</source>
         <translation>käytössä</translation>
     </message>
@@ -18896,7 +20416,7 @@ Virhe:
         <translation>estetty</translation>
     </message>
     <message>
-        <location filename="../gui/settings/ServerPage.cpp" line="+739"/>
+        <location filename="../gui/settings/ServerPage.cpp" line="+743"/>
         <source>Move IP %1 to whitelist</source>
         <translation>Lisää IP %1 sallittujen luetteloon</translation>
     </message>
@@ -18912,7 +20432,7 @@ Virhe:
     </message>
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-287"/>
-        <location filename="../gui/Identity/IdDialog.cpp" line="-846"/>
+        <location filename="../gui/Identity/IdDialog.cpp" line="-935"/>
         <source>%1 seconds ago</source>
         <translation>%1 sekuntia sitten</translation>
     </message>
@@ -18985,8 +20505,8 @@ Tietoturva: ei nimettömiä tunnisteita</translation>
         <translation>Liity keskusteluhuoneeseen</translation>
     </message>
     <message>
-        <location filename="../gui/RetroShareLink.cpp" line="-201"/>
-        <location line="+199"/>
+        <location filename="../gui/RetroShareLink.cpp" line="-223"/>
+        <location line="+221"/>
         <source>This cert is malformed. Error code:</source>
         <translation>Tämä varmenne on virheellinen. Virhekoodi: </translation>
     </message>
@@ -19008,7 +20528,7 @@ Tietoturva: ei nimettömiä tunnisteita</translation>
         <translation>XML-tiedoston jäsentäminen epäonnistui!</translation>
     </message>
     <message>
-        <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="-83"/>
+        <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="-85"/>
         <source>Indefinitely</source>
         <translation>Toistaiseksi</translation>
     </message>
@@ -19041,6 +20561,16 @@ Tietoturva: ei nimettömiä tunnisteita</translation>
         <location line="+1"/>
         <source>1 year</source>
         <translation>1 vuosi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>3 years</source>
+        <translation>3 vuotta</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>5 years</source>
+        <translation>5 vuotta</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -19110,291 +20640,291 @@ Tietoturva: ei nimettömiä tunnisteita</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="-418"/>
         <source>Discovery</source>
-        <translation type="unfinished">Etsintä</translation>
+        <translation>Etsintä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat</source>
-        <translation type="unfinished">Keskustelu</translation>
+        <translation>Keskustelu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages</source>
-        <translation type="unfinished">Viestit</translation>
+        <translation>Viestit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Turtle</source>
-        <translation type="unfinished"></translation>
+        <translation>Turtle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heartbeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Heartbeat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedostonsiirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router</source>
-        <translation type="unfinished"></translation>
+        <translation>Globaali reititin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File database</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedostotietokanta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service info</source>
-        <translation type="unfinished"></translation>
+        <translation>Palvelun tiedot</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bandwidth control</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaistanleveyden hallinta</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Mail</source>
-        <translation type="unfinished">Posti</translation>
+        <translation>Posti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant mail</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäposti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service control</source>
-        <translation type="unfinished"></translation>
+        <translation>Palvelun hallinta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäkeskustelu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-tunneli</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ban list</source>
-        <translation type="unfinished"></translation>
+        <translation>Estolista</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+17"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node</source>
-        <translation type="unfinished">Solmu</translation>
+        <translation>Solmu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Address</source>
-        <translation type="unfinished">Osoite</translation>
+        <translation>Osoite</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>Status</source>
-        <translation type="unfinished">Tila</translation>
+        <translation>Tila</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>NXS</source>
-        <translation type="unfinished"></translation>
+        <translation>NXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identities</source>
-        <translation type="unfinished">Henkilöllisyydet</translation>
+        <translation>Henkilöllisyydet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Photo</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-valokuvat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Wiki</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS TheWire</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forums</source>
-        <translation type="unfinished"></translation>
+        <translation>Foorumit</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Boards</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Channels</source>
-        <translation type="unfinished">Kanavat</translation>
+        <translation>Kanavat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circles</source>
-        <translation type="unfinished">Piirit</translation>
+        <translation>Piirit</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reputation</source>
-        <translation type="unfinished">Maine</translation>
+        <translation>Maine</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Recogn</source>
-        <translation type="unfinished"></translation>
+        <translation>Recogn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Transport</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-kuljetus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>JSon API</source>
-        <translation type="unfinished"></translation>
+        <translation>JSon API</translation>
     </message>
     <message>
         <location line="+10"/>
-        <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+2"/>
-        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="-170"/>
+        <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+129"/>
         <location line="+12"/>
         <location line="+33"/>
+        <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+2"/>
         <source>Unknown</source>
         <translation>Tuntematon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmän ylläpitäjän allekirjoituksen luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmän ylläpitäjän allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmän kirjoittajan allekirjoituksen luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Ryhmän kirjoittajan allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin kirjoittajan allekirjoituksen luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Viestin kirjoittajan allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine group author signature check.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rutiininomainen ryhmän kirjoittajan allekirjoituksen tarkistus.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine message author signature check</source>
-        <translation type="unfinished"></translation>
+        <translation>Rutiininomainen viestin kirjoittajan allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat room signature validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskusteluhuoneen allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Globaalin reitittimen viestin tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Globaalin reitittimen viestin luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange validation for GXS tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-tunnelin DH-avaintenvaihdon tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange creation for GXS tunnel</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-tunnelin DH-avaintenvaihdon luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity from GXS sync</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi henkilöllisyys GXS-synkronoinnista</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New friend identity from discovery</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusi ystävän henkilöllisyys löytämisestä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity requested from friend node</source>
-        <translation type="unfinished"></translation>
+        <translation>Ystäväsolmulta pyydetty uusi henkilöllisyys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleinen allekirjoituksen tarkistus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleinen allekirjoituksen luonti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data decryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleinen tietojen salauksen purku</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Yleinen tietojen salaus</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circle membership checking</source>
-        <translation type="unfinished"></translation>
+        <translation>Piirin jäsenyyden tarkistus</translation>
     </message>
     <message>
-        <location filename="../gui/statusbar/hashingstatus.cpp" line="+25"/>
+        <location filename="../gui/statusbar/hashingstatus.cpp" line="-14"/>
         <source>Click to pause the hashing process</source>
         <translation>Napsauta keskeyttääksesi tiivisteen laskenta</translation>
     </message>
     <message>
-        <location line="+24"/>
+        <location line="-29"/>
         <source>[Hashing is paused]</source>
         <translation>[Tiivisteen laskenta keskeytetty]</translation>
     </message>
@@ -19404,72 +20934,112 @@ Tietoturva: ei nimettömiä tunnisteita</translation>
         <translation>Napsauta jatkaaksesi tiivisteen laskentaa</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="-44"/>
+        <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"/>
         <source>Idle</source>
-        <translation type="unfinished">Jouten</translation>
+        <translation>Jouten</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Virtual peers available</source>
-        <translation type="unfinished"></translation>
+        <translation>Virtuaalisia vertaisia saatavilla</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Passive</source>
-        <translation type="unfinished"></translation>
+        <translation>Passiivinen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active</source>
-        <translation type="unfinished">Aktiivinen</translation>
+        <translation>Aktiivinen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pyydetään vertaisia</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Never</source>
-        <translation type="unfinished">Ei koskaan</translation>
+        <translation>Ei koskaan</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tunnel OK</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunneli OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel active</source>
-        <translation type="unfinished"></translation>
+        <translation>Tunneli aktiivinen</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Client</source>
-        <translation type="unfinished"></translation>
+        <translation>Asiakas</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Server</source>
-        <translation type="unfinished"></translation>
+        <translation>Palvelin</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-82"/>
-        <location line="+13"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-69"/>
         <source>Missing channel post</source>
-        <translation type="unfinished"></translation>
+        <translation>Puuttuva kanavajulkaisu</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"/>
         <location line="+17"/>
         <source>[System]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Järjestelmä]</translation>
+    </message>
+    <message>
+        <location filename="../gui/common/RsCollection.cpp" line="+166"/>
+        <source>Unknown error</source>
+        <translation>Tuntematon virhe</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>No error</source>
+        <translation>Ei virhettä</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Error while openning file</source>
+        <translation>Virhe tiedostoa avattaessa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Collection file contains potentially harmful code</source>
+        <translation>Kokoelmatiedosto sisältää mahdollisesti haitallista koodia</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Invalid root node. RsCollection node was expected.</source>
+        <translation>Virheellinen juurisolmu. Odotettiin RsCollection-solmua.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>XML parsing error in collection file</source>
+        <translation>XML-jäsennysvirhe kokoelmatiedostossa</translation>
+    </message>
+    <message>
+        <location filename="../gui/People/CircleItem.cpp" line="+154"/>
+        <source>Group details</source>
+        <translation>Ryhmän tiedot</translation>
+    </message>
+    <message>
+        <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
+        <source>Chat this peer</source>
+        <translation>Keskustele tämän vertaisen kanssa</translation>
     </message>
 </context>
 <context>
     <name>QuickStartWizard</name>
     <message>
         <location filename="../gui/QuickStartWizard.ui" line="+29"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+29"/>
         <source>Quick Start Wizard</source>
         <translation>Ohjattu pika-aloitus</translation>
     </message>
@@ -19515,6 +21085,9 @@ p, li { white-space: pre-wrap; }
         <location line="+271"/>
         <location line="+242"/>
         <location line="+119"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+61"/>
+        <location line="+140"/>
+        <location line="+161"/>
         <source>Next &gt;</source>
         <translation>Seuraava &gt;</translation>
     </message>
@@ -19524,6 +21097,9 @@ p, li { white-space: pre-wrap; }
         <location line="+242"/>
         <location line="+119"/>
         <location line="+223"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="-291"/>
+        <location line="+140"/>
+        <location line="+161"/>
         <source>Exit</source>
         <translation>Lopeta</translation>
     </message>
@@ -19598,6 +21174,9 @@ p, li { white-space: pre-wrap; }
         <location line="+242"/>
         <location line="+119"/>
         <location line="+223"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="-178"/>
+        <location line="+161"/>
+        <location line="+255"/>
         <source>&lt; Back</source>
         <translation>&lt; Takaisin</translation>
     </message>
@@ -19622,32 +21201,38 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+50"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="-153"/>
         <source>Directory</source>
         <translation>Hakemisto</translation>
     </message>
     <message>
         <location line="+5"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+5"/>
         <location filename="../gui/QuickStartWizard.cpp" line="+306"/>
         <source>Network Wide</source>
         <translation>Verkon laajuinen</translation>
     </message>
     <message>
         <location line="+5"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+5"/>
         <source>Browseable</source>
         <translation>Selattavissa</translation>
     </message>
     <message>
         <location line="+10"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+17"/>
         <source>Add</source>
         <translation>Lisää</translation>
     </message>
     <message>
         <location line="+7"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+7"/>
         <source>Remove</source>
         <translation>Poista</translation>
     </message>
     <message>
         <location line="+33"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="-16"/>
         <source>Automatically share incoming directory (Recommended)</source>
         <translation>Jaa saapuvien hakemisto automaattisesti (suositeltavaa)</translation>
     </message>
@@ -19669,7 +21254,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>List View</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelonäkymä</translation>
     </message>
     <message>
         <location line="+135"/>
@@ -19729,6 +21314,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+65"/>
+        <location filename="../gui/QuickStartWizard2.ui" line="+142"/>
         <source>Finish</source>
         <translation>Valmis</translation>
     </message>
@@ -19783,11 +21369,229 @@ p, li { white-space: pre-wrap; }
         <source>Do you really want to stop sharing this directory ?</source>
         <translation>Haluatko todella lopettaa tämän hakemiston jakamisen?</translation>
     </message>
+    <message>
+        <location filename="../gui/QuickStartWizard2.ui" line="-502"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Welcome to RetroShare.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;The QuickStart wizard helps you get started with RetroShare.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;This Wizard helps you &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Add Friends&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; and &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Add Shared Folders&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You can restart the Wizard at anytime from the Toolbar.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Click Exit to close the wizard at any time.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Help I don&apos;t know what I&apos;m doing! Someone just sent me a link...&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Firstly, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Don&apos;t Panic... &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare is easy to use. Most things are handled automatically for you.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare is a &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Secure Social Network&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; which allows you to privately share stuff with your friends. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Follow the Instructions on each page of this wizard to setup Retroshare. (Click the &amp;quot;Next&amp;quot; Button!)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retroshare References&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Tervetuloa RetroShareen.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ei kysymyksiä, ei rajoja, puhdasta yksityisyyttä. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Pika-aloitusohjattu auttaa sinua aloittamaan RetroSharen käytön.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Tämä ohjattu toiminto auttaa sinua &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;lisäämään ystäviä&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; ja &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;lisäämään jaettuja kansioita&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Voit käynnistää ohjatun toiminnon uudelleen milloin tahansa työkalupalkista.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Napsauta Poistu sulkeaksesi ohjatun toiminnon milloin tahansa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Apua, en tiedä mitä teen! Joku lähetti minulle linkin...&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Ensinnäkin, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;älä panikoi... &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retrosharea on helppo käyttää. Useimmat asiat hoituvat automaattisesti.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare on &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;turvallinen sosiaalinen verkosto&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;, jonka avulla voit jakaa asioita yksityisesti ystäviesi kanssa. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Määritä Retroshare noudattamalla ohjatun toiminnon kunkin sivun ohjeita. (Napsauta &amp;quot;Seuraava&amp;quot;-painiketta!)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retrosharen lähteet&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Lisätietoja Retrosharesta löydät seuraavilta verkkosivuilta:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retrosharen virallinen verkkosivusto&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+133"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Invite Your Friends To Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Increasing your number of friends makes Retroshare a more powerful tool. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Each person provides a some content, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;together with Retroshare&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; you form a &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;secure social network.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;How do I invite with Friends?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare uses a Web of Trust to identify people. To connect with a friend,  you must exchange &amp;quot;Certificates&amp;quot;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;This is easy to do: Click on the &amp;quot;Launch Invite Email&amp;quot; button below and an email will be created.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Select your closest friends, add their email address, and send it!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;How do I add Friends Certificates?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;If someone has sent you a Retroshare Invite Email, Click the &amp;quot;Add Friend&amp;quot; button below.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Kutsu ystäväsi Retroshareen&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ei kysymyksiä, ei rajoja, puhdasta yksityisyyttä. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mitä enemmän sinulla on ystäviä, sitä tehokkaampi työkalu Retroshare on. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jokainen tuo jotain sisältöä, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;yhdessä Retrosharen kanssa&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; muodostatte &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;turvallisen sosiaalisen verkoston.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Miten kutsun ystäviä?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare käyttää luottamusverkkoa ihmisten tunnistamiseen. Yhdistääksesi ystävään teidän täytyy vaihtaa &amp;quot;varmenteita&amp;quot;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Se on helppoa: napsauta alla olevaa &amp;quot;Käynnistä kutsusähköposti&amp;quot; -painiketta, niin sähköposti luodaan.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Valitse läheisimmät ystäväsi, lisää heidän sähköpostiosoitteensa ja lähetä!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Miten lisään ystävien varmenteita?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jos joku on lähettänyt sinulle Retroshare-kutsusähköpostin, napsauta alla olevaa &amp;quot;Lisää ystävä&amp;quot; -painiketta.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Liitä hänen kutsunsa uuteen ikkunaan ja napsauta OK. Lisää hänet sitten napsauttamalla Ystävysty.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Muista lähettää hänelle myös oma varmenteesi, muuten yhteys ei muodostu.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+34"/>
+        <source>Add Friend</source>
+        <translation>Lisää ystävä</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Launch Invite Email</source>
+        <translation>Käynnistä kutsusähköposti</translation>
+    </message>
+    <message>
+        <location line="+113"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Setup your Shared Folders.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Click the &amp;quot;Add&amp;quot; Button, and select which Folder you want to share with your Friends.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You can Share Folders in two different Modes:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Browsable by friends&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anonymously shared&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Määritä jaetut kansiosi.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ei kysymyksiä, ei rajoja, puhdasta yksityisyyttä. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Napsauta &amp;quot;Lisää&amp;quot;-painiketta ja valitse kansio, jonka haluat jakaa ystäviesi kanssa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Voit jakaa kansioita kahdella eri tavalla:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Ystävien selattavissa&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: suorat ystäväsi voivat selata tiedostoja.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Nimettömästi jaettu&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: kuka tahansa voi ladata tiedostot nimettömien tunnelien kautta.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Kun lisäät uuden kansion, se on aluksi sekä nimettömästi jaettu että ystäviesi selattavissa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Muista muuttaa jakoliput haluamiksesi.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+126"/>
+        <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Congratulations, you have just configured Retroshare.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When your Friends reply with Invitations, Launch the Wizard again, Add Your Friends and Start Retrosharing!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Getting the Most Out of Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Invite your friends:&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; We suggest you get at least 5 friends to make Retroshare really useful.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Keep Retroshare running&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;: You help make the network better by running Retroshare in the background.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Open a External Port &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;on your Router via uPnP, this improves the Network Performance.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retroshare Tutorials&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;If you want to learn a little bit more about using Retroshare. Have a look at the following Websites:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201105/page14.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS Tutorial. Part 1 getting started with Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201104/page20.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS Tutorial. Part 2 explaining the Windows&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Onnittelut, olet juuri määrittänyt Retrosharen.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ei kysymyksiä, ei rajoja, puhdasta yksityisyyttä. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Kun ystäväsi vastaavat kutsuilla, käynnistä ohjattu toiminto uudelleen, lisää ystäväsi ja aloita Retrosharen käyttö!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Saa Retrosharesta kaikki irti&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Kutsu ystäväsi:&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; Suosittelemme vähintään 5 ystävää, jotta Retroshare olisi todella hyödyllinen.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Pidä Retroshare käynnissä&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;: Pitämällä Retrosharea käynnissä taustalla autat parantamaan verkkoa.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Avaa ulkoinen portti &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;reitittimeesi uPnP:n avulla, se parantaa verkon suorituskykyä.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retrosharen opetusohjelmat&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jos haluat oppia hieman lisää Retrosharen käytöstä, katso seuraavat verkkosivustot:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201105/page14.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS-opas. Osa 1: Retrosharen käytön aloittaminen&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201104/page20.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS-opas. Osa 2: ikkunoiden esittely&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Kiitos, että kokeilit Retrosharea. Toivomme, että se on sinulle hyödyllinen.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
 </context>
 <context>
     <name>RSGraphWidget</name>
     <message>
-        <location filename="../gui/common/RSGraphWidget.cpp" line="+612"/>
+        <location filename="../gui/common/RSGraphWidget.cpp" line="+626"/>
         <source>%1 KB</source>
         <translation>%1 kt</translation>
     </message>
@@ -19823,7 +21627,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>RSPermissionMatrixWidget</name>
     <message>
-        <location filename="../gui/settings/RSPermissionMatrixWidget.cpp" line="+470"/>
+        <location filename="../gui/settings/RSPermissionMatrixWidget.cpp" line="+478"/>
         <source>Allowed by default</source>
         <translation>Sallittu oletuksena</translation>
     </message>
@@ -19858,127 +21662,127 @@ p, li { white-space: pre-wrap; }
         <translation>Yleisesti kytketty pois</translation>
     </message>
     <message>
-        <location line="+176"/>
+        <location line="+181"/>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation type="unfinished"></translation>
+        <translation>Sijaintitietojen vaihto ystävien kesken. Auttaa löytämään todellisen osoitteen dynaamisten IP-osoitteiden tapauksessa&lt;br&gt;Ilman sitä joudut luottamaan pelkkään DHT:hen uusien osoitteiden saamiseksi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytetään suorissa F2F-keskusteluissa, etäkeskusteluissa ja keskusteluhuoneissa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mailing service. Also required for direct f2f chat</source>
-        <translation type="unfinished"></translation>
+        <translation>Postipalvelu. Tarvitaan myös suoraan f2f-keskusteluun</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation type="unfinished"></translation>
+        <translation>Nimetön reititys. Käytetään tiedostonsiirroissa ja tiedostohaussa,&lt;br&gt; etäkeskustelussa, etäpostissa sekä etäkanavien ym. synkronoinnissa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkistaa, ovatko vertaiset elossa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer. If you kill it - you won&apos;t be able to dl files from friend shares. Anonymous access unnaffected</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedostonsiirto. Jos poistat sen käytöstä, et voi ladata tiedostoja ystävien jaoista. Ei vaikuta nimettömään käyttöön</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for immediate delivery using anonymous tunnels (turtle router)</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäposti käyttää välittömään toimitukseen nimettömien tunnelien kautta (turtle-reititin)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Exchange shared directories info, aka browsable(visible) files</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaettujen kansioiden tietojen vaihto eli selattavat (näkyvät) tiedostot</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows your node to tell to your friends which service are ON on your side, and vice-versa</source>
-        <translation type="unfinished"></translation>
+        <translation>Antaa solmusi kertoa ystävillesi, mitkä palvelut ovat päällä sinun puolellasi, ja päinvastoin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed management</source>
-        <translation type="unfinished"></translation>
+        <translation>Nopeudenhallinta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant chat, distant mail, and distant channels sync for transfer data using anonymous tunnels</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäkeskustelu, etäposti ja etäkanavien synkronointi käyttävät tietojen siirtoon nimettömien tunnelien kautta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP filter lists exchange</source>
-        <translation type="unfinished"></translation>
+        <translation>IP-suodatinluetteloiden vaihto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share user status like online, away, busy with friends</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaa käyttäjän tila, kuten paikalla, poissa tai kiireinen, ystävien kanssa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identity data exchange. Required by all identities-related functions like chats, forums, mail, etc</source>
-        <translation type="unfinished"></translation>
+        <translation>Henkilöllisyystietojen vaihto. Tarvitaan kaikissa henkilöllisyyksiin liittyvissä toiminnoissa, kuten keskusteluissa, foorumeilla, postissa jne.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation type="unfinished"></translation>
+        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation type="unfinished"></translation>
+        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Forums</source>
-        <translation type="unfinished"></translation>
+        <translation>Foorumien siirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Posted</source>
-        <translation type="unfinished"></translation>
+        <translation>Keskustelupalstojen siirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Channels</source>
-        <translation type="unfinished"></translation>
+        <translation>Kanavien siirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Circles</source>
-        <translation type="unfinished"></translation>
+        <translation>Piirien siirto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Votes exchange - bans/upvotes for Identities</source>
-        <translation type="unfinished"></translation>
+        <translation>Äänten vaihto - henkilöllisyyksien pannat/plusäänet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for deferred delivery - stored at friends when target offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Etäposti käyttää viivästettyyn toimitukseen - säilytetään ystävillä, kun vastaanottaja on offline-tilassa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measures the Round Trip Time between you and your friends</source>
-        <translation type="unfinished"></translation>
+        <translation>Mittaa edestakaisen viiveen sinun ja ystäviesi välillä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>unknown</source>
-        <translation type="unfinished">tuntematon</translation>
+        <translation>tuntematon</translation>
     </message>
     <message>
-        <location line="-217"/>
+        <location line="-222"/>
         <source>Service name:</source>
         <translation>Palvelun nimi:</translation>
     </message>
@@ -19996,63 +21800,63 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>RSTextBrowser</name>
     <message>
-        <location filename="../gui/common/RSTextBrowser.cpp" line="+293"/>
+        <location filename="../gui/common/RSTextBrowser.cpp" line="+294"/>
         <source>View &amp;Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä &amp;lähde</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Save image</source>
-        <translation type="unfinished">Tallenna kuva</translation>
+        <translation>Tallenna kuva</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi kuva</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Document source</source>
-        <translation type="unfinished"></translation>
+        <translation>Asiakirjan lähde</translation>
     </message>
 </context>
 <context>
     <name>RSTreeWidget</name>
     <message>
-        <location filename="../gui/common/RSTreeWidget.cpp" line="+272"/>
+        <location filename="../gui/common/RSTreeWidget.cpp" line="+273"/>
         <source>Tree View Options</source>
-        <translation type="unfinished"></translation>
+        <translation>Puunäkymän asetukset</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Show Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä otsake</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Sort by column …</source>
-        <translation type="unfinished"></translation>
+        <translation>Lajittele sarakkeen mukaan …</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sort Descending Order</source>
-        <translation type="unfinished">Laskeva järjestys</translation>
+        <translation>Laskeva järjestys</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sort Ascending Order</source>
-        <translation type="unfinished">Nouseva järjestys</translation>
+        <translation>Nouseva järjestys</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation type="unfinished"></translation>
+        <translation> [ei otsikkoa]</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Show column …</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä sarake …</translation>
     </message>
 </context>
 <context>
@@ -20076,7 +21880,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>RemoteSharedFilesDialog</name>
     <message>
-        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-589"/>
+        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-840"/>
         <source>Download...</source>
         <translation>Ladataan...</translation>
     </message>
@@ -20099,7 +21903,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>RetroshareDirModel</name>
     <message>
-        <location filename="../gui/RemoteDirModel.cpp" line="-668"/>
+        <location filename="../gui/RemoteDirModel.cpp" line="-634"/>
         <source>[All friend nodes]</source>
         <translation>[Kaikki ystäväsolmut]</translation>
     </message>
@@ -20114,7 +21918,7 @@ p, li { white-space: pre-wrap; }
         <translation>UUSI</translation>
     </message>
     <message>
-        <location line="+506"/>
+        <location line="+468"/>
         <source>This node hasn&apos;t sent any directory information yet.</source>
         <translation>Tämä solmu ei ole lähettänyt mitään hakemistotietoja vielä.</translation>
     </message>
@@ -20124,234 +21928,242 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/RichTextEdit.ui" line="+56"/>
         <source>Paragraph formatting</source>
-        <translation type="unfinished"></translation>
+        <translation>Kappaleen muotoilu</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Font size</source>
-        <translation type="unfinished">Kirjasinkoko</translation>
+        <translation>Kirjasinkoko</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Text foreground color</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstin väri</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+19"/>
         <source>.</source>
-        <translation type="unfinished"></translation>
+        <translation>.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Text background color</source>
-        <translation type="unfinished"></translation>
+        <translation>Tekstin taustaväri</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Undo (CTRL+Z)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kumoa (CTRL+Z)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>Kumoa</translation>
     </message>
     <message>
         <location line="+23"/>
         <location line="+3"/>
         <source>Redo</source>
-        <translation type="unfinished"></translation>
+        <translation>Tee uudelleen</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Cut (CTRL+X)</source>
-        <translation type="unfinished"></translation>
+        <translation>Leikkaa (CTRL+X)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>Leikkaa</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy (CTRL+C)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopioi (CTRL+C)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy</source>
-        <translation type="unfinished">Kopioi</translation>
+        <translation>Kopioi</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste (CTRL+V)</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä (CTRL+V)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>Liitä</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Link (CTRL+L)</source>
-        <translation type="unfinished"></translation>
+        <translation>Linkki (CTRL+L)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Link</source>
-        <translation type="unfinished">Linkki</translation>
+        <translation>Linkki</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Bold</source>
-        <translation type="unfinished">Lihavointi</translation>
+        <translation>Lihavointi</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Italic (CTRL+I)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kursivointi (CTRL+I)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Italic</source>
-        <translation type="unfinished">Kursivointi</translation>
+        <translation>Kursivointi</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Underline (CTRL+U)</source>
-        <translation type="unfinished"></translation>
+        <translation>Alleviivaus (CTRL+U)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Underline</source>
-        <translation type="unfinished">Alleviivaus</translation>
+        <translation>Alleviivaus</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Bullet list (CTRL+-)</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelomerkit (CTRL+-)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Bullet list</source>
-        <translation type="unfinished"></translation>
+        <translation>Luettelomerkit</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Ordered list (CTRL+=)</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo (CTRL+=)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ordered list</source>
-        <translation type="unfinished"></translation>
+        <translation>Numeroitu luettelo</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Decrease indentation (CTRL+,)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vähennä sisennystä (CTRL+,)</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Increase indentation (CTRL+.)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää sisennystä (CTRL+.)</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Attach a Picture</source>
-        <translation type="unfinished">Liitä kuva</translation>
+        <translation>Liitä kuva</translation>
     </message>
     <message>
-        <location line="+87"/>
+        <location line="+86"/>
         <source>Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Teksti</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation type="unfinished"></translation>
+        <translation>TextLabel</translation>
     </message>
     <message>
-        <location filename="../util/RichTextEdit.cpp" line="+65"/>
+        <location filename="../util/RichTextEdit.cpp" line="+69"/>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>Vakio</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 1</source>
-        <translation type="unfinished">Otsikko 1</translation>
+        <translation>Otsikko 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 2</source>
-        <translation type="unfinished">Otsikko 2</translation>
+        <translation>Otsikko 2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 3</source>
-        <translation type="unfinished">Otsikko 3</translation>
+        <translation>Otsikko 3</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 4</source>
-        <translation type="unfinished">Otsikko 4</translation>
+        <translation>Otsikko 4</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Monospace</source>
-        <translation type="unfinished"></translation>
+        <translation>Tasalevyinen</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Remove character formatting</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista merkkimuotoilu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove all formatting</source>
-        <translation type="unfinished"></translation>
+        <translation>Poista kaikki muotoilu</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit document source</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa asiakirjan lähdettä</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+72"/>
         <source>Document source</source>
-        <translation type="unfinished"></translation>
+        <translation>Asiakirjan lähde</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Create a link</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo linkki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Link URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>Linkin URL:</translation>
     </message>
     <message>
         <location line="+287"/>
         <source>Load Picture File</source>
-        <translation type="unfinished">Lataa kuvatiedosto</translation>
+        <translation>Lataa kuvatiedosto</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>HTML-muunnoksen jälkeen jäljellä on %1 merkkiä.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Tämä viesti on %1 merkkiä liian suuri HTML-muunnoksen jälkeen.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Text (optional)</source>
-        <translation type="unfinished"></translation>
+        <translation>Teksti (valinnainen)</translation>
+    </message>
+</context>
+<context>
+    <name>RsApplication</name>
+    <message>
+        <location filename="../rshare.cpp" line="-143"/>
+        <source>built-in</source>
+        <translation>sisäänrakennettu</translation>
     </message>
 </context>
 <context>
@@ -20417,39 +22229,6 @@ p, li { white-space: pre-wrap; }
     </message>
 </context>
 <context>
-    <name>RsCollection</name>
-    <message>
-        <location filename="../gui/common/RsCollection.cpp" line="+167"/>
-        <source>Save Collection File.</source>
-        <translation>Tallenna kokoelmatiedosto.</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>File already exists.</source>
-        <translation>Tiedosto on jo olemassa.</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>What do you want to do?</source>
-        <translation>Mitä haluat tehdä?</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Overwrite</source>
-        <translation>Korvaa</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Merge</source>
-        <translation>Yhdistä</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Cancel</source>
-        <translation>Peruuta</translation>
-    </message>
-</context>
-<context>
     <name>RsCollectionDialog</name>
     <message>
         <location filename="../gui/common/RsCollectionDialog.ui" line="+17"/>
@@ -20467,18 +22246,19 @@ p, li { white-space: pre-wrap; }
         <translation>Koko :</translation>
     </message>
     <message>
-        <location line="+310"/>
+        <location line="+289"/>
         <source>Destination:</source>
         <translation>Kohde:</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="+27"/>
         <source>Right click to change download directory</source>
         <translation>Napsauta oikealla vaihtaaksesi lataushakemistoa</translation>
     </message>
     <message>
-        <location line="+10"/>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-681"/>
+        <location line="+23"/>
+        <location filename="../gui/common/RsCollectionDialog.cpp" line="+473"/>
+        <location line="+386"/>
         <source>Cancel</source>
         <translation>Peru</translation>
     </message>
@@ -20488,47 +22268,18 @@ p, li { white-space: pre-wrap; }
         <translation>Lataa!</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-531"/>
-        <source>File</source>
-        <translation>Tiedosto</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>Size</source>
-        <translation>Koko</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Hash</source>
-        <translation>Tiiviste (hash)</translation>
-    </message>
-    <message>
-        <location line="+57"/>
-        <source>Bad filenames have been cleaned</source>
-        <translation>Virheelliset tiedostonimet muutettu</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>Some filenames or directory names contained forbidden characters.
-Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by &apos;_&apos;.
- Concerned files are listed in red.</source>
-        <translation>Joissakin tiedostonimissä tai hakemistojen nimissä on kiellettyjä merkkejä.
-Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä &apos;_&apos;.
- Kyseenalaiset tiedostot on väritetty punaisella.</translation>
-    </message>
-    <message>
-        <location filename="../gui/common/RsCollectionDialog.ui" line="-345"/>
+        <location line="-343"/>
         <source>Selected files :</source>
         <translation>Valitut tiedostot:</translation>
     </message>
     <message>
         <location line="+34"/>
-        <location line="+273"/>
+        <location line="+252"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location line="-165"/>
+        <location line="-140"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää valittu kohde kokoelmaan yksi kerrallaan.&lt;/p&gt;&lt;p&gt;Valitse hakemisto, jossa on kohde myös.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -20543,52 +22294,22 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Luo uusi hakemisto kokoelmaan.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location line="+60"/>
-        <source>Remove Duplicate</source>
-        <translation>Poista kaksoiskappale</translation>
-    </message>
-    <message>
-        <location line="+58"/>
+        <location line="+112"/>
         <source>Save</source>
         <translation>Tallenna</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-84"/>
+        <location filename="../gui/common/RsCollectionDialog.cpp" line="-676"/>
         <source>Collection Editor</source>
         <translation>Kokoelman muokkaus</translation>
     </message>
     <message>
-        <location line="+25"/>
-        <source>File Path</source>
-        <translation>Tiedostopolku</translation>
-    </message>
-    <message>
-        <location line="+3"/>
-        <source>File Count</source>
-        <translation>Tiedostojen määrä</translation>
-    </message>
-    <message>
-        <location line="+337"/>
-        <source>Real Size: Waiting child...</source>
-        <translation>Todellinen koko: Odotetaan alihakemistoja...</translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Real File Count: Waiting child...</source>
-        <translation>Todellinen tiedostojen määrä: Odotetaan alihakemistoja...</translation>
-    </message>
-    <message>
-        <location line="-9"/>
-        <source>This is a directory. Double-click to expand it.</source>
-        <translation>Tämä on hakemisto. Laajenna se kaksoisnapauttamalla.</translation>
-    </message>
-    <message>
-        <location line="-354"/>
+        <location line="-13"/>
         <source>Download files</source>
         <translation>Lataa tiedostot</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+107"/>
         <source>Specify...</source>
         <translation>Määritä...</translation>
     </message>
@@ -20598,74 +22319,123 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
         <translation>Valitse hakemisto</translation>
     </message>
     <message>
-        <location line="+256"/>
-        <location line="+32"/>
-        <source>Real Size=%1</source>
-        <translation>Todellinen koko = %1</translation>
+        <location line="-156"/>
+        <source>Could not load collection file</source>
+        <translation>Kokoelmatiedostoa ei voitu ladata</translation>
     </message>
     <message>
-        <location line="-27"/>
-        <location line="+34"/>
-        <source>Real File Count=%1</source>
-        <translation>Todellinen tiedostojen määrä = %1</translation>
-    </message>
-    <message>
-        <location line="+136"/>
+        <location line="+335"/>
+        <location line="+387"/>
         <source>Save Collection File.</source>
         <translation>Tallenna kokoelmatiedosto.</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-386"/>
+        <location line="+300"/>
+        <location line="+87"/>
         <source>What do you want to do?</source>
         <translation>Mitä haluat tehdä?</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-386"/>
+        <location line="+387"/>
         <source>Overwrite</source>
         <translation>Korvaa</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-386"/>
         <source>Merge</source>
         <translation>Yhdistä</translation>
     </message>
     <message>
-        <location line="+155"/>
-        <source>Warning, selection contains more than %1 items.</source>
-        <translation>Varoitus, valinta sisältää yli %1 nimikettä.</translation>
+        <location line="+132"/>
+        <source>Please wait for all files to be properly processed before saving.</source>
+        <translation>Odota ennen tallentamista, että kaikki tiedostot on käsitelty kunnolla.</translation>
     </message>
     <message>
-        <location line="+84"/>
-        <source>Do you want to remove them and all their children, too?</source>
-        <translation>Haluatko poistaa ne ja niiden sisältämät kohteet myös?</translation>
+        <location line="+40"/>
+        <source>Too many places selected</source>
+        <translation>Liian monta paikkaa valittu</translation>
     </message>
     <message>
-        <location line="+357"/>
-        <source>Do you want to remove this file from the list?</source>
-        <translation>Haluatko poistaa tämän tiedoston luettelosta?</translation>
+        <location line="+0"/>
+        <location line="+13"/>
+        <source>Please select at most one directory where to create the new folder</source>
+        <translation>Valitse enintään yksi kansio, johon uusi kansio luodaan</translation>
     </message>
     <message>
-        <location line="-224"/>
+        <location line="+0"/>
+        <source>Selected place cannot be a file</source>
+        <translation>Valittu paikka ei voi olla tiedosto</translation>
+    </message>
+    <message>
+        <location line="+88"/>
+        <source>Unable to make path</source>
+        <translation>Polun luominen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Unable to make path:</source>
+        <translation>Polun luominen epäonnistui:</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Incompatible filename.</source>
+        <translation>Yhteensopimaton tiedostonimi.</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>This filename is not usable on your system.</source>
+        <translation>Tätä tiedostonimeä ei voi käyttää järjestelmässäsi.</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Retroshare can replace every problematic chars by &apos;_&apos;.</source>
+        <translation>Retroshare voi korvata jokaisen ongelmallisen merkin merkillä &apos;_&apos;.</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Correct filename</source>
+        <translation>Korjaa tiedostonimi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Correct all</source>
+        <translation>Korjaa kaikki</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skip this file</source>
+        <translation>Ohita tämä tiedosto</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Skip all</source>
+        <translation>Ohita kaikki</translation>
+    </message>
+    <message>
+        <location line="-114"/>
         <source>New Directory</source>
         <translation>Uusi hakemisto</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+0"/>
         <source>Enter the new directory&apos;s name</source>
         <translation>Kirjoita uuden hakemiston nimi</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.ui" line="-307"/>
+        <location filename="../gui/common/RsCollectionDialog.ui" line="-305"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Change the file where collection will be saved.&lt;/p&gt;&lt;p&gt;If you select an existing file, you could merge it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Muuta tiedostoa, johon kokoelma tallennetaan .&lt;/p&gt;&lt;p&gt;Jos valitsit olemassa olevan tiedoston, voit yhdistää sen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-375"/>
+        <location filename="../gui/common/RsCollectionDialog.cpp" line="-190"/>
+        <location line="+387"/>
         <source>File already exists.</source>
         <translation>Tiedosto on jo olemassa.</translation>
     </message>
     <message>
-        <location filename="../gui/common/RsCollectionDialog.ui" line="+163"/>
+        <location filename="../gui/common/RsCollectionDialog.ui" line="+167"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected item from collection.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Poista valittu kohde kokoelmasta.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -20673,50 +22443,60 @@ Merkit &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; korvataan merkillä
 <context>
     <name>RsCollectionFile</name>
     <message>
-        <location filename="../gui/common/RsCollection.cpp" line="-157"/>
-        <location line="+28"/>
-        <source>Cannot open file %1</source>
-        <translation>Tiedoston %1 avaaminen epäonnistui</translation>
-    </message>
-    <message>
-        <location line="-16"/>
-        <source>Error parsing xml file</source>
-        <translation>Virhe XML-tiedoston tulkinnassa</translation>
-    </message>
-    <message>
-        <location line="+78"/>
+        <location filename="../gui/FileTransfer/SearchDialog.cpp" line="+613"/>
+        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="+270"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="+2559"/>
         <source>Open collection file</source>
         <translation>Avaa kokoelmatiedosto</translation>
     </message>
     <message>
-        <location line="+0"/>
-        <location line="+31"/>
-        <location line="+16"/>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-18"/>
+        <location filename="../gui/common/RsCollectionDialog.cpp" line="-403"/>
+        <location line="+390"/>
+        <location filename="../gui/FileTransfer/SearchDialog.cpp" line="+0"/>
+        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="+0"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="+0"/>
         <source>Collection files</source>
         <translation>Kokoelmatiedostot</translation>
     </message>
     <message>
-        <location line="-16"/>
-        <location line="+15"/>
-        <location filename="../gui/common/RsCollectionDialog.cpp" line="-1"/>
+        <location line="-391"/>
+        <location line="+390"/>
         <source>Create collection file</source>
         <translation>Luo kokoelmatiedosto</translation>
     </message>
+</context>
+<context>
+    <name>RsCollectionModel</name>
     <message>
-        <location line="-65"/>
-        <source>This file contains the string &quot;%1&quot; and is therefore an invalid collection file. 
-
-If you believe it is correct, remove the corresponding line from the file and re-open it with Retroshare.</source>
-        <translation>Tiedosto sisältää tekstin &quot;%1&quot; ja on täten viallinen kokoelmatiedosto. 
-
-Jos se on mielestäsi kunnollinen, poista mainittu rivi tiedostosta ja avaa se uudelleen Retrosharessa.</translation>
+        <location filename="../gui/common/RsCollectionModel.cpp" line="+118"/>
+        <source>File</source>
+        <translation>Tiedosto</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Size</source>
+        <translation>Koko</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Hash</source>
+        <translation>Tiiviste</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Count</source>
+        <translation>Lkm</translation>
+    </message>
+    <message>
+        <location line="+297"/>
+        <source>[File is being hashed]</source>
+        <translation>[Tiedostolle lasketaan tiivistettä]</translation>
     </message>
 </context>
 <context>
     <name>RsDownloadListModel</name>
     <message>
-        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="+262"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-2297"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
         <translation>Nimi</translation>
@@ -20837,68 +22617,169 @@ Jos se on mielestäsi kunnollinen, poista mainittu rivi tiedostosta ja avaa se u
 <context>
     <name>RsFriendListModel</name>
     <message>
-        <location filename="../gui/common/FriendListModel.cpp" line="+350"/>
+        <location filename="../gui/common/FriendListModel.cpp" line="+377"/>
         <source>Name</source>
-        <translation type="unfinished">Nimi</translation>
+        <translation>Nimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation type="unfinished">Tunniste</translation>
+        <translation>Tunniste</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeisin yhteys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
-        <location line="+739"/>
+        <location line="+895"/>
         <source>Profile ID </source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin tunniste </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation type="unfinished"></translation>
+        <translation> (Ei vielä vahvistettu)</translation>
+    </message>
+</context>
+<context>
+    <name>RsGUIEventManager</name>
+    <message>
+        <location filename="../gui/RsGUIEventManager.cpp" line="+128"/>
+        <source>Passphrase required</source>
+        <translation>Salasana vaadittu</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>You need to sign your node&apos;s certificate.</source>
+        <translation>Sinun täytyy allekirjoittaa solmusi varmenne.</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>You need to sign your forum/chatrooms identity.</source>
+        <translation>Sinun täytyy allekirjoittaa foorumi- ja keskusteluhuonehenkilöllisyytesi.</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Wrong password !</source>
+        <translation>Väärä salasana!</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Please enter your Retroshare passphrase</source>
+        <translation>Anna Retroshare salasanasi</translation>
+    </message>
+    <message>
+        <location line="+59"/>
+        <source>Unregistered plugin/executable</source>
+        <translation>Rekisteröimätön lisäosa/suoritettava tiedosto</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
+        <translation>Retroshare on havainnut rekisteröimättömän lisäosan. Tämä voi tapahtua kahdesta syystä:&lt;UL&gt;&lt;LI&gt;Retrosharen käynnistystiedosto on muuttunut.&lt;/LI&gt;&lt;LI&gt;Lisäosa on muuttunut&lt;/LI&gt;&lt;/UL&gt;Paina Kyllä hyväksyäksesi lisäosan tai Ei estääksesi sen. Voit muuttaa asetuksen myöhemmin menemällä Asetukset -&gt; Lisäosat, ja käynnistämällä RS:n uudelleen.</translation>
+    </message>
+    <message>
+        <location line="+182"/>
+        <source>System time mismatch</source>
+        <translation>Järjestelmän aika ei täsmää</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
+        <translation>Ilmoitus aikaerosta. Varmista, että koneesi kello on oikeassa, muuten keskusteluhuoneet eivät toimi.</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Internal error</source>
+        <translation>Sisäinen virhe</translation>
+    </message>
+    <message>
+        <location line="+35"/>
+        <source>Test</source>
+        <translation>Testi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>This is a test.</source>
+        <translation>Tämä on testi.</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Unknown title</source>
+        <translation>Tuntematon otsikko</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Encrypted message</source>
+        <translation>Salattu viesti</translation>
+    </message>
+    <message>
+        <location line="+313"/>
+        <source>Low disk space warning</source>
+        <translation>Varoitus: levytila vähissä</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The disk space in your</source>
+        <translation>Levytila hakemistossa</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>directory is running low (current limit is</source>
+        <translation>on käymässä vähiin (tämänhetkinen raja on </translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB). 
+
+ RetroShare will now safely suspend any disk access to this directory. 
+
+ Please make some free space and click Ok.</source>
+        <translation>MB). 
+
+ Retroshare pysäyttää nyt turvallisesti kaiken tähän hakemistoon tulevan dataliikenteen.
+
+ Ole hyvä ja vapauta tilaa ja paina Ok.</translation>
     </message>
 </context>
 <context>
     <name>RsGxsForumModel</name>
     <message>
-        <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+340"/>
+        <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+341"/>
         <source>Title</source>
-        <translation type="unfinished">Otsikko</translation>
+        <translation>Otsikko</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>UnRead</source>
-        <translation type="unfinished"></translation>
+        <translation>Lukematon</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Date</source>
-        <translation type="unfinished">Päiväys</translation>
+        <translation>Päiväys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Author</source>
-        <translation type="unfinished">Kirjoittaja</translation>
+        <translation>Kirjoittaja</translation>
     </message>
     <message>
-        <location line="+206"/>
+        <location line="+215"/>
         <source>Information for this identity is currently missing.</source>
-        <translation type="unfinished">Tämän henkilöllisyyden tiedot ovat tällä hetkellä kateissa.</translation>
+        <translation>Tämän henkilöllisyyden tiedot ovat tällä hetkellä kateissa.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You have banned this ID. The message will not be
 displayed nor forwarded to your friends.</source>
-        <translation type="unfinished">Olet laittanut tämän tunnisteen pannaan. Viestiä ei
+        <translation>Olet laittanut tämän tunnisteen pannaan. Viestiä ei
 näytetä eikä lähetä eteenpäin ystävillesi.</translation>
     </message>
     <message>
@@ -20906,114 +22787,197 @@ näytetä eikä lähetä eteenpäin ystävillesi.</translation>
         <source>You have not set an opinion for this person,
  and your friends do not vote positively: Spam regulation 
 prevents the message to be forwarded to your friends.</source>
-        <translation type="unfinished">Et ole asettanut mielipidettä tästä henkilöstä,
+        <translation>Et ole asettanut mielipidettä tästä henkilöstä,
  ja ystäväsi eivät äänestä myönteisesti: Roskapostin säätely 
 estää viestin lähettämisen eteenpäin ystävillesi.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message will be forwarded to your friends.</source>
-        <translation type="unfinished">Viesti tullaan välittämään ystävillesi.</translation>
+        <translation>Viesti tullaan välittämään ystävillesi.</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>[ ... Redacted message ... ]</source>
-        <translation type="unfinished">[ ... Muokattu viesti ... ]</translation>
+        <translation>[ ... Sensuroitu viesti ... ]</translation>
     </message>
     <message>
-        <location line="+27"/>
+        <location line="+26"/>
         <source>[Notification]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ilmoitus]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation type="unfinished">[Tuntematon]</translation>
+        <translation>[Tuntematon]</translation>
+    </message>
+</context>
+<context>
+    <name>RsIdentityListModel</name>
+    <message>
+        <location filename="../gui/Identity/IdentityListModel.cpp" line="+404"/>
+        <source>Name</source>
+        <translation>Nimi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Id</source>
+        <translation>Tunniste</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Owner Id</source>
+        <translation>Omistajan tunniste</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Owner</source>
+        <translation>Omistaja</translation>
+    </message>
+    <message>
+        <location line="+137"/>
+        <source>
+This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
+        <translation>
+Tämän henkilöllisyyden sormenjälki on turvaton, eikä sitä enää tueta (se on luultavasti melko vanha).</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>
+You should stop using it and create a new one.
+.</source>
+        <translation>
+Sinun kannattaa lopettaa sen käyttö ja luoda uusi.
+.</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>This identity is owned by you but was created in a format
+that is now deprecated. Just select &quot;edit&quot; from the context menu
+and press &quot;update&quot; in order to fix this.</source>
+        <translation>Tämä henkilöllisyys on sinun, mutta se on luotu muodossa,
+joka on nyt vanhentunut. Korjaa tämä valitsemalla pikavalikosta &quot;muokkaa&quot;
+ja painamalla &quot;päivitä&quot;.</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>This identity is owned by you</source>
+        <translation>Tämä henkilöllisyys on sinun omistamasi</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Identity owned by profile</source>
+        <translation>Profiilin omistama henkilöllisyys</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Identity possibly owned by unknown profile</source>
+        <translation>Mahdollisesti tuntemattoman profiilin omistama henkilöllisyys</translation>
+    </message>
+    <message>
+        <location line="+209"/>
+        <source>Loading...</source>
+        <translation>Ladataan...</translation>
+    </message>
+    <message>
+        <location line="+140"/>
+        <source>My own identities</source>
+        <translation>Minun henkilöllisyyteni</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>My contacts</source>
+        <translation>Yhteystietoni</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>All</source>
+        <translation>Kaikki</translation>
     </message>
 </context>
 <context>
     <name>RsMessageModel</name>
     <message>
-        <location filename="../gui/msgs/MessageModel.cpp" line="+168"/>
+        <location filename="../gui/msgs/MessageModel.cpp" line="+171"/>
         <source>Date</source>
-        <translation type="unfinished">Päiväys</translation>
+        <translation>Päiväys</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>From</source>
-        <translation type="unfinished">Lähettäjä</translation>
+        <translation>Lähettäjä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To</source>
-        <translation type="unfinished">Vastaanottaja</translation>
+        <translation>Vastaanottaja</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subject</source>
-        <translation type="unfinished">Aihe</translation>
+        <translation>Aihe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation type="unfinished">Merkkaukset</translation>
+        <translation>Merkkaukset</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Click to sort by attachments</source>
-        <translation type="unfinished">Järjestä liitetiedostojen mukaan</translation>
+        <translation>Järjestä liitetiedostojen mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by subject</source>
-        <translation type="unfinished">Järjestä otsikon mukaan</translation>
+        <translation>Järjestä otsikon mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by read status</source>
-        <translation type="unfinished"></translation>
+        <translation>Järjestä lukutilan mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by author</source>
-        <translation type="unfinished"></translation>
+        <translation>Järjestä kirjoittajan mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by destination</source>
-        <translation type="unfinished"></translation>
+        <translation>Järjestä vastaanottajan mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by date</source>
-        <translation type="unfinished">Järjestä ajan mukaan</translation>
+        <translation>Järjestä ajan mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation type="unfinished">Järjestä merkkausten mukaan</translation>
+        <translation>Järjestä merkkausten mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by star</source>
-        <translation type="unfinished">Järjestä tähtien mukaan</translation>
+        <translation>Järjestä tähtien mukaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by junk status</source>
-        <translation type="unfinished"></translation>
+        <translation>Järjestä roskapostitilan mukaan</translation>
     </message>
     <message>
-        <location line="+333"/>
+        <location line="+351"/>
         <location line="+14"/>
         <location line="+17"/>
         <source>[Notification]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ilmoitus]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation type="unfinished">[Tuntematon]</translation>
+        <translation>[Tuntematon]</translation>
     </message>
 </context>
 <context>
@@ -21025,139 +22989,9 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
     </message>
 </context>
 <context>
-    <name>Rshare</name>
-    <message>
-        <location filename="../rshare.cpp" line="-541"/>
-        <source>Resets ALL stored RetroShare settings.</source>
-        <translation>Palauttaa KAIKKI tallennetut Retrosharen asetukset.</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>Sets the directory RetroShare uses for data files.</source>
-        <translation>Asettaa hakemiston, jota Retroshare käyttää datatiedostoille.</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <location line="+18"/>
-        <source>filename</source>
-        <translation>tiedostonimi</translation>
-    </message>
-    <message>
-        <location line="-17"/>
-        <source>Sets the name and location of RetroShare&apos;s logfile.</source>
-        <translation>Asettaa Retrosharen lokitiedoston nimen ja sijainnin.</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>level</source>
-        <translation>taso</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Sets the verbosity of RetroShare&apos;s logging.</source>
-        <translation>Asettaa Retrosharen lokin runsassanaisuuden.</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>style</source>
-        <translation>tyyli</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Sets RetroShare&apos;s interface style.</source>
-        <translation>Asettaa Retrosharen käyttöliittymän tyylin.</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>stylesheet</source>
-        <translation>tyylitiedosto</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Sets RetroShare&apos;s interface stylesheets.</source>
-        <translation>Asettaa Retrosharen käyttöliittymän tyylitiedostot.</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>language</source>
-        <translation>kieli</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Sets RetroShare&apos;s language.</source>
-        <translation>Asettaa Retrosharen kielen.</translation>
-    </message>
-    <message>
-        <location line="+95"/>
-        <source>Unable to open log file &apos;%1&apos;: %2</source>
-        <translation>Lokitiedoston &apos;%1&apos;: %2 avaaminen epäonnistui</translation>
-    </message>
-    <message>
-        <location line="+27"/>
-        <location line="+6"/>
-        <source>Invalid operating mode specified:</source>
-        <translation>Virheellinen käyttötapa määritelty:</translation>
-    </message>
-    <message>
-        <location line="+212"/>
-        <source>built-in</source>
-        <translation>sisäänrakennettu</translation>
-    </message>
-    <message>
-        <location line="+87"/>
-        <source>Could not create data directory: %1</source>
-        <translation>Datahakemistoa ei voitu luoda: %1</translation>
-    </message>
-    <message>
-        <location line="-425"/>
-        <source>opmode</source>
-        <translation>käyttötapa</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Sets RetroShare&apos;s operating mode.</source>
-        <translation>Asettaa Retrosharen käyttötavan.</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>RsLinkURL</source>
-        <translation>RsLinkURL</translation>
-    </message>
-    <message>
-        <location line="+1"/>
-        <source>Open RsLink with protocol retroshare://</source>
-        <translation>Avaa RsLink retroshare://-protokollaa käyttäen</translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>Open RsFile with or without arg.</source>
-        <translation>Avaa RsFile argumentin kanssa tai ilman.</translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>RetroShare GUI Usage Information</source>
-        <translation>Retrosharen graafisen käyttöliittymän käyttötiedot</translation>
-    </message>
-    <message>
-        <location line="+104"/>
-        <source>Invalid language code specified:</source>
-        <translation>Virheellinen kielikoodi määritelty:</translation>
-    </message>
-    <message>
-        <location line="-6"/>
-        <source>Invalid GUI style specified:</source>
-        <translation>Virheellinen graafinen käyttöliittymä-tyyli määritelty:</translation>
-    </message>
-    <message>
-        <location line="-7"/>
-        <source>Invalid log level specified:</source>
-        <translation>Virheellinen lokitaso määritelty:</translation>
-    </message>
-</context>
-<context>
     <name>RshareSettings</name>
     <message>
-        <location filename="../gui/settings/rsharesettings.cpp" line="+871"/>
+        <location filename="../gui/settings/rsharesettings.cpp" line="+887"/>
         <location line="+14"/>
         <source>Registry Access Error. Maybe you need Administrator right.</source>
         <translation>Rekisterin käyttövirhe. Tarvitset ehkä Järjestelmänvalvojan oikeudet.</translation>
@@ -21169,6 +23003,36 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <location filename="../gui/statistics/RttStatistics.ui" line="+14"/>
         <source>RTT Statistics</source>
         <translation>Kiertoaikatilastot</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Graph View</source>
+        <translation>Kaavionäkymä</translation>
+    </message>
+    <message>
+        <location line="+36"/>
+        <source>Table View</source>
+        <translation>Taulukkonäkymä</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Peer Name</source>
+        <translation>Vertaisen nimi</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>RTT (ms)</source>
+        <translation>RTT (ms)</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Node ID</source>
+        <translation>Solmun tunniste</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>IP Address</source>
+        <translation>IP-osoite</translation>
     </message>
 </context>
 <context>
@@ -21356,30 +23220,30 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Lataa valitut</translation>
     </message>
     <message>
-        <location filename="../gui/FileTransfer/SearchDialog.cpp" line="+214"/>
+        <location filename="../gui/FileTransfer/SearchDialog.cpp" line="-402"/>
         <source>File Name</source>
         <translation>Tiedoston nimi</translation>
     </message>
     <message>
-        <location line="+148"/>
+        <location line="+157"/>
         <source>Download</source>
         <translation>Lataa</translation>
     </message>
     <message>
         <location line="+3"/>
-        <location line="+345"/>
+        <location line="+338"/>
         <source>Copy RetroShare Link</source>
         <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
-        <location line="-344"/>
+        <location line="-337"/>
         <source>Send RetroShare Link</source>
         <translation>Lähetä Retroshare-linkki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as bad</source>
-        <translation type="unfinished"></translation>
+        <translation>Merkitse huonoksi</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -21392,7 +23256,12 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Paikallisten tiedostojen ohittaminen</translation>
     </message>
     <message>
-        <location line="+229"/>
+        <location line="+164"/>
+        <source>Error open RsCollection file</source>
+        <translation>Virhe avattaessa RsCollection-tiedostoa</translation>
+    </message>
+    <message>
+        <location line="+58"/>
         <location line="+6"/>
         <source>Sorry</source>
         <translation>Anteeksi</translation>
@@ -21425,9 +23294,9 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Kansio</translation>
     </message>
     <message>
-        <location line="+209"/>
+        <location line="+211"/>
         <source>Obtained via </source>
-        <translation type="unfinished"></translation>
+        <translation>Saatu kautta </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -21435,12 +23304,12 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Uusi Retroshare-linkki/-linkit</translation>
     </message>
     <message>
-        <location line="-1165"/>
+        <location line="-1160"/>
         <source>Open Folder</source>
         <translation>Avaa kansio</translation>
     </message>
     <message>
-        <location line="-270"/>
+        <location line="-275"/>
         <source>Create Collection...</source>
         <translation>Luo kokoelma...</translation>
     </message>
@@ -21460,7 +23329,7 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Lataa kokoelmatiedostosta...</translation>
     </message>
     <message>
-        <location line="+251"/>
+        <location line="+256"/>
         <source>Collection</source>
         <translation>Kokoelma</translation>
     </message>
@@ -21474,7 +23343,7 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
     </message>
     <message>
         <location line="+71"/>
-        <location filename="../gui/feeds/SecurityIpItem.cpp" line="+210"/>
+        <location filename="../gui/feeds/SecurityIpItem.cpp" line="+226"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -21504,14 +23373,14 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Vertaisen nimi:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/SecurityIpItem.cpp" line="-47"/>
+        <location filename="../gui/feeds/SecurityIpItem.cpp" line="-42"/>
         <location line="+4"/>
         <location line="+1"/>
         <source>Unknown Peer</source>
         <translation>Tuntematon vertainen</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+31"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -21521,30 +23390,30 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>mutta raportoitu:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/SecurityIpItem.cpp" line="-55"/>
+        <location filename="../gui/feeds/SecurityIpItem.cpp" line="-50"/>
         <source>Wrong external ip address reported</source>
         <translation>Väärä ulkoinen IP-osoite raportoitu</translation>
     </message>
     <message>
-        <location line="+88"/>
+        <location line="+83"/>
         <source>IP address %1 was added to the whitelist</source>
         <translation>IP-osoite %1 lisättiin sallittujen luetteloon</translation>
     </message>
     <message>
-        <location line="-86"/>
+        <location line="-81"/>
         <source>&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</source>
         <translation>&lt;p&gt;Retroshare-solmusi mukaan käytössä on tämä ulkoinen IP.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tämä on IP, johon ystäväsi väittää olevansa yhteydessä. Jos vaihdoit juuri IP-osoitetta, tämä on väärä hälytys. Muussa tapauksessa yhteytesi tähän ystävään kulkee välissä olevan vertaisen kautta, mikä olisi epäilyttävää.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SecurityIpItem.ui" line="-112"/>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you&apos;re connected to will not see your external IP, but the attacker&apos;s IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing&apos;s wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä varoitus suojaa sinua liikenteen välityshyökkäyksiltä. Tällaisessa tapauksessa ystävä, johon olet yhteydessä, ei näe ulkoista IP-osoitettasi vaan hyökkääjän IP-osoitteen. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Jos kuitenkin vaihdoit juuri jostain syystä IP-osoitetta (jotkin palveluntarjoajat vaihtavat IP-osoitteita säännöllisesti), tämä varoitus kertoo vain, että ystävä yhdisti uuteen IP-osoitteeseen ennen kuin Retroshare huomasi muutoksen. Tällöin kaikki on kunnossa.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Voit helposti estää vääriä varoituksia lisäämällä omat IP-osoitteesi sallittujen luetteloon (esim. palveluntarjoajasi osoitealueen) tai poistamalla nämä varoitukset kokonaan käytöstä kohdassa Asetukset-&amp;gt;Ilmoitukset-&amp;gt;Uutissyöte.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -21581,7 +23450,7 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
     </message>
     <message>
         <location line="+81"/>
-        <location filename="../gui/feeds/SecurityItem.cpp" line="+317"/>
+        <location filename="../gui/feeds/SecurityItem.cpp" line="+362"/>
         <source>Expand</source>
         <translation>Laajenna</translation>
     </message>
@@ -21631,7 +23500,7 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Kirjoita viesti</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/SecurityItem.cpp" line="-212"/>
+        <location filename="../gui/feeds/SecurityItem.cpp" line="-236"/>
         <source>Connect Attempt</source>
         <translation>Yhteydenottoyritys</translation>
     </message>
@@ -21651,32 +23520,44 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Tuntematon (lähtevä) yhteydenottoyritys</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+16"/>
+        <location line="+9"/>
+        <source>Connection attempt from</source>
+        <translation>Yhteysyritys osoitteesta</translation>
+    </message>
+    <message>
+        <location line="-9"/>
+        <location line="+9"/>
+        <source>Not a Retroshare user.</source>
+        <translation>Ei Retroshare-käyttäjä.</translation>
+    </message>
+    <message>
+        <location line="+17"/>
         <source>Unknown Security Issue</source>
         <translation>Tuntematon tietoturvaongelma</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>SSL request</source>
-        <translation type="unfinished"></translation>
+        <translation>SSL-pyyntö</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuntematon vertainen</translation>
     </message>
     <message>
         <location line="-31"/>
         <source>Unknown</source>
-        <translation type="unfinished">Tuntematon</translation>
+        <translation>Tuntematon</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation type="unfinished"></translation>
+        <translation>Profiilin tunniste: </translation>
     </message>
     <message>
-        <location line="+119"/>
+        <location line="+129"/>
         <source>Hide</source>
         <translation>Piilota</translation>
     </message>
@@ -21686,29 +23567,19 @@ estää viestin lähettämisen eteenpäin ystävillesi.</translation>
         <translation>Haluatko poistaa tämän ystävän?</translation>
     </message>
     <message>
-        <location line="-212"/>
+        <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
         <translation>Varmenteella on väärä allekirjoitus! Vertainen ei ole se, joka hän väittää olevansa.</translation>
     </message>
     <message>
-        <location line="+14"/>
-        <source>Missing/Damaged certificate. Not a real Retroshare user.</source>
-        <translation>Puuttuva/vioittunut SSL-varmenne. Ei todellinen Retrosharen käyttäjä.</translation>
-    </message>
-    <message>
-        <location line="+6"/>
+        <location line="+34"/>
         <source>Certificate caused an internal error.</source>
         <translation>Varmenne aiheutti sisäisen virheen.</translation>
     </message>
     <message>
-        <location line="-16"/>
+        <location line="-30"/>
         <source>Peer/node not in friendlist (PGP id=</source>
         <translation>Vertainen/solmu ei ole ystäväluettelossa (PGP tunniste=</translation>
-    </message>
-    <message>
-        <location line="+8"/>
-        <source>Missing/Damaged SSL certificate for key</source>
-        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -21846,25 +23717,25 @@ vähän ystäviä. Tämä auttaa myös, jos olet palomuurin tai VPN:n takana.</t
         <translation>Etsintä käytössä (suositus)</translation>
     </message>
     <message>
-        <location line="-1032"/>
+        <location line="-1036"/>
         <location line="+1"/>
         <source>Tor has been automatically configured by Retroshare. You shouldn&apos;t need to change anything here.</source>
         <translation>Tor on Retrosharen automaattisesti määrittelemä. Sinun ei pitäisi tarvita muuttaa mitään tässä.</translation>
     </message>
     <message>
-        <location line="+825"/>
+        <location line="+829"/>
         <source>sec</source>
-        <translation type="unfinished"></translation>
+        <translation>s</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>local</source>
-        <translation type="unfinished"></translation>
+        <translation>paikallinen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>external</source>
-        <translation type="unfinished"></translation>
+        <translation>ulkoinen</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -21872,7 +23743,10 @@ vähän ystäviä. Tämä auttaa myös, jos olet palomuurin tai VPN:n takana.</t
 
 List of found external IP:
 </source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+Löydettyjen ulkoisten IP-osoitteiden luettelo:
+</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -21925,23 +23799,23 @@ List of found external IP:
     <message>
         <location line="+8"/>
         <source>SAMv3 is running and accessible</source>
-        <translation type="unfinished"></translation>
+        <translation>SAMv3 on käynnissä ja käytettävissä</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>SAMv3 is not accessible! Is i2p running and SAM enabled?</source>
-        <translation type="unfinished"></translation>
+        <translation>SAMv3 ei ole käytettävissä! Onko i2p käynnissä ja SAM käytössä?</translation>
     </message>
     <message>
-        <location line="+318"/>
+        <location line="+311"/>
         <source>Your key uses the following algorithms: %1 and %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaimesi käyttää seuraavia algoritmeja: %1 ja %2</translation>
     </message>
     <message>
         <location line="+4"/>
-        <location line="+120"/>
+        <location line="+118"/>
         <source>unkown key type</source>
-        <translation type="unfinished"></translation>
+        <translation>tuntematon avaintyyppi</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -21951,51 +23825,60 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation type="unfinished"></translation>
+        <translation>RetroShare käyttää SAMv3:a %1-tunnelin muodostamiseen osoitteeseen %2:%3
+(tunniste: %4)
+
+Käynnistä SAMv3 uudelleen alalaidan painikkeilla, kun muutat asetuksia.
+
+</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Offline, SAM-istuntoa ei ole vielä muodostettu.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>SAM yrittää muodostaa istuntoa ... tämä voi kestää hetken.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation type="unfinished"></translation>
+        <translation>SAM-istunto muodostettu! Määritetään nyt välitysistuntoa ...
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Online, SAM toimii odotetusti
+</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation type="unfinished"></translation>
+        <translation>Avaimesi käyttää allekirjoitukseen %1 ja salaukseen %2</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>stop SAM tunnel first to generate a new key</source>
-        <translation type="unfinished"></translation>
+        <translation>pysäytä ensin SAM-tunneli luodaksesi uuden avaimen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to load a key</source>
-        <translation type="unfinished"></translation>
+        <translation>pysäytä ensin SAM-tunneli ladataksesi avaimen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to disable SAM</source>
-        <translation type="unfinished"></translation>
+        <translation>pysäytä ensin SAM-tunneli poistaaksesi SAM:n käytöstä</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -22044,7 +23927,7 @@ Tarkista myös porttisi!</translation>
     <message>
         <location line="+267"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä tyhjentää tunnettujen osoitteiden luettelon. Toiminnosta on hyötyä, jos osoiteluettelossasi on jostain syystä virheellinen/epäolennainen/vanhentunut osoite, jota et halua välittää ystävillesi yhteysosoitteena.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -22075,12 +23958,13 @@ Tarkista myös porttisi!</translation>
         <location line="+336"/>
         <source>WARNING:
 These values don&apos;t take into account the Relays.</source>
-        <translation type="unfinished"></translation>
+        <translation>VAROITUS:
+Nämä arvot eivät ota huomioon välittimiä.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Määritä tässä Tor- ja I2P SOCKS -välityspalvelimesi. Niiden avulla voit yhdistää myös &lt;/p&gt;&lt;p&gt;piilotettuihin solmuihin.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -22224,27 +24108,27 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+32"/>
         <source>Automatic I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaattinen I2P</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable I2P SAMv3 - changing this requires a restart to fully take effect</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota I2P SAMv3 käyttöön - muutos tulee täysin voimaan uudelleenkäynnistyksen jälkeen</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>I2P Simple Anonymous Messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P Simple Anonymous Messaging</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>SAM accessible</source>
-        <translation type="unfinished"></translation>
+        <translation>SAM käytettävissä</translation>
     </message>
     <message>
         <location line="+350"/>
         <source>SAM status</source>
-        <translation type="unfinished"></translation>
+        <translation>SAM-tila</translation>
     </message>
     <message>
         <location line="+301"/>
@@ -22254,17 +24138,17 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+8"/>
         <source>Enable Relay Connections</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota välitysyhteydet käyttöön</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Use Relay Servers</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytä välityspalvelimia</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Relay options</source>
-        <translation type="unfinished"></translation>
+        <translation>Välitysasetukset</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -22304,12 +24188,12 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+270"/>
         <source>Warning: This bandwidth adds up to the max bandwidth.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Tämä kaistanleveys lisätään enimmäiskaistanleveyteen.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Relay Server Setup</source>
-        <translation type="unfinished"></translation>
+        <translation>Välityspalvelimen asetukset</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -22364,7 +24248,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="-109"/>
         <location line="+114"/>
-        <location filename="../gui/settings/ServerPage.cpp" line="-1796"/>
+        <location filename="../gui/settings/ServerPage.cpp" line="-1791"/>
         <source>Status</source>
         <translation>Tila</translation>
     </message>
@@ -22401,7 +24285,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+57"/>
         <source>Manual input</source>
-        <translation type="unfinished"></translation>
+        <translation>Käsin syöttö</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -22431,13 +24315,13 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="-43"/>
         <source>Allow RetroShare to ask my ip to these DNS servers:</source>
-        <translation type="unfinished"></translation>
+        <translation>Salli RetroSharen kysyä IP-osoitettani näiltä DNS-palvelimilta:</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/settings/ServerPage.cpp" line="+815"/>
+        <location filename="../gui/settings/ServerPage.cpp" line="+819"/>
         <source>List of OpenDns servers used.</source>
-        <translation type="unfinished"></translation>
+        <translation>Käytettyjen OpenDns-palvelimien luettelo.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -22447,7 +24331,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä merkkivalo on vihreä, kun vasemmalla oleva kuunteluportti on aktiivinen tietokoneellasi. Se ei&lt;/p&gt;&lt;p&gt;tarkoita, että Retroshare-liikenteesi kulkisi Torin kautta. Niin tapahtuu vain, jos &lt;/p&gt;&lt;p&gt;yhdistät piilotettuihin solmuihin tai käytät itse piilotettua solmua.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -22463,7 +24347,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
         <location line="+25"/>
         <location line="+356"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä merkkivalo on vihreä, kun vasemmalla oleva kuunteluportti on aktiivinen tietokoneellasi. Se ei&lt;/p&gt;&lt;p&gt;tarkoita, että Retroshare-liikenteesi kulkisi I2P:n kautta. Niin tapahtuu vain, jos &lt;/p&gt;&lt;p&gt;yhdistät piilotettuihin solmuihin tai käytät itse piilotettua solmua.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-353"/>
@@ -22507,12 +24391,12 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
         <translation>Täytä palveluosoite</translation>
     </message>
     <message>
-        <location filename="../gui/settings/ServerPage.cpp" line="-1123"/>
+        <location filename="../gui/settings/ServerPage.cpp" line="-1127"/>
         <source>IP Range</source>
         <translation>IP-avaruus</translation>
     </message>
     <message>
-        <location line="+546"/>
+        <location line="+550"/>
         <source>Reported by DHT for IP masquerading</source>
         <translation>DHT raportoi IP:n naamioinnista</translation>
     </message>
@@ -22577,7 +24461,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yksinään käytettynä tämä asetus suojaa sinua melko hyvin laajamittaiselta IP-naamioinnilta.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -22587,7 +24471,7 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
     <message>
         <location line="-938"/>
         <source>Outgoing Manual Tor/I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>Lähtevä manuaalinen Tor/I2P</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -22668,11 +24552,16 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
         <source>Form</source>
         <translation>Lomake</translation>
     </message>
+    <message>
+        <location filename="../gui/settings/settings.ui" line="+14"/>
+        <source>Options</source>
+        <translation>Asetukset</translation>
+    </message>
 </context>
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../gui/settings/rsettingswin.h" line="+50"/>
+        <location filename="../gui/settings/rsettingswin.h" line="+51"/>
         <source>Preferences</source>
         <translation>Asetukset</translation>
     </message>
@@ -22698,7 +24587,8 @@ Jos sinulla on ongelmia yhteydenluonnissa Tor-verkkoon, tarkista myös Tor-lokis
         <location line="+160"/>
         <source>You can let your friends know about your Channel by sharing it with them. 
 Select the Friends with which you want to Share your Channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>Voit kertoa ystävillesi kanavastasi jakamalla sen heidän kanssaan. 
+Valitse ystävät, joiden kanssa haluat jakaa kanavasi.</translation>
     </message>
 </context>
 <context>
@@ -22749,7 +24639,7 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Lisää jaettava hakemisto</translation>
     </message>
     <message>
-        <location filename="../gui/ShareManager.cpp" line="+194"/>
+        <location filename="../gui/ShareManager.cpp" line="+221"/>
         <source>Remove</source>
         <translation>Poista</translation>
     </message>
@@ -22759,17 +24649,17 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Käytä ja sulje</translation>
     </message>
     <message>
-        <location filename="../gui/ShareManager.cpp" line="-132"/>
+        <location filename="../gui/ShareManager.cpp" line="-159"/>
         <source>Share Manager</source>
         <translation>Jakamisen hallinta</translation>
     </message>
     <message>
-        <location line="+66"/>
+        <location line="+92"/>
         <source>Choose directory</source>
         <translation>Valitse hakemisto</translation>
     </message>
     <message>
-        <location line="+57"/>
+        <location line="+58"/>
         <source>Change group visibility...</source>
         <translation>Muuta ryhmän näkyvyyttä...</translation>
     </message>
@@ -22784,9 +24674,9 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Valitse näkyvä nimi...</translation>
     </message>
     <message>
-        <location line="+48"/>
+        <location line="+66"/>
         <source>[Unset] (Double click to change)</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ei asetettu] (muuta kaksoisnapsauttamalla)</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -22796,20 +24686,20 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+1"/>
         <source>Double click to change the name that friends will see.</source>
-        <translation type="unfinished"></translation>
+        <translation>Muuta ystävien näkemää nimeä kaksoisnapsauttamalla.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Double click to change shared directory path</source>
-        <translation type="unfinished"></translation>
+        <translation>Muuta jaetun kansion polkua kaksoisnapsauttamalla</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Directory does not exist! Double click to change shared directory path</source>
-        <translation type="unfinished"></translation>
+        <translation>Kansiota ei ole olemassa! Muuta jaetun kansion polkua kaksoisnapsauttamalla</translation>
     </message>
     <message>
-        <location line="+46"/>
+        <location line="+47"/>
         <source>[All friend nodes]</source>
         <translation>[Kaikki ystäväsolmut]</translation>
     </message>
@@ -22826,7 +24716,7 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+21"/>
         <source>Choose a directory to share</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse jaettava kansio</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -22860,7 +24750,7 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+23"/>
         <source>Configure shared directories</source>
-        <translation type="unfinished"></translation>
+        <translation>Määritä jaetut kansiot</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -22883,7 +24773,17 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Tasanäkymä</translation>
     </message>
     <message>
-        <location line="+9"/>
+        <location line="+8"/>
+        <source>Show only files and folders that have been successfully uploaded to other peers</source>
+        <translation>Näytä vain tiedostot ja kansiot, jotka on onnistuneesti lähetetty muille vertaisille</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Popular files</source>
+        <translation>Suositut tiedostot</translation>
+    </message>
+    <message>
+        <location line="+8"/>
         <source>All</source>
         <translation>Kaikki</translation>
     </message>
@@ -22905,7 +24805,7 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pakottaa kaikkien jaettujen kansioiden uudelleentarkistuksen. Automaattinen tarkistus huomioi tehokkuussyistä vain uudet/poistetut tiedostot, mutta tämä painike pakottaa kaikkien tiedostojen uudelleenskannauksen ja mahdollisesti muuttuneiden tiedostojen tiivisteiden uudelleenlaskennan. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -22923,7 +24823,7 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Lataa</translation>
     </message>
     <message>
-        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-333"/>
+        <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-625"/>
         <source>Copy retroshare Links to Clipboard</source>
         <translation>Kopioi Retroshare-linkit leikepöydälle</translation>
     </message>
@@ -22938,7 +24838,7 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Lähetä Retroshare-linkit</translation>
     </message>
     <message>
-        <location line="+444"/>
+        <location line="+466"/>
         <source>Some files have been omitted</source>
         <translation>Jotkin tiedostot on jätetty pois</translation>
     </message>
@@ -22948,20 +24848,20 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Retroshare-linkki</translation>
     </message>
     <message>
-        <location line="+159"/>
+        <location line="+179"/>
         <location line="+1"/>
         <source>Recommendation(s)</source>
         <translation>Suositukset</translation>
     </message>
     <message>
-        <location line="-631"/>
+        <location line="-673"/>
         <source>Create Collection...</source>
         <translation>Luo kokoelma...</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Stop sharing this file</source>
-        <translation type="unfinished"></translation>
+        <translation>Lopeta tämän tiedoston jakaminen</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -22979,12 +24879,17 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Lataa kokoelmatiedostosta...</translation>
     </message>
     <message>
-        <location line="+432"/>
+        <location line="+454"/>
         <source>Some files have been omitted because they have not been indexed yet.</source>
         <translation>Jotkin tiedostot on jätetty pois koska niitä ei ole luetteloitu vielä.</translation>
     </message>
     <message>
-        <location line="+682"/>
+        <location line="+516"/>
+        <source>More than %1 results...</source>
+        <translation>Yli %1 tulosta...</translation>
+    </message>
+    <message>
+        <location line="+265"/>
         <source>Search string should be at least 3 characters long.</source>
         <translation>Hakumerkkijonon pitää olla vähintään 3 merkkiä pitkä.</translation>
     </message>
@@ -22994,30 +24899,25 @@ Select the Friends with which you want to Share your Channel.</source>
         <translation>Yli 3000 tulosta. Lisää enemmän/pidempiä sanoja valitaksesi vähemmän.</translation>
     </message>
     <message>
-        <location line="+36"/>
+        <location line="+74"/>
         <source>Warning: You reach max (%1) files in flat list. No more will be added.</source>
-        <translation type="unfinished"></translation>
+        <translation>Varoitus: Tasaluettelon tiedostojen enimmäismäärä (%1) saavutettu. Lisää ei lisätä.</translation>
     </message>
     <message>
-        <location line="+157"/>
+        <location line="-384"/>
         <source>No result.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location line="+2"/>
-        <source>More than %1 results. Add more/longer search words to select less.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ei tuloksia.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation type="unfinished"></translation>
+        <translation>Löytyi %1 tulosta.</translation>
     </message>
 </context>
 <context>
     <name>SoundManager</name>
     <message>
-        <location filename="../gui/SoundManager.cpp" line="+83"/>
+        <location filename="../gui/SoundManager.cpp" line="+105"/>
         <source>Friend</source>
         <translation>Ystävä</translation>
     </message>
@@ -23122,7 +25022,7 @@ Select the Friends with which you want to Share your Channel.</source>
 <context>
     <name>SplashScreen</name>
     <message>
-        <location filename="../main.cpp" line="+313"/>
+        <location filename="../main.cpp" line="+372"/>
         <source>Load configuration</source>
         <translation>Avataan asetuksia</translation>
     </message>
@@ -23141,7 +25041,7 @@ Select the Friends with which you want to Share your Channel.</source>
     </message>
     <message>
         <location line="+268"/>
-        <location filename="../gui/StartDialog.cpp" line="+98"/>
+        <location filename="../gui/StartDialog.cpp" line="+100"/>
         <source>Password</source>
         <translation>Salasana</translation>
     </message>
@@ -23169,13 +25069,13 @@ Ei vaikuta nykyisiin identiteetteihin/sijainteihin.</translation>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; text-decoration: underline; color:#0000ff;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; text-decoration: underline; color:#0000ff;&quot;&gt;Uusi profiili/solmu&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;Uusi profiili/solmu&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/StartDialog.cpp" line="+17"/>
@@ -23188,7 +25088,7 @@ p, li { white-space: pre-wrap; }
         <translation>Puuttuva PGP-varmenne</translation>
     </message>
     <message>
-        <location line="+20"/>
+        <location line="+18"/>
         <source>Wrong password</source>
         <translation>Väärä salasana</translation>
     </message>
@@ -23201,12 +25101,16 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+0"/>
-        <source>The password to your SSL certificate (your node) will be stored encrypted in your Gnome Keyring. 
+        <source>The password to your SSL certificate (your node) will be stored encrypted in your desktop&apos;s keyring. 
 
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>SSL-varmenteesi (solmusi) salasana tallennetaan salattuna työpöytäsi avainnippuun. 
+
+ PGP-salasanaasi ei tallenneta.
+
+Tämän valinnan voi perua asetuksissa.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -23215,7 +25119,11 @@ This choice can be reverted in settings.</source>
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>SSL-varmenteesi (solmusi) salasana tallennetaan salattuna avainnippuusi (Keychain). 
+
+ PGP-salasanaasi ei tallenneta.
+
+Tämän valinnan voi perua asetuksissa.</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -23224,7 +25132,213 @@ This choice can be reverted in settings.</source>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>SSL-varmenteesi (solmusi) salasana tallennetaan salattuna tiedostoon keys/help.dta. Tämä ei ole turvallista. 
+
+ PGP-salasanaasi ei tallenneta.
+
+Tämän valinnan voi perua asetuksissa.</translation>
+    </message>
+</context>
+<context>
+    <name>StatisticDialog</name>
+    <message>
+        <location filename="../gui/unfinished/StatisticDialog.ui" line="+521"/>
+        <source>Statistics</source>
+        <translation>Tilastot</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Now</source>
+        <translation>Nyt</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Transfer</source>
+        <translation>Siirto</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Session UL:DL Ratio:</source>
+        <translation>Istunnon lähetys:lataus-suhde:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Cumulative UL:DL Ratio</source>
+        <translation>Kumulatiivinen lähetys:lataus-suhde</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Download</source>
+        <translation>Lataus</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Session:</source>
+        <translation>Istunto:</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <location line="+28"/>
+        <source>Downloaded:</source>
+        <translation>Ladattu:</translation>
+    </message>
+    <message>
+        <location line="-20"/>
+        <location line="+28"/>
+        <source>Count of Downloads:</source>
+        <translation>Latausten määrä:</translation>
+    </message>
+    <message>
+        <location line="-19"/>
+        <location line="+68"/>
+        <location line="+68"/>
+        <source>Overall</source>
+        <translation>Yhteensä</translation>
+    </message>
+    <message>
+        <location line="-107"/>
+        <source>Upload</source>
+        <translation>Lähetys</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <location line="+68"/>
+        <location line="+68"/>
+        <source>Session</source>
+        <translation>Istunto</translation>
+    </message>
+    <message>
+        <location line="-125"/>
+        <source>Uploaded:</source>
+        <translation>Lähetetty:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <location line="+28"/>
+        <source>Count of Uploads:</source>
+        <translation>Lähetysten määrä:</translation>
+    </message>
+    <message>
+        <location line="-8"/>
+        <source>Uploaded</source>
+        <translation>Lähetetty</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+22"/>
+        <location line="+28"/>
+        <location line="+105"/>
+        <source>Connections:</source>
+        <translation>Yhteydet:</translation>
+    </message>
+    <message>
+        <location line="-125"/>
+        <location line="+28"/>
+        <location line="+105"/>
+        <source>Peers:</source>
+        <translation>Vertaiset:</translation>
+    </message>
+    <message>
+        <location line="-95"/>
+        <source>Time Statistics</source>
+        <translation>Aikatilastot</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+28"/>
+        <source>Uptime</source>
+        <translation>Käyttöaika</translation>
+    </message>
+    <message>
+        <location line="-20"/>
+        <source>Since:</source>
+        <translation>Alkaen:</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Cumulative</source>
+        <translation>Kumulatiivinen</translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Records</source>
+        <translation>Ennätykset</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Uploadspeed:</source>
+        <translation>Lähetysnopeus:</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Downloadspeed:</source>
+        <translation>Latausnopeus:</translation>
+    </message>
+    <message>
+        <location line="+24"/>
+        <source>Uptime:</source>
+        <translation>Käyttöaika:</translation>
+    </message>
+    <message>
+        <location line="+70"/>
+        <location filename="../gui/unfinished/StatisticDialog.cpp" line="+252"/>
+        <source>Show Settings</source>
+        <translation>Näytä asetukset</translation>
+    </message>
+    <message>
+        <location line="+23"/>
+        <source>Reset</source>
+        <translation>Nollaa</translation>
+    </message>
+    <message>
+        <location line="+80"/>
+        <source>Receive Rate</source>
+        <translation>Vastaanottonopeus</translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>Send Rate</source>
+        <translation>Lähetysnopeus</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Always On Top</source>
+        <translation>Aina päällimmäisenä</translation>
+    </message>
+    <message>
+        <location line="+78"/>
+        <source>100</source>
+        <translation>100</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>% Opaque</source>
+        <translation>% peittävyys</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>Changes the transparency of the Bandwidth Graph</source>
+        <translation>Muuttaa siirtonopeuskuvaajan läpinäkyvyyttä</translation>
+    </message>
+    <message>
+        <location line="+80"/>
+        <source>Save</source>
+        <translation>Tallenna</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Cancel</source>
+        <translation>Peruuta</translation>
+    </message>
+    <message>
+        <location filename="../gui/unfinished/StatisticDialog.cpp" line="-135"/>
+        <source>%1 days</source>
+        <translation>%1 päivää</translation>
+    </message>
+    <message>
+        <location line="+131"/>
+        <source>Hide Settings</source>
+        <translation>Piilota asetukset</translation>
     </message>
 </context>
 <context>
@@ -23286,7 +25400,7 @@ This choice can be reverted in settings.</source>
         <translation>Palveluiden käyttöoikeudet</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/StatisticsWindow.cpp" line="+173"/>
+        <location filename="../gui/statistics/StatisticsWindow.cpp" line="+183"/>
         <source>DHT</source>
         <translation>DHT</translation>
     </message>
@@ -23303,7 +25417,7 @@ This choice can be reverted in settings.</source>
     <message>
         <location line="+3"/>
         <source>Identities</source>
-        <translation type="unfinished">Henkilöllisyydet</translation>
+        <translation>Henkilöllisyydet</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -23324,13 +25438,13 @@ This choice can be reverted in settings.</source>
 <context>
     <name>StatusDefs</name>
     <message>
-        <location filename="../gui/common/StatusDefs.cpp" line="+31"/>
-        <location line="+120"/>
+        <location filename="../gui/common/StatusDefs.cpp" line="+32"/>
+        <location line="+125"/>
         <source>Offline</source>
         <translation>Ei yhteyttä</translation>
     </message>
     <message>
-        <location line="-118"/>
+        <location line="-123"/>
         <source>Away</source>
         <translation>Poissa</translation>
     </message>
@@ -23350,7 +25464,7 @@ This choice can be reverted in settings.</source>
         <translation>Jouten</translation>
     </message>
     <message>
-        <location line="+68"/>
+        <location line="+72"/>
         <source>Friend is offline</source>
         <translation>Ystävä ei ole linjoilla</translation>
     </message>
@@ -23375,7 +25489,7 @@ This choice can be reverted in settings.</source>
         <translation>Ystävä on jouten</translation>
     </message>
     <message>
-        <location line="+30"/>
+        <location line="+31"/>
         <location line="+94"/>
         <source>Connected</source>
         <translation>Yhteydessä</translation>
@@ -23435,12 +25549,12 @@ This choice can be reverted in settings.</source>
     <message>
         <location line="+42"/>
         <source>TCP-in</source>
-        <translation type="unfinished"></translation>
+        <translation>TCP-sisään</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>TCP-out</source>
-        <translation type="unfinished"></translation>
+        <translation>TCP-ulos</translation>
     </message>
     <message>
         <location line="-59"/>
@@ -23460,22 +25574,22 @@ This choice can be reverted in settings.</source>
     <message>
         <location line="+3"/>
         <source>Tor-in</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-sisään</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tor-out</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-ulos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>I2P-in</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P-sisään</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>I2P-out</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P-ulos</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -23705,9 +25819,63 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>TBoard</name>
     <message>
-        <location filename="../gui/AboutWidget.cpp" line="-338"/>
+        <location filename="../gui/AboutWidget.cpp" line="-347"/>
         <source>Pause</source>
         <translation>Tauko</translation>
+    </message>
+</context>
+<context>
+    <name>TLSItem</name>
+    <message>
+        <location filename="../gui/feeds/TLSItem.ui" line="+136"/>
+        <source>Incoming IP:</source>
+        <translation>Saapuva IP:</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>iplabel</source>
+        <translation>iplabel</translation>
+    </message>
+    <message>
+        <location line="+45"/>
+        <location filename="../gui/feeds/TLSItem.cpp" line="+119"/>
+        <source>Expand</source>
+        <translation>Laajenna</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Remove Item</source>
+        <translation>Poista kohde</translation>
+    </message>
+    <message>
+        <location line="+32"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä kohde kirjaa yhteysyritykset, jotka eivät tule Retroshare-instansseilta. Useimmiten ne johtuvat boteista, jotka etsivät internetistä avoimia TLS-portteja. Retroshare hylkää ne heti, koska ne eivät esitä kelvollisia varmenteita.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Non-Retroshare connection attempt (TLS)</source>
+        <translation>Muu kuin Retroshare-yhteysyritys (TLS)</translation>
+    </message>
+    <message>
+        <location line="+43"/>
+        <source>Origin IP Address</source>
+        <translation>Lähde-IP-osoite</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Time</source>
+        <translation>Aika</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Write Message</source>
+        <translation>Kirjoita viesti</translation>
+    </message>
+    <message>
+        <location filename="../gui/feeds/TLSItem.cpp" line="-6"/>
+        <source>Hide</source>
+        <translation>Piilota</translation>
     </message>
 </context>
 <context>
@@ -23741,7 +25909,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>TagsMenu</name>
     <message>
-        <location filename="../gui/msgs/TagsMenu.cpp" line="+135"/>
+        <location filename="../gui/msgs/TagsMenu.cpp" line="+136"/>
         <source>Remove All Tags</source>
         <translation>Poista kaikki merkkaukset</translation>
     </message>
@@ -23767,23 +25935,27 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>TorControlDialog</name>
     <message>
+        <location filename="../gui/TorControl/TorControlWindow.ui" line="+20"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+20"/>
         <source>Dialog</source>
         <translation>Ikkuna</translation>
     </message>
     <message>
         <location line="+12"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="+12"/>
         <source>Setting up Tor...</source>
         <translation>Muodostetaan Tor-yhteys...</translation>
     </message>
     <message>
-        <location line="+39"/>
+        <location line="+27"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="+39"/>
         <location line="+46"/>
         <source>Tor status:</source>
         <translation>Tor-tila:</translation>
     </message>
     <message>
-        <location line="-36"/>
+        <location line="+10"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="-36"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+89"/>
         <location line="+6"/>
         <source>Unknown</source>
@@ -23791,77 +25963,93 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+7"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="+7"/>
         <source>Not started</source>
         <translation>Ei käynnistynyt</translation>
     </message>
     <message>
-        <location line="+13"/>
-        <source>Hidden address:</source>
-        <translation type="unfinished"></translation>
+        <location line="+7"/>
+        <source>Hidden service address:</source>
+        <translation>Piilotetun palvelun osoite:</translation>
     </message>
     <message>
-        <location line="+26"/>
+        <location line="+10"/>
+        <source>Tor bootstrap status:</source>
+        <translation>Torin käynnistyksen tila:</translation>
+    </message>
+    <message>
+        <location filename="../TorControl/TorControlWindow.ui" line="+13"/>
+        <source>Hidden address:</source>
+        <translation>Piilotettu osoite:</translation>
+    </message>
+    <message>
+        <location filename="../gui/TorControl/TorControlWindow.ui" line="+10"/>
+        <location line="+17"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="+26"/>
         <location line="+23"/>
         <source>Not set</source>
         <translation>Ei asetettu</translation>
     </message>
     <message>
         <location line="-10"/>
+        <location filename="../TorControl/TorControlWindow.ui" line="-10"/>
         <source>Onion address:</source>
         <translation>Onion-osoite:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.cpp" line="-13"/>
         <source>Error</source>
-        <translation type="unfinished">Virhe</translation>
+        <translation>Virhe</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not connected</source>
-        <translation type="unfinished">Ei yhteyttä</translation>
+        <translation>Ei yhteyttä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Connecting</source>
-        <translation type="unfinished"></translation>
+        <translation>Yhdistetään</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Socket connected</source>
-        <translation type="unfinished"></translation>
+        <translation>Pistoke yhdistetty</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticating</source>
-        <translation type="unfinished"></translation>
+        <translation>Todennetaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticated</source>
-        <translation type="unfinished"></translation>
+        <translation>Todennettu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hidden service ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Piilotettu palvelu valmis</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor offline-tilassa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tor ready</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor valmis</translation>
     </message>
     <message>
-        <location line="+6"/>
+        <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
+        <location filename="../TorControl/TorControlWindow.cpp" line="+6"/>
         <source>Check that Tor is accessible in your executable path</source>
-        <translation type="unfinished"></translation>
+        <translation>Tarkista, että Tor on käytettävissä suoritettavien tiedostojen polussa</translation>
     </message>
     <message>
-        <location line="+17"/>
+        <location line="+18"/>
+        <location filename="../TorControl/TorControlWindow.cpp" line="+17"/>
         <source>[Waiting for Tor...]</source>
         <translation>[Odotetaan Tor...]</translation>
     </message>
@@ -23876,7 +26064,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;Tämä Retroshare-versio käyttää Toria yhdistääkseen luotettuihin solmuihisi.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -23897,33 +26085,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-28"/>
         <source>Tor proxy is OK</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-välityspalvelin OK</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor proxy is not available</source>
-        <translation type="unfinished"></translation>
+        <translation>Tor-välityspalvelin ei ole käytettävissä</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>I2P</source>
-        <translation type="unfinished"></translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>i2p proxy is OK</source>
-        <translation type="unfinished"></translation>
+        <translation>i2p-välityspalvelin OK</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>i2p proxy is not available</source>
-        <translation type="unfinished"></translation>
+        <translation>i2p-välityspalvelin ei ole käytettävissä</translation>
     </message>
 </context>
 <context>
     <name>TransferPage</name>
     <message>
-        <location filename="../gui/settings/TransferPage.ui" line="+355"/>
+        <location filename="../gui/settings/TransferPage.ui" line="+427"/>
         <location line="+6"/>
         <source>Transfer options</source>
         <translation>Siirtoasetukset</translation>
@@ -23934,34 +26122,34 @@ p, li { white-space: pre-wrap; }
         <translation>Samanaikaisten latausten maksimimäärä:</translation>
     </message>
     <message>
-        <location line="-344"/>
+        <location line="-416"/>
         <source>Shared Directories</source>
         <translation>Jaetut hakemistot</translation>
     </message>
     <message>
-        <location line="+16"/>
+        <location line="+29"/>
         <source>Automatically share incoming directory (Recommended)</source>
         <translation>Jaa saapuvien hakemisto automaattisesti (suositeltavaa)</translation>
     </message>
     <message>
-        <location line="-22"/>
+        <location line="-35"/>
         <source>Directories</source>
-        <translation type="unfinished"></translation>
+        <translation>Kansiot</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Configure shared directories</source>
-        <translation type="unfinished"></translation>
+        <translation>Määritä jaetut kansiot</translation>
     </message>
     <message>
-        <location line="+28"/>
+        <location line="+41"/>
         <source>Auto-check shared directories every </source>
         <translation>Tarkista jaetut hakemistot automaattisesti joka</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare skannaa jaetut kansiot nopeasti uusien/poistettujen tiedostojen varalta. Tehokkuussyistä se ei havaitse muutoksia olemassa oleviin tiedostoihin. Koko hierarkian, mahdollisesti muuttuneet tiedostot mukaan lukien, voi kuitenkin pakottaa skannattavaksi uudelleen jaettujen tiedostojen välilehden &amp;quot;tarkista tiedostot&amp;quot; -painikkeella.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -23981,7 +26169,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Symbolisia linkkejä seuratessaan Retroshare voi kohdata saman kansion/tiedoston useammin kuin kerran. Jos tämä on valittuna, Retroshare ohittaa tiedoston hiljaisesti. Tämä asetus suojaa Retrosharen indeksointia kansiosilmukoilta.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -23996,7 +26184,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tällä arvolla voit rajoittaa indeksoitavan kansiohierarkian syvyyttä peruskansiosta alkaen. Jos sallit Retrosharen seurata symbolisia linkkejä ja poistit valinnan kohdasta &amp;quot;Ohita päällekkäiset tiedostot/kansiot&amp;quot;, tämä asetus estää Retrosharea jäämästä loputtomaan silmukkaan kansioita jäsentäessään.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -24006,7 +26194,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää mikä tahansa yhdistelmä päätteitä &amp;quot;;&amp;quot;-merkillä eroteltuina, esimerkiksi &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -24016,7 +26204,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lisää mikä tahansa yhdistelmä etuliitteitä &amp;quot;;&amp;quot;-merkillä eroteltuina, esimerkiksi &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -24032,12 +26220,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;VAROITUS&lt;/span&gt;: Jotkin kokoelmat voivat sisältää paljon tiedostoja.&lt;/p&gt;&lt;p&gt;Tällä asetuksella et voi tarkistaa kokoelman sisältöä ennen lataamista.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa RsCollection-tiedoston sisältö automaattisesti (ei suositella)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -24045,7 +26233,32 @@ p, li { white-space: pre-wrap; }
         <translation>Keskeneräisten hakemisto</translation>
     </message>
     <message>
-        <location line="+51"/>
+        <location line="+48"/>
+        <source>Upload Statistics</source>
+        <translation>Lähetystilastot</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Keep upload statistics for:</source>
+        <translation>Säilytä lähetystilastot:</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source> days (0 = forever)</source>
+        <translation> päivää (0 = ikuisesti)</translation>
+    </message>
+    <message>
+        <location line="+12"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tätä päivämäärää vanhemmat lähetystilastot poistetaan. Aseta 0 säilyttääksesi ne ikuisesti.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Clear upload statistics</source>
+        <translation>Tyhjennä lähetystilastot</translation>
+    </message>
+    <message>
+        <location line="+28"/>
         <source>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
@@ -24055,12 +26268,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroShare&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt; pystyy siirtämään tietoja ja hakupyyntöjä vertaisten välillä, jotka eivät välttämättä ole ystäviä. Tämä liikenne kulkee kuitenkin vain yhdistettyjen ystävien kautta ja on nimetöntä.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;Jaettujen tiedostojen ikkunassa voit asettaa jakoliput erikseen kullekin jaetulle kansiolle:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Ystävien selattavissa&lt;/span&gt;: ystäväsi näkevät tiedostot.&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Nimettömästi jaettu&lt;/span&gt;: tiedostot ovat nimettömästi saatavilla etäisten F2F-tunnelien kautta.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Minimum font size for Shared Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Jaettujen tiedostojen kirjasimen vähimmäiskoko</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -24079,18 +26300,13 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+14"/>
-        <source>End-to-end encryption:</source>
-        <translation>Päästä-päähän salaus:</translation>
-    </message>
-    <message>
-        <location line="+7"/>
         <source>Allow direct download:</source>
         <translation>Salli suora lataaminen:</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=&quot; font-weight:600;&quot;&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Suoratoisto &lt;/span&gt;saa siirron pyytämään 1 Mt:n tiedostopaloja nousevassa järjestyksessä, mikä helpottaa esikatselua latauksen aikana. &lt;span style=&quot; font-weight:600;&quot;&gt;Satunnainen&lt;/span&gt; on täysin satunnainen ja suosii parviliikennettä (vaikkei sitä suositella Windows-järjestelmissä). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressiivinen&lt;/span&gt; on hyvä kompromissi: seuraava pala valitaan satunnaisesti alle 50 Mt:n päästä osittaisen tiedoston lopusta. Tämä sallii jonkin verran satunnaisuutta ja estää suurten tyhjien tiedostojen pitkät alustusajat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -24114,21 +26330,6 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+38"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anonymous tunnels can be end-o-end encrypted. In order to maintain backward compatibility, this can be made optional (choosing &amp;quot;Accepted&amp;quot;), but in the end, all Retroshare nodes will be switched to &amp;quot;Enforced&amp;quot;, meaning that all anonymous transfers will be end-to-end encrypted. With &amp;quot;Accepted&amp;quot;, it is likely that you will transfer using twice as many tunnels, since there is no way to know that an encrypted and a clear tunnel actually transfer from the same source.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nimettömät tunnelit voivat olla päästä-päähän salattuja. Taaksepäin yhteensopivuuden säilyttämiseksi, tästä voidaan tehdä valinnaista (valiten &amp;quot;Sallittu&amp;quot;), mutta loppujen lopuksi, kaikkien Retroshare-solmujen pitää vaihtaa&amp;quot;Pakollinen&amp;quot;, tehden kaikista nimettömistä siirroista päästä-päähän salattuja. &amp;quot;Sallittu&amp;quot; ollessa käytössä, on todennäköistä, että siirrät  kaksinkertaista tunneleiden määrää käyttäen, koska ei ole mahdollista erottaa mikäli salattu ja salaamatonta tunneli siirtävät samasta lähteestä.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
-    </message>
-    <message>
-        <location line="+4"/>
-        <source>Accepted</source>
-        <translation>Hyväksytty</translation>
-    </message>
-    <message>
-        <location line="+5"/>
-        <source>Enforced</source>
-        <translation>Pakollinen</translation>
-    </message>
-    <message>
-        <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kuinka RS hallitsee suoran latauksen asetuksia.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -24150,32 +26351,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished"></translation>
+        <translation>Luota ystäväsolmuihin pannaan asetettujen tiedostojen suhteen</translation>
     </message>
     <message>
-        <location line="-153"/>
+        <location line="-129"/>
         <source>Max. tunnel req. forwarded per second:</source>
         <translation>Välitettyjen tunnelipyyntöjen maksimimäärä per sekunti:</translation>
     </message>
     <message>
-        <location line="+69"/>
+        <location line="+62"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare keskeyttää kaikki siirrot ja asetustiedoston tallennukset, jos levytila menee alle tämän rajoituksen. Se estää tiedon häviämisen joissakin järjestelmissä. Ponnahdusikkuna varoittaa sinua, kun näin käy.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you&apos;re not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tämä arvo määrää, montako tunnelipyyntöä vertaisesi voi välittää sekunnissa. &lt;/p&gt;&lt;p&gt;Jos sinulla on suuri internetkaistanleveys, voit nostaa sen 30-40:een, jolloin tilastollisesti pidempiä tunneleita pääsee läpi. Ole kuitenkin hyvin varovainen, sillä tämä tuottaa paljon pieniä paketteja, jotka voivat hidastaa merkittävästi omia tiedostonsiirtojasi. &lt;/p&gt;&lt;p&gt;Oletusarvo on 20. Jos et ole varma, pidä se ennallaan.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gui/settings/TransferPage.cpp" line="+220"/>
+        <location filename="../gui/settings/TransferPage.cpp" line="+232"/>
         <source>Warning</source>
-        <translation type="unfinished">Varoitus</translation>
+        <translation>Varoitus</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation type="unfinished"></translation>
+        <translation>Windows-järjestelmissä satunnainen kirjoittaminen suurten tyhjien tiedostojen keskelle voi jumittaa ohjelman useiksi sekunneiksi. Haluatko silti käyttää tätä asetusta (muuten käytä &quot;progressiivista&quot;)?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -24185,7 +26386,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. Have you got the right to write on it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Virheellinen syöte. Onko sinulla kirjoitusoikeus siihen?</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -24195,7 +26396,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. It can&apos;t be an already shared directory.</source>
-        <translation type="unfinished"></translation>
+        <translation>Virheellinen syöte. Se ei voi olla jo jaettu kansio.</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.h" line="+42"/>
@@ -24206,36 +26407,36 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>TransferUserNotify</name>
     <message>
-        <location filename="../gui/FileTransfer/TransferUserNotify.cpp" line="+34"/>
+        <location filename="../gui/FileTransfer/TransferUserNotify.cpp" line="+33"/>
         <source>Download completed</source>
         <translation>Lataus suoritettu</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>You have %1 completed transfers</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 valmista siirtoa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 completed transfer</source>
-        <translation type="unfinished"></translation>
+        <translation>Sinulla on %1 valmis siirto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 completed transfers</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 valmista siirtoa</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 completed transfer</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 valmis siirto</translation>
     </message>
 </context>
 <context>
     <name>TransfersDialog</name>
     <message>
         <location filename="../gui/FileTransfer/TransfersDialog.ui" line="+145"/>
-        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="+1405"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="+1398"/>
         <source>Downloads</source>
         <translation>Lataukset</translation>
     </message>
@@ -24246,7 +26447,7 @@ p, li { white-space: pre-wrap; }
         <translation>Lähetykset</translation>
     </message>
     <message>
-        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-922"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-915"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
         <translation>Nimi</translation>
@@ -24258,7 +26459,7 @@ p, li { white-space: pre-wrap; }
         <translation>Koko</translation>
     </message>
     <message>
-        <location line="+137"/>
+        <location line="+136"/>
         <source>Completed</source>
         <translation>Valmis</translation>
     </message>
@@ -24278,7 +26479,7 @@ p, li { white-space: pre-wrap; }
         <translation>Jäljellä</translation>
     </message>
     <message>
-        <location line="-152"/>
+        <location line="-151"/>
         <source>Progress</source>
         <comment>i.e: % uploaded</comment>
         <translation>Edistyminen</translation>
@@ -24291,19 +26492,19 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="-1"/>
-        <location line="+177"/>
+        <location line="+176"/>
         <source>Transferred</source>
         <translation>Siirretty</translation>
     </message>
     <message>
-        <location line="-174"/>
-        <location line="+157"/>
+        <location line="-173"/>
+        <location line="+156"/>
         <location line="+26"/>
         <source>Hash</source>
         <translation>Tiiviste (hash)</translation>
     </message>
     <message>
-        <location line="-197"/>
+        <location line="-196"/>
         <location line="+2"/>
         <location line="+51"/>
         <source>Search</source>
@@ -24352,12 +26553,12 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+3"/>
-        <location line="+123"/>
+        <location line="+122"/>
         <source>Open Folder</source>
         <translation>Avaa kansio</translation>
     </message>
     <message>
-        <location line="-120"/>
+        <location line="-119"/>
         <source>Open File</source>
         <translation>Avaa tiedosto</translation>
     </message>
@@ -24378,12 +26579,12 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+4"/>
-        <location line="+109"/>
+        <location line="+108"/>
         <source>Copy RetroShare Link</source>
         <translation>Kopioi Retroshare-linkki</translation>
     </message>
     <message>
-        <location line="-107"/>
+        <location line="-106"/>
         <source>Paste RetroShare Link</source>
         <translation>Liitä Retroshare-linkki</translation>
     </message>
@@ -24453,12 +26654,12 @@ p, li { white-space: pre-wrap; }
         <translation>Määritä...</translation>
     </message>
     <message>
-        <location line="+88"/>
+        <location line="+87"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Tiedostonsiirto&lt;/h1&gt;&lt;p&gt;Retroshare tarjoaa kaksi tapaa siirtää tiedostoja: suorat    siirrot ystäviltäsi sekä etäiset, nimettömät tunneloidut    siirrot. Lisäksi tiedostonsiirto on monilähteinen ja    sallii parviliikenteen (voit olla lähde ladatessasi)&lt;/p&gt;&lt;p&gt;Voit jakaa tiedostoja vasemman sivupalkin    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   kuvakkeella. Nämä tiedostot näkyvät    Omat tiedostot -välilehdellä. Voit päättää jokaisen ystäväryhmän kohdalla,   näkevätkö he nämä tiedostot Ystävien tiedostot -välilehdellään&lt;/p&gt;&lt;p&gt;Hakuvälilehti näyttää tiedostot ystäviesi tiedostoluetteloista   sekä etätiedostot, jotka ovat nimettömästi saatavilla    monihyppyisen tunnelijärjestelmän kautta.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location line="+174"/>
+        <location line="+168"/>
         <source>Move in Queue...</source>
         <translation>Siirrä jonossa...</translation>
     </message>
@@ -24539,12 +26740,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+28"/>
         <source>Warning</source>
-        <translation type="unfinished">Varoitus</translation>
+        <translation>Varoitus</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway?</source>
-        <translation type="unfinished"></translation>
+        <translation>Windows-järjestelmissä kirjoittaminen suurten tyhjien tiedostojen keskelle voi jumittaa ohjelman useiksi sekunneiksi. Haluatko silti käyttää tätä asetusta?</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -24562,7 +26763,12 @@ p, li { white-space: pre-wrap; }
         <translation>Kirjoita uusi ja validi tiedostonimi</translation>
     </message>
     <message>
-        <location line="-1344"/>
+        <location line="+237"/>
+        <source>Error openning collection file</source>
+        <translation>Virhe avattaessa kokoelmatiedostoa</translation>
+    </message>
+    <message>
+        <location line="-1574"/>
         <location line="+4"/>
         <source>Expand all</source>
         <translation>Laajenna kaikki</translation>
@@ -24574,7 +26780,7 @@ p, li { white-space: pre-wrap; }
         <translation>Kutista kaikki</translation>
     </message>
     <message>
-        <location line="+13"/>
+        <location line="+12"/>
         <location line="+41"/>
         <source>Size</source>
         <translation>Koko</translation>
@@ -24665,31 +26871,31 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Peer</source>
-        <translation type="unfinished">Vertainen</translation>
+        <translation>Vertainen</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>Show Peer Column</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä vertainen-sarake</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Transferred Column</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä siirretty-sarake</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Progress</source>
-        <translation type="unfinished">Edistyminen</translation>
+        <translation>Edistyminen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show Progress Column</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä edistyminen-sarake</translation>
     </message>
     <message>
-        <location line="+384"/>
+        <location line="+378"/>
         <location line="+57"/>
         <source>Columns</source>
         <translation>Sarakkeet</translation>
@@ -24700,7 +26906,7 @@ p, li { white-space: pre-wrap; }
         <translation>Tiedostojen siirrot</translation>
     </message>
     <message>
-        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-459"/>
+        <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-453"/>
         <source>Path</source>
         <translation>Polku</translation>
     </message>
@@ -24710,7 +26916,7 @@ p, li { white-space: pre-wrap; }
         <translation>Näytä Polku-sarake</translation>
     </message>
     <message>
-        <location line="+1125"/>
+        <location line="+1119"/>
         <source>Could not delete preview file</source>
         <translation>Esikatselutiedostoa ei voitu poistaa</translation>
     </message>
@@ -24720,7 +26926,7 @@ p, li { white-space: pre-wrap; }
         <translation>Yritä uudelleen?</translation>
     </message>
     <message>
-        <location line="-1170"/>
+        <location line="-1163"/>
         <source>Create Collection...</source>
         <translation>Luo kokoelma...</translation>
     </message>
@@ -24735,7 +26941,7 @@ p, li { white-space: pre-wrap; }
         <translation>Näytä kokoelma...</translation>
     </message>
     <message>
-        <location line="+267"/>
+        <location line="+260"/>
         <source>Collection</source>
         <translation>Kokoelma</translation>
     </message>
@@ -24758,52 +26964,53 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>TreeStyle_RDM</name>
     <message>
-        <location filename="../gui/RemoteDirModel.cpp" line="-355"/>
-        <location line="+185"/>
+        <location filename="../gui/RemoteDirModel.cpp" line="-198"/>
+        <location line="+919"/>
         <source>My files</source>
         <translation>Omat tiedostoni</translation>
     </message>
     <message>
-        <location line="-103"/>
-        <location line="+152"/>
+        <location line="-860"/>
         <source>FILE</source>
         <translation>TIEDOSTO</translation>
     </message>
     <message>
-        <location line="-215"/>
-        <location line="+76"/>
+        <location line="+878"/>
+        <location line="+6"/>
+        <location line="+90"/>
         <source>Files</source>
         <translation>Tiedostot</translation>
     </message>
     <message>
-        <location line="-485"/>
+        <location line="-1635"/>
         <source>Show Empty</source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä tyhjät</translation>
     </message>
     <message>
-        <location line="+392"/>
+        <location line="+1523"/>
         <source>Temporary shared files</source>
-        <translation type="unfinished"></translation>
+        <translation>Väliaikaisesti jaetut tiedostot</translation>
     </message>
     <message>
-        <location line="+19"/>
-        <location line="+76"/>
+        <location line="+17"/>
+        <location line="+5"/>
+        <location line="+90"/>
         <source>File</source>
         <translation>Tiedosto</translation>
     </message>
     <message>
-        <location line="-74"/>
+        <location line="-94"/>
+        <location line="+5"/>
         <source>Empty</source>
         <translation>Tyhjä</translation>
     </message>
     <message>
-        <location line="+85"/>
-        <location line="+144"/>
+        <location line="-860"/>
         <source>DIR</source>
         <translation>HAK</translation>
     </message>
     <message>
-        <location line="+169"/>
+        <location line="+180"/>
         <source>Friends Directories [updating...]</source>
         <translation>Ystävien hakemistot [päivitetään...]</translation>
     </message>
@@ -24854,6 +27061,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+2"/>
+        <source>Uploaded</source>
+        <translation>Lähetetty</translation>
+    </message>
+    <message>
+        <location line="+2"/>
         <source>Column %1</source>
         <translation>Sarake %1</translation>
     </message>
@@ -24863,67 +27075,169 @@ p, li { white-space: pre-wrap; }
         <translation>Rivi %1</translation>
     </message>
     <message>
-        <location line="-7"/>
+        <location line="-9"/>
         <source>What&apos;s new</source>
         <translation>Uudet</translation>
     </message>
 </context>
 <context>
+    <name>TrustView</name>
+    <message>
+        <location filename="../gui/TrustView.ui" line="+33"/>
+        <source>Zoom :</source>
+        <translation>Zoomaus :</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>Update</source>
+        <translation>Päivitä</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <location filename="../gui/TrustView.cpp" line="+243"/>
+        <source>Showing: whole network</source>
+        <translation>Näytetään: koko verkko</translation>
+    </message>
+    <message>
+        <location filename="../gui/TrustView.cpp" line="-212"/>
+        <source>This table normally auto-updates every 10 seconds.</source>
+        <translation>Tämä taulukko päivittyy yleensä automaattisesti 10 sekunnin välein.</translation>
+    </message>
+    <message>
+        <location line="+138"/>
+        <source>Self</source>
+        <translation>Itse</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Trust</source>
+        <translation>Luottamus</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <source>is authenticated (one way) by</source>
+        <translation>on todentanut (yksisuuntaisesti)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Half</source>
+        <translation>Puoliksi</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>authenticated himself</source>
+        <translation>todensi itsensä</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>and</source>
+        <translation>ja</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>authenticated each other</source>
+        <translation>todensivat toisensa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Full</source>
+        <translation>Täysi</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>is authenticated by</source>
+        <translation>on todentanut</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <location line="+3"/>
+        <source>peers, including him(her)self.</source>
+        <translation>vertaista, mukaan lukien hän itse.</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>authenticated</source>
+        <translation>todennettu</translation>
+    </message>
+    <message>
+        <location line="+36"/>
+        <source>Showing: peers connected to</source>
+        <translation>Näytetään: vertaiset, jotka ovat yhteydessä kohteeseen</translation>
+    </message>
+</context>
+<context>
     <name>TunnelStatisticsDialog</name>
     <message>
-        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="-190"/>
+        <location filename="../gui/statistics/TunnelStatisticsDialog.cpp" line="+119"/>
         <location line="+19"/>
         <source>Unknown Peer</source>
-        <translation type="unfinished">Tuntematon vertainen</translation>
+        <translation>Tuntematon vertainen</translation>
+    </message>
+    <message>
+        <location filename="../gui/statistics/TunnelStatisticsDialog.ui" line="+14"/>
+        <source>Tunnel Statistics</source>
+        <translation>Tunnelitilastot</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <source>Tunnel ID</source>
+        <translation>Tunnelin tunniste</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>From</source>
+        <translation>Lähettäjä</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>To</source>
+        <translation>Vastaanottaja</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Status</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Total sent</source>
+        <translation>Lähetetty yhteensä</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Total received</source>
+        <translation>Vastaanotettu yhteensä</translation>
     </message>
 </context>
 <context>
     <name>TurtleRouterDialog</name>
     <message>
-        <location line="-284"/>
-        <location line="+148"/>
+        <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+78"/>
+        <location line="+113"/>
+        <location line="+106"/>
         <source>Search requests</source>
         <translation>Hakupyynnöt</translation>
     </message>
     <message>
-        <location line="-143"/>
-        <location line="+163"/>
+        <location line="-214"/>
+        <location line="+112"/>
+        <location line="+120"/>
+        <location line="+2"/>
         <source>Tunnel requests</source>
         <translation>Tunnelointipyynnöt</translation>
     </message>
     <message>
-        <location line="-58"/>
-        <location line="+61"/>
-        <location line="+7"/>
-        <location line="+23"/>
-        <location line="+5"/>
+        <location line="-78"/>
+        <location line="+81"/>
+        <location line="+6"/>
+        <location line="+39"/>
         <source>Unknown hashes</source>
         <translation>Tuntemattomat tiivisteet (hash)</translation>
     </message>
     <message>
-        <location line="-85"/>
-        <source>Tunnel id</source>
-        <translation>Tunnelitunniste</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>last transfer</source>
-        <translation>viimeisin siirto</translation>
-    </message>
-    <message>
-        <location line="+0"/>
-        <source>Speed</source>
-        <translation>Nopeus</translation>
-    </message>
-    <message>
-        <location line="+20"/>
-        <source>Request id: %1	 %3 secs ago	 from  %2	 %4 (%5 hits)</source>
-        <translation>Tunnistetta pyydetty: %1	 %3 sek sitten	 %2 taholta	 %4 (%5 osumaa)</translation>
-    </message>
-    <message>
-        <location line="+12"/>
-        <source>Request id: %1	 from [%2]	 %3 secs ago</source>
-        <translation>Tunnistetta pyydetty: %1» [%2] taholta» %3 sek sitten</translation>
+        <location line="-50"/>
+        <source>last 50 received TRs out of %1</source>
+        <translation>viimeiset 50 vastaanotettua TR:ää / %1</translation>
     </message>
 </context>
 <context>
@@ -24935,8 +27249,54 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+10"/>
-        <source>F2F router information</source>
-        <translation>F2F-reitittimen tiedot</translation>
+        <source>Requests</source>
+        <translation>Pyynnöt</translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Request ID</source>
+        <translation>Pyynnön tunniste</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <location line="+56"/>
+        <source>From</source>
+        <translation>Lähettäjä</translation>
+    </message>
+    <message>
+        <location line="-51"/>
+        <source>Time</source>
+        <translation>Aika</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>String</source>
+        <translation>Merkkijono</translation>
+    </message>
+    <message>
+        <location line="+9"/>
+        <source>Tunnels</source>
+        <translation>Tunnelit</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <source>Hashes \ Tunnel ID</source>
+        <translation>Tiivisteet \ tunnelin tunniste</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Speed</source>
+        <translation>Nopeus</translation>
+    </message>
+    <message>
+        <location line="+5"/>
+        <source>Last Transfer</source>
+        <translation>Viimeisin siirto</translation>
+    </message>
+    <message>
+        <location line="+10"/>
+        <source>To</source>
+        <translation>Vastaanottaja</translation>
     </message>
 </context>
 <context>
@@ -24947,7 +27307,7 @@ p, li { white-space: pre-wrap; }
         <translation>Reitittimen tilastot</translation>
     </message>
     <message>
-        <location filename="../gui/statistics/TurtleRouterStatistics.cpp" line="+146"/>
+        <location filename="../gui/statistics/TurtleRouterStatistics.cpp" line="+148"/>
         <source>Age in seconds</source>
         <translation>Ikä sekunteina</translation>
     </message>
@@ -24964,20 +27324,20 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>File transfer tunnels</source>
-        <translation type="unfinished"></translation>
+        <translation>Tiedostonsiirtotunnelit</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="+2"/>
         <source>Authenticated tunnels</source>
         <translation>Varmennettuja tunneleita</translation>
     </message>
     <message>
-        <location line="+1"/>
+        <location line="-1"/>
         <source>GXS sync tunnels</source>
-        <translation type="unfinished"></translation>
+        <translation>GXS-synkronointitunnelit</translation>
     </message>
     <message>
-        <location line="+76"/>
+        <location line="+77"/>
         <source>Unknown Peer</source>
         <translation>Tuntematon vertainen</translation>
     </message>
@@ -25050,7 +27410,7 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>ULListDelegate</name>
     <message>
-        <location filename="../gui/FileTransfer/ULListDelegate.cpp" line="+40"/>
+        <location filename="../gui/FileTransfer/ULListDelegate.cpp" line="+41"/>
         <source>B</source>
         <translation>B</translation>
     </message>
@@ -25166,7 +27526,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Status:</source>
-        <translation type="unfinished">Tila:</translation>
+        <translation>Tila:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -25176,32 +27536,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation type="unfinished"></translation>
+        <translation>Salasana:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Web interface directory:</source>
-        <translation type="unfinished"></translation>
+        <translation>Verkkokäyttöliittymän kansio:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Valitse verkkokäyttöliittymän tiedostojen kansio (edistynyt)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Apply settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Ota asetukset käyttöön</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Start web browser</source>
-        <translation type="unfinished"></translation>
+        <translation>Käynnistä verkkoselain</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Huom: nämä asetukset eivät vaikuta retroshare-serviceen, jossa on komentorivivalitsin verkkokäyttöliittymän käyttöönottoon ja kuunteluportin valintaan.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-28"/>
@@ -25211,17 +27571,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/WebuiPage.cpp" line="+76"/>
         <source>Please select the directory were to find retroshare webinterface files</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse kansio, josta retrosharen verkkokäyttöliittymän tiedostot löytyvät</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Missing passphrase</source>
-        <translation type="unfinished"></translation>
+        <translation>Salasana puuttuu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aseta salasana suojataksesi pääsyn VERKKOkäyttöliittymään.</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -25376,11 +27736,6 @@ p, li { white-space: pre-wrap; }
 <context>
     <name>WikiDialog</name>
     <message>
-        <location filename="../gui/WikiPoos/WikiDialog.h" line="+49"/>
-        <source>Wiki Pages</source>
-        <translation>Wikisivut</translation>
-    </message>
-    <message>
         <location filename="../gui/WikiPoos/WikiDialog.ui" line="+94"/>
         <source>Page Name</source>
         <translation>Sivun nimi</translation>
@@ -25407,11 +27762,13 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+27"/>
+        <location filename="../gui/WikiPoos/WikiDialog.cpp" line="+386"/>
         <source>Republish</source>
         <translation>Julkaise uudelleen</translation>
     </message>
     <message>
         <location line="+23"/>
+        <location filename="../gui/WikiPoos/WikiDialog.cpp" line="-5"/>
         <source>Edit</source>
         <translation>Muokkaa</translation>
     </message>
@@ -25421,17 +27778,22 @@ p, li { white-space: pre-wrap; }
         <translation>Uusi sivu</translation>
     </message>
     <message>
-        <location line="+26"/>
-        <source>Refresh</source>
-        <translation>Päivitä</translation>
+        <location line="+84"/>
+        <source>Page</source>
+        <translation>Sivu</translation>
     </message>
     <message>
-        <location line="+75"/>
+        <location line="+22"/>
+        <source>Comments</source>
+        <translation>Kommentit</translation>
+    </message>
+    <message>
+        <location line="-38"/>
         <source>Search</source>
         <translation>Haku</translation>
     </message>
     <message>
-        <location filename="../gui/WikiPoos/WikiDialog.cpp" line="+112"/>
+        <location filename="../gui/WikiPoos/WikiDialog.cpp" line="-234"/>
         <source>My Groups</source>
         <translation>Omat ryhmäni</translation>
     </message>
@@ -25453,10 +27815,30 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Create Group</source>
-        <translation type="unfinished">Luo ryhmä</translation>
+        <translation>Luo ryhmä</translation>
     </message>
     <message>
-        <location line="+493"/>
+        <location line="+238"/>
+        <source>Mark as read</source>
+        <translation>Merkitse luetuksi</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Mark as unread</source>
+        <translation>Merkitse lukemattomaksi</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <source>Show Page Id</source>
+        <translation>Näytä sivun tunniste</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Show Orig Id</source>
+        <translation>Näytä alkuperäinen tunniste</translation>
+    </message>
+    <message>
+        <location line="+431"/>
         <source>Subscribe to Group</source>
         <translation>Tilaa ryhmä</translation>
     </message>
@@ -25466,12 +27848,7 @@ p, li { white-space: pre-wrap; }
         <translation>Lopeta ryhmän tilaus</translation>
     </message>
     <message>
-        <location filename="../gui/WikiPoos/WikiDialog.ui" line="-52"/>
-        <source>Todo</source>
-        <translation>Tehtävät</translation>
-    </message>
-    <message>
-        <location filename="../gui/WikiPoos/WikiDialog.cpp" line="+5"/>
+        <location line="+5"/>
         <source>Show Wiki Group</source>
         <translation>Näytä Wikiryhmä</translation>
     </message>
@@ -25479,6 +27856,11 @@ p, li { white-space: pre-wrap; }
         <location line="+3"/>
         <source>Edit Wiki Group</source>
         <translation>Muokkaa wikiryhmää</translation>
+    </message>
+    <message>
+        <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"/>
+        <source>Wiki</source>
+        <translation>Wiki</translation>
     </message>
 </context>
 <context>
@@ -25500,8 +27882,8 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+10"/>
-        <source>Merge for Republish (TODO)</source>
-        <translation>Sulauta uudelleenjulkaisua varten</translation>
+        <source>Merge for Republish</source>
+        <translation>Yhdistä uudelleenjulkaisua varten</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -25551,10 +27933,10 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+37"/>
         <source>History</source>
-        <translation type="unfinished">Historia</translation>
+        <translation>Historia</translation>
     </message>
     <message>
-        <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+303"/>
+        <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+437"/>
         <location line="+119"/>
         <source>Show Edit History</source>
         <translation>Näytä muokkaushistoria</translation>
@@ -25567,6 +27949,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-106"/>
+        <location line="+665"/>
         <source>Preview</source>
         <translation>Esikatselu</translation>
     </message>
@@ -25586,7 +27969,29 @@ p, li { white-space: pre-wrap; }
         <translation>Lähetä</translation>
     </message>
     <message>
-        <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-18"/>
+        <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-978"/>
+        <source>Merge Error</source>
+        <translation>Yhdistämisvirhe</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Please select at least one edit to merge.</source>
+        <translation>Valitse vähintään yksi muokkaus yhdistettäväksi.</translation>
+    </message>
+    <message>
+        <location line="+13"/>
+        <location line="+923"/>
+        <source>Merge Failed</source>
+        <translation>Yhdistäminen epäonnistui</translation>
+    </message>
+    <message>
+        <location line="-922"/>
+        <location line="+923"/>
+        <source>Could not fetch content from selected edits.</source>
+        <translation>Valittujen muokkausten sisältöä ei voitu hakea.</translation>
+    </message>
+    <message>
+        <location line="-642"/>
         <source>Hide Edit History</source>
         <translation>Piilota muokkaushistoria</translation>
     </message>
@@ -25607,16 +28012,99 @@ p, li { white-space: pre-wrap; }
         <translation>Julkaise uudelleen</translation>
     </message>
     <message>
-        <location line="+141"/>
+        <location line="+143"/>
         <location line="+1"/>
         <source>Edit Wiki Page</source>
         <translation>Muokkaa wikisivua</translation>
+    </message>
+    <message>
+        <location line="+24"/>
+        <source>Error loading wiki group</source>
+        <translation>Virhe wikiryhmää ladattaessa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The wiki group data could not be loaded.
+Please try again later.</source>
+        <translation>Wikiryhmän tietoja ei voitu ladata.
+Yritä myöhemmin uudelleen.</translation>
+    </message>
+    <message>
+        <location line="+44"/>
+        <source>Error loading wiki page</source>
+        <translation>Virhe wikisivua ladattaessa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The wiki page data could not be loaded.
+Please try again later.</source>
+        <translation>Wikisivun tietoja ei voitu ladata.
+Yritä myöhemmin uudelleen.</translation>
+    </message>
+    <message>
+        <location line="+55"/>
+        <source>History loading failed</source>
+        <translation>Historian lataus epäonnistui</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Unable to load the wiki page history. Please check your connection and try again.</source>
+        <translation>Wikisivun historiaa ei voi ladata. Tarkista yhteytesi ja yritä uudelleen.</translation>
+    </message>
+    <message>
+        <location line="+87"/>
+        <source>Error loading wiki history</source>
+        <translation>Virhe wikin historiaa ladattaessa</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>The wiki edit history could not be loaded.
+Please try again later.</source>
+        <translation>Wikin muokkaushistoriaa ei voitu ladata.
+Yritä myöhemmin uudelleen.</translation>
+    </message>
+    <message>
+        <location line="+160"/>
+        <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
+
+</source>
+        <translation>&lt;!-- USEASTA MUOKKAUKSESTA YHDISTETTY SISÄLTÖ --&gt;
+
+</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Unknown date</source>
+        <translation>Tuntematon päivämäärä</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>&lt;!-- Edit by %1 on %2 --&gt;
+</source>
+        <translation>&lt;!-- Muokannut %1, %2 --&gt;
+</translation>
+    </message>
+    <message>
+        <location line="+19"/>
+        <source>Merge Complete</source>
+        <translation>Yhdistäminen valmis</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Content from %1 edit(s) has been merged. Review and submit.</source>
+        <translation>%1 muokkauksen sisältö on yhdistetty. Tarkista ja lähetä.</translation>
+    </message>
+    <message>
+        <location line="+22"/>
+        <location line="+14"/>
+        <source>Unknown author</source>
+        <translation>Tuntematon kirjoittaja</translation>
     </message>
 </context>
 <context>
     <name>WikiGroupDialog</name>
     <message>
-        <location filename="../gui/gxs/WikiGroupDialog.cpp" line="+73"/>
+        <location filename="../gui/gxs/WikiGroupDialog.cpp" line="+118"/>
         <source>Create New Wiki Group</source>
         <translation>Luo uusi wikiryhmä</translation>
     </message>
@@ -25641,7 +28129,142 @@ p, li { white-space: pre-wrap; }
         <translation>Valitse wikimoderaattoreita</translation>
     </message>
     <message>
-        <location line="-12"/>
+        <location line="+9"/>
+        <source>Moderators</source>
+        <translation>Moderaattorit</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>List of users who can moderate this wiki</source>
+        <translation>Luettelo käyttäjistä, jotka voivat moderoida tätä wikiä</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Moderator</source>
+        <translation>Moderaattori</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>Id</source>
+        <translation>Tunniste</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Add Moderator</source>
+        <translation>Lisää moderaattori</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <location line="+405"/>
+        <location line="+8"/>
+        <location line="+6"/>
+        <source>Remove Moderator</source>
+        <translation>Poista moderaattori</translation>
+    </message>
+    <message>
+        <location line="-259"/>
+        <source>[Unknown]</source>
+        <translation>[Tuntematon]</translation>
+    </message>
+    <message>
+        <location line="+17"/>
+        <source>[None]</source>
+        <translation>[Ei mitään]</translation>
+    </message>
+    <message>
+        <location line="+30"/>
+        <source> (Inactive)</source>
+        <translation> (Ei aktiivinen)</translation>
+    </message>
+    <message>
+        <location line="+32"/>
+        <source>Moderators can be managed after the group is created.</source>
+        <translation>Moderaattoreita voi hallita, kun ryhmä on luotu.</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Only group administrators can manage moderators</source>
+        <translation>Vain ryhmän ylläpitäjät voivat hallita moderaattoreita</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Moderator management is not available</source>
+        <translation>Moderaattorien hallinta ei ole käytettävissä</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <source>Select Moderators</source>
+        <translation>Valitse moderaattorit</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Show:</source>
+        <translation>Näytä:</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>All People</source>
+        <translation>Kaikki ihmiset</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>My Contacts</source>
+        <translation>Yhteystietoni</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Moderators:</source>
+        <translation>Moderaattorit:</translation>
+    </message>
+    <message>
+        <location line="+72"/>
+        <source>Add Moderators</source>
+        <translation>Lisää moderaattoreita</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>No new moderators selected.</source>
+        <translation>Uusia moderaattoreita ei valittu.</translation>
+    </message>
+    <message>
+        <location line="+31"/>
+        <location line="+58"/>
+        <source>Error</source>
+        <translation>Virhe</translation>
+    </message>
+    <message>
+        <location line="-57"/>
+        <source>Failed to submit moderator add requests.</source>
+        <translation>Moderaattorien lisäyspyyntöjen lähetys epäonnistui.</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>Warning</source>
+        <translation>Varoitus</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Some moderator requests could not be submitted.</source>
+        <translation>Joitakin moderaattoripyyntöjä ei voitu lähettää.</translation>
+    </message>
+    <message>
+        <location line="+18"/>
+        <location line="+8"/>
+        <source>Please select a moderator to remove.</source>
+        <translation>Valitse poistettava moderaattori.</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Are you sure you want to remove this moderator?</source>
+        <translation>Haluatko varmasti poistaa tämän moderaattorin?</translation>
+    </message>
+    <message>
+        <location line="+21"/>
+        <source>Failed to submit moderator remove request.</source>
+        <translation>Moderaattorin poistopyynnön lähetys epäonnistui.</translation>
+    </message>
+    <message>
+        <location line="-476"/>
         <source>Create Group</source>
         <translation>Luo ryhmä</translation>
     </message>
@@ -25652,21 +28275,34 @@ p, li { white-space: pre-wrap; }
     </message>
 </context>
 <context>
+    <name>WikiUserNotify</name>
+    <message>
+        <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"/>
+        <source>Wiki</source>
+        <translation>Wiki</translation>
+    </message>
+</context>
+<context>
     <name>WireDialog</name>
     <message>
         <location filename="../gui/TheWire/WireDialog.ui" line="+65"/>
         <source>Create Account</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo tili</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Post Pulse</source>
-        <translation type="unfinished"></translation>
+        <translation>Julkaise pulssi</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>Home</source>
+        <translation>Koti</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Asetukset</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -25676,60 +28312,65 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Others</source>
-        <translation type="unfinished">Muut</translation>
+        <translation>Muut</translation>
     </message>
     <message>
-        <location line="+14"/>
+        <location line="+8"/>
+        <source>Search...</source>
+        <translation>Hae...</translation>
+    </message>
+    <message>
+        <location line="+18"/>
         <source>Who to Follow</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketä seurata</translation>
     </message>
     <message>
-        <location line="+50"/>
+        <location line="+69"/>
         <source>HomePage</source>
-        <translation type="unfinished"></translation>
+        <translation>Kotisivu</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>&lt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Most Recent</source>
-        <translation type="unfinished"></translation>
+        <translation>Uusimmat</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation type="unfinished"></translation>
+        <translation>Näytä julkaisut ajalta </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation type="unfinished"></translation>
+        <translation> Koko aika</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 24 hours</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeiset 24 tuntia</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 7 days</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeiset 7 päivää</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 30 days</source>
-        <translation type="unfinished"></translation>
+        <translation>Viimeiset 30 päivää</translation>
     </message>
     <message>
-        <location line="-196"/>
+        <location line="-227"/>
         <source>Yourself</source>
         <translation>Sinä itse</translation>
     </message>
@@ -25739,21 +28380,61 @@ p, li { white-space: pre-wrap; }
         <translation>Seurataan</translation>
     </message>
     <message>
-        <location filename="../gui/TheWire/WireDialog.cpp" line="+204"/>
-        <location line="+93"/>
+        <location filename="../gui/TheWire/WireDialog.cpp" line="+98"/>
+        <source>Sort by Ascending</source>
+        <translation>Järjestä nousevasti</translation>
+    </message>
+    <message>
+        <location line="+11"/>
+        <source>Sort by Name</source>
+        <translation>Järjestä nimen mukaan</translation>
+    </message>
+    <message>
+        <location line="+6"/>
+        <source>Sort by Activity</source>
+        <translation>Järjestä aktiivisuuden mukaan</translation>
+    </message>
+    <message>
+        <location line="+7"/>
+        <source>Hide inactive (&gt;30d)</source>
+        <translation>Piilota ei-aktiiviset (&gt;30 pv)</translation>
+    </message>
+    <message>
+        <location line="+312"/>
+        <location line="+94"/>
         <source>RetroShare</source>
-        <translation type="unfinished">Retroshare</translation>
+        <translation>Retroshare</translation>
     </message>
     <message>
-        <location line="-93"/>
-        <location line="+93"/>
+        <location line="-94"/>
+        <location line="+94"/>
         <source>Please create or choose Wire Groupd first</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo tai valitse ensin Wire-ryhmä</translation>
     </message>
     <message>
-        <location filename="../gui/TheWire/WireDialog.h" line="+80"/>
+        <location line="+908"/>
+        <source>All (%1)</source>
+        <translation>Kaikki (%1)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Yourself (%1)</source>
+        <translation>Sinä (%1)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Following (%1)</source>
+        <translation>Seurattavat (%1)</translation>
+    </message>
+    <message>
+        <location line="+1"/>
+        <source>Others (%1)</source>
+        <translation>Muut (%1)</translation>
+    </message>
+    <message>
+        <location filename="../gui/TheWire/WireDialog.h" line="+84"/>
         <source>The Wire</source>
-        <translation type="unfinished">Lennätin</translation>
+        <translation>Lennätin</translation>
     </message>
 </context>
 <context>
@@ -25761,37 +28442,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/WireGroupDialog.cpp" line="+78"/>
         <source>Create New Wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Luo uusi Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation type="unfinished">Luo</translation>
+        <translation>Luo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa Wireä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Wire</source>
-        <translation type="unfinished"></translation>
+        <translation>Päivitä Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Wire Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisää Wiren ylläpitäjiä</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Wire Admins</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse Wiren ylläpitäjät</translation>
     </message>
 </context>
 <context>
@@ -25799,44 +28480,44 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
-        <location line="+86"/>
-        <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+76"/>
+        <location line="+36"/>
+        <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+71"/>
         <location line="+7"/>
         <source>MastHead background Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Otsakkeen taustakuva</translation>
     </message>
     <message>
-        <location line="-32"/>
+        <location line="+46"/>
         <source>Select Image</source>
-        <translation type="unfinished"></translation>
+        <translation>Valitse kuva</translation>
     </message>
     <message>
-        <location line="-37"/>
+        <location line="-14"/>
         <source>Tagline:</source>
-        <translation type="unfinished"></translation>
+        <translation>Iskulause:</translation>
     </message>
     <message>
-        <location line="+10"/>
+        <location line="-51"/>
         <source>Remove</source>
-        <translation type="unfinished">Poista</translation>
+        <translation>Poista</translation>
     </message>
     <message>
-        <location line="+7"/>
+        <location line="+58"/>
         <source>Location:</source>
-        <translation type="unfinished">Sijainti:</translation>
+        <translation>Sijainti:</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="-34"/>
         <source>Load Masthead</source>
-        <translation type="unfinished"></translation>
+        <translation>Lataa otsake</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Use the mouse to zoom and adjust the image for your background.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoomaa ja sovita taustakuva hiirellä.</translation>
     </message>
 </context>
 <context>
@@ -25844,73 +28525,271 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/WireGroupItem.ui" line="+14"/>
         <source>Form</source>
-        <translation type="unfinished">Lomake</translation>
+        <translation>Lomake</translation>
     </message>
     <message>
         <location line="+53"/>
         <location line="+65"/>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>WireGroupName</source>
-        <translation type="unfinished"></translation>
+        <translation>WireGroupName</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Type</source>
-        <translation type="unfinished">Tyyppi</translation>
+        <translation>Tyyppi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation type="unfinished"></translation>
+        <translation> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
+        <source>Mark all as read all</source>
+        <translation>Merkitse kaikki luetuiksi</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>...</source>
+        <translation>...</translation>
+    </message>
+    <message>
+        <location line="+11"/>
         <source>Sub/Un</source>
-        <translation type="unfinished"></translation>
+        <translation>Tilaa/Lopeta</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Edit Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Muokkaa profiilia</translation>
     </message>
     <message>
-        <location filename="../gui/TheWire/WireGroupItem.cpp" line="+126"/>
+        <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation type="unfinished"></translation>
+        <translation>Oma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>N/A</source>
-        <translation type="unfinished">Ei sovellu</translation>
+        <translation>Ei saatavilla</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Following</source>
-        <translation type="unfinished">Seurataan</translation>
+        <translation>Seurataan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unfollow</source>
-        <translation type="unfinished"></translation>
+        <translation>Lopeta seuraaminen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Muu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Follow</source>
-        <translation type="unfinished"></translation>
+        <translation>Seuraa</translation>
+    </message>
+</context>
+<context>
+    <name>WireNotifyGroupItem</name>
+    <message>
+        <location filename="../gui/feeds/WireNotifyGroupItem.ui" line="+225"/>
+        <source>Last activity</source>
+        <translation>Viimeisin toiminta</translation>
+    </message>
+    <message>
+        <location line="+14"/>
+        <source>TextLabel</source>
+        <translation>TextLabel</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seuraa käyttäjää&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Follow</source>
+        <translation>Seuraa</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Copy RetroShare Link</source>
+        <translation>Kopioi Retroshare-linkki</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <source>Expand</source>
+        <translation>Laajenna</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Remove Item</source>
+        <translation>Poista kohde</translation>
+    </message>
+    <message>
+        <location line="+33"/>
+        <source>Wire Description</source>
+        <translation>Wiren kuvaus</translation>
+    </message>
+    <message>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <source>Loading...</source>
+        <translation>Ladataan...</translation>
+    </message>
+    <message>
+        <location line="+115"/>
+        <source>Never</source>
+        <translation>Ei koskaan</translation>
+    </message>
+    <message>
+        <location line="+8"/>
+        <source>Now Following</source>
+        <translation>Seurataan nyt</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Wire Updated</source>
+        <translation>Wire päivitetty</translation>
+    </message>
+    <message>
+        <location line="+4"/>
+        <source>New Wire</source>
+        <translation>Uusi Wire</translation>
+    </message>
+    <message>
+        <location line="+27"/>
+        <source>Hide</source>
+        <translation>Piilota</translation>
+    </message>
+</context>
+<context>
+    <name>WireNotifyPostItem</name>
+    <message>
+        <location filename="../gui/feeds/WireNotifyPostItem.ui" line="+75"/>
+        <location line="+37"/>
+        <location line="+74"/>
+        <source>TextLabel</source>
+        <translation>TextLabel</translation>
+    </message>
+    <message>
+        <location line="-14"/>
+        <source>New</source>
+        <translation>Uusi</translation>
+    </message>
+    <message>
+        <location line="+56"/>
+        <source>Toggle Message Read Status</source>
+        <translation>Vaihda viestin tila luetuksi tai päinvastoin</translation>
+    </message>
+    <message>
+        <location line="+25"/>
+        <source>Unsubscribe From Wire</source>
+        <translation>Lopeta Wiren tilaus</translation>
+    </message>
+    <message>
+        <location line="+3"/>
+        <source>Unsubscribe</source>
+        <translation>Lopeta tilaus</translation>
+    </message>
+    <message>
+        <location line="+26"/>
+        <source>Copy RetroShare Link</source>
+        <translation>Kopioi Retroshare-linkki</translation>
+    </message>
+    <message>
+        <location line="+16"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <source>Expand</source>
+        <translation>Laajenna</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Set as read and remove item</source>
+        <translation>Merkitse luetuksi ja poista kohde</translation>
+    </message>
+    <message>
+        <location line="+20"/>
+        <source>Remove Item</source>
+        <translation>Poista kohde</translation>
+    </message>
+    <message>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <source>Loading...</source>
+        <translation>Ladataan...</translation>
+    </message>
+    <message>
+        <location line="+69"/>
+        <source>New Pulse</source>
+        <translation>Uusi pulssi</translation>
+    </message>
+    <message>
+        <location line="+123"/>
+        <source>Hide</source>
+        <translation>Piilota</translation>
+    </message>
+    <message>
+        <location line="+41"/>
+        <source>Like</source>
+        <translation>Tykkää</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Republish</source>
+        <translation>Julkaise uudelleen</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Reply</source>
+        <translation>Vastaa</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Pulse</source>
+        <translation>Pulssi</translation>
+    </message>
+    <message>
+        <location line="+72"/>
+        <source>New Like</source>
+        <translation>Uusi tykkäys</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>New Republish</source>
+        <translation>Uusi uudelleenjulkaisu</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>New Reply</source>
+        <translation>Uusi vastaus</translation>
+    </message>
+    <message>
+        <location line="+2"/>
+        <source>Wire Feed</source>
+        <translation>Wire-syöte</translation>
+    </message>
+</context>
+<context>
+    <name>WireUserNotify</name>
+    <message>
+        <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"/>
+        <source>Wire Post</source>
+        <translation>Wire-julkaisu</translation>
     </message>
 </context>
 <context>
@@ -25956,7 +28835,7 @@ p, li { white-space: pre-wrap; }
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation type="unfinished"></translation>
+        <translation> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -26025,7 +28904,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Pictures (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kuvat (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
     </message>
 </context>
 <context>
@@ -26043,7 +28922,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation type="unfinished"></translation>
+        <translation>Tämä sarake näyttää ilmoittamasi luottamustason ja sen, oletko allekirjoittanut profiilin PGP-avaimen</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26091,7 +28970,7 @@ p, li { white-space: pre-wrap; }
         <translation>Viimeksi käytetty</translation>
     </message>
     <message>
-        <location line="+102"/>
+        <location line="+111"/>
         <source>Personal signature</source>
         <translation>Henkilökohtainen allekirjoitus</translation>
     </message>
@@ -26148,7 +29027,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Denied</source>
-        <translation type="unfinished"></translation>
+        <translation>Estetty</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -26168,17 +29047,17 @@ Right-click and select &apos;make friend&apos; to be able to connect.</translati
     <message>
         <location filename="../gui/settings/PluginsPage.cpp" line="+62"/>
         <source>Plugin disabled. Click the enable button and restart Retroshare</source>
-        <translation type="unfinished">Lisäosa on estetty. Napsauta salli-painiketta ja käynnistä Retroshare uudestaan.</translation>
+        <translation>Lisäosa on estetty. Napsauta salli-painiketta ja käynnistä Retroshare uudestaan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>[disabled]</source>
-        <translation type="unfinished">[estetty]</translation>
+        <translation>[estetty]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No API number supplied. Please read plugin development manual.</source>
-        <translation type="unfinished">API-numeroa ei annettu. Ole hyvä ja lue ohje lisäosien kehittämisestä.</translation>
+        <translation>API-numeroa ei annettu. Ole hyvä ja lue ohje lisäosien kehittämisestä.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -26187,37 +29066,37 @@ Right-click and select &apos;make friend&apos; to be able to connect.</translati
         <location line="+4"/>
         <location line="+4"/>
         <source>[loading problem]</source>
-        <translation type="unfinished">[latausongelma]</translation>
+        <translation>[latausongelma]</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>No SVN number supplied. Please read plugin development manual.</source>
-        <translation type="unfinished">SVN-numeroa ei annettu. Ole hyvä ja lue ohje lisäosien kehittämisestä.</translation>
+        <translation>SVN-numeroa ei annettu. Ole hyvä ja lue ohje lisäosien kehittämisestä.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Loading error.</source>
-        <translation type="unfinished">Virhe ladattaessa.</translation>
+        <translation>Virhe ladattaessa.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Missing symbol. Wrong version?</source>
-        <translation type="unfinished">Puuttuva merkki. Väärä versio?</translation>
+        <translation>Puuttuva merkki. Väärä versio?</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No plugin object</source>
-        <translation type="unfinished">Ei lisäosaobjektia</translation>
+        <translation>Ei lisäosaobjektia</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Plugins is loaded.</source>
-        <translation type="unfinished">Lisäosat ladattu.</translation>
+        <translation>Lisäosat ladattu.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unknown status.</source>
-        <translation type="unfinished">Tila tuntematon.</translation>
+        <translation>Tila tuntematon.</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -26225,7 +29104,7 @@ Right-click and select &apos;make friend&apos; to be able to connect.</translati
 be checked for the hash. However, in normal
 times, checking the hash protects you from
 malicious behavior of crafted plugins.</source>
-        <translation type="unfinished">Rastita tämä lisäosien kehittämisen yhteydessä. Tiivistettä (hash)
+        <translation>Rastita tämä lisäosien kehittämisen yhteydessä. Tiivistettä (hash)
 ei tällöin tarkasteta. Tavanomaisessa käytössä
 tiivisteen tarkistaminen suojelee sinua
 vahingoittamistarkoituksessa tehdyiltä lisäosilta.</translation>
@@ -26233,12 +29112,12 @@ vahingoittamistarkoituksessa tehdyiltä lisäosilta.</translation>
     <message>
         <location line="+7"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               &quot;Enable&quot; button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Lisäosat&lt;/h1&gt;                   &lt;p&gt;Lisäosat ladataan alaluettelossa luetelluista kansioista.&lt;/p&gt;                       &lt;p&gt;Turvallisuussyistä hyväksytyt lisäosat latautuvat automaattisesti, kunnes                              Retrosharen pääohjelmatiedosto tai lisäosan kirjasto muuttuu. Tällöin                                käyttäjän on hyväksyttävä ne uudelleen.                                              Ohjelman käynnistyttyä voit ottaa lisäosan käyttöön käsin napsauttamalla               &quot;Ota käyttöön&quot; -painiketta ja käynnistämällä Retrosharen uudelleen.&lt;/p&gt;                                              &lt;p&gt;Jos haluat kehittää omia lisäosia, ota yhteyttä kehittäjätiimiin,                        he auttavat mielellään!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"/>
         <source>Plugins</source>
-        <translation type="unfinished">Lisäosat</translation>
+        <translation>Lisäosat</translation>
     </message>
 </context>
 </TS>
