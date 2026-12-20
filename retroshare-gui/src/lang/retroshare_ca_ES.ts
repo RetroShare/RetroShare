@@ -15612,8 +15612,9 @@ L&apos;eliminació potser falli si tens múltiples instancies de RetroShare a la
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation>S&apos;ha esborrat %1 claus del teu clauer.
-Per seguretat, s&apos;ha fet una copia de seguretat del teu clauer
+        <translation>S&apos;ha esborrat %1 claus del teu clauer. 
+Per seguretat, s&apos;ha fet una copia de seguretat del teu clauer 
+
 </translation>
     </message>
     <message>
@@ -16726,7 +16727,7 @@ Avís: En les opcions de Transferència d&apos;arxius, has marcat descarrega dir
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation>Confiança:</translation>
+        <translation>Confiança: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16971,7 +16972,7 @@ Avís: En les opcions de Transferència d&apos;arxius, has marcat descarrega dir
         <location line="+3"/>
         <location line="+16"/>
         <source> days</source>
-        <translation>dies</translation>
+        <translation> dies</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -17543,7 +17544,7 @@ abans de demanar editar-lo!</translation>
     <message>
         <location line="+3"/>
         <source>&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation></translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
@@ -20293,7 +20294,8 @@ L&apos;error reportat és:&quot;</translation>
  Lock file:
 </source>
         <translation>Ja tens en funcionament un altre RetroShare utilitzant el mateix perfil. Si us plau, tanca primer l&apos;altra instancia
-Arxiu bloquejant:\n</translation>
+Arxiu bloquejant:
+</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -20301,7 +20303,8 @@ Arxiu bloquejant:\n</translation>
  Lock file:
 </source>
         <translation>Hi ha hagut un error inesperat quan el RetroShare intentava obtenir el bloqueig d&apos;instància única
-Arxiu de bloqueig:\n</translation>
+Arxiu de bloqueig:
+</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -20478,7 +20481,7 @@ Arxiu de bloqueig:\n</translation>
     <message>
         <location line="+1"/>
         <source>Participants:</source>
-        <translation>Participants: </translation>
+        <translation>Participants:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -21677,7 +21680,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation>Encaminament anònim. S’utilitza per a les transferències i cerques de fitxers,&lt;br&gt;els xats remots, el correu remot i la sincronització remota de canals, etc.</translation>
+        <translation>Encaminament anònim. S’utilitza per a les transferències i cerques de fitxers,&lt;br&gt;els xats remots, el correu remot i la sincronització remota de canals, etc</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -23467,7 +23470,7 @@ i premeu «Actualitza» per corregir-ho.</translation>
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation>Confiança:</translation>
+        <translation>Confiança: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23766,7 +23769,7 @@ Llista d&apos;adreces IP externes trobades:
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation>Apunta a:</translation>
+        <translation>Apunta a: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23783,7 +23786,7 @@ Llista d&apos;adreces IP externes trobades:
         <location line="+18"/>
         <location line="+15"/>
         <source>Proxy seems to work.</source>
-        <translation>El repetidor sembla que funciona</translation>
+        <translation>El repetidor sembla que funciona.</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -23932,7 +23935,7 @@ Comprova els teus ports!</translation>
     <message>
         <location line="-625"/>
         <source>Download limit (KB/s) </source>
-        <translation>Límit de baixada (KiB/s)</translation>
+        <translation>Límit de baixada (KiB/s) </translation>
     </message>
     <message>
         <location line="+33"/>
@@ -23942,7 +23945,7 @@ Comprova els teus ports!</translation>
     <message>
         <location line="-20"/>
         <source>Upload limit (KB/s) </source>
-        <translation>Límit de pujada (KiB/s)</translation>
+        <translation>Límit de pujada (KiB/s) </translation>
     </message>
     <message>
         <location line="+239"/>
@@ -24271,7 +24274,7 @@ Si tens problemes connectant-te sobre Tor comprova també els registres de Tor.<
     <message>
         <location line="-74"/>
         <source>  IPs</source>
-        <translation>IPs</translation>
+        <translation>  IPs</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -24425,12 +24428,12 @@ Si tens problemes connectant-te sobre Tor comprova també els registres de Tor.<
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La DHT et permet respondre les peticions 
 de connexió dels teus amics utilitzant el protocol
  DHT de BitTorrent. Millora molt la connectivitat. Cap informació s&apos;emmagatzema a la DHT. Només s&apos;utilitza com a repetidor per contactar amb altres nodes de Retroshare.
-&lt;/p&gt;&lt;p&gt;El servei de descobriment envia els noms dels nodes i les identitats dels teus contactes de confiança als nodes contactats, per ajudar a que escullin amics nous. No obstant, l&apos;amistat mai és automàtica i els dos contactes encara haurien de confiar entre ells per permetre la connexió. </translation>
+&lt;/p&gt;&lt;p&gt;El servei de descobriment envia els noms dels nodes i les identitats dels teus contactes de confiança als nodes contactats, per ajudar a que escullin amics nous. No obstant, l&apos;amistat mai és automàtica i els dos contactes encara haurien de confiar entre ells per permetre la connexió.  &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;L&apos;indicador es torna verd quan el Retroshare aconsegueix obtindre la teva pròpia IP d&apos;una de les webs llistades, si ho tens activat. El Retroshare intentarà també utilitzar altres mètodes per obtenir la teva IP.</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;L&apos;indicador es torna verd quan el Retroshare aconsegueix obtindre la teva pròpia IP d&apos;una de les webs llistades, si ho tens activat. El Retroshare intentarà també utilitzar altres mètodes per obtenir la teva IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1386"/>
@@ -24465,7 +24468,7 @@ de connexió dels teus amics utilitzant el protocol
     <message>
         <location line="+3"/>
         <source>Automatically ban ranges of DHT masquerading IPs starting at</source>
-        <translation>Expulsa automàticament els rangs d&apos;IP fent reenviament DHT començant a </translation>
+        <translation>Expulsa automàticament els rangs d&apos;IP fent reenviament DHT començant a</translation>
     </message>
     <message>
         <location line="-938"/>
@@ -26378,7 +26381,7 @@ Si tens molt ample de banda pots augmentar-lo fins a 30-40, per permetre que tú
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation>En sistemes Windows, escriure aleatòriament al mig de fitxers buits de grans dimensions pot fer que el programari es bloquegi durant uns quants segons. Vols fer servir aquesta opció igualment? (Si no, fes servir «progressiu».)</translation>
+        <translation>En sistemes Windows, escriure aleatòriament al mig de fitxers buits de grans dimensions pot fer que el programari es bloquegi durant uns quants segons. Vols fer servir aquesta opció igualment? (Si no, fes servir «progressiu».)?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -27667,7 +27670,7 @@ Si tens molt ample de banda pots augmentar-lo fins a 30-40, per permetre que tú
     <message>
         <location line="+19"/>
         <source>Share Options</source>
-        <translation>Opcions de compartició:</translation>
+        <translation>Opcions de compartició</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -27727,7 +27730,7 @@ Si tens molt ample de banda pots augmentar-lo fins a 30-40, per permetre que tú
     <message>
         <location line="+33"/>
         <source>Cancel </source>
-        <translation>Cancel·lar</translation>
+        <translation>Cancel·lar </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28914,7 +28917,7 @@ Torneu-ho a provar més tard.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation>Acceptes connexions signades amb aquest perfil?</translation>
+        <translation> Acceptes connexions signades amb aquest perfil?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -29040,7 +29043,7 @@ Torneu-ho a provar més tard.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation>t&apos;ha autenticat. 
+        <translation> t&apos;ha autenticat. 
 Botó dret i selecciona &apos;fer amic&apos; per poder connectar-hi.</translation>
     </message>
 </context>

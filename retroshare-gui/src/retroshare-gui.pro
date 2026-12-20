@@ -1036,6 +1036,7 @@ TRANSLATIONS +=  \
             lang/retroshare_lt.ts \
             lang/retroshare_lv.ts \
             lang/retroshare_mt.ts \
+            lang/retroshare_nb.ts \
             lang/retroshare_nl.ts \
             lang/retroshare_pl.ts \
             lang/retroshare_pt.ts \
