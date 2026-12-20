@@ -37,7 +37,4 @@ ${DEFINE_RSGUI_VERSION_NUMERIC}
 	((MAJOR) << 24 | (MINOR) << 16 | (PATCH) << 8 | (TWEAK) << 0) \
 )
 
-
-// deprecated
-
 #endif // RSGUI_RSGUIVERSION_H
