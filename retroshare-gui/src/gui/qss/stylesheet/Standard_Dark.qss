@@ -2584,3 +2584,4 @@ PulseViewGroup QLabel#extra_republishes_Label, PulseViewGroup QLabel#extra_likes
 PulseViewGroup QLabel#extra_following_Label, PulseViewGroup QLabel#extra_followers_Label {
 	color: #9DA9B5;
 }
+AvatarWidget{border-width: 1px;}
