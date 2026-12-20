@@ -240,18 +240,42 @@ ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::Wi
 	ui.toolBarFrame_HL->setAlignment(Qt::AlignVCenter);
 	new ParticipantToolbarAlignment(getChatWidget()->getTitleBar(), ui.toolBarFrame);
 
-	// Status icons are smaller than the avatars. The avatars are drawn again at the new font size.
+	// Status icons are smaller than the avatars. The avatars are drawn again at the new font size,
+	// at once when the room is shown, else when it is shown next.
 	mFontSizeHandler.registerFontSize(ui.participantsList, 1.0f,
 	        [this](QAbstractItemView *view, int) {
 		        ui.participantsList->setColumnWidth(
 		                COLUMN_ICON, qRound(QFontMetricsF(view->font()).height() * 1.3));
-		        for (int i = 0; i < ui.participantsList->topLevelItemCount(); ++i)
-			        if (auto *item = dynamic_cast<GxsIdRSTreeWidgetItem*>(ui.participantsList->topLevelItem(i)))
-				        item->forceUpdate();
+		        if (isVisible())
+			        updateParticipantAvatars();
+		        else if (ui.participantsList->topLevelItemCount() > 0)
+			        mAvatarsToRedraw = true;
 	        });
     
     mEventHandlerId_identity = 0; // Initialize
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) { RsQThreadUtils::postToObject([=](){ handleIdentityEvent(event); }, this); }, mEventHandlerId_identity, RsEventType::GXS_IDENTITY );
+}
+
+void ChatLobbyDialog::showEvent(QShowEvent *event)
+{
+	ChatDialog::showEvent(event);
+
+	if (mAvatarsToRedraw)
+		updateParticipantAvatars();
+}
+
+void ChatLobbyDialog::updateParticipantAvatars()
+{
+	mAvatarsToRedraw = false;
+
+	// An update can change the name of a participant, hence the order of the list: take all of them first
+	QList<GxsIdRSTreeWidgetItem*> items;
+	for (int i = 0; i < ui.participantsList->topLevelItemCount(); ++i)
+		if (auto *item = dynamic_cast<GxsIdRSTreeWidgetItem*>(ui.participantsList->topLevelItem(i)))
+			items.push_back(item);
+
+	for (GxsIdRSTreeWidgetItem *item : items)
+		item->forceUpdate();
 }
 
 void ChatLobbyDialog::leaveLobby()
