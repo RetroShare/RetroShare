@@ -63,6 +63,7 @@ LanguageSupport::languages()
     languages.insert("sv",    "Svenska");
     languages.insert("tr",    QString::fromUtf8("T\303\274rk\303\247e"));
     languages.insert("zh_CN", QString::fromUtf8("\347\256\200\344\275\223\345\255\227"));
+    languages.insert("nb", "Norsk bokmål");
     languages.insert("hr", "Hrvatski");
     languages.insert("et", "Eesti");
     languages.insert("ga", "Gaeilge");
@@ -105,6 +106,7 @@ LanguageSupport::locales()
     locales.insert("sv", QLocale(QLocale::Swedish, QLocale::Sweden));     
     locales.insert("tr", QLocale(QLocale::Turkish, QLocale::Turkey));
     locales.insert("zh", QLocale(QLocale::Chinese, QLocale::China));
+    locales.insert("nb", QLocale(QLocale::NorwegianBokmal, QLocale::Norway));
     locales.insert("hr", QLocale(QLocale::Croatian, QLocale::Croatia));
     locales.insert("et", QLocale(QLocale::Estonian, QLocale::Estonia));
     locales.insert("ga", QLocale(QLocale::Irish, QLocale::Ireland));
