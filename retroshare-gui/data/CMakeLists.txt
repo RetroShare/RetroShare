@@ -25,7 +25,23 @@ cmake_minimum_required(VERSION 3.7...4.4)
 
 include(GNUInstallDirs)
 
-if(CMAKE_VERSION VERSION_GREATER_EQUAL "4.4")
+if(CMAKE_VERSION VERSION_GREATER_EQUAL 3.23)
+	target_sources(${PROJECT_NAME}
+		PRIVATE FILE_SET private_HEADERS TYPE HEADERS
+		BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR}
+	)
+	set(PRIVATE_FILESET_private_HEADERS_FILES
+		PRIVATE FILE_SET private_HEADERS FILES
+	)
+else()
+	set(PRIVATE_FILESET_private_HEADERS_FILES PRIVATE)
+	target_include_directories(${PROJECT_NAME}
+		PRIVATE
+		$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
+		$<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}>
+	)
+endif()
+if(CMAKE_VERSION VERSION_GREATER_EQUAL 4.4)
 	target_sources(${PROJECT_NAME}
 		PRIVATE FILE_SET resources TYPE SOURCES
 		BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR}
@@ -46,6 +62,16 @@ target_sources(${PROJECT_NAME}
 	icons/icons.qrc
 	images/images.qrc
 )
+
+if(WIN32)
+	target_sources(${PROJECT_NAME}
+		${PRIVATE_FILESET_private_HEADERS_FILES}
+		retroshare-gui.rc.h
+
+		${PRIVATE_FILESET_RESOURCES_FILES}
+		retroshare-gui.rc
+	)
+endif()
 
 install(
 	FILES retroshare-gui.desktop

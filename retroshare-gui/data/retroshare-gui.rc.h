@@ -1,5 +1,5 @@
 /*******************************************************************************
- * retroshare-gui/src/gui/images/retroshare_win.rc.h                           *
+ * data/retroshare-gui.rc.h                                                    *
  *                                                                             *
  * Copyright (C) 2006 by Crypton             <retroshare.project@gmail.com>    *
  *                                                                             *
@@ -19,4 +19,3 @@
  *******************************************************************************/
 
 #define IDI_ICON1     101
-
