@@ -2227,8 +2227,12 @@ void p3FeedReader::onProcessSuccess_addMsgs(uint32_t feedId, std::list<RsFeedRea
 						postedPost.mMeta.mAuthorId = postedAuthorId;
 						postedPost.mLink = mi.link;
 
+						// check for image attachment; attachment takes precedence as board image
+						bool hasAttachmentImage = !mi.attachmentBinary.empty() && p3FeedReaderThread::isContentType(mi.attachmentMimeType, "image/");
+
 						std::string description;
-						if (feedFlag & RS_FEED_FLAG_POSTED_FIRST_IMAGE) {
+						/* use first image or attachment as image */
+						if ((feedFlag & RS_FEED_FLAG_POSTED_FIRST_IMAGE) && !hasAttachmentImage) {
 							if (!mi.postedFirstImage.empty()) {
 								/* use first image as image for posted and description without image as notes */
 								if (feedFlag & RS_FEED_FLAG_POSTED_SHRINK_IMAGE) {
@@ -2256,20 +2260,17 @@ void p3FeedReader::onProcessSuccess_addMsgs(uint32_t feedId, std::list<RsFeedRea
 						} else {
 							description = mi.descriptionTransformed.empty() ? mi.description : mi.descriptionTransformed;
 
-							if (!mi.attachmentBinary.empty()) {
-								if (p3FeedReaderThread::isContentType(mi.attachmentMimeType, "image/")) {
-									/* use attachement as image */
-
-									if (feedFlag & RS_FEED_FLAG_POSTED_SHRINK_IMAGE) {
-										// optimize image
-										std::vector<unsigned char> optimizedImage;
-										std::string optimizedMimeType;
-										if (optimizeImage(FeedReaderOptimizeImageTask::POSTED, mi.attachmentBinary, mi.attachmentBinaryMimeType, optimizedImage, optimizedMimeType)) {
-											postedPost.mImage.copy(optimizedImage.data(), optimizedImage.size());
-										}
-									} else {
-										postedPost.mImage.copy(mi.attachmentBinary.data(), mi.attachmentBinary.size());
+							if (hasAttachmentImage) {
+								/* use attachement as image */
+								if (feedFlag & RS_FEED_FLAG_POSTED_SHRINK_IMAGE) {
+									// optimize image
+									std::vector<unsigned char> optimizedImage;
+									std::string optimizedMimeType;
+									if (optimizeImage(FeedReaderOptimizeImageTask::POSTED, mi.attachmentBinary, mi.attachmentBinaryMimeType, optimizedImage, optimizedMimeType)) {
+										postedPost.mImage.copy(optimizedImage.data(), optimizedImage.size());
 									}
+								} else {
+									postedPost.mImage.copy(mi.attachmentBinary.data(), mi.attachmentBinary.size());
 								}
 							}
 						}
