@@ -209,6 +209,11 @@ bool p3FeedReaderThread::fromBase64(const std::string &base64, std::vector<unsig
 	return result;
 }
 
+static bool isLocalFile(const std::string &url)
+{
+	return url.compare(0, 7, "file://") == 0;
+}
+
 static std::string getBaseLink(std::string link)
 {
 	size_t found = link.rfind('/');
@@ -222,19 +227,28 @@ static std::string getBaseLink(std::string link)
 static std::string calculateLink(const std::string &baseLink, const std::string &link)
 {
 	if (link.substr(0, 7) == "http://" || link.substr(0, 8) == "https://") {
-		/* absolute link */
+		/* absolute web link */
 		return link;
+	}
+
+	bool isLocalBase = isLocalFile(baseLink);
+
+	if (isLocalFile(link)) {
+		/* allow absolute file:// link only if the feed itself is local */
+		return isLocalBase ? link : std::string();
 	}
 
 	/* calculate link of base link */
 	std::string resultLink = baseLink;
 
-	int hostStart = 0;
-	/* link should begin with "http://" or "https://" */
+	size_t hostStart = 0;
+	/* link should begin with "http://", "https://" or "file://" */
 	if (resultLink.substr(0, 7) == "http://") {
 		hostStart = 7;
 	} else if (resultLink.substr(0, 8) == "https://") {
 		hostStart = 8;
+	} else if (isLocalBase) {
+		hostStart = 7;
 	} else {
 		hostStart = 7;
 		resultLink.insert(0, "http://");
@@ -253,9 +267,7 @@ static std::string calculateLink(const std::string &baseLink, const std::string 
 		}
 	} else {
 		/* check for "/" at the end */
-		std::string::reverse_iterator it = resultLink.rend ();
-		it--;
-		if (*it != '/') {
+		if (!resultLink.empty() && *resultLink.rbegin() != '/') {
 			resultLink += "/";
 		}
 	}
@@ -268,6 +280,10 @@ static std::string calculateLink(const std::string &baseLink, const std::string 
 static bool getFavicon(CURLWrapper &CURL, const std::string &url, std::string &icon)
 {
 	icon.clear();
+
+	if (isLocalFile(url)) {
+		return false;
+	}
 
 	bool result = false;
 
@@ -1074,6 +1090,30 @@ std::string p3FeedReaderThread::getProxyForFeed(const RsFeedReaderFeed &feed)
 	return proxy;
 }
 
+static std::string detectImageMimeType(const std::vector<unsigned char> &data)
+{
+	if (data.size() >= 8 &&
+		data[0] == 0x89 && data[1] == 0x50 && data[2] == 0x4E && data[3] == 0x47 &&
+		data[4] == 0x0D && data[5] == 0x0A && data[6] == 0x1A && data[7] == 0x0A) {
+		return "image/png";
+	}
+	if (data.size() >= 3 &&
+		data[0] == 0xFF && data[1] == 0xD8 && data[2] == 0xFF) {
+		return "image/jpeg";
+	}
+	if (data.size() >= 6 &&
+		data[0] == 'G' && data[1] == 'I' && data[2] == 'F' && data[3] == '8' &&
+		(data[4] == '7' || data[4] == '9') && data[5] == 'a') {
+		return "image/gif";
+	}
+	if (data.size() >= 12 &&
+		data[0] == 'R' && data[1] == 'I' && data[2] == 'F' && data[3] == 'F' &&
+		data[8] == 'W' && data[9] == 'E' && data[10] == 'B' && data[11] == 'P') {
+		return "image/webp";
+	}
+	return std::string();
+}
+
 RsFeedReaderErrorState p3FeedReaderThread::processMsg(const RsFeedReaderFeed &feed, RsFeedReaderMsg *msg, std::string &errorString)
 {
 	//long todo_fill_errorString;
@@ -1085,41 +1125,48 @@ RsFeedReaderErrorState p3FeedReaderThread::processMsg(const RsFeedReaderFeed &fe
 	RsFeedReaderErrorState result = RS_FEED_ERRORSTATE_OK;
 	std::string proxy = getProxyForFeed(feed);
 
+	std::string baseLink = getBaseLink(feed.url);
+	bool isLocalFeed = isLocalFile(baseLink);
+
 	/* attachment */
 	if (!msg->attachmentLink.empty()) {
 		if (isContentType(msg->attachmentMimeType, "image/")) {
-			CURLWrapper CURL(proxy);
-			CURLcode code = CURL.downloadBinary(msg->attachmentLink, msg->attachmentBinary);
-			if (code == CURLE_OK && CURL.responseCode() == 200) {
-				std::string contentType = CURL.contentType();
-				if (isContentType(contentType, "image/")) {
-					msg->attachmentBinaryMimeType = contentType;
+			std::string attachmentUrl = calculateLink(baseLink, msg->attachmentLink);
+			if (!attachmentUrl.empty()) {
+				CURLWrapper CURL(proxy);
+				CURLcode code = CURL.downloadBinary(attachmentUrl, msg->attachmentBinary);
+				long responseCode = CURL.responseCode();
+				if (code == CURLE_OK && (responseCode == 200 || (isLocalFeed && responseCode == 0))) {
+					std::string contentType = (responseCode == 0) ? msg->attachmentMimeType : CURL.contentType();
+					if (isContentType(contentType, "image/")) {
+						msg->attachmentBinaryMimeType = contentType;
 
-					bool forum = (feed.flag & RS_FEED_FLAG_FORUM) && !feed.preview;
-					bool posted = (feed.flag & RS_FEED_FLAG_POSTED) && !feed.preview;
+						bool forum = (feed.flag & RS_FEED_FLAG_FORUM) && !feed.preview;
+						bool posted = (feed.flag & RS_FEED_FLAG_POSTED) && !feed.preview;
 
-					if (!forum && ! posted) {
-						/* no need to optimize image */
-						std::vector<unsigned char> optimizedBinary;
-						std::string optimizedMimeType;
-						if (mFeedReader->optimizeImage(FeedReaderOptimizeImageTask::SIZE, msg->attachmentBinary, msg->attachmentBinaryMimeType, optimizedBinary, optimizedMimeType)) {
-							if (toBase64(optimizedBinary, msg->attachment)) {
-								msg->attachmentMimeType = optimizedMimeType;
-							} else {
-								msg->attachment.clear();
+						if (!forum && ! posted) {
+							/* no need to optimize image */
+							std::vector<unsigned char> optimizedBinary;
+							std::string optimizedMimeType;
+							if (mFeedReader->optimizeImage(FeedReaderOptimizeImageTask::SIZE, msg->attachmentBinary, msg->attachmentBinaryMimeType, optimizedBinary, optimizedMimeType)) {
+								if (toBase64(optimizedBinary, msg->attachment)) {
+									msg->attachmentMimeType = optimizedMimeType;
+								} else {
+									msg->attachment.clear();
+								}
 							}
 						}
+					} else {
+						msg->attachmentBinary.clear();
 					}
 				} else {
 					msg->attachmentBinary.clear();
 				}
-			} else {
-				msg->attachmentBinary.clear();
 			}
 		}
 	}
 
-	std::string url;
+	std::string url = baseLink;
 	if (feed.flag & RS_FEED_FLAG_SAVE_COMPLETE_PAGE) {
 #ifdef FEEDREADER_DEBUG
 		std::cerr << "p3FeedReaderThread::processMsg - feed " << feed.feedId << " (" << feed.name << ") download page " << msg->link << std::endl;
@@ -1298,32 +1345,36 @@ RsFeedReaderErrorState p3FeedReaderThread::processMsg(const RsFeedReaderFeed &fe
 #ifdef FEEDREADER_DEBUG
 											std::cerr << "p3FeedReaderThread::processMsg - feed " << feed.feedId << " (" << feed.name << ") download image " << src << std::endl;
 #endif
-											std::vector<unsigned char> data;
-											CURLWrapper CURL(proxy);
-											CURLcode code = CURL.downloadBinary(calculateLink(url, src), data);
-											if (code == CURLE_OK && CURL.responseCode() == 200) {
-												std::string contentType = CURL.contentType();
-												if (isContentType(contentType, "image/")) {
-													if (feed.flag & RS_FEED_FLAG_EMBED_IMAGES) {
-														std::vector<unsigned char> optimizedData;
-														std::string optimizedMimeType;
-														if (mFeedReader->optimizeImage(FeedReaderOptimizeImageTask::SIZE, data, contentType, optimizedData, optimizedMimeType)) {
-															std::string base64;
-															if (toBase64(optimizedData, base64)) {
-																std::string imageBase64;
-																rs_sprintf(imageBase64, "data:%s;base64,%s", optimizedMimeType.c_str(), base64.c_str());
-																if (html.setAttr(node, "src", imageBase64.c_str())) {
-																	removeImage = false;
+											std::string imgUrl = calculateLink(url, src);
+											if (!imgUrl.empty()) {
+												std::vector<unsigned char> data;
+												CURLWrapper CURL(proxy);
+												CURLcode code = CURL.downloadBinary(imgUrl, data);
+												long responseCode = CURL.responseCode();
+												if (code == CURLE_OK && (responseCode == 200 || (isLocalFeed && responseCode == 0))) {
+													std::string contentType = (responseCode == 0) ? detectImageMimeType(data) : CURL.contentType();
+													if (isContentType(contentType, "image/")) {
+														if (feed.flag & RS_FEED_FLAG_EMBED_IMAGES) {
+															std::vector<unsigned char> optimizedData;
+															std::string optimizedMimeType;
+															if (mFeedReader->optimizeImage(FeedReaderOptimizeImageTask::SIZE, data, contentType, optimizedData, optimizedMimeType)) {
+																std::string base64;
+																if (toBase64(optimizedData, base64)) {
+																	std::string imageBase64;
+																	rs_sprintf(imageBase64, "data:%s;base64,%s", optimizedMimeType.c_str(), base64.c_str());
+																	if (html.setAttr(node, "src", imageBase64.c_str())) {
+																		removeImage = false;
+																	}
 																}
 															}
 														}
-													}
-													if (processPostedFirstImage && !postedFirstImageNode) {
-														/* set first image */
-														msg->postedFirstImage = data;
-														msg->postedFirstImageMimeType = contentType;
-														postedFirstImageNode = node;
-														removeImage = false;
+														if (processPostedFirstImage && !postedFirstImageNode) {
+															/* set first image */
+															msg->postedFirstImage = data;
+															msg->postedFirstImageMimeType = contentType;
+															postedFirstImageNode = node;
+															removeImage = false;
+														}
 													}
 												}
 											}
