@@ -1043,6 +1043,7 @@ TRANSLATIONS +=  \
             lang/retroshare_ro.ts \
             lang/retroshare_ru.ts \
             lang/retroshare_sk.ts \
+            lang/retroshare_sl.ts \
             lang/retroshare_sr.ts \
             lang/retroshare_sv.ts \
             lang/retroshare_tr.ts \
@@ -1054,7 +1055,6 @@ unfinishedtranslations {
             lang/retroshare_af.ts \
             lang/retroshare_ar.ts \
             lang/retroshare_cy.ts \
-            lang/retroshare_sl.ts \
             lang/retroshare_zh_TW.ts
 
 }

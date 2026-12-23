@@ -13388,7 +13388,7 @@ Aquesta acció no es pot desfer.</translation>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"/>

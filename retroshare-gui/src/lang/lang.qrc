@@ -28,6 +28,7 @@
     <file>retroshare_mt.qm</file>
     <file>retroshare_ro.qm</file>
     <file>retroshare_sk.qm</file>
+    <file>retroshare_sl.qm</file>
   </qresource>
 </RCC>
 
