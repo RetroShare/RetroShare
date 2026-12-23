@@ -366,12 +366,10 @@ void PostedListWidgetWithModel::postContextMenu(const QPoint& point)
 
     menu.addAction(FilesDefs::getIconFromQtResourcePath(IMAGE_AUTHOR), tr("Show author in People tab"), this, SLOT(showAuthorInPeople()))->setData(index);
 
-#ifdef TODO
-    // This feature is not implemented yet in libretroshare.
-
-    if(IS_GROUP_PUBLISHER(mGroup.mMeta.mSubscribeFlags))
-        menu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/edit_16.png"), tr("Edit"), this, SLOT(editPost()));
-#endif
+    // Add Edit option if the current user is the author of the post
+    if (rsIdentity->isOwnId(post.mMeta.mAuthorId)) {
+        menu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/edit_16.png"), tr("Edit"), this, SLOT(editPost()))->setData(index);
+    }
 
     menu.exec(QCursor::pos());
 }
@@ -537,16 +535,41 @@ void PostedListWidgetWithModel::copyMessageLink()
     }
 }
 
-#ifdef TODO
 void PostedListWidgetWithModel::editPost()
 {
-    QModelIndex index = ui->postsTree->selectionModel()->currentIndex();
-	RsPostedPost post = index.data(Qt::UserRole).value<RsPostedPost>() ;
+    QModelIndex index = qobject_cast<QAction*>(QObject::sender())->data().toModelIndex();
 
-	CreatePostedMsg *msgDialog = new CreatePostedMsg(post.mMeta.mGroupId,post.mMeta.mMsgId);
+    if(!index.isValid())
+        index = ui->postsTree->selectionModel()->currentIndex();
+
+    if(!index.isValid())
+        return;
+
+    RsPostedPost post = index.data(Qt::UserRole).value<RsPostedPost>();
+
+    if(post.mMeta.mMsgId.isNull()) {
+        std::cerr << "PostedListWidgetWithModel::editPost() ERROR: empty MsgId" << std::endl;
+        return;
+    }
+    
+    // If a dialog is already open for a previous Edit request, just
+    // raise it instead of stacking another one.
+    if (mEditDialog) {
+        mEditDialog->raise();
+        mEditDialog->activateWindow();
+        return;
+    }
+
+    // Pre-select the original author as the default signing identity.
+    // If the user owns that id it will be selected; otherwise the
+    // chooser falls back to their current choice.
+    PostedCreatePostDialog *msgDialog =
+        new PostedCreatePostDialog(rsPosted, groupId(),
+                                   post.mMeta.mAuthorId,
+                                   post.mMeta.mMsgId);
+    mEditDialog = msgDialog;
     msgDialog->show();
 }
-#endif
 
 void PostedListWidgetWithModel::handleEvent_main_thread(std::shared_ptr<const RsEvent> event)
 {
@@ -1018,35 +1041,46 @@ void PostedListWidgetWithModel::handleViewGallery(const RsGxsMessageId& startMsg
 
     QList<RsPostedPost> postsWithImages;
     int startIndex = 0;
-
-    // Use the model to find all posts with images
-    for(int i = 0; i < mPostedPostsModel->rowCount(); ++i) {
-        QModelIndex idx = mPostedPostsModel->index(i, 0);
-        RsPostedPost post = idx.data(Qt::UserRole).value<RsPostedPost>();
+    
+    if (QApplication::mouseButtons() & Qt::RightButton) {
+        std::cerr << "PostedListWidgetWithModel::handleViewGallery: ignoring right-click" << std::endl;
+        return;
+    }
+    
+    QTimer::singleShot(0, this, [this, startMsgId, &postsWithImages, &startIndex]() {
+        if (QApplication::activePopupWidget() || mEditDialog) {
+            std::cerr << "PostedListWidgetWithModel::handleViewGallery: suppressed (context menu or edit dialog active)" << std::endl;
+            return;
+        }
+        // Use the model to find all posts with images
+        for(int i = 0; i < mPostedPostsModel->rowCount(); ++i) {
+            QModelIndex idx = mPostedPostsModel->index(i, 0);
+            RsPostedPost post = idx.data(Qt::UserRole).value<RsPostedPost>();
         
-        if (post.mImage.mSize > 0) {
-            postsWithImages.append(post);
-            if (post.mMeta.mMsgId == startMsgId) {
-                startIndex = postsWithImages.size() - 1;
+            if (post.mImage.mSize > 0) {
+                postsWithImages.append(post);
+                if (post.mMeta.mMsgId == startMsgId) {
+                    startIndex = postsWithImages.size() - 1;
+                }
             }
         }
-    }
 
-    PhotoView *pv = new PhotoView(this);
-    pv->setAttribute(Qt::WA_DeleteOnClose); // Clean up memory on close
+        PhotoView *pv = new PhotoView(this);
+        pv->setAttribute(Qt::WA_DeleteOnClose); // Clean up memory on close
     
-    // CONNECTION: When the gallery shows a post, mark it read
-    connect(pv, &PhotoView::postChanged, [this](const RsGxsMessageId& msgId) {
-        // Combine Group ID and Message ID into the required pair
-        RsGxsGrpMsgIdPair idPair(mGroup.mMeta.mGroupId, msgId);
+        // CONNECTION: When the gallery shows a post, mark it read
+        connect(pv, &PhotoView::postChanged, [this](const RsGxsMessageId& msgId) {
+            // Combine Group ID and Message ID into the required pair
+            RsGxsGrpMsgIdPair idPair(mGroup.mMeta.mGroupId, msgId);
         
-        // Call with the correct pair type
-        rsPosted->setPostReadStatus(idPair, true);
-    });
+            // Call with the correct pair type
+            rsPosted->setPostReadStatus(idPair, true);
+        });
 
     pv->setPosts(postsWithImages, startIndex);
     pv->show();
 
     // Mark the current item as read immediately in the UI list
     this->markCurrentPostAsRead();
+    });
 }
