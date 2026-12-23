@@ -88,7 +88,7 @@
     <message>
         <location line="+80"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -162,11 +162,11 @@
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt; Drag &amp;amp; Drop to insert pictures. Click on a picture to edit details below.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt; Drag &amp;amp; Drop to insert pictures. Click on a picture to edit details below.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt; Llusgo a gollwng i fewnosod lluniau. Cliciwch ar lun i olygu&apos;r manylion isod.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+70"></location>
         <source>Add Photo</source>
@@ -197,7 +197,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"></location>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation type="unfinished">Embedded Only (&lt;50Kb)</translation></message>
+        <translation>Wedi&apos;u mewnosod yn unig (&lt;50Kb)</translation></message>
     <message>
         <location line="+5"></location>
         <source>Share Original Images</source>
@@ -209,11 +209,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation type="unfinished">Resize Images (&lt; 200Kb)</translation></message>
+        <translation>Newid maint delweddau (&lt; 200Kb)</translation></message>
     <message>
         <location line="+5"></location>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation type="unfinished">Resize Images (&lt; 1Mb)</translation></message>
+        <translation>Newid maint delweddau (&lt; 1Mb)</translation></message>
     <message>
         <location line="+15"></location>
         <source>Caption:</source>
@@ -281,11 +281,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Album Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Album Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Teitl yr albwm :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -293,11 +293,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Ffotograffydd :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>AppearancePage</name>
@@ -473,7 +473,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>ISO 8601</source>
-        <translation type="unfinished">ISO 8601</translation>
+        <translation>ISO 8601</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -486,7 +486,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/unfinished/ApplicationWindow.ui" line="+14"></location>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+66"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+140"></location>
@@ -528,7 +528,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/AttachFileItem.ui" line="+103"></location>
         <source>%p Kb</source>
-        <translation type="unfinished">%p Kb</translation>
+        <translation>%p Kb</translation>
     </message>
     <message>
         <location line="+16"></location>
@@ -590,7 +590,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/BWGraph.cpp" line="+425"></location>
         <source>KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation>KB/s</translation>
     </message>
 </context>
 <context>
@@ -609,7 +609,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+47"></location>
         <source>PushButton</source>
-        <translation type="unfinished">PushButton</translation>
+        <translation>Botwm</translation>
     </message>
     <message>
         <location line="+19"></location>
@@ -646,7 +646,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+89"></location>
         <source>100</source>
-        <translation type="unfinished">100</translation>
+        <translation>100</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -672,7 +672,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation>KB/s</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -692,7 +692,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=" font-weight:600;"&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=" font-weight:600;"&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Rheoli ffeiliau ar y cyd&lt;/span&gt;: mae&apos;r rhestr isod yn cynnwys ffeiliau rydych wedi dewis eu gwahardd o&apos;ch rhwydwaith &lt;span style=&quot; font-weight:600;&quot;&gt;lleol&lt;/span&gt;: ni fyddwch yn anfon canlyniadau chwilio na data o&apos;r ffeiliau hyn ymlaen at eich ffrindiau. Caiff y rhestr hon ei rhannu&apos;n ddiogel â&apos;ch ffrindiau, oni bai eu bod yn dad-dicio&apos;r dewis &amp;quot;Ymddiried yn fy ffrindiau i wahardd cynnwys diangen&amp;quot;. Ni all y nodwedd hon guddio ffeil yn fyd-eang oni bai bod cyfran sylweddol o ddefnyddwyr yn yr un rhwydwaith yn penderfynu ei gwahardd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>Filename</source>
@@ -700,7 +700,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -744,7 +744,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+27"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Mae awdur y neges hon (gydag ID %1) wedi&apos;i wahardd.&lt;/b&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>ago</source>
@@ -759,7 +759,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -768,7 +768,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+49"></location>
@@ -808,7 +808,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -817,7 +817,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+30"></location>
@@ -865,7 +865,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -878,7 +878,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Afatar</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -957,7 +957,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+178"></location>
@@ -973,7 +973,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -986,7 +986,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>InMax (kB/s)</source>
-        <translation type="unfinished">InMax (kB/s)</translation>
+        <translation>MewnUchaf (kB/s)</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -1003,7 +1003,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>OutMax (kB/s)</source>
-        <translation type="unfinished">OutMax (kB/s)</translation>
+        <translation>AllanUchaf (kB/s)</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -1170,7 +1170,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+46"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -1179,12 +1179,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>Private</source>
-        <translation type="unfinished">Preifat</translation>
+        <translation>Preifat</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+8"></location>
@@ -1193,7 +1193,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"></location>
         <source>&lt;Disabled&gt;</source>
-        <translation type="unfinished">&lt;Disabled&gt;</translation></message>
+        <translation>&lt;Analluogwyd&gt;</translation></message>
     <message>
         <location line="+28"></location>
         <source>Add</source>
@@ -1282,7 +1282,7 @@ i mewn i'r ddelw, fel ag i
     <message>
         <location line="+16"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -1295,7 +1295,7 @@ i mewn i'r ddelw, fel ag i
     <message>
         <location line="+16"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Afatar</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -1376,7 +1376,7 @@ i mewn i'r ddelw, fel ag i
     <message>
         <location line="-265"></location>
         <source>Right click to mute/unmute participants&lt;br/&gt;Double click to address this person&lt;br/&gt;</source>
-        <translation type="unfinished">Right click to mute/unmute participants&lt;br/&gt;Double click to address this person&lt;br/&gt;</translation></message>
+        <translation>De-gliciwch i dawelu/dad-dawelu cyfranogwyr&lt;br/&gt;Clic dwbl i gyfeirio at y person hwn&lt;br/&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>This participant is not active since:</source>
@@ -1639,7 +1639,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation></m
     <message>
         <location line="-516"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can't see it, unless you   invite them with &lt;img src=":/icons/png/add.png" width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can't see it, unless you   invite them with &lt;img src=":/icons/png/add.png" width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ystafelloedd sgwrsio&lt;/h1&gt;&lt;p&gt;Mae ystafelloedd sgwrsio yn gweithio&apos;n debyg iawn i IRC. Maen nhw&apos;n gadael i chi siarad yn ddienw â llawer o bobl heb fod angen gwneud ffrindiau.&lt;/p&gt;&lt;p&gt;Gall ystafell sgwrsio fod yn gyhoeddus (mae eich ffrindiau&apos;n ei gweld) neu&apos;n breifat (nid yw eich ffrindiau&apos;n ei gweld, oni bai eich bod yn   eu gwahodd â &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Unwaith y cewch wahoddiad i ystafell breifat, byddwch yn gallu ei gweld pan fydd eich ffrindiau   yn ei defnyddio.&lt;/p&gt;&lt;p&gt;Mae&apos;r rhestr ar y chwith yn dangos   ystafelloedd sgwrsio y mae eich ffrindiau&apos;n cymryd rhan ynddynt. Gallwch naill ai   &lt;ul&gt;     &lt;li&gt;De-glicio i greu ystafell sgwrsio newydd&lt;/li&gt;     &lt;li&gt;Clicio ddwywaith ar ystafell sgwrsio i fynd i mewn, sgwrsio, a&apos;i dangos i&apos;ch ffrindiau&lt;/li&gt;   &lt;/ul&gt;   Sylwer: Er mwyn i&apos;r ystafelloedd sgwrsio weithio&apos;n iawn, rhaid i&apos;r amser ar eich cyfrifiadur fod yn gywir. Felly gwiriwch gloc eich system!&lt;/p&gt;</translation></message>
     <message>
         <location line="+147"></location>
         <source>Add Auto Subscribe</source>
@@ -1663,7 +1663,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation></m
     <message>
         <location line="+87"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Creu ystafell sgwrsio newydd&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+80"></location>
         <source>Chat Room info</source>
@@ -1981,7 +1981,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation></m
     <message>
         <location line="+1"></location>
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>System</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -1998,7 +1998,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation></m
     <message>
         <location filename="../gui/settings/ChatPage.ui" line="+237"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;In this tab you can setup how many chat messages Retroshare will keep saved on the disc and how much of the previous conversation it will display, for the different chat systems. The max storage period allows to discard old messages and prevents the chat history from filling up with volatile chat (e.g. chat lobbies and distant chat).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;In this tab you can setup how many chat messages Retroshare will keep saved on the disc and how much of the previous conversation it will display, for the different chat systems. The max storage period allows to discard old messages and prevents the chat history from filling up with volatile chat (e.g. chat lobbies and distant chat).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Yn y tab hwn gallwch osod faint o negeseuon sgwrsio y bydd Retroshare yn eu cadw ar y ddisg a faint o&apos;r sgwrs flaenorol y bydd yn ei dangos, ar gyfer y gwahanol systemau sgwrsio. Mae&apos;r cyfnod storio mwyaf yn caniatáu cael gwared ar hen negeseuon ac yn atal hanes y sgwrs rhag llenwi â sgwrsio dros dro (e.e. ystafelloedd sgwrsio a sgwrsio o bell).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Enabled:</source>
@@ -2182,7 +2182,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation></m
     <message>
         <location line="-616"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dewislen sgwrsio&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+412"></location>
         <source>Insert emoticon</source>
@@ -2358,15 +2358,15 @@ ar ôl trosi HTML.</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="-1765"></location>
         <source>&lt;b&gt;Find Previous &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find Previous &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Canfod y blaenorol &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Find Next &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find Next &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Canfod y nesaf &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>&lt;b&gt;Find &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Canfod &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.ui" line="-911"></location>
         <source>(Status)</source>
@@ -2387,7 +2387,7 @@ ar ôl trosi HTML.</translation></message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+11"></location>
         <location line="+1380"></location>
         <source>&lt;b&gt;Mark this selected text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Mark this selected text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Marcio&apos;r testun dethol hwn&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
     <message>
         <location line="-870"></location>
         <source>Person id: </source>
@@ -2416,7 +2416,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+36"></location>
         <source>&lt;b&gt;Return to marked text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Return to marked text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Dychwelyd at y testun wedi&apos;i farcio&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.ui" line="-365"></location>
         <source>Type a message here</source>
@@ -2481,7 +2481,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+5"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+21"></location>
@@ -2527,7 +2527,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+7"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>I&apos;w wneud</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CirclesDialog.cpp" line="+4"></location>
@@ -2592,7 +2592,7 @@ Double click on it to add his name on text writer.</source>
         <location line="+122"></location>
         <location line="+118"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-239"></location>
@@ -2677,48 +2677,48 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+31"></location>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation type="unfinished">&lt;p&gt;This Retroshare ID contains:</translation></message>
+        <translation>&lt;p&gt;Mae&apos;r ID Retroshare hwn yn cynnwys:</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;This certificate contains:</source>
-        <translation type="unfinished">&lt;p&gt;This certificate contains:</translation></message>
+        <translation>&lt;p&gt;Mae&apos;r dystysgrif hon yn cynnwys:</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;li&gt;a &lt;b&gt;node ID&lt;/b&gt; and &lt;b&gt;name&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;li&gt;a &lt;b&gt;node ID&lt;/b&gt; and &lt;b&gt;name&lt;/b&gt;</translation></message>
+        <translation>&lt;li&gt;&lt;b&gt;ID nod&lt;/b&gt; ac &lt;b&gt;enw&lt;/b&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</translation></message>
+        <translation>&lt;li&gt; &lt;b&gt;cyfeiriad onion&lt;/b&gt; a &lt;b&gt;phorth&lt;/b&gt;</translation></message>
     <message>
         <location line="+5"></location>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </translation></message>
+        <translation>&lt;b&gt;Cyfeiriad IP&lt;/b&gt; a &lt;b&gt;phorth&lt;/b&gt;: </translation></message>
     <message>
         <location line="+6"></location>
         <location line="+3"></location>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </translation></message>
+        <translation>&lt;li&gt;&lt;b&gt;Cyfeiriad IP&lt;/b&gt; a &lt;b&gt;phorth&lt;/b&gt;: </translation></message>
     <message>
         <location line="+6"></location>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation></message>
+        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation></message>
     <message>
         <location line="+8"></location>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Gallwch ddefnyddio&apos;r ID Retroshare hwn i wneud ffrindiau newydd. Anfonwch ef drwy e-bost, neu rhowch ef o law i law.&lt;/p&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;You can use this certificate to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;You can use this certificate to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Gallwch ddefnyddio&apos;r dystysgrif hon i wneud ffrindiau newydd. Anfonwch hi drwy e-bost, neu rhowch hi o law i law.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-236"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the ID of the node's &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt; certifcate, which is signed by the above &lt;span style=" font-weight:600;"&gt;PGP&lt;/span&gt; key. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the ID of the node's &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt; certifcate, which is signed by the above &lt;span style=" font-weight:600;"&gt;PGP&lt;/span&gt; key. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma ID tystysgrif &lt;span style=&quot; font-weight:600;&quot;&gt;OpenSSL&lt;/span&gt; y nod, sydd wedi&apos;i llofnodi gan yr allwedd &lt;span style=&quot; font-weight:600;&quot;&gt;PGP&lt;/span&gt; uchod. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the encryption method used by &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt;. The connection to friend nodes&lt;/p&gt;&lt;p&gt;is always heavily encrypted and if DHE is present the connection further uses&lt;/p&gt;&lt;p&gt;&amp;quot;perfect forward secrecy&amp;quot;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the encryption method used by &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt;. The connection to friend nodes&lt;/p&gt;&lt;p&gt;is always heavily encrypted and if DHE is present the connection further uses&lt;/p&gt;&lt;p&gt;&amp;quot;perfect forward secrecy&amp;quot;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma&apos;r dull amgryptio a ddefnyddir gan &lt;span style=&quot; font-weight:600;&quot;&gt;OpenSSL&lt;/span&gt;. Mae&apos;r cysylltiad â nodau ffrindiau&lt;/p&gt;&lt;p&gt;bob amser wedi&apos;i amgryptio&apos;n gryf ac os yw DHE yn bresennol mae&apos;r cysylltiad hefyd yn defnyddio&lt;/p&gt;&lt;p&gt;&amp;quot;cyfrinachedd ymlaen perffaith&amp;quot; (perfect forward secrecy).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-38"></location>
         <source>with</source>
@@ -2726,7 +2726,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+0"></location>
         <source>external signatures&lt;/li&gt;</source>
-        <translation type="unfinished">external signatures&lt;/li&gt;</translation></message>
+        <translation>llofnodion allanol&lt;/li&gt;</translation></message>
 </context>
 <context>
     <name>ConnectFriendWizard</name>
@@ -2754,12 +2754,12 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+39"></location>
         <source>GMail</source>
-        <translation type="unfinished">GMail</translation>
+        <translation>GMail</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>Yahoo</source>
-        <translation type="unfinished">Yahoo</translation>
+        <translation>Yahoo</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -2768,12 +2768,12 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+20"></location>
         <source>AOL</source>
-        <translation type="unfinished">AOL</translation>
+        <translation>AOL</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>Yandex</source>
-        <translation type="unfinished">Yandex</translation>
+        <translation>Yandex</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -2812,7 +2812,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-643"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This box expects your friend's Retroshare certificate. WARNING: this is different from your friend's profile key. Do not paste your friend's profile key here (not even a part of it). It's not going to work.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This box expects your friend's Retroshare certificate. WARNING: this is different from your friend's profile key. Do not paste your friend's profile key here (not even a part of it). It's not going to work.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r blwch hwn yn disgwyl tystysgrif Retroshare eich ffrind. RHYBUDD: mae hyn yn wahanol i allwedd proffil eich ffrind. Peidiwch â gludo allwedd proffil eich ffrind yma (dim hyd yn oed ran ohoni). Ni fydd yn gweithio.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+627"></location>
         <source>Add friend to group:</source>
@@ -2884,7 +2884,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+125"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Mae llofnodi allwedd ffrind yn ffordd o fynegi eich ymddiriedaeth yn y ffrind hwn i&apos;ch ffrindiau eraill. Mae&apos;r llofnodion isod yn tystio&apos;n gryptograffig bod perchnogion yr allweddi a restrir yn cydnabod yr allwedd PGP gyfredol fel un ddilys.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-153"></location>
         <source>This peer is already on your friend list. Adding it might just set it's ip address.</source>
@@ -3011,7 +3011,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.ui" line="+169"></location>
         <source>IP-Addr:</source>
-        <translation type="unfinished">IP-Addr:</translation>
+        <translation>Cyfeiriad IP:</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -3024,15 +3024,15 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Mae llofnodi allwedd ffrind yn ffordd o fynegi eich ymddiriedaeth yn y ffrind hwn i&apos;ch ffrindiau eraill. Mae&apos;n eu helpu i benderfynu a ddylid caniatáu cysylltiadau o&apos;r allwedd honno yn seiliedig ar eich ymddiriedaeth chi. Mae llofnodi allwedd yn gwbl ddewisol ac ni ellir ei ddadwneud, felly gwnewch hynny&apos;n ddoeth.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+65"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this node. This can be used for instance to send files between your own nodes. Applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this node. This can be used for instance to send files between your own nodes. Applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r dewis hwn yn caniatáu i chi lwytho i lawr yn awtomatig ffeil sy&apos;n cael ei hargymell mewn neges sy&apos;n dod o&apos;r nod hwn. Gellir defnyddio hyn er enghraifft i anfon ffeiliau rhwng eich nodau eich hun. Yn berthnasol i bob lleoliad o&apos;r un nod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ni all cymheiriaid sydd â&apos;r dewis hwn gysylltu os nad yw eu cyfeiriad cysylltu ar y rhestr wen. Mae hyn yn eich diogelu rhag ymosodiadau anfon traffig ymlaen. Pan gaiff ei ddefnyddio, bydd cymheiriaid a wrthodwyd yn cael eu hadrodd gan &amp;quot;eitemau diogelwch&amp;quot; yn yr adran Ffrwd Newyddion. Oddi yno, gallwch roi eu IP ar y rhestr wen/ddu. Yn berthnasol i bob lleoliad o&apos;r un nod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-82"></location>
         <source>Add key to keyring</source>
@@ -3070,7 +3070,7 @@ hyd yn oed os nad ydych yn gwneud ffrindiau.</translation></message>
     <message>
         <location line="-3"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Mae Retroshare yn gwirio rhestrau ffeiliau eich ffrindiau o bryd i&apos;w gilydd am ffeiliau y gellir eu pori sy&apos;n cyfateb i&apos;ch trosglwyddiadau, er mwyn sefydlu trosglwyddiad uniongyrchol. Yn yr achos hwn, mae eich ffrind yn gwybod eich bod yn llwytho&apos;r ffeil i lawr.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;I atal hyn ar gyfer y ffrind hwn yn unig, dad-diciwch y blwch hwn. Gallwch barhau i wneud trosglwyddiad uniongyrchol os gofynnwch amdano&apos;n benodol, e.e. drwy lwytho i lawr o restr ffeiliau eich ffrind. Mae&apos;r gosodiad hwn yn berthnasol i bob nod sydd â&apos;r un allwedd proffil.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Require whitelist clearance to connect</source>
@@ -3086,7 +3086,7 @@ hyd yn oed os nad ydych yn gwneud ffrindiau.</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;This certificate has no IP. You will rely on discovery and DHT to find it. Because you require whitelist clearance, the peer will raise a security warning in the NewsFeed tab. From there, you can whitelist his IP.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This certificate has no IP. You will rely on discovery and DHT to find it. Because you require whitelist clearance, the peer will raise a security warning in the NewsFeed tab. From there, you can whitelist his IP.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Nid oes IP yn y dystysgrif hon. Byddwch yn dibynnu ar ddarganfod a DHT i&apos;w chanfod. Gan eich bod yn gofyn am gliriad rhestr wen, bydd y cymar yn codi rhybudd diogelwch yn y tab Ffrwd Newyddion. Oddi yno, gallwch roi ei IP ar y rhestr wen.&lt;/p&gt;</translation></message>
     <message>
         <location line="+299"></location>
         <source>Profile password needed.</source>
@@ -3184,15 +3184,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;This Widget shows the progress of your connection to your new peer.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;It is helpful for problem-solving.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;Mae&apos;r teclyn hwn yn dangos cynnydd eich cysylltiad â&apos;ch cymar newydd.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;Mae&apos;n ddefnyddiol ar gyfer datrys problemau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;Os ydych yn ddefnyddiwr RS profiadol, neu&apos;n ymddiried y bydd RS yn gwneud y peth iawn,&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;gallwch ei gau.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConnectProgressDialog.cpp" line="-551"></location>
         <source>Connection Assistant</source>
@@ -3283,7 +3283,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-284"></location>
         <source>Peer Firewalled</source>
-        <translation type="unfinished">Peer Firewalled</translation>
+        <translation>Cymar y tu ôl i fur cadarn</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -3547,11 +3547,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-193"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The circle name, contact author and invited member list will be visible to all invited members. If the circle is not private, it will also be visible to neighbor nodes of the nodes who host the invited members.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The circle name, contact author and invited member list will be visible to all invited members. If the circle is not private, it will also be visible to neighbor nodes of the nodes who host the invited members.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd enw&apos;r cylch, yr awdur cyswllt a&apos;r rhestr o aelodau gwahoddedig yn weladwy i bob aelod gwahoddedig. Os nad yw&apos;r cylch yn breifat, bydd hefyd yn weladwy i nodau cyfagos y nodau sy&apos;n cynnal yr aelodau gwahoddedig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae crëwr cylch yn gwbl ddewisol. Mae&apos;n ddefnyddiol, fodd bynnag, ar gyfer cylchoedd cyhoeddus fel bod pobl yn gwybod gyda phwy i drafod materion aelodaeth.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+70"></location>
         <source>Public</source>
@@ -3564,7 +3564,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"></location>
         <source>IDs</source>
-        <translation type="unfinished">IDs</translation>
+        <translation>ID-au</translation>
     </message>
     <message>
         <location line="+87"></location>
@@ -3594,7 +3594,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Members of this list will be automatically proposed to join the circle (by accepting membership). They will&lt;/p&gt;&lt;p&gt;not receive data that is restricted to this circle until they do so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Members of this list will be automatically proposed to join the circle (by accepting membership). They will&lt;/p&gt;&lt;p&gt;not receive data that is restricted to this circle until they do so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd aelodau&apos;r rhestr hon yn cael cynnig yn awtomatig i ymuno â&apos;r cylch (drwy dderbyn aelodaeth). Ni fyddant&lt;/p&gt;&lt;p&gt;yn derbyn data sydd wedi&apos;i gyfyngu i&apos;r cylch hwn nes iddynt wneud hynny.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+81"></location>
         <source>Known People</source>
@@ -3618,26 +3618,26 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publicly distributed circles are visible to your friends, which will get to know the circle data (Creator, members, etc)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publicly distributed circles are visible to your friends, which will get to know the circle data (Creator, members, etc)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae cylchoedd a ddosberthir yn gyhoeddus yn weladwy i&apos;ch ffrindiau, a fydd yn dod i wybod data&apos;r cylch (crëwr, aelodau, ac ati)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Private (a.k.a. self-restricted) circles  are only visible to the invited members of these circles. In practice the circle uses its own list of invited members to limit its own distribution. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Private (a.k.a. self-restricted) circles  are only visible to the invited members of these circles. In practice the circle uses its own list of invited members to limit its own distribution. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dim ond i aelodau gwahoddedig y cylchoedd hyn y mae cylchoedd preifat (hunan-gyfyngedig) yn weladwy. Yn ymarferol mae&apos;r cylch yn defnyddio ei restr ei hun o aelodau gwahoddedig i gyfyngu ar ei ddosbarthiad ei hun. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Private</source>
-        <translation type="unfinished">Preifat</translation>
+        <translation>Preifat</translation>
     </message>
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Circles can be restricted to the members of another circle. Only the members of that second circle will be allowed to see the new circle and its content (list of members, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Circles can be restricted to the members of another circle. Only the members of that second circle will be allowed to see the new circle and its content (list of members, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gellir cyfyngu cylchoedd i aelodau cylch arall. Dim ond aelodau&apos;r ail gylch hwnnw fydd yn cael gweld y cylch newydd a&apos;i gynnwys (rhestr aelodau, ac ati).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-522"></location>
         <location line="+130"></location>
         <location line="+6"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-136"></location>
@@ -3772,7 +3772,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="+17"></location>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.cpp" line="+67"></location>
         <source>New Channel Post</source>
-        <translation type="unfinished">New Channel Post</translation>
+        <translation>Neges sianel newydd</translation>
     </message>
     <message>
         <location line="+52"></location>
@@ -3781,7 +3781,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -3796,41 +3796,41 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:10pt; font-weight:600;"&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Ubuntu'; font-size:11pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:10pt; font-weight:600;"&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Atodiadau:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Defnyddiwch lusgo a gollwng / y botwm Ychwanegu ffeiliau, i stwnsio ffeiliau newydd.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copïwch/Gludwch ddolenni RetroShare o&apos;ch rhanniadau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+31"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In 'Auto' mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In 'Auto' mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dewiswch y polisi cymhareb agwedd. Yn y modd &apos;Awto&apos;, dewisir y gymhareb fwyaf addas i chi.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>Auto</source>
-        <translation type="unfinished">Auto</translation>
+        <translation>Awto</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>1:1</source>
-        <translation type="unfinished">1:1</translation>
+        <translation>1:1</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>3:4</source>
-        <translation type="unfinished">3:4</translation>
+        <translation>3:4</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>16:9</source>
-        <translation type="unfinished">16:9</translation>
+        <translation>16:9</translation>
     </message>
     <message>
         <location line="+8"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tynnu&apos;r mân-lun&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+57"></location>
         <source>Channel Post to:</source>
@@ -3856,19 +3856,19 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cuddio&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+43"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ychwanegu ffeil&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gludo dolen(nau) retroshare o&apos;r clipfwrdd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tynnu&apos;r ffeil&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Auto Thumbnail</source>
@@ -3910,7 +3910,7 @@ p, li { white-space: pre-wrap; }
         <location line="+37"></location>
         <location line="+242"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-242"></location>
@@ -4011,11 +4011,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:''; font-size:; font-weight:400; font-style:normal;"&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:''; font-size:; font-weight:400; font-style:normal;"&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+93"></location>
         <source>Attach a Picture</source>
@@ -4031,7 +4031,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -4078,7 +4078,7 @@ p, li { white-space: pre-wrap; }
         <location line="+56"></location>
         <location line="+7"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-63"></location>
@@ -4161,7 +4161,7 @@ Ydych chi am daflu'r neges hon?</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer's node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer's node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Os ticiwch hwn, dim ond ID-au wedi&apos;u llofnodi â PGP y gellir eu defnyddio i ymuno a siarad yn yr ystafell hon. Mae&apos;r cyfyngiad hwn yn atal sbam dienw gan ei bod yn bosibl i rai pobl yn yr ystafell o leiaf ddod o hyd i nod yr anfonwr sbam.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+116"></location>
         <source>Create</source>
@@ -4245,7 +4245,7 @@ Ydych chi am daflu'r neges hon?</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Defnyddiwch y botwm hwn i allforio allwedd eich proffil. Yna gallwch ei mewnforio ar gyfrifiadur gwahanol a gwneud nod newydd gyda&apos;r un proffil. Wrth wneud hynny, bydd ffrindiau presennol rydych hefyd yn eu hychwanegu at y nod newydd yn adnabod y nod newydd hwnnw fel ffrind yn awtomatig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Export profile</source>
@@ -4329,7 +4329,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+6"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -4368,11 +4368,11 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+72"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r dewis hwn yn cynnwys holl lofnodion allwedd eich proffil. Nid yw llofnodion yn orfodol; dim ond ffordd o fynegi eich ymddiriedaeth mewn proffil penodol ydynt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dim ond olion bysedd y proffil sydd yn y fformat byr, ac mae&apos;r dilysu yn seiliedig ar ID y nod (ID yr allwedd SSL). Os dewiswch yr hen fformat (hir), mae&apos;r dystysgrif yn cynnwys allwedd gyhoeddus lawn y proffil. Nid oes gwahaniaeth sylfaenol rhwng gwneud ffrindiau gyda&apos;r naill ddull na&apos;r llall, oherwydd bydd yr allweddi proffil cyhoeddus yn cael eu cyfnewid a&apos;u gwirio yn erbyn yr olion bysedd ar ôl cysylltu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Short format</source>
@@ -4380,7 +4380,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hanes IP yw&apos;r rhestr o gyfeiriadau IP rydych wedi&apos;u defnyddio dros amser. Gallai ei gynnwys helpu eich ffrindiau i&apos;ch cyrraedd. Mae hyn yn ddewisol am resymau preifatrwydd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Include IP history</source>
@@ -4392,7 +4392,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yn cadw pâr allweddi eich proffil mewn ffeil. Mae hyn yn caniatáu i chi greu nod newydd ar gyfer yr un proffil, drwy fewnforio&apos;r pâr allweddi hwn ar gyfrifiadur gwahanol. Bydd ffrindiau sydd eisoes yn derbyn cysylltiadau gennych yn derbyn cysylltiadau o&apos;r nod newydd hwnnw yn awtomatig ar ôl i chi eu hychwanegu eich hun. Caiff eich allwedd ei hallforio wedi&apos;i hamgryptio a bydd angen eich cyfrinair mewngofnodi arnoch i greu proffil newydd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Save certificate to file</source>
@@ -4414,16 +4414,16 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location filename="../gui/statusbar/dhtstatus.cpp" line="+43"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;Retroshare uses Bittorrent's DHT as a proxy for connexions. It does not "store" your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Retroshare uses Bittorrent's DHT as a proxy for connexions. It does not "store" your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Mae Retroshare yn defnyddio DHT Bittorrent fel dirprwy ar gyfer cysylltiadau. Nid yw&apos;n &quot;storio&quot; eich IP yn y DHT. 				                        Yn hytrach, mae eich nodau dibynadwy yn defnyddio&apos;r DHT i&apos;ch cyrraedd wrth brosesu ceisiadau DHT safonol. 												Bydd y pwynt statws yn troi&apos;n wyrdd cyn gynted ag y bydd Retroshare yn cael ymateb DHT gan un o&apos;ch nodau dibynadwy.&lt;/p&gt;</translation></message>
     <message>
         <location line="+45"></location>
         <source>DHT Off</source>
-        <translation type="unfinished">DHT Off</translation>
+        <translation>DHT i ffwrdd</translation>
     </message>
     <message>
         <location line="+18"></location>
@@ -4448,22 +4448,22 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location filename="../gui/FileTransfer/DLListDelegate.cpp" line="+45"></location>
         <source>B</source>
-        <translation type="unfinished">B</translation>
+        <translation>B</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
     <message>
         <location line="+156"></location>
@@ -4554,7 +4554,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+24"></location>
         <source>Nat Hole</source>
-        <translation type="unfinished">Nat Hole</translation>
+        <translation>Twll NAT</translation>
     </message>
     <message>
         <location line="+80"></location>
@@ -4575,7 +4575,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+5"></location>
         <source>ConnectLogic</source>
-        <translation type="unfinished">ConnectLogic</translation>
+        <translation>Rhesymeg cysylltu</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -4596,7 +4596,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+5"></location>
         <source>RsId</source>
-        <translation type="unfinished">RsId</translation>
+        <translation>RsId</translation>
     </message>
     <message>
         <location line="-107"></location>
@@ -4605,7 +4605,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+5"></location>
         <source>IP:Port</source>
-        <translation type="unfinished">IP:Port</translation>
+        <translation>IP:Porth</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -4659,7 +4659,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location filename="../gui/statistics/DhtWindow.cpp" line="+58"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -4893,7 +4893,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
         <location line="+441"></location>
         <location filename="../gui/statistics/DhtWindow.cpp" line="+24"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="-423"></location>
@@ -4910,7 +4910,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+24"></location>
         <source>Nat Hole:</source>
-        <translation type="unfinished">Nat Hole:</translation>
+        <translation>Twll NAT:</translation>
     </message>
     <message>
         <location line="+41"></location>
@@ -4923,7 +4923,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+50"></location>
         <source>Unreach:</source>
-        <translation type="unfinished">Unreach:</translation>
+        <translation>Anghyraeddadwy:</translation>
     </message>
     <message>
         <location line="+24"></location>
@@ -5009,14 +5009,14 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Ffrindiau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+31"></location>
         <source>#</source>
-        <translation type="unfinished">#</translation>
+        <translation>#</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -5025,12 +5025,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Person</source>
-        <translation type="unfinished">Person</translation>
+        <translation>Person</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>Auto Connect</source>
-        <translation type="unfinished">Auto Connect</translation>
+        <translation>Cysylltu&apos;n awtomatig</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -5089,25 +5089,25 @@ p, li { white-space: pre-wrap; }
         <location line="+20"></location>
         <location line="+70"></location>
         <source>yyyy-MM-dd</source>
-        <translation type="unfinished">yyyy-MM-dd</translation>
+        <translation>yyyy-MM-dd</translation>
     </message>
     <message>
         <location line="-48"></location>
         <location line="+72"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="-71"></location>
         <location line="+72"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="-71"></location>
         <location line="+72"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
 </context>
 <context>
@@ -5296,17 +5296,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Nintendo DS Rom</source>
-        <translation type="unfinished">Nintendo DS Rom</translation>
+        <translation>Nintendo DS Rom</translation>
     </message>
     <message>
         <location line="+2"></location>
         <source>Patch</source>
-        <translation type="unfinished">Patch</translation>
+        <translation>Clwt</translation>
     </message>
     <message>
         <location line="+2"></location>
         <source>C++</source>
-        <translation type="unfinished">C++</translation>
+        <translation>C++</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -5504,11 +5504,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Actions/Graphics/Actions/OpenDownloadFolder.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Actions/Graphics/Actions/OpenDownloadFolder.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Pori fy Ffolderi a Rennir&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+74"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -5516,11 +5516,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Icons/Resource/Folder Libary_32.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Icons/Resource/Folder Libary_32.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Pori gyda&apos;r Trefnydd&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+105"></location>
         <source>Create Album</source>
@@ -5535,7 +5535,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/ForumPage.ui" line="+17"></location>
         <source>Misc</source>
-        <translation type="unfinished">Misc</translation>
+        <translation>Amrywiol</translation>
     </message>
     <message>
         <location line="+16"></location>
@@ -5552,7 +5552,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-24"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option is costly and it's in the dev's plans to improve it. In the mean time it's disabled by default. If you enable it and long forum posts take a while to display, then disable it again. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option is costly and it's in the dev's plans to improve it. In the mean time it's disabled by default. If you enable it and long forum posts take a while to display, then disable it again. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r dewis hwn yn gostus ac mae yng nghynlluniau&apos;r datblygwyr i&apos;w wella. Yn y cyfamser mae wedi&apos;i analluogi yn ddiofyn. Os byddwch yn ei alluogi a bod negeseuon fforwm hir yn cymryd amser i&apos;w dangos, analluogwch ef eto. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Load emoticons (costly)</source>
@@ -5592,7 +5592,7 @@ p, li { white-space: pre-wrap; }
         <location line="+10"></location>
         <location filename="../gui/common/FriendList.cpp" line="+151"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+11"></location>
@@ -5795,7 +5795,7 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/common/FriendList.ui" line="-38"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location filename="../gui/common/FriendList.cpp" line="-1823"></location>
@@ -5917,7 +5917,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhowch yma gyfeiriad onion y Gweinydd Ffrindiau a roddwyd i chi. Bydd y cyfeiriad yn cael ei wirio&apos;n awtomatig ar ôl i chi ei roi a bydd pwynt gwyrdd yn ymddangos os yw&apos;r gweinydd ar-lein.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Onion address of the friend server</source>
@@ -5925,7 +5925,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Porth cyfathrebu&apos;r gweinydd. Fel arfer cewch gyfeiriad gweinydd fel rhywbeth.onion:porth. Y porth yw&apos;r rhif yn union ar ôl &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+66"></location>
         <source>Retroshare passphrase:</source>
@@ -5933,7 +5933,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae angen eich cyfrinymadrodd mewngofnodi Retroshare i sicrhau diogelwch cyfnewid data â&apos;r gweinydd ffrindiau.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+6"></location>
         <source>Your retroshare passphrase</source>
@@ -5974,7 +5974,7 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"></location>
         <source>                          &lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn't know your IP address.&lt;/p&gt;                            </source>
-        <translation type="unfinished">                          &lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn't know your IP address.&lt;/p&gt;                            </translation></message>
+        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Gweinydd Ffrindiau&lt;/h1&gt;                                                     &lt;p&gt;Mae&apos;r panel ffurfweddu hwn yn caniatáu i chi nodi cyfeiriad onion                                                               gweinydd ffrindiau. Bydd Retroshare yn siarad â&apos;r gweinydd hwnnw yn ddienw drwy Tor                                                           ac yn ei ddefnyddio i gael nifer penodol o ffrindiau.&lt;/p&gt;                                                                               &lt;p&gt;Bydd y gweinydd ffrindiau yn parhau i gyflenwi ffrindiau newydd nes cyrraedd y nifer hwnnw;                                                  yn enwedig os byddwch yn ychwanegu eich ffrindiau eich hun â llaw, gall y gweinydd ffrindiau fynd yn ddiwerth                                             a byddwch yn arbed lled band drwy ei analluogi. Wrth ei analluogi, byddwch yn cadw&apos;r ffrindiau presennol.&lt;/p&gt;                                                                                      &lt;p&gt;Dim ond ID eich cymar ac allwedd gyhoeddus eich proffil y mae&apos;r gweinydd ffrindiau yn eu gwybod. Nid yw&apos;n gwybod eich cyfeiriad IP.&lt;/p&gt;                            </translation></message>
     <message>
         <location line="+41"></location>
         <source>Make friend</source>
@@ -6032,7 +6032,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
     <message>
         <location line="+3"></location>
         <source>A</source>
-        <translation type="unfinished">A</translation>
+        <translation>A</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -6105,7 +6105,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
     <message>
         <location line="+33"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Rhwydwaith&lt;/h1&gt;&lt;p&gt;Mae&apos;r tab Rhwydwaith yn dangos nodau Retroshare eich ffrindiau: y nodau Retroshare cyfagos sydd wedi&apos;u cysylltu â chi.&lt;/p&gt;&lt;p&gt;Gallwch grwpio nodau gyda&apos;i gilydd i ganiatáu lefel fanylach o fynediad at wybodaeth, er enghraifft i ganiatáu i   rai nodau yn unig weld rhai o&apos;ch ffeiliau.&lt;/p&gt;&lt;p&gt;Ar y dde, fe welwch 3 thab defnyddiol:   &lt;ul&gt;    &lt;li&gt;Mae Darlledu yn anfon negeseuon at bob nod cysylltiedig ar unwaith&lt;/li&gt;    &lt;li&gt;Mae graff y rhwydwaith lleol yn dangos y rhwydwaith o&apos;ch cwmpas, yn seiliedig ar wybodaeth darganfod&lt;/li&gt;    &lt;li&gt;Mae&apos;r cylch allweddi yn cynnwys allweddi nodau rydych wedi&apos;u casglu, a anfonwyd atoch ymlaen gan nodau eich ffrindiau gan amlaf&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
     <message>
         <location line="+131"></location>
         <source>Set your status message here.</source>
@@ -6123,10 +6123,10 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Lansiwr gemau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>Game:</source>
@@ -6174,7 +6174,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>GameID</source>
-        <translation type="unfinished">GameID</translation>
+        <translation>ID gêm</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -6300,11 +6300,11 @@ p, li { white-space: pre-wrap; }
         <location line="+57"></location>
         <location line="+196"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Put a strong password here. This password protects your private node key!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Put a strong password here. This password protects your private node key!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhowch gyfrinair cryf yma. Mae&apos;r cyfrinair hwn yn diogelu allwedd breifat eich nod!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-174"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please move your mouse around in order to collect as much randomness as possible. A minimum of 20% is needed to create your node keys.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please move your mouse around in order to collect as much randomness as possible. A minimum of 20% is needed to create your node keys.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Symudwch eich llygoden o gwmpas er mwyn casglu cymaint o hapnodrwydd â phosibl. Mae angen o leiaf 20% i greu allweddi eich nod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-154"></location>
         <source>Standard node</source>
@@ -6312,7 +6312,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+196"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your node name designates the Retroshare instance that&lt;/p&gt;&lt;p&gt;will run on this computer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your node name designates the Retroshare instance that&lt;/p&gt;&lt;p&gt;will run on this computer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae enw eich nod yn dynodi&apos;r enghraifft Retroshare a fydd&lt;/p&gt;&lt;p&gt;yn rhedeg ar y cyfrifiadur hwn.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-501"></location>
         <source>Node name</source>
@@ -6336,7 +6336,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+221"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The profile name identifies you over the network.&lt;/p&gt;&lt;p&gt;It is used by your friends to accept connections from you.&lt;/p&gt;&lt;p&gt;You can create multiple Retroshare nodes with the&lt;/p&gt;&lt;p&gt;same profile on different computers.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The profile name identifies you over the network.&lt;/p&gt;&lt;p&gt;It is used by your friends to accept connections from you.&lt;/p&gt;&lt;p&gt;You can create multiple Retroshare nodes with the&lt;/p&gt;&lt;p&gt;same profile on different computers.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae enw&apos;r proffil yn eich adnabod ar draws y rhwydwaith.&lt;/p&gt;&lt;p&gt;Caiff ei ddefnyddio gan eich ffrindiau i dderbyn cysylltiadau gennych.&lt;/p&gt;&lt;p&gt;Gallwch greu sawl nod Retroshare gyda&apos;r&lt;/p&gt;&lt;p&gt;un proffil ar gyfrifiaduron gwahanol.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+41"></location>
         <source>Export this profle</source>
@@ -6348,7 +6348,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This should be a Tor Onion address of the form: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;or an I2P address in the form: [52 characters].b32.i2p &lt;/p&gt;&lt;p&gt;In order to get one, you must configure either Tor or I2P to create a new hidden service / server tunnel. &lt;/p&gt;&lt;p&gt;You can also leave this blank now, but your node will only work if you correctly set the Tor/I2P service address in Options-&amp;gt;Network-&amp;gt;Hidden Service configuration panel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This should be a Tor Onion address of the form: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;or an I2P address in the form: [52 characters].b32.i2p &lt;/p&gt;&lt;p&gt;In order to get one, you must configure either Tor or I2P to create a new hidden service / server tunnel. &lt;/p&gt;&lt;p&gt;You can also leave this blank now, but your node will only work if you correctly set the Tor/I2P service address in Options-&amp;gt;Network-&amp;gt;Hidden Service configuration panel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dylai hwn fod yn gyfeiriad Tor Onion ar y ffurf: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;neu&apos;n gyfeiriad I2P ar y ffurf: [52 nod].b32.i2p &lt;/p&gt;&lt;p&gt;Er mwyn cael un, rhaid i chi ffurfweddu naill ai Tor neu I2P i greu gwasanaeth cudd / twnnel gweinydd newydd. &lt;/p&gt;&lt;p&gt;Gallwch hefyd adael hwn yn wag nawr, ond dim ond os byddwch yn gosod cyfeiriad gwasanaeth Tor/I2P yn gywir yn y panel ffurfweddu Dewisiadau-&amp;gt;Rhwydwaith-&amp;gt;Gwasanaeth cudd y bydd eich nod yn gweithio.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+45"></location>
         <source>Use I2P</source>
@@ -6356,7 +6356,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identities are used when you write in chat rooms, forums and channel comments. &lt;/p&gt;&lt;p&gt;They also receive/send email over the Retroshare network. You can create&lt;/p&gt;&lt;p&gt;a signed identity now, or do it later on when you get to need it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identities are used when you write in chat rooms, forums and channel comments. &lt;/p&gt;&lt;p&gt;They also receive/send email over the Retroshare network. You can create&lt;/p&gt;&lt;p&gt;a signed identity now, or do it later on when you get to need it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Defnyddir hunaniaethau pan fyddwch yn ysgrifennu mewn ystafelloedd sgwrsio, fforymau a sylwadau sianel. &lt;/p&gt;&lt;p&gt;Maen nhw hefyd yn derbyn/anfon e-bost dros rwydwaith Retroshare. Gallwch greu&lt;/p&gt;&lt;p&gt;hunaniaeth wedi&apos;i llofnodi nawr, neu wneud hynny&apos;n nes ymlaen pan fydd ei hangen arnoch.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>Go!</source>
@@ -6377,7 +6377,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+138"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your connection port.&lt;/p&gt;&lt;p&gt;Any value between 1024 and 65535 &lt;/p&gt;&lt;p&gt;should be ok. You can change it later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your connection port.&lt;/p&gt;&lt;p&gt;Any value between 1024 and 65535 &lt;/p&gt;&lt;p&gt;should be ok. You can change it later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma eich porth cysylltu.&lt;/p&gt;&lt;p&gt;Dylai unrhyw werth rhwng 1024 a 65535 &lt;/p&gt;&lt;p&gt;fod yn iawn. Gallwch ei newid yn nes ymlaen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-81"></location>
         <source>Click to create your node and/or profile</source>
@@ -6446,23 +6446,23 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+107"></location>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Dim ond i nodau dibynadwy y mae eich IP yn weladwy. Gallwch hefyd gysylltu â nodau cudd os yw Tor yn rhedeg ar eich peiriant. Y dewis gorau ar gyfer rhannu â ffrindiau dibynadwy.&lt;/b&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Mae eich IP wedi&apos;i guddio. Mae&apos;r holl draffig yn digwydd dros rwydwaith Tor. Y dewis gorau os na allwch ymddiried eich IP eich hun i nodau eich ffrindiau.&lt;/b&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Nod cudd ar gyfer defnyddwyr uwch yn unig. Yn caniatáu defnyddio datrysiadau dirprwy eraill fel I2P.&lt;/b&gt;</translation></message>
     <message>
         <location line="+28"></location>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;p&gt;Rhowch gyfrinair cryf yma. Bydd angen y cyfrinair hwn i gychwyn eich nod Retroshare ac mae&apos;n diogelu eich holl ddata.&lt;/p&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;p&gt;Rhowch y cyfrinair presennol ar gyfer y proffil a ddewiswyd uchod.&lt;/p&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+21"></location>
         <source>SAMv3 support is not available</source>
@@ -6470,11 +6470,11 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+5"></location>
         <source>&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Mae creu nod wedi&apos;i analluogi nes bod pob maes wedi&apos;i osod yn gywir.&lt;/p&gt;</translation></message>
     <message>
         <location line="+9"></location>
         <source>&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Mae creu nod wedi&apos;i analluogi nes casglu digon o hapnodrwydd. Symudwch eich llygoden o gwmpas nes cyrraedd o leiaf 20%.&lt;/p&gt;</translation></message>
     <message>
         <location line="+87"></location>
         <source>I2P instance address</source>
@@ -6565,7 +6565,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+10"></location>
         <source>Misc</source>
-        <translation type="unfinished">Misc</translation>
+        <translation>Amrywiol</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -6586,7 +6586,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pan fydd wedi&apos;i dicio, bydd yr enghraifft retroshare hon yn derbyn galwadau gan eich system weithredu i agor ffeiliau casgliad Retroshare, a dolenni llwytho i lawr.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Accept operating systems calls</source>
@@ -6598,7 +6598,7 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
     <message>
         <location line="-32"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gosodwch RetroShare gyda gosodwr pecyn i gael&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>!!!The RetroShare's desktop file is missing or wrong!!!</source>
@@ -6699,16 +6699,16 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;RetroShare is nothing without your Friends. Click on the Button to start the process.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Email an Invitation with your &amp;quot;ID Certificate&amp;quot; to your friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Nid yw RetroShare yn ddim heb eich Ffrindiau. Cliciwch ar y Botwm i ddechrau&apos;r broses.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Anfonwch Wahoddiad gyda&apos;ch &amp;quot;Tystysgrif ID&amp;quot; at eich ffrindiau drwy e-bost.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Gwnewch yn siŵr eich bod yn cael eu gwahoddiad nhw yn ôl hefyd... &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Dim ond os ydych chi&apos;ch dau wedi ychwanegu eich gilydd y gallwch gysylltu â ffrindiau.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+76"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -6718,13 +6718,13 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Paste your Friends' &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Paste your Friends' &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Pan fydd eich ffrindiau&apos;n anfon eu gwahoddiadau atoch, cliciwch i agor y ffenestr Ychwanegu Ffrindiau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Gludwch &amp;quot;Tystysgrifau ID&amp;quot; eich Ffrindiau i&apos;r ffenestr a&apos;u hychwanegu fel ffrindiau.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+85"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -6742,21 +6742,21 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be Online at the same time as your friends, and RetroShare will automatically connect you!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Your client needs to find the RetroShare Network before it can make connections.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;This takes 5-30 minutes the first time you start up RetroShare&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;The DHT indicator (in the Status Bar) turns Green when it can make connections.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;After a couple of minutes, the NAT indicator (also in the Status Bar) switch to Yellow or Green.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Byddwch ar-lein ar yr un pryd â&apos;ch ffrindiau, a bydd RetroShare yn eich cysylltu&apos;n awtomatig!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Mae angen i&apos;ch cleient ddod o hyd i Rwydwaith RetroShare cyn y gall wneud cysylltiadau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Mae hyn yn cymryd 5-30 munud y tro cyntaf y byddwch yn cychwyn RetroShare&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Mae dangosydd DHT (yn y Bar Statws) yn troi&apos;n Wyrdd pan all wneud cysylltiadau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Ar ôl ychydig funudau, mae dangosydd NAT (hefyd yn y Bar Statws) yn troi&apos;n Felyn neu&apos;n Wyrdd.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Os yw&apos;n aros yn Goch, mae gennych Fur Cadarn cas y mae RetroShare yn cael trafferth cysylltu drwyddo.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Edrychwch yn yr adran Rhagor o Gymorth am ragor o gyngor ar gysylltu.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+36"></location>
         <source>Advanced: Open Firewall Port</source>
@@ -6776,19 +6776,19 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If none of this makes sense to you, don't worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can improve your Retroshare performance by opening an External Port. &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;This will speed up connections and allow more people to connect with you. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;The easiest way to do this is by enabling UPnP on your Wireless Box or Router.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;As each router is different, you will need to find out your Router Model and search the Internet for instructions.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If none of this makes sense to you, don't worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Gallwch wella perfformiad Retroshare drwy agor Porth Allanol. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Bydd hyn yn cyflymu cysylltiadau ac yn caniatáu i fwy o bobl gysylltu â chi. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Y ffordd hawsaf o wneud hyn yw galluogi UPnP ar eich Blwch Diwifr neu&apos;ch Llwybrydd.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Gan fod pob llwybrydd yn wahanol, bydd angen i chi ganfod Model eich Llwybrydd a chwilio&apos;r Rhyngrwyd am gyfarwyddiadau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Os nad yw dim o hyn yn gwneud synnwyr i chi, peidiwch â phoeni; bydd Retroshare yn dal i weithio.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+42"></location>
         <source>Further Help and Support</source>
@@ -6811,22 +6811,22 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Having trouble getting started with RetroShare?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;1) Look at the FAQ Wiki. This is a bit old, we are trying to bring it up to date.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;2) Check out the Online Forums. Ask questions and discuss features.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;3) Try the Internal RetroShare Forums &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;	- These come online once you are connected to friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Cael trafferth dechrau gyda RetroShare?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;1) Edrychwch ar Wici&apos;r Cwestiynau Cyffredin. Mae ychydig yn hen; rydym yn ceisio ei ddiweddaru.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;2) Edrychwch ar y Fforymau Ar-lein. Gofynnwch gwestiynau a thrafodwch nodweddion.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;3) Rhowch gynnig ar Fforymau Mewnol RetroShare &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;	- Daw&apos;r rhain ar-lein unwaith y byddwch wedi cysylltu â ffrindiau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) Os ydych yn dal i fod yn sownd, anfonwch e-bost atom.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Mwynhewch Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <source>Open RS Website</source>
@@ -6905,12 +6905,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>GroupBox</source>
-        <translation type="unfinished">GroupBox</translation>
+        <translation>GroupBox</translation>
     </message>
     <message>
         <location line="+13"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -6919,7 +6919,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Destinaton</source>
-        <translation type="unfinished">Destinaton</translation>
+        <translation>Cyrchfan</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -7192,7 +7192,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+337"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+15"></location>
@@ -7232,7 +7232,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yn chwilio am un allweddair yn y rhwydwaith y gellir ei gyrraedd.&lt;/p&gt;&lt;p&gt;Ni chaiff gwrthrychau a ddarperir eisoes gan nodau ffrindiau eu hadrodd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>GuiExprElement</name>
@@ -7263,7 +7263,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+4"></location>
@@ -7336,7 +7336,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="-61"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel's creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable "Allow Comments" if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel's creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable "Allow Comments" if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Sianeli&lt;/h1&gt;&lt;p&gt;Mae sianeli yn caniatáu i chi bostio data (e.e. ffilmiau, cerddoriaeth) a fydd yn lledaenu yn y rhwydwaith&lt;/p&gt;&lt;p&gt;Gallwch weld y sianeli y mae eich ffrindiau wedi tanysgrifio iddynt, ac rydych yn anfon sianeli rydych wedi tanysgrifio iddynt ymlaen yn awtomatig at   eich ffrindiau. Mae hyn yn hyrwyddo sianeli da yn y rhwydwaith.&lt;/p&gt;&lt;p&gt;Dim ond crëwr y sianel all bostio ar y sianel honno. Dim ond darllen ohoni y gall cymheiriaid eraill   yn y rhwydwaith, oni bai bod y sianel yn breifat. Gallwch, fodd bynnag, rannu   yr hawliau postio neu&apos;r hawliau darllen â nodau Retroshare eich ffrindiau.&lt;/p&gt;&lt;p&gt;Gellir gwneud sianeli yn ddienw, neu eu cysylltu â hunaniaeth Retroshare fel y gall darllenwyr gysylltu â chi os oes angen.   Galluogwch &quot;Caniatáu sylwadau&quot; os ydych am adael i ddefnyddwyr roi sylwadau ar eich negeseuon.&lt;/p&gt;&lt;p&gt;Cedwir negeseuon sianel am %2 diwrnod, a&apos;u cydweddu dros y %3 diwrnod diwethaf, oni bai eich bod yn newid hyn.&lt;/p&gt;&lt;p&gt;Awgrym: defnyddiwch Control + olwyn y llygoden i reoli maint delweddau yn yr olwg mân-luniau.&lt;/p&gt;</translation></message>
     <message>
         <location line="+63"></location>
         <source>Subscribed Channels</source>
@@ -7595,7 +7595,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+100"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -7612,7 +7612,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+196"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+97"></location>
@@ -7646,7 +7646,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
         <location line="+39"></location>
         <location line="+10"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+35"></location>
@@ -7675,7 +7675,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
         <location line="+7"></location>
         <location line="+84"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yn cynnwys pob neges, sylw a phleidlais. Caiff y rhif hwn ei ddiweddaru&apos;n raddol pan fydd ffrind newydd yn cysylltu. Gall y gwahaniaeth rhwng lleol a gyda ffrindiau ddangos y byddech yn cael negeseuon hŷn drwy gynyddu&apos;r cyfnod cydweddu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-74"></location>
         <location line="+20"></location>
@@ -7687,7 +7687,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
         <location line="-107"></location>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae hyn yn cynnwys negeseuon, sylwadau ar negeseuon a phleidleisiau ar sylwadau.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Last activity:</source>
@@ -7715,7 +7715,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+16"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cliciwch i weld y neges. &lt;/p&gt;&lt;p&gt;Defnyddiwch Ctrl+olwyn y llygoden &lt;/p&gt;&lt;p&gt;i chwyddo/dad-chwyddo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+41"></location>
         <source>Details</source>
@@ -7879,7 +7879,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+40"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -7941,7 +7941,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location filename="../gui/gxschannels/GxsChannelUserNotify.cpp" line="+33"></location>
         <source>Channel Post</source>
-        <translation type="unfinished">Channel Post</translation>
+        <translation>Neges sianel</translation>
     </message>
 </context>
 <context>
@@ -8064,7 +8064,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+88"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14px; color:#24292e; background-color:#ffffff;"&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14px; color:#24292e; background-color:#ffffff;"&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;trefnu yn ôl&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>Hot</source>
@@ -8105,7 +8105,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+5"></location>
         <source>UpVotes</source>
-        <translation type="unfinished">UpVotes</translation>
+        <translation>Pleidleisiau o blaid</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -8114,7 +8114,7 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
     <message>
         <location line="+5"></location>
         <source>OwnVote</source>
-        <translation type="unfinished">OwnVote</translation>
+        <translation>Fy mhleidlais</translation>
     </message>
 </context>
 <context>
@@ -8166,11 +8166,11 @@ a gwasgwch "Diweddariad" i'w ail-lofnodi yn y fformat newydd.</translation></mes
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:12pt; font-weight:600;"&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:12pt; font-weight:600;"&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Ysgrifennu sylw newydd&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+80"></location>
         <source>Type in your comment</source>
@@ -8190,7 +8190,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+29"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"></location>
@@ -8228,7 +8228,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"></location>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Rhowch un o&apos;ch hunaniaethau yma i ganiatáu i eraill anfon adborth a hefyd i gael hawliau cymedrolwr ar y fforwm. Gallwch hefyd adael y maes hwnnw&apos;n wag a chadw&apos;r fforwm wedi&apos;i weinyddu&apos;n ddienw.&lt;/p&gt;</translation></message>
     <message>
         <location line="+14"></location>
         <source>Create New Forum</source>
@@ -8370,7 +8370,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="+39"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cliciwch yma i glirio&apos;r edefyn a ddewiswyd ar hyn o bryd a dangos rhagor o wybodaeth am y fforwm hwn.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Forum Name</source>
@@ -8384,7 +8384,7 @@ cyn y gallwch wneud sylw</translation></message>
         <location line="+20"></location>
         <location line="+20"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-23"></location>
@@ -8464,7 +8464,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="-286"></location>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Bydd tanysgrifio i&apos;r fforwm yn casglu                                             negeseuon sydd ar gael gan eich ffrindiau sydd wedi tanysgrifio, ac yn gwneud y                                             fforwm yn weladwy i bob ffrind arall.&lt;/p&gt;&lt;p&gt;Wedyn gallwch ddad-danysgrifio o ddewislen cyd-destun rhestr y fforymau ar y chwith.&lt;/p&gt;</translation></message>
     <message>
         <location line="+153"></location>
         <source>Loading...</source>
@@ -8511,7 +8511,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="+3"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -8551,19 +8551,19 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="+194"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Mae awdur y neges hon (gydag ID %1) wedi&apos;i wahardd.&lt;/b&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are not forwarded. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</source>
-        <translation type="unfinished">&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are not forwarded. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation></message>
+        <translation>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Ni chaiff negeseuon gan yr awdur hwn eu hanfon ymlaen. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are replaced by this text. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation type="unfinished">&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are replaced by this text. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation></message>
+        <translation>&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Caiff negeseuon gan yr awdur hwn eu disodli gan y testun hwn. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Gallwch orfodi gwelededd ac anfon negeseuon ymlaen drwy osod barn wahanol ar gyfer yr ID hwnnw yn y tab Pobl.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
@@ -8583,7 +8583,7 @@ cyn y gallwch wneud sylw</translation></message>
         <location line="+72"></location>
         <location line="+42"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-166"></location>
@@ -8671,7 +8671,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="+158"></location>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Loading...&lt;b&gt;</translation></message>
+        <translation>&lt;b&gt;Wrthi&apos;n llwytho...&lt;b&gt;</translation></message>
     <message>
         <location line="+65"></location>
         <source>Anonymous/unknown posts forwarded if reputation is positive</source>
@@ -8683,7 +8683,7 @@ cyn y gallwch wneud sylw</translation></message>
     <message>
         <location line="+3"></location>
         <source>[None]&lt;br/&gt;</source>
-        <translation type="unfinished">[None]&lt;br/&gt;</translation></message>
+        <translation>[Dim]&lt;br/&gt;</translation></message>
     <message>
         <location line="+5"></location>
         <location line="+2"></location>
@@ -8791,7 +8791,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Fforymau&lt;/h1&gt;&lt;p&gt;Mae Fforymau Retroshare yn edrych fel fforymau ar y rhyngrwyd, ond maen nhw&apos;n gweithio mewn ffordd ddatganoledig&lt;/p&gt;&lt;p&gt;Rydych yn gweld fforymau y mae eich ffrindiau wedi tanysgrifio iddynt, ac rydych yn anfon fforymau rydych wedi tanysgrifio iddynt ymlaen at   eich ffrindiau. Mae hyn yn hyrwyddo fforymau diddorol yn y rhwydwaith yn awtomatig.&lt;/p&gt;&lt;p&gt;Cedwir negeseuon fforwm am %2 diwrnod a&apos;u cydweddu dros y %3 diwrnod diwethaf, oni bai eich bod yn ei ffurfweddu fel arall.&lt;/p&gt;</translation></message>
     <message>
         <location line="+40"></location>
         <location filename="../gui/gxsforums/GxsForumsDialog.h" line="+37"></location>
@@ -9004,7 +9004,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+94"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="-69"></location>
@@ -9013,11 +9013,11 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="-140"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you're creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you're creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd negeseuon yn lledaenu ymhell y tu hwnt i nodau eich ffrindiau, cyhyd ag y bydd pobl yn tanysgrifio i&apos;r sianel/fforwm/postiad rydych yn ei greu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread among Retroshare nodes that host one of the identities listed as member of the circle and who also subscribe the media. Only these nodes will be able to see that this forum/channel/posted media exists. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread among Retroshare nodes that host one of the identities listed as member of the circle and who also subscribe the media. Only these nodes will be able to see that this forum/channel/posted media exists. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd negeseuon yn lledaenu ymhlith nodau Retroshare sy&apos;n cynnal un o&apos;r hunaniaethau a restrir fel aelod o&apos;r cylch ac sydd hefyd yn tanysgrifio i&apos;r cyfrwng. Dim ond y nodau hyn fydd yn gallu gweld bod y fforwm/sianel/postiad hwn yn bodoli. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Restricted to Circle</source>
@@ -9025,7 +9025,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will only be distributed to the selected subset of your friend nodes. They will not forward messages with each other, but only use your own node as a central hub to distribute them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will only be distributed to the selected subset of your friend nodes. They will not forward messages with each other, but only use your own node as a central hub to distribute them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dim ond i is-set ddethol o nodau eich ffrindiau y caiff negeseuon eu dosbarthu. Ni fyddant yn anfon negeseuon ymlaen at ei gilydd, ond yn defnyddio eich nod chi yn unig fel canolbwynt i&apos;w dosbarthu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Restricted node group </source>
@@ -9038,11 +9038,11 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="-272"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cliciwch i ychwanegu logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+52"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gellir defnyddio&apos;r hunaniaeth yma i anfon adborth.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>Add moderators</source>
@@ -9058,7 +9058,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+130"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r blwch cyfun hwn yn caniatáu i chi ddewis sut yr ymdrinnir â negeseuon yn dibynnu ar y nod y mae&apos;r postiwr yn perthyn iddo.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Pob un wedi&apos;i ganiatáu&lt;/span&gt;: caiff pob neges ei thrin yn gyfartal.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anffafrio negeseuon gan ID-au heb eu llofnodi&lt;/span&gt;: bydd angen enw da o 0.4 ar ID-au dienw i&apos;w derbyn/anfon ymlaen.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anffafrio negeseuon gan ID-au heb eu llofnodi ac ID-au o nodau anhysbys&lt;/span&gt;: bydd angen enw da o 0.4 ar ID-au dienw ac ID-au wedi&apos;u llofnodi gan nodau Retroshare anhysbys i&apos;w derbyn/anfon ymlaen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>All allowed</source>
@@ -9103,7 +9103,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="-173"></location>
         <source>GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation>GxsIdLabel</translation>
     </message>
 </context>
 <context>
@@ -9115,7 +9115,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+7"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>I&apos;w wneud</translation>
     </message>
     <message>
         <location line="+53"></location>
@@ -9233,7 +9233,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+453"></location>
         <source>AUTHD</source>
-        <translation type="unfinished">AUTHD</translation>
+        <translation>AUTHD</translation>
     </message>
 </context>
 <context>
@@ -9427,12 +9427,12 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+15"></location>
         <source>GroupBox</source>
-        <translation type="unfinished">GroupBox</translation>
+        <translation>GroupBox</translation>
     </message>
     <message>
         <location line="+22"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -9607,7 +9607,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Backspace</source>
-        <translation type="unfinished">Backspace</translation>
+        <translation>Backspace</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -9632,7 +9632,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Ctrl+H</source>
-        <translation type="unfinished">Ctrl+H</translation>
+        <translation>Ctrl+H</translation>
     </message>
     <message>
         <location line="+12"></location>
@@ -9647,7 +9647,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Ctrl+F</source>
-        <translation type="unfinished">Ctrl+F</translation>
+        <translation>Ctrl+F</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -9660,7 +9660,7 @@ Mae'r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Esc</source>
-        <translation type="unfinished">Esc</translation>
+        <translation>Esc</translation>
     </message>
     <message>
         <location filename="../gui/help/browser/helpbrowser.cpp" line="+153"></location>
@@ -9712,22 +9712,22 @@ p, li { white-space: pre-wrap; }
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://github.com/RetroShare/RetroShare"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshareteam.wordpress.com/"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://twitter.com/retroshare"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;RetroShare is an Open Source cross-platform, &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;private and secure decentralized communication platform.	&lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;It lets you share securely your friends, &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;using a web-of-trust to authenticate peers and OpenSSL to encrypt all communication. &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;RetroShare provides file sharing, chat, messages and channels&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Useful external links to more information:&lt;/span&gt;&lt;/p&gt;
-&lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:8pt;" align="justify" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshare.cc/"&gt;&lt;span style=" font-size:12pt; text-decoration: underline; color:#007af4;"&gt;Retroshare Webpage&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retrosharedocs.readthedocs.io/en/latest/"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Wiki&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://github.com/RetroShare/RetroShare"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshareteam.wordpress.com/"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://twitter.com/retroshare"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Mae RetroShare yn blatfform cyfathrebu Cod Agored, traws-blatfform, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;preifat, diogel a datganoledig.	&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Mae&apos;n gadael i chi rannu&apos;n ddiogel â&apos;ch ffrindiau, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;gan ddefnyddio gwe ymddiriedaeth i ddilysu cymheiriaid ac OpenSSL i amgryptio pob cyfathrebiad. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Mae RetroShare yn darparu rhannu ffeiliau, sgwrsio, negeseuon a sianeli&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Dolenni allanol defnyddiol am ragor o wybodaeth:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot; align=&quot;justify&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshare.cc/&quot;&gt;&lt;span style=&quot; font-size:12pt; text-decoration: underline; color:#007af4;&quot;&gt;Gwefan Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retrosharedocs.readthedocs.io/en/latest/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Wici Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Tudalen Prosiect Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Blog Tîm RetroShare&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Twitter Datblygwyr RetroShare&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>Authors</source>
@@ -9756,20 +9756,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Swedish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; Daniel Wester&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;German: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Jan&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Keller&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Polish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;RetroShare Translations:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://retroshare.sourceforge.net/wiki/index.php/Translation"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#0000ff;"&gt;http://retroshare.sourceforge.net/wiki/index.php/Translation&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#0000ff;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;RetroShare Website Translators:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Swedish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; Daniel Wester&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;German: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Jan&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Keller&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Polish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Cyfieithiadau RetroShare:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://retroshare.sourceforge.net/wiki/index.php/Translation&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;http://retroshare.sourceforge.net/wiki/index.php/Translation&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Cyfieithwyr Gwefan RetroShare:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedeg: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Almaeneg: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Pwyleg: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+30"></location>
         <source>License Agreement</source>
@@ -9781,11 +9781,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;About RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;About RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Ynghylch RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-97"></location>
         <source>Libraries</source>
@@ -9831,11 +9831,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copïo eich ID RetroShare i&apos;r clipfwrdd&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhannu eich ID RetroShare&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+77"></location>
         <source>Open Source cross-platform, 
@@ -9860,7 +9860,7 @@ private and secure decentralized communication platform.</translation>
         <location line="-292"></location>
         <location line="+33"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+226"></location>
@@ -9925,7 +9925,7 @@ fformat byr newydd</translation></message>
     <message>
         <location line="+12"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you'll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align="center"&gt;&lt;IMG width="%2" height="%3" src=":/images/network_map.png" style="display: block; margin-left: auto; margin-right: auto; "/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends' Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for "Retroshare chat servers" (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you'll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align="center"&gt;&lt;IMG width="%2" height="%3" src=":/images/network_map.png" style="display: block; margin-left: auto; margin-right: auto; "/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends' Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for "Retroshare chat servers" (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Croeso i Retroshare!&lt;/h1&gt;&lt;p&gt;Mae angen i chi &lt;b&gt;wneud ffrindiau&lt;/b&gt;! Ar ôl i chi greu rhwydwaith o ffrindiau neu ymuno â rhwydwaith sy&apos;n bodoli eisoes,   byddwch yn gallu cyfnewid ffeiliau, sgwrsio, siarad mewn fforymau, ac ati. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;I wneud hynny, copïwch eich ID Retroshare ar y dudalen hon a&apos;i anfon at ffrindiau, ac ychwanegwch ID Retroshare eich ffrindiau.&lt;/p&gt;&lt;p&gt;Dewis arall yw chwilio&apos;r rhyngrwyd am &quot;Retroshare chat servers&quot; (gweinyddion sgwrsio a weinyddir yn annibynnol). Mae&apos;r gweinyddion hyn yn caniatáu i chi gyfnewid   ID Retroshare â nod Retroshare pwrpasol, a thrwyddo   byddwch yn gallu cwrdd â phobl eraill yn ddienw.&lt;/p&gt;</translation></message>
     <message>
         <location line="+63"></location>
         <source>Use new (short) certificate format</source>
@@ -9981,12 +9981,12 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the average of your friend's opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -0.6, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a higher reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 30 days). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the average of your friend's opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -0.6, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a higher reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 30 days). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Eich barn eich hun am hunaniaeth sy&apos;n rheoli gwelededd yr hunaniaeth honno i chi ac i nodau eich ffrindiau. Caiff eich barn ei rhannu ymhlith ffrindiau a&apos;i defnyddio i gyfrifo sgôr enw da: os yw eich barn am hunaniaeth yn niwtral, y sgôr enw da yw cyfartaledd barn eich ffrindiau. Os nad yw, eich barn chi sy&apos;n rhoi&apos;r sgôr.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Defnyddir y sgôr gyffredinol mewn ystafelloedd sgwrsio, fforymau a sianeli i benderfynu ar y camau i&apos;w cymryd ar gyfer pob hunaniaeth benodol. Pan fydd y sgôr gyffredinol yn is na -0.6, caiff yr hunaniaeth ei gwahardd, sy&apos;n atal pob neges a fforwm/sianel a grëwyd gan yr hunaniaeth hon rhag cael eu hanfon ymlaen, i&apos;r ddau gyfeiriad. Mae gan rai fforymau hefyd fflagiau gwrth-sbam arbennig sy&apos;n gofyn am lefel uwch o enw da, gan eu gwneud yn fwy sensitif i farn wael. Mae hunaniaethau gwaharddedig yn colli eu gweithgarwch yn raddol ac yn diflannu yn y pen draw (ar ôl 30 diwrnod). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-237"></location>
         <source>Owner node ID :</source>
@@ -10036,7 +10036,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -10045,7 +10045,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+150"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Barn gyfartalog nodau cyfagos am yr hunaniaeth hon. Mae negyddol yn ddrwg,&lt;/p&gt;&lt;p&gt;mae cadarnhaol yn dda. Mae sero yn niwtral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Created :</source>
@@ -10071,7 +10071,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-314"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sgôr enw da gyffredinol, gan gyfrif eich un chi ac un eich ffrindiau.&lt;/p&gt;&lt;p&gt;Mae negyddol yn ddrwg, mae cadarnhaol yn dda. Mae sero yn niwtral. Os yw&apos;r sgôr yn rhy isel,&lt;/p&gt;&lt;p&gt;caiff yr hunaniaeth ei marcio&apos;n ddrwg, a bydd yn cael ei hidlo allan mewn fforymau, ystafelloedd sgwrsio,&lt;/p&gt;&lt;p&gt;sianeli, ac ati.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Overall:</source>
@@ -10124,7 +10124,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"></location>
         <source>+5 Anon Id</source>
-        <translation type="unfinished">+5 Anon Id</translation>
+        <translation>+5 ID dienw</translation>
     </message>
     <message>
         <location line="+15"></location>
@@ -10155,7 +10155,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+99"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Helo,&lt;br&gt;Hoffwn fod yn ffrindiau â chi ar RetroShare.&lt;br&gt;</translation></message>
     <message>
         <location line="+8"></location>
         <source>You have a friend invite</source>
@@ -10167,7 +10167,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>Thanks, &lt;br&gt;</source>
-        <translation type="unfinished">Thanks, &lt;br&gt;</translation></message>
+        <translation>Diolch, &lt;br&gt;</translation></message>
 </context>
 <context>
     <name>IdDialog</name>
@@ -10194,7 +10194,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Identity/IdDialog.ui" line="+260"></location>
         <source>Person</source>
-        <translation type="unfinished">Person</translation>
+        <translation>Person</translation>
     </message>
     <message>
         <location line="+611"></location>
@@ -10228,7 +10228,7 @@ p, li { white-space: pre-wrap; }
         <location line="+57"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -10245,7 +10245,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+64"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend's positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend's positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Eich barn eich hun am hunaniaeth sy&apos;n rheoli gwelededd yr hunaniaeth honno i chi ac i nodau eich ffrindiau. Caiff eich barn ei rhannu ymhlith ffrindiau a&apos;i defnyddio i gyfrifo sgôr enw da: os yw eich barn am hunaniaeth yn niwtral, y sgôr enw da yw&apos;r gwahaniaeth rhwng barn gadarnhaol a negyddol eich ffrindiau. Os nad yw, eich barn chi sy&apos;n rhoi&apos;r sgôr.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Defnyddir y sgôr gyffredinol mewn ystafelloedd sgwrsio, fforymau a sianeli i benderfynu ar y camau i&apos;w cymryd ar gyfer pob hunaniaeth benodol. Pan fydd y sgôr gyffredinol yn is na -1, caiff yr hunaniaeth ei gwahardd, sy&apos;n atal pob neges a fforwm/sianel a grëwyd gan yr hunaniaeth hon rhag cael eu hanfon ymlaen, i&apos;r ddau gyfeiriad. Mae gan rai fforymau hefyd fflagiau gwrth-sbam arbennig sy&apos;n gofyn am lefel enw da nad yw&apos;n negyddol, gan eu gwneud yn fwy sensitif i farn wael. Mae hunaniaethau gwaharddedig yn colli eu gweithgarwch yn raddol ac yn diflannu yn y pen draw (ar ôl 5 diwrnod).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Gallwch newid y trothwyon a&apos;r amser anweithgarwch cyn dileu hunaniaethau yn dewisiadau -&amp;gt; pobl. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+277"></location>
         <source>Usage statistics</source>
@@ -10298,7 +10298,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-444"></location>
         <source>()</source>
-        <translation type="unfinished">()</translation>
+        <translation>()</translation>
     </message>
     <message>
         <location filename="../gui/Identity/IdDialog.cpp" line="-29"></location>
@@ -10327,7 +10327,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+155"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Barn gyfartalog nodau cyfagos am yr hunaniaeth hon. Mae negyddol yn ddrwg,&lt;/p&gt;&lt;p&gt;mae cadarnhaol yn dda. Mae sero yn niwtral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+93"></location>
         <source>Your opinion:</source>
@@ -10349,7 +10349,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sgôr enw da gyffredinol, gan gyfrif eich un chi ac un eich ffrindiau.&lt;/p&gt;&lt;p&gt;Mae negyddol yn ddrwg, mae cadarnhaol yn dda. Mae sero yn niwtral. Os yw&apos;r sgôr yn rhy isel,&lt;/p&gt;&lt;p&gt;caiff yr hunaniaeth ei marcio&apos;n ddrwg, a bydd yn cael ei hidlo allan mewn fforymau, ystafelloedd sgwrsio,&lt;/p&gt;&lt;p&gt;sianeli, ac ati.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+40"></location>
         <source>Overall:</source>
@@ -10377,7 +10377,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node's certificate.   Signed identities are easier to trust but are easily linked to your node's IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node's certificate.   Signed identities are easier to trust but are easily linked to your node's IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Hunaniaethau&lt;/h1&gt;&lt;p&gt;Yn y tab hwn gallwch greu/golygu &lt;b&gt;hunaniaethau ffug-ddienw&lt;/b&gt;, a &lt;b&gt;chylchoedd&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Defnyddir &lt;b&gt;hunaniaethau&lt;/b&gt; i adnabod eich data yn ddiogel: llofnodi negeseuon mewn ystafelloedd sgwrsio, negeseuon fforwm a sianel,   derbyn adborth drwy system e-bost fewnol Retroshare, postio sylwadau   ar ôl negeseuon sianel, sgwrsio drwy dwneli diogel, ac ati.&lt;/p&gt;&lt;p&gt;Yn ddewisol, gellir &lt;b&gt;llofnodi&lt;/b&gt; hunaniaethau â thystysgrif eich nod Retroshare.   Mae&apos;n haws ymddiried mewn hunaniaethau wedi&apos;u llofnodi ond maen nhw&apos;n hawdd eu cysylltu â chyfeiriad IP eich nod.&lt;/p&gt;&lt;p&gt;Mae &lt;b&gt;hunaniaethau dienw&lt;/b&gt; yn caniatáu i chi ryngweithio&apos;n ddienw â defnyddwyr eraill. Ni ellir eu   ffugio, ond ni all neb brofi pwy sydd mewn gwirionedd yn berchen ar hunaniaeth benodol.&lt;/p&gt;&lt;p&gt;Mae &lt;b&gt;cylchoedd&lt;/b&gt; yn grwpiau o hunaniaethau (dienw neu wedi&apos;u llofnodi), sy&apos;n cael eu rhannu o bell dros y rhwydwaith. Gellir eu   defnyddio i gyfyngu ar welededd fforymau, sianeli, ac ati. &lt;/p&gt;&lt;p&gt;Gellir cyfyngu &lt;b&gt;cylch&lt;/b&gt; i gylch arall, gan gyfyngu ar ei welededd i aelodau&apos;r cylch hwnnw   neu hyd yn oed ei hunan-gyfyngu, sy&apos;n golygu mai dim ond i aelodau gwahoddedig y mae&apos;n weladwy.&lt;/p&gt;</translation></message>
     <message>
         <location line="+298"></location>
         <source>Other circles</source>
@@ -10408,7 +10408,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -10653,7 +10653,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+47"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -10709,7 +10709,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+32"></location>
         <source>&lt;b&gt;[No record in current session]&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;[No record in current session]&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;[Dim cofnod yn y sesiwn gyfredol]&lt;/b&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>Channels</source>
@@ -10811,11 +10811,11 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+0"></location>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Ni argymhellir anfon neges at fwy nag 20 o bobl ar unwaith. Mae fforymau yn ymdrin yn llawer mwy effeithlon â lledaenu data ar raddfa fawr (gan gynnwys gwahoddiadau ffrindiau). Cliciwch Iawn i fwrw ymlaen beth bynnag.&lt;/p&gt;</translation></message>
     <message>
         <location line="+18"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Helo,&lt;br&gt;Hoffwn fod yn ffrindiau â chi ar RetroShare.&lt;br&gt;</translation></message>
     <message>
         <location filename="../gui/Identity/IdDialog.ui" line="-602"></location>
         <location line="+358"></location>
@@ -10875,7 +10875,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+4"></location>
         <source>+5 Anon Id</source>
-        <translation type="unfinished">+5 Anon Id</translation>
+        <translation>+5 ID dienw</translation>
     </message>
     <message>
         <location line="-222"></location>
@@ -10907,7 +10907,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="-81"></location>
         <source>PGP Hash</source>
-        <translation type="unfinished">PGP Hash</translation>
+        <translation>Hash PGP</translation>
     </message>
     <message>
         <location line="+74"></location>
@@ -11054,7 +11054,7 @@ Ni ellir dadwneud hyn.</translation></message>
         <location line="+14"></location>
         <location line="+14"></location>
         <source>RM</source>
-        <translation type="unfinished">RM</translation>
+        <translation>RM</translation>
     </message>
     <message>
         <location line="+23"></location>
@@ -11103,7 +11103,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+22"></location>
         <source>GXSId</source>
-        <translation type="unfinished">GXSId</translation>
+        <translation>GXSId</translation>
     </message>
     <message>
         <location line="+75"></location>
@@ -11113,7 +11113,7 @@ Ni ellir dadwneud hyn.</translation></message>
         <location line="+3"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -11227,7 +11227,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+7"></location>
         <source>127.0.0.1</source>
-        <translation type="unfinished">127.0.0.1</translation>
+        <translation>127.0.0.1</translation>
     </message>
     <message>
         <location line="+11"></location>
@@ -11240,7 +11240,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dylai tocynnau fod ar y ffurf &amp;quot;defnyddiwr:cyfrinair&amp;quot; lle mae&apos;r defnyddiwr a&apos;r cyfrinair yn llinynnau alffaniwmerig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Add</source>
@@ -11264,11 +11264,11 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you're doing, you shouldn't need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you're doing, you shouldn't need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Rhyngwyneb gwe&lt;/h1&gt;       &lt;p&gt;Mae Retroshare yn darparu API JSON sy&apos;n caniatáu i feddalwedd arall gyfathrebu â&apos;i graidd gan ddefnyddio ceisiadau HTTP a reolir gan docynnau i http://localhost:[port].         Gweler dogfennaeth Retroshare am sut i ddefnyddio&apos;r nodwedd hon. &lt;/p&gt;        &lt;p&gt;Oni bai eich bod yn gwybod beth rydych yn ei wneud, ni ddylai fod angen i chi newid dim ar y dudalen hon.        Bydd y rhyngwyneb gwe, er enghraifft, yn cofrestru ei docyn ei hun yn awtomatig gyda&apos;r API JSON a fydd yn weladwy         yn y rhestr o docynnau dilys ar ôl i chi ei alluogi.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"></location>
         <source>JSON API</source>
-        <translation type="unfinished">JSON API</translation>
+        <translation>API JSON</translation>
     </message>
 </context>
 <context>
@@ -11342,7 +11342,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+5"></location>
         <source>SMPlayer</source>
-        <translation type="unfinished">SMPlayer</translation>
+        <translation>SMPlayer</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -11397,7 +11397,7 @@ Ni ellir dadwneud hyn.</translation></message>
         <location line="+3"></location>
         <location line="+59"></location>
         <source>Help</source>
-        <translation type="unfinished">Help</translation>
+        <translation>Cymorth</translation>
     </message>
     <message>
         <location line="-57"></location>
@@ -11415,7 +11415,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+5"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -11628,7 +11628,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+65"></location>
@@ -11681,7 +11681,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+3"></location>
         <source>C&amp;enter</source>
-        <translation type="unfinished">C&amp;enter</translation>
+        <translation>&amp;Canoli</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -11702,7 +11702,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+314"></location>
         <source>Hello,&lt;br&gt;I recommend a good friend of mine; you can trust them too when you trust me. &lt;br&gt;</source>
-        <translation type="unfinished">Hello,&lt;br&gt;I recommend a good friend of mine; you can trust them too when you trust me. &lt;br&gt;</translation></message>
+        <translation>Helo,&lt;br&gt;Rwy&apos;n argymell ffrind da i mi; gallwch ymddiried ynddyn nhw hefyd os ydych yn ymddiried ynof fi. &lt;br&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <source>You have a friend recommendation</source>
@@ -11718,7 +11718,7 @@ Ni ellir dadwneud hyn.</translation></message>
     <message>
         <location line="+16"></location>
         <source>Hi %1,&lt;br&gt;&lt;br&gt;%2 wants to be friends with you on RetroShare.&lt;br&gt;&lt;br&gt;Respond now:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Thanks,&lt;br&gt;The RetroShare Team</source>
-        <translation type="unfinished">Hi %1,&lt;br&gt;&lt;br&gt;%2 wants to be friends with you on RetroShare.&lt;br&gt;&lt;br&gt;Respond now:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Thanks,&lt;br&gt;The RetroShare Team</translation></message>
+        <translation>Helo %1,&lt;br&gt;&lt;br&gt;Mae %2 eisiau bod yn ffrindiau â chi ar RetroShare.&lt;br&gt;&lt;br&gt;Ymatebwch nawr:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Diolch,&lt;br&gt;Tîm RetroShare</translation></message>
     <message>
         <location line="+12"></location>
         <location line="+1813"></location>
@@ -11777,7 +11777,7 @@ Ydych chi am gadw neges i'r blwch drafft?</translation></message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="-507"></location>
         <location line="+508"></location>
         <source>Cc</source>
-        <translation type="unfinished">Cc</translation>
+        <translation>Cc</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="-505"></location>
@@ -11794,19 +11794,19 @@ Ydych chi am gadw neges i'r blwch drafft?</translation></message>
     <message>
         <location line="+166"></location>
         <source>Re:</source>
-        <translation type="unfinished">Re:</translation>
+        <translation>Re:</translation>
     </message>
     <message>
         <location line="+7"></location>
         <source>Fwd:</source>
-        <translation type="unfinished">Fwd:</translation>
+        <translation>Fwd:</translation>
     </message>
     <message>
         <location line="+31"></location>
         <location line="+134"></location>
         <location line="+52"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-186"></location>
@@ -11820,7 +11820,7 @@ Ydych chi am gadw neges i'r blwch drafft?</translation></message>
         <location filename="../gui/msgs/MessageComposer.ui" line="+26"></location>
         <location filename="../gui/msgs/MessageComposer.cpp" line="+112"></location>
         <source>Bcc</source>
-        <translation type="unfinished">Bcc</translation>
+        <translation>Bcc</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="+37"></location>
@@ -11877,7 +11877,7 @@ Ydych chi am gadw neges i'r blwch drafft?</translation></message>
     <message>
         <location line="+4"></location>
         <source>Cu&amp;t</source>
-        <translation type="unfinished">Cu&amp;t</translation>
+        <translation>T&amp;orri</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -11957,7 +11957,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+243"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Helo,&lt;br&gt;Hoffwn fod yn ffrindiau â chi ar RetroShare.&lt;br&gt;</translation></message>
     <message>
         <location line="+8"></location>
         <source>Invite message</source>
@@ -12027,7 +12027,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
         <location line="+356"></location>
         <location line="+2276"></location>
         <source>Thanks, &lt;br&gt;</source>
-        <translation type="unfinished">Thanks, &lt;br&gt;</translation></message>
+        <translation>Diolch, &lt;br&gt;</translation></message>
     <message>
         <location line="-1262"></location>
         <source>Distant identity:</source>
@@ -12196,12 +12196,12 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="-35"></location>
         <source>Cc:</source>
-        <translation type="unfinished">Cc:</translation>
+        <translation>Cc:</translation>
     </message>
     <message>
         <location line="+19"></location>
         <source>Bcc:</source>
-        <translation type="unfinished">Bcc:</translation>
+        <translation>Bcc:</translation>
     </message>
     <message>
         <location line="-51"></location>
@@ -12227,7 +12227,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ateb pawb&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Reply all</source>
@@ -12235,7 +12235,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anfon y neges a ddewiswyd ymlaen&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Forward</source>
@@ -12247,7 +12247,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhagor o gamau gweithredu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>More</source>
@@ -12259,7 +12259,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+68"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -12559,7 +12559,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+65"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people's Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel's owner.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people's Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel's owner.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Negeseuon&lt;/h1&gt;&lt;p&gt;Mae gan Retroshare ei system e-bost fewnol ei hun. Gallwch anfon/derbyn e-byst i/o nodau ffrindiau cysylltiedig.&lt;/p&gt;&lt;p&gt;Mae hefyd yn bosibl anfon negeseuon at Hunaniaethau pobl eraill gan ddefnyddio&apos;r system lwybro fyd-eang. Mae&apos;r negeseuon hyn   bob amser wedi&apos;u hamgryptio a&apos;u llofnodi, ac yn cael eu trosglwyddo gan nodau canolraddol nes cyrraedd pen eu taith. &lt;/p&gt;&lt;p&gt;Mae negeseuon pell yn aros yn eich Blwch Allan nes derbyn cydnabyddiaeth eu bod wedi cyrraedd.&lt;/p&gt;&lt;p&gt;Yn gyffredinol, gallwch ddefnyddio negeseuon i argymell ffeiliau i&apos;ch ffrindiau drwy ludo dolenni ffeiliau,   neu argymell nodau ffrindiau i nodau ffrindiau eraill, er mwyn cryfhau eich rhwydwaith, neu anfon adborth   at berchennog sianel.&lt;/p&gt;</translation></message>
     <message>
         <location line="+268"></location>
         <source>Starred</source>
@@ -12567,7 +12567,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+10"></location>
         <source>System</source>
-        <translation type="unfinished">System</translation>
+        <translation>System</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -12711,7 +12711,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location line="+1"></location>
         <source>Spoiler</source>
-        <translation type="unfinished">Spoiler</translation>
+        <translation>Sbwyliwr</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -12795,7 +12795,7 @@ Ydych chi eisiau cadw neges ?</translation></message>
     <message>
         <location filename="../gui/statusbar/natstatus.cpp" line="+37"></location>
         <source>&lt;strong&gt;NAT:&lt;/strong&gt;</source>
-        <translation type="unfinished">&lt;strong&gt;NAT:&lt;/strong&gt;</translation></message>
+        <translation>&lt;strong&gt;NAT:&lt;/strong&gt;</translation></message>
     <message>
         <location line="+30"></location>
         <source>Network Status Unknown</source>
@@ -13064,12 +13064,12 @@ Gwall a adroddwyd:</translation></message>
     <message>
         <location line="+7"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+7"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+248"></location>
@@ -13291,7 +13291,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+11"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who's trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who's trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ffrwd Gweithgarwch&lt;/h1&gt;&lt;p&gt;Mae&apos;r Ffrwd Gweithgarwch yn dangos y digwyddiadau diweddaraf ar eich rhwydwaith, wedi&apos;u trefnu yn ôl yr amser y cawsoch nhw.   Mae hyn yn rhoi crynodeb i chi o weithgarwch eich ffrindiau.   Gallwch ffurfweddu pa ddigwyddiadau i&apos;w dangos drwy bwyso ar &lt;b&gt;Dewisiadau&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Y gwahanol ddigwyddiadau a ddangosir yw:   &lt;ul&gt;    &lt;li&gt;Ymdrechion cysylltu (defnyddiol i wneud ffrindiau â phobl newydd a rheoli pwy sy&apos;n ceisio eich cyrraedd)&lt;/li&gt;    &lt;li&gt;Negeseuon Sianeli, Fforymau a Byrddau&lt;/li&gt;    &lt;li&gt;Ceisiadau a gwahoddiadau aelodaeth cylch&lt;/li&gt;    &lt;li&gt;Sianeli, Fforymau a Byrddau newydd y gallwch danysgrifio iddynt&lt;/li&gt;    &lt;li&gt;Sylwadau Sianeli a Byrddau&lt;/li&gt;    &lt;li&gt;Negeseuon post newydd&lt;/li&gt;    &lt;li&gt;Negeseuon preifat gan eich ffrindiau&lt;/li&gt;    &lt;li&gt;Curiadau a chyfeiriadau Wire newydd&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"></location>
         <source>Activity</source>
@@ -13453,12 +13453,12 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+4"></location>
         <source>Blink</source>
-        <translation type="unfinished">Blink</translation>
+        <translation>Fflachio</translation>
     </message>
     <message>
         <location line="+88"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Hysbysu&lt;/h1&gt; 		  &lt;p&gt;Bydd Retroshare yn rhoi gwybod i chi am yr hyn sy&apos;n digwydd yn eich rhwydwaith.         		  Yn dibynnu ar eich defnydd, efallai yr hoffech alluogi neu analluogi rhai o&apos;r    		  hysbysiadau. Mae&apos;r dudalen hon wedi&apos;i chynllunio ar gyfer hynny!&lt;/p&gt;                        		  </translation></message>
     <message>
         <location line="+125"></location>
         <source>Top Left</source>
@@ -13530,7 +13530,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"></location>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Rhybudd: Mae&apos;r modd gweithredu hwn yn analluogi&apos;r gwasanaeth twnelu. Mae hyn yn golygu na allwch ddefnyddio sgwrsio pell na llwytho ffeiliau i lawr yn ddienw, a bydd y gwasanaeth post yn arafach.&lt;/p&gt;&lt;p&gt;Bydd y cyflwr hwn yn cael ei gadw ar ôl ailgychwyn, felly peidiwch ag anghofio eich bod wedi&apos;i newid!&lt;/p&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <location line="+5"></location>
@@ -13569,7 +13569,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you're dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you're dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae olion bysedd yr allwedd PGP yn nodwedd o&apos;r allwedd PGP na ellir, yn ôl y sôn, ei ffugio. Er mwyn sicrhau eich bod yn delio â&apos;r allwedd gywir, cymharwch yr olion bysedd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+85"></location>
         <source>Trust level:</source>
@@ -13577,7 +13577,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-61"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The trust level is an optional and local parameter that you can set in order to remember your option about a given PGP key. It is not used whatsoever to authorize connections. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The trust level is an optional and local parameter that you can set in order to remember your option about a given PGP key. It is not used whatsoever to authorize connections. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paramedr dewisol a lleol yw&apos;r lefel ymddiriedaeth y gallwch ei osod er mwyn cofio eich barn am allwedd PGP benodol. Nid yw&apos;n cael ei ddefnyddio o gwbl i awdurdodi cysylltiadau. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Unset</source>
@@ -13613,11 +13613,11 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+72"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r dewis hwn yn caniatáu i chi lwytho i lawr yn awtomatig ffeil sy&apos;n cael ei hargymell mewn neges sy&apos;n dod o&apos;r proffil hwn (e.e. pan fo awdur y neges yn hunaniaeth wedi&apos;i llofnodi sy&apos;n perthyn i&apos;r proffil hwn). Gellir defnyddio hyn er enghraifft i anfon ffeiliau rhwng eich nodau eich hun.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-87"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Mae llofnodi allwedd ffrind yn ffordd o fynegi eich ymddiriedaeth yn y ffrind hwn i&apos;ch ffrindiau eraill. Mae&apos;r llofnodion isod yn tystio&apos;n gryptograffig bod perchnogion yr allweddi a restrir yn cydnabod yr allwedd PGP gyfredol fel un ddilys.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-144"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -13625,11 +13625,11 @@ at least one peer was not added to a group</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
 &lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Mae llofnodi allwedd ffrind yn ffordd o fynegi eich ymddiriedaeth yn y ffrind hwn i&apos;ch ffrindiau eraill. Mae&apos;n eu helpu i benderfynu a ddylid caniatáu cysylltiadau o&apos;r allwedd honno yn seiliedig ar eich ymddiriedaeth chi. Mae llofnodi allwedd yn gwbl ddewisol ac ni ellir ei ddadwneud, felly gwnewch hynny&apos;n ddoeth.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Sign this key</source>
@@ -13649,7 +13649,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-145"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here if you want to refuse connections to nodes authenticated by this key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here if you want to refuse connections to nodes authenticated by this key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cliciwch yma os ydych am wrthod cysylltiadau â nodau a ddilysir gan yr allwedd hon.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Deny connections</source>
@@ -13657,7 +13657,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cliciwch hwn os ydych am i&apos;ch nod dderbyn cysylltu â nodau Retroshare a ddilysir gan yr allwedd PGP hon. Gwneir hyn yn awtomatig wrth gyfnewid eich tystysgrif Retroshare â rhywun. Er mwyn gwneud ffrindiau, mae&apos;n well cyfnewid tystysgrifau na derbyn cysylltiadau o allwedd benodol, gan fod y dystysgrif hefyd yn cynnwys gwybodaeth gysylltu ddefnyddiol (IP, DNS, ID-au SSL, ac ati).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Accept connections</source>
@@ -13669,7 +13669,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button will toggle the inclusion of signatures in the ascii display of the PGP key. See the comments about signatures in the other tab. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button will toggle the inclusion of signatures in the ascii display of the PGP key. See the comments about signatures in the other tab. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd y botwm hwn yn toglo cynnwys llofnodion yn arddangosfa ascii yr allwedd PGP. Gweler y sylwadau am lofnodion yn y tab arall. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Include signatures</source>
@@ -13677,7 +13677,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Mae Retroshare yn gwirio rhestrau ffeiliau eich ffrindiau o bryd i&apos;w gilydd am ffeiliau y gellir eu pori sy&apos;n cyfateb i&apos;ch trosglwyddiadau, er mwyn sefydlu trosglwyddiad uniongyrchol. Yn yr achos hwn, mae eich ffrind yn gwybod eich bod yn llwytho&apos;r ffeil i lawr.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;I atal hyn ar gyfer y ffrind hwn yn unig, dad-diciwch y blwch hwn. Gallwch barhau i wneud trosglwyddiad uniongyrchol os gofynnwch amdano&apos;n benodol, e.e. drwy lwytho i lawr o restr ffeiliau eich ffrind. Mae&apos;r gosodiad hwn yn berthnasol i bob lleoliad o&apos;r un nod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Use as direct source, when available</source>
@@ -13689,7 +13689,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ni all cymheiriaid sydd â&apos;r dewis hwn gysylltu os nad yw eu cyfeiriad cysylltu ar y rhestr wen. Mae hyn yn eich diogelu rhag ymosodiadau anfon traffig ymlaen. Pan gaiff ei ddefnyddio, bydd cymheiriaid a wrthodwyd yn cael eu hadrodd gan &amp;quot;eitemau diogelwch&amp;quot; yn yr adran Ffrwd Newyddion. Oddi yno, gallwch roi eu IP ar y rhestr wen/ddu. Yn berthnasol i bob lleoliad o&apos;r un nod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Require white list clearance</source>
@@ -13713,7 +13713,7 @@ p, li { white-space: pre-wrap; }
         <location line="+142"></location>
         <location line="+40"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-181"></location>
@@ -13766,7 +13766,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+47"></location>
         <source>&lt;p&gt;This PGP key (ID=</source>
-        <translation type="unfinished">&lt;p&gt;This PGP key (ID=</translation></message>
+        <translation>&lt;p&gt;Mae&apos;r allwedd PGP hon (ID=</translation></message>
     <message>
         <location line="+4"></location>
         <source>You have chosen to accept connections from Retroshare nodes signed by this key.</source>
@@ -14015,7 +14015,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+6"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd gan unrhyw un yn eich rhestr gysylltiadau farn gadarnhaol yn awtomatig os nad yw wedi&apos;i gosod. Mae hyn yn caniatáu codi enw da nodau a ddefnyddir yn awtomatig. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>use "positive" as the default opinion for contacts (instead of neutral)</source>
@@ -14031,11 +14031,11 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pan fydd hunaniaeth yn derbyn mwy o bleidleisiau negyddol na rhai cadarnhaol, mae&apos;n newid o &amp;quot;Niwtral&amp;quot; i &amp;quot;Negyddol (yn ôl eich ffrindiau)&amp;quot;. Yn ddiofyn, mae gwahaniaeth o un bleidlais yn ddigon, ond gallwch wneud hyn yn anos drwy ddewis rhif uwch yma.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more positive votes than negative votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Positive (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more positive votes than negative votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Positive (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pan fydd hunaniaeth yn derbyn mwy o bleidleisiau cadarnhaol na rhai negyddol, mae&apos;n newid o &amp;quot;Niwtral&amp;quot; i &amp;quot;Cadarnhaol (yn ôl eich ffrindiau)&amp;quot;. Yn ddiofyn, mae gwahaniaeth o un bleidlais yn ddigon, ond gallwch wneud hyn yn anos drwy ddewis rhif uwch yma.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <source>Difference in votes (+/-) to rate an ID positively:</source>
@@ -14051,7 +14051,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Banned identities are not stamped and therefore lose activity. They get deleted automatically after a finit period of time.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Banned identities are not stamped and therefore lose activity. They get deleted automatically after a finit period of time.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nid yw hunaniaethau gwaharddedig yn cael eu stampio ac felly maen nhw&apos;n colli gweithgarwch. Cânt eu dileu&apos;n awtomatig ar ôl cyfnod penodol o amser.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <location line="+16"></location>
@@ -14061,7 +14061,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="-3"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;In order to prevent deleted banned IDs to come back because they are used in e.g. forums or channels, banned identities are kept in a list for some time. After that, they are &amp;quot;cleared&amp;quot; from the banning list, and will be downloaded again as unbanned if used in forus, chat rooms, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;In order to prevent deleted banned IDs to come back because they are used in e.g. forums or channels, banned identities are kept in a list for some time. After that, they are &amp;quot;cleared&amp;quot; from the banning list, and will be downloaded again as unbanned if used in forus, chat rooms, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Er mwyn atal ID-au gwaharddedig sydd wedi&apos;u dileu rhag dod yn ôl oherwydd eu bod yn cael eu defnyddio e.e. mewn fforymau neu sianeli, cedwir hunaniaethau gwaharddedig mewn rhestr am beth amser. Wedi hynny, cânt eu &amp;quot;clirio&amp;quot; o&apos;r rhestr waharddiadau, a byddant yn cael eu llwytho i lawr eto heb eu gwahardd os cânt eu defnyddio mewn fforymau, ystafelloedd sgwrsio, ac ati.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PhotoDialog</name>
@@ -14075,10 +14075,10 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Golwg lluniau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+38"></location>
         <source>Peer</source>
@@ -14116,7 +14116,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>PeerId</source>
-        <translation type="unfinished">PeerId</translation>
+        <translation>ID cymar</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14164,22 +14164,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>50 %</source>
-        <translation type="unfinished">50 %</translation>
+        <translation>50 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>75 %</source>
-        <translation type="unfinished">75 %</translation>
+        <translation>75 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>100 %</source>
-        <translation type="unfinished">100 %</translation>
+        <translation>100 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>200 %</source>
-        <translation type="unfinished">200 %</translation>
+        <translation>200 %</translation>
     </message>
     <message>
         <location line="+8"></location>
@@ -14204,7 +14204,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-151"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"></location>
@@ -14268,11 +14268,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Teitl y llun :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -14280,11 +14280,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Ffotograffydd :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -14292,11 +14292,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Author :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Author :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Awdur :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PhotoShare</name>
@@ -14380,12 +14380,12 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+8"></location>
         <source>320 x 320</source>
-        <translation type="unfinished">320 x 320</translation>
+        <translation>320 x 320</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>640 x 640</source>
-        <translation type="unfinished">640 x 640</translation>
+        <translation>640 x 640</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14398,12 +14398,12 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+8"></location>
         <source>1 Sec</source>
-        <translation type="unfinished">1 Sec</translation>
+        <translation>1 eil</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>2 Sec</source>
-        <translation type="unfinished">2 Sec</translation>
+        <translation>2 eil</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14416,7 +14416,7 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+5"></location>
         <source>20 Sec</source>
-        <translation type="unfinished">20 Sec</translation>
+        <translation>20 eil</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14473,7 +14473,7 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;&lt;</source>
-        <translation type="unfinished">&lt;&lt;</translation></message>
+        <translation>&lt;&lt;</translation></message>
     <message>
         <location line="+10"></location>
         <location filename="../gui/PhotoShare/PhotoSlideShow.cpp" line="+127"></location>
@@ -14482,7 +14482,7 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+7"></location>
         <source>&gt;&gt;</source>
-        <translation type="unfinished">&gt;&gt;</translation>
+        <translation>&gt;&gt;</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -14516,7 +14516,7 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="-63"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Blaenorol&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>Posted by</source>
@@ -14536,11 +14536,11 @@ yn gofyn am ei olygu!</translation></message>
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nesaf&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>&gt;</source>
-        <translation type="unfinished">&gt;</translation>
+        <translation>&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"></location>
@@ -14575,11 +14575,11 @@ yn gofyn am ei olygu!</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="more"&gt;&lt;span style=" font-size:8pt; text-decoration: underline; color:#0000ff;"&gt;More&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="more"&gt;&lt;span style=" font-size:8pt; text-decoration: underline; color:#0000ff;"&gt;More&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;more&quot;&gt;&lt;span style=&quot; font-size:8pt; text-decoration: underline; color:#0000ff;&quot;&gt;Rhagor&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <source>Enable this plugin (restart required)</source>
@@ -14719,7 +14719,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/chat/PopupChatWindow.ui" line="+80"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Afatar</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -14734,7 +14734,7 @@ p, li { white-space: pre-wrap; }
         <location line="+9"></location>
         <location line="+3"></location>
         <source>Undock tab</source>
-        <translation type="unfinished">Undock tab</translation>
+        <translation>Dadfachu&apos;r tab</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -14844,7 +14844,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -14853,7 +14853,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -14901,7 +14901,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Mae awdur y neges hon (gydag ID %1) wedi&apos;i wahardd.&lt;/b&gt;</translation></message>
 </context>
 <context>
     <name>PostedCreatePostDialog</name>
@@ -14912,7 +14912,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+86"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -14921,7 +14921,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"></location>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation type="unfinished">Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</translation></message>
+        <translation>Mae&apos;r neges yn rhy fawr.&lt;br /&gt;maint gwirioneddol: %1 beit, maint mwyaf: %2 beit.</translation></message>
     <message>
         <location line="+17"></location>
         <source>Error while creating post</source>
@@ -14974,7 +14974,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+3"></location>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation type="unfinished">You already added a link.&lt;br /&gt;Do you want to replace it?</translation></message>
+        <translation>Rydych eisoes wedi ychwanegu dolen.&lt;br /&gt;Ydych chi am ei disodli?</translation></message>
     <message>
         <location line="+38"></location>
         <source>No clipboard image found.</source>
@@ -15026,7 +15026,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+69"></location>
         <source>Url</source>
-        <translation type="unfinished">Url</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -15036,7 +15036,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
         <location line="+35"></location>
         <location line="+28"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -15060,7 +15060,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Byrddau&lt;/h1&gt;&lt;p&gt;Mae&apos;r gwasanaeth Byrddau yn caniatáu i chi rannu delweddau, negeseuon blog a dolenni rhyngrwyd, sy&apos;n lledaenu ymhlith nodau Retroshare fel fforymau a   sianeli&lt;/p&gt;&lt;p&gt;Gall defnyddwyr sydd wedi tanysgrifio roi sylwadau ar negeseuon. Mae system hyrwyddo hefyd yn rhoi cyfle i   amlygu dolenni pwysig.&lt;/p&gt;&lt;p&gt;Nid oes cyfyngiad ar ba ddolenni a rennir. Byddwch yn ofalus wrth glicio arnynt.&lt;/p&gt;&lt;p&gt;Cedwir byrddau am %2 diwrnod, a&apos;u cydweddu dros y %3 diwrnod diwethaf, oni bai eich bod yn newid hyn.&lt;/p&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"></location>
@@ -15175,7 +15175,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="+135"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+370"></location>
@@ -15203,7 +15203,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+18"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Mae awdur y neges hon (gydag ID %1) wedi&apos;i wahardd.&lt;/b&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>Click to view Picture</source>
@@ -15287,7 +15287,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Dewis trefn&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>Hot</source>
@@ -15311,7 +15311,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+60"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hunaniaeth ddiofyn a ddefnyddir wrth bleidleisio&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+37"></location>
         <source>Board Details</source>
@@ -15323,7 +15323,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+13"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+19"></location>
@@ -15362,11 +15362,11 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"></location>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Bydd tanysgrifio i&apos;r dolenni yn casglu 	                                        negeseuon sydd ar gael gan eich ffrindiau sydd wedi tanysgrifio, ac yn gwneud y 	                                        dolenni yn weladwy i bob ffrind arall.&lt;/p&gt;&lt;p&gt;Wedyn gallwch ddad-danysgrifio o ddewislen cyd-destun rhestr y dolenni ar y chwith.&lt;/p&gt;</translation></message>
     <message>
         <location line="+238"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -15379,7 +15379,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+24"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -15405,7 +15405,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+14"></location>
         <source>1-10</source>
-        <translation type="unfinished">1-10</translation>
+        <translation>1-10</translation>
     </message>
 </context>
 <context>
@@ -15425,7 +15425,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+49"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Uchafswm yr eitemau data (gan gynnwys negeseuon, sylwadau, pleidleisiau) ar draws nodau ffrindiau.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Items (at friends):</source>
@@ -15460,7 +15460,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+20"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -15485,7 +15485,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Dewis trefn&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>New</source>
@@ -15513,7 +15513,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+14"></location>
         <source>1-10</source>
-        <translation type="unfinished">1-10</translation>
+        <translation>1-10</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -15522,7 +15522,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hunaniaeth ddiofyn a ddefnyddir wrth bleidleisio&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"></location>
         <source>No files in this post, or no post selected</source>
@@ -15639,7 +15639,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+32"></location>
         <source>Public</source>
-        <translation type="unfinished">Cyhoeddus</translation>
+        <translation>Cyhoeddus</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -15831,15 +15831,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Select a Retroshare node key from the list below to be used on another computer, and press &amp;quot;Export selected key.&amp;quot;&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Dewiswch allwedd nod Retroshare o&apos;r rhestr isod i&apos;w defnyddio ar gyfrifiadur arall, a phwyswch &amp;quot;Allforio&apos;r allwedd a ddewiswyd.&amp;quot;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;I greu lleoliad newydd ar gyfrifiadur gwahanol,  dewiswch y rheolwr hunaniaethau yn y ffenestr mewngofnodi. Oddi yno gallwch fewnforio&apos;r ffeil allwedd a chreu lleoliad newydd ar gyfer yr allwedd honno. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Mae creu nod newydd gyda&apos;r un allwedd yn caniatáu i nodau eich ffrindiau eich derbyn yn awtomatig.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>Name</source>
@@ -15851,7 +15851,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>GID</source>
-        <translation type="unfinished">GID</translation>
+        <translation>GID</translation>
     </message>
     <message>
         <location filename="../gui/profile/ProfileManager.cpp" line="+16"></location>
@@ -15954,11 +15954,11 @@ a defnyddiwch y botwm mewnforio i'w lwytho</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:600; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:16pt; vertical-align:sub;"&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:600; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:16pt; vertical-align:sub;"&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Proffil&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"></location>
@@ -15983,7 +15983,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+26"></location>
@@ -16016,7 +16016,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -16094,7 +16094,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/profile/ProfileWidget.cpp" line="+98"></location>
         <location line="+10"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-9"></location>
@@ -16118,7 +16118,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>IDLabel</source>
-        <translation type="unfinished">IDLabel</translation>
+        <translation>IDLabel</translation>
     </message>
     <message>
         <location line="+25"></location>
@@ -16184,7 +16184,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>URL</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location line="+37"></location>
@@ -16202,7 +16202,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"></location>
         <source>Post</source>
-        <translation type="unfinished">Post</translation>
+        <translation>Postio</translation>
     </message>
     <message>
         <location line="+64"></location>
@@ -16263,7 +16263,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"></location>
         <source>icn</source>
-        <translation type="unfinished">icn</translation>
+        <translation>icn</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -16278,7 +16278,7 @@ p, li { white-space: pre-wrap; }
         <location line="+54"></location>
         <location line="+54"></location>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"></location>
@@ -16304,11 +16304,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+56"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+15"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>Toggle Message Read Status</source>
@@ -16320,15 +16320,15 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Ebr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pen&lt;/p&gt;&lt;p&gt;Saethiad&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+99"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Yn ateb @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PulseTopLevel</name>
@@ -16351,7 +16351,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+57"></location>
@@ -16364,7 +16364,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+45"></location>
         <source>Toggle Message Read Status</source>
@@ -16372,11 +16372,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+32"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pen&lt;/p&gt;&lt;p&gt;Saethiad&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>New</source>
@@ -16384,28 +16384,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 yb · Ebr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+47"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Atebion&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Ailgyhoeddiadau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Hoffterau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>REPLY</source>
@@ -16415,7 +16415,7 @@ p, li { white-space: pre-wrap; }
         <location line="+54"></location>
         <location line="+54"></location>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"></location>
@@ -16447,11 +16447,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+50"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>Edit profile</source>
@@ -16471,46 +16471,46 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 yb · Ebr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+63"></location>
         <location line="+34"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-61"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Curiadau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Atebion&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Ailgyhoeddiadau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Hoffterau&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yn dilyn&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Dilynwyr&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+83"></location>
         <source>FOLLOW</source>
@@ -16724,8 +16724,8 @@ and open the Make Friend Wizard.</translation>
         <location line="+4"></location>
         <source>Warning: forbidden characters found in filenames. 
 Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by '_'.</source>
-        <translation type="unfinished">Warning: forbidden characters found in filenames. 
-Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by '_'.</translation></message>
+        <translation>Rhybudd: canfuwyd nodau gwaharddedig mewn enwau ffeiliau. 
+Bydd y nodau &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; yn cael eu disodli gan &apos;_&apos;.</translation></message>
     <message>
         <location line="+3"></location>
         <source>Result</source>
@@ -16758,16 +16758,16 @@ Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by 
     <message>
         <location line="+52"></location>
         <source>This version of RetroShare is using OpenPGP-SDK. As a side effect, it's not using the system shared PGP keyring, but has it's own keyring shared by all RetroShare instances. &lt;br&gt;&lt;br&gt;You do not appear to have such a keyring, although PGP keys are mentioned by existing RetroShare accounts, probably because you just changed to this new version of the software.</source>
-        <translation type="unfinished">This version of RetroShare is using OpenPGP-SDK. As a side effect, it's not using the system shared PGP keyring, but has it's own keyring shared by all RetroShare instances. &lt;br&gt;&lt;br&gt;You do not appear to have such a keyring, although PGP keys are mentioned by existing RetroShare accounts, probably because you just changed to this new version of the software.</translation></message>
+        <translation>Mae&apos;r fersiwn hon o RetroShare yn defnyddio OpenPGP-SDK. O ganlyniad, nid yw&apos;n defnyddio cylch allweddi PGP a rennir y system, ond mae ganddi ei chylch allweddi ei hun a rennir gan bob enghraifft RetroShare. &lt;br&gt;&lt;br&gt;Nid yw&apos;n ymddangos bod gennych gylch allweddi o&apos;r fath, er bod cyfrifon RetroShare presennol yn cyfeirio at allweddi PGP, yn ôl pob tebyg oherwydd eich bod newydd newid i&apos;r fersiwn newydd hon o&apos;r feddalwedd.</translation></message>
     <message>
         <location line="+1"></location>
         <source>Choose between:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ok&lt;/b&gt; to copy the existing keyring from gnupg (safest bet), or &lt;/li&gt;&lt;li&gt;&lt;b&gt;Close without saving&lt;/b&gt; to start fresh with an empty keyring (you will be asked to create a new PGP key to work with RetroShare, or import a previously saved pgp keypair). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Cancel&lt;/b&gt; to quit and forge a keyring by yourself (needs some PGP skills)&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation type="unfinished">Choose between:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ok&lt;/b&gt; to copy the existing keyring from gnupg (safest bet), or &lt;/li&gt;&lt;li&gt;&lt;b&gt;Close without saving&lt;/b&gt; to start fresh with an empty keyring (you will be asked to create a new PGP key to work with RetroShare, or import a previously saved pgp keypair). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Cancel&lt;/b&gt; to quit and forge a keyring by yourself (needs some PGP skills)&lt;/li&gt;&lt;/ul&gt;</translation></message>
+        <translation>Dewiswch rhwng:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Iawn&lt;/b&gt; i gopïo&apos;r cylch allweddi presennol o gnupg (y dewis mwyaf diogel), neu &lt;/li&gt;&lt;li&gt;&lt;b&gt;Cau heb gadw&lt;/b&gt; i ddechrau o&apos;r newydd gyda chylch allweddi gwag (gofynnir i chi greu allwedd PGP newydd i weithio gyda RetroShare, neu fewnforio pâr allweddi pgp a gadwyd yn flaenorol). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Diddymu&lt;/b&gt; i adael a chreu cylch allweddi eich hun (mae angen rhywfaint o sgiliau PGP)&lt;/li&gt;&lt;/ul&gt;</translation></message>
     <message>
         <location line="+33"></location>
         <location line="+90"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-83"></location>
@@ -16892,7 +16892,7 @@ Y gwall a adroddwyd yw:</translation></message>
     <message>
         <location line="+1"></location>
         <source>TR dn</source>
-        <translation type="unfinished">TR dn</translation>
+        <translation>TR i lawr</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -16901,7 +16901,7 @@ Y gwall a adroddwyd yw:</translation></message>
     <message>
         <location line="+1"></location>
         <source>Data dn</source>
-        <translation type="unfinished">Data dn</translation>
+        <translation>Data i lawr</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -16985,7 +16985,7 @@ Y gwall a adroddwyd yw:</translation></message>
     <message>
         <location line="+1"></location>
         <source>Id:</source>
-        <translation type="unfinished">Id:</translation>
+        <translation>Id:</translation>
     </message>
     <message>
         <location line="+4"></location>
@@ -17172,7 +17172,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+2"></location>
         <source>NXS</source>
-        <translation type="unfinished">NXS</translation>
+        <translation>NXS</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17189,7 +17189,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"></location>
         <source>GXS TheWire</source>
-        <translation type="unfinished">GXS TheWire</translation>
+        <translation>GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17222,7 +17222,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"></location>
         <source>JSon API</source>
-        <translation type="unfinished">JSon API</translation>
+        <translation>API JSON</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -17377,7 +17377,7 @@ Security: no anonymous IDs</source>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"></location>
         <location line="+17"></location>
         <source>[System]</source>
-        <translation type="unfinished">[System]</translation>
+        <translation>[System]</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleItem.cpp" line="+154"></location>
@@ -17454,23 +17454,23 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Choose which files you share.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Get started using RetroShare.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;Welcome to RetroShare!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This QuickStart wizard can help you configure your RetroShare in a few simple steps.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;If you're a more advanced user, you can access the full range of RetroShare's options via the ToolBar. Click Exit to close the wizard at any time.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This wizard will assist you to:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Tell RetroShare about your internet connection.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Choose which files you share.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Get started using RetroShare.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Croeso i RetroShare!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Gall y dewin Cychwyn Cyflym hwn eich helpu i ffurfweddu eich RetroShare mewn ychydig gamau syml.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Os ydych yn ddefnyddiwr mwy profiadol, gallwch gael mynediad at holl ddewisiadau RetroShare drwy&apos;r Bar Offer. Cliciwch Gadael i gau&apos;r dewin ar unrhyw adeg.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Bydd y dewin hwn yn eich helpu i:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  Dweud wrth RetroShare am eich cysylltiad rhyngrwyd.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  Dewis pa ffeiliau rydych yn eu rhannu.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  Dechrau defnyddio RetroShare.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+66"></location>
         <location line="+271"></location>
@@ -17557,7 +17557,7 @@ p, li { white-space: pre-wrap; }
         <location line="+161"></location>
         <location line="+255"></location>
         <source>&lt; Back</source>
-        <translation type="unfinished">&lt; Back</translation></message>
+        <translation>&lt; Yn ôl</translation></message>
     <message>
         <location line="-493"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17568,14 +17568,14 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory:&lt;/span&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This is a list of shared folders . You can add and remove folders using the button on the left. When you add a new folder, initially all file in that folder are shared.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory:&lt;/span&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Dyma restr o ffolderi a rennir. Gallwch ychwanegu a thynnu ffolderi gan ddefnyddio&apos;r botwm ar y chwith. Pan fyddwch yn ychwanegu ffolder newydd, caiff pob ffeil yn y ffolder honno ei rhannu i ddechrau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;Gallwch osod fflagiau rhannu ar wahân ar gyfer pob cyfeiriadur a rennir:&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Gall ffrindiau bori&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;: gall eich ffrindiau uniongyrchol bori&apos;r ffeiliau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Rhennir yn ddienw&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;: gall unrhyw un lwytho&apos;r ffeiliau i lawr drwy dwneli dienw.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+50"></location>
         <location filename="../gui/QuickStartWizard2.ui" line="-153"></location>
@@ -17632,13 +17632,13 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Enjoy using RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'DejaVu Sans'; font-size:10pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Enjoy using RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Mwynhewch ddefnyddio RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17649,14 +17649,14 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;These settings configure how and when RetroShare starts .&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;Just one more step! You're almost done configuring RetroShare to work with your computer.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;These settings configure how and when RetroShare starts .&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Dim ond un cam arall! Rydych bron â gorffen ffurfweddu RetroShare i weithio gyda&apos;ch cyfrifiadur.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Mae&apos;r gosodiadau hyn yn ffurfweddu sut a phryd y mae RetroShare yn cychwyn.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+22"></location>
         <source>Do not show a message when Closing RetroShare</source>
@@ -17751,35 +17751,35 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
 &lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://www.retroshare.org"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt; text-decoration: underline; color:#0000ff;"&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Welcome to RetroShare.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;The QuickStart wizard helps you get started with RetroShare.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;This Wizard helps you &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add Friends&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; and &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add Shared Folders&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You can restart the Wizard at anytime from the Toolbar.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Click Exit to close the wizard at any time.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Help I don't know what I'm doing! Someone just sent me a link...&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Firstly, &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Don't Panic... &lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare is easy to use. Most things are handled automatically for you.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare is a &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Secure Social Network&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; which allows you to privately share stuff with your friends. &lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Follow the Instructions on each page of this wizard to setup Retroshare. (Click the &amp;quot;Next&amp;quot; Button!)&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Retroshare References&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://www.retroshare.org"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt; text-decoration: underline; color:#0000ff;"&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Croeso i RetroShare.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Dim Cwestiynau, Dim Terfynau, Preifatrwydd Pur. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae&apos;r dewin Cychwyn Cyflym yn eich helpu i ddechrau gyda RetroShare.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae&apos;r Dewin hwn yn eich helpu i &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ychwanegu Ffrindiau&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; ac i &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Ychwanegu Ffolderi a Rennir&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Gallwch ailgychwyn y Dewin ar unrhyw adeg o&apos;r Bar Offer.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cliciwch Gadael i gau&apos;r dewin ar unrhyw adeg.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Help! Dydw i ddim yn gwybod beth rwy&apos;n ei wneud! Mae rhywun newydd anfon dolen ataf...&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Yn gyntaf, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Peidiwch â chynhyrfu... &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae Retroshare yn hawdd ei ddefnyddio. Ymdrinnir â&apos;r rhan fwyaf o bethau&apos;n awtomatig i chi.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae Retroshare yn &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Rhwydwaith Cymdeithasol Diogel&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; sy&apos;n caniatáu i chi rannu pethau&apos;n breifat â&apos;ch ffrindiau. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Dilynwch y Cyfarwyddiadau ar bob tudalen o&apos;r dewin hwn i osod Retroshare. (Cliciwch y Botwm &amp;quot;Nesaf&amp;quot;!)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Cyfeiriadau Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Fe welwch ragor o wybodaeth am Retroshare ar y Tudalennau Gwe canlynol:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Gwefan Swyddogol Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+133"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17808,32 +17808,32 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Invite Your Friends To Retroshare&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Increasing your number of friends makes Retroshare a more powerful tool. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Each person provides a some content, &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;together with Retroshare&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; you form a &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;secure social network.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;How do I invite with Friends?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare uses a Web of Trust to identify people. To connect with a friend,  you must exchange &amp;quot;Certificates&amp;quot;&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;This is easy to do: Click on the &amp;quot;Launch Invite Email&amp;quot; button below and an email will be created.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Select your closest friends, add their email address, and send it!&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;How do I add Friends Certificates?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;If someone has sent you a Retroshare Invite Email, Click the &amp;quot;Add Friend&amp;quot; button below.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Gwahoddwch eich Ffrindiau i Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Dim Cwestiynau, Dim Terfynau, Preifatrwydd Pur. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae cynyddu nifer eich ffrindiau yn gwneud Retroshare yn offeryn mwy pwerus. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae pob person yn darparu rhywfaint o gynnwys, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;a gyda&apos;ch gilydd gyda Retroshare&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; rydych yn ffurfio &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;rhwydwaith cymdeithasol diogel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Sut ydw i&apos;n gwahodd Ffrindiau?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae Retroshare yn defnyddio Gwe Ymddiriedaeth i adnabod pobl. I gysylltu â ffrind,  rhaid i chi gyfnewid &amp;quot;Tystysgrifau&amp;quot;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Mae hyn yn hawdd: Cliciwch ar y botwm &amp;quot;Lansio E-bost Gwahodd&amp;quot; isod a bydd e-bost yn cael ei greu.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Dewiswch eich ffrindiau agosaf, ychwanegwch eu cyfeiriad e-bost, a&apos;i anfon!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Sut ydw i&apos;n ychwanegu Tystysgrifau Ffrindiau?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Os oes rhywun wedi anfon E-bost Gwahodd Retroshare atoch, cliciwch y botwm &amp;quot;Ychwanegu Ffrind&amp;quot; isod.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Torrwch a gludwch eu gwahoddiad i&apos;r Ffenestr newydd a chliciwch Iawn. Yna cliciwch Gwneud ffrind i&apos;w hychwanegu.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Gwnewch yn siŵr eich bod yn anfon eich tystysgrif atyn nhw hefyd, neu ni fyddwch yn cysylltu.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>Add Friend</source>
@@ -17858,20 +17858,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Setup your Shared Folders.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Click the &amp;quot;Add&amp;quot; Button, and select which Folder you want to share with your Friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You can Share Folders in two different Modes:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Gosodwch eich Ffolderi a Rennir.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Dim Cwestiynau, Dim Terfynau, Preifatrwydd Pur. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cliciwch y Botwm &amp;quot;Ychwanegu&amp;quot;, a dewiswch pa Ffolder rydych am ei rhannu â&apos;ch Ffrindiau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Gallwch Rannu Ffolderi mewn dau Fodd gwahanol:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Gall ffrindiau bori&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: gall eich ffrindiau uniongyrchol bori&apos;r ffeiliau.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Rhennir yn ddienw&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: gall unrhyw un lwytho&apos;r ffeiliau i lawr drwy dwneli dienw.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Pan fyddwch yn ychwanegu ffolder newydd, caiff ei rhannu i ddechrau yn Ddienw a bydd eich Ffrindiau&apos;n gallu ei Phori.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Gwnewch yn siŵr eich bod yn newid y fflagiau rhannu i&apos;ch gosodiadau dewisol.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+126"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17903,42 +17903,42 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
 &lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Congratulations, you have just configured Retroshare.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When your Friends reply with Invitations, Launch the Wizard again, Add Your Friends and Start Retrosharing!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Getting the Most Out of Retroshare&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Invite your friends:&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; We suggest you get at least 5 friends to make Retroshare really useful.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Keep Retroshare running&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;: You help make the network better by running Retroshare in the background.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Open a External Port &lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;on your Router via uPnP, this improves the Network Performance.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Retroshare Tutorials&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;If you want to learn a little bit more about using Retroshare. Have a look at the following Websites:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://pclosmag.com/html/Issues/201105/page14.html"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;PcLinuxOS Tutorial. Part 1 getting started with Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://pclosmag.com/html/Issues/201104/page20.html"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;PcLinuxOS Tutorial. Part 2 explaining the Windows&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Llongyfarchiadau, rydych newydd ffurfweddu Retroshare.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Dim Cwestiynau, Dim Terfynau, Preifatrwydd Pur. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Pan fydd eich Ffrindiau&apos;n ateb gyda Gwahoddiadau, lansiwch y Dewin eto, ychwanegwch eich Ffrindiau a dechrau Retrosharing!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Cael y Gorau o Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Gwahoddwch eich ffrindiau:&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; Rydym yn awgrymu eich bod yn cael o leiaf 5 ffrind i wneud Retroshare yn wirioneddol ddefnyddiol.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Cadwch Retroshare yn rhedeg&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;: Rydych yn helpu i wella&apos;r rhwydwaith drwy redeg Retroshare yn y cefndir.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Agorwch Borth Allanol &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;ar eich Llwybrydd drwy uPnP; mae hyn yn gwella Perfformiad y Rhwydwaith.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Tiwtorialau Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Os hoffech ddysgu ychydig mwy am ddefnyddio Retroshare, edrychwch ar y Gwefannau canlynol:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201105/page14.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;Tiwtorial PcLinuxOS. Rhan 1: dechrau gyda Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201104/page20.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;Tiwtorial PcLinuxOS. Rhan 2: esbonio&apos;r Ffenestri&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Diolch am roi cynnig ar Retroshare. Gobeithio y byddwch yn ei gael yn ddefnyddiol.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>RSGraphWidget</name>
     <message>
         <location filename="../gui/common/RSGraphWidget.cpp" line="+626"></location>
         <source>%1 KB</source>
-        <translation type="unfinished">%1 KB</translation>
+        <translation>%1 KB</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -17997,7 +17997,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"></location>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation type="unfinished">Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</translation></message>
+        <translation>Cyfnewid gwybodaeth lleoliad rhwng ffrindiau. Yn helpu i ganfod y cyfeiriad gwirioneddol os oes IP-au deinamig&lt;br&gt;Hebddo bydd rhaid i chi ddibynnu ar DHT yn unig i gael cyfeiriadau newydd</translation></message>
     <message>
         <location line="+1"></location>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
@@ -18009,7 +18009,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation type="unfinished">Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</translation></message>
+        <translation>Llwybro dienw. Fe&apos;i defnyddir gan drosglwyddiadau ffeiliau a chwilio am ffeiliau,&lt;br&gt; sgwrsio pell, post pell a chydweddu sianeli pell/ac ati</translation></message>
     <message>
         <location line="+1"></location>
         <source>Checks if peers alive</source>
@@ -18053,12 +18053,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18170,7 +18170,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-15"></location>
         <source>&lt;strong&gt;Down:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;Up:&lt;/strong&gt; 0.00 (kB/s)</source>
-        <translation type="unfinished">&lt;strong&gt;Down:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;Up:&lt;/strong&gt; 0.00 (kB/s)</translation></message>
+        <translation>&lt;strong&gt;I lawr:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;I fyny:&lt;/strong&gt; 0.00 (kB/s)</translation></message>
 </context>
 <context>
     <name>RemoteSharedFilesDialog</name>
@@ -18229,7 +18229,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"></location>
         <location line="+19"></location>
         <source>.</source>
-        <translation type="unfinished">.</translation>
+        <translation>.</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -18499,20 +18499,20 @@ p, li { white-space: pre-wrap; }
         <location line="+34"></location>
         <location line="+252"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-140"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ychwanegu&apos;r eitem a ddewiswyd at y casgliad fesul un.&lt;/p&gt;&lt;p&gt;Dewiswch y cyfeiriadur rhiant i ychwanegu hwn hefyd.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection.&lt;/p&gt;&lt;p&gt;If a directory is selected, all of his children will be added.&lt;/p&gt;&lt;p&gt;&lt;span style=" text-decoration: underline; vertical-align:sub;"&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection.&lt;/p&gt;&lt;p&gt;If a directory is selected, all of his children will be added.&lt;/p&gt;&lt;p&gt;&lt;span style=" text-decoration: underline; vertical-align:sub;"&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ychwanegu&apos;r eitem a ddewiswyd at y casgliad.&lt;/p&gt;&lt;p&gt;Os dewisir cyfeiriadur, caiff ei holl blant eu hychwanegu.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; vertical-align:sub;&quot;&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+52"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Make a new directory in the collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Make a new directory in the collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gwneud cyfeiriadur newydd yn y casgliad.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+112"></location>
         <source>Save</source>
@@ -18621,7 +18621,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionDialog.ui" line="-305"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Change the file where collection will be saved.&lt;/p&gt;&lt;p&gt;If you select an existing file, you could merge it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Change the file where collection will be saved.&lt;/p&gt;&lt;p&gt;If you select an existing file, you could merge it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Newid y ffeil lle caiff y casgliad ei gadw.&lt;/p&gt;&lt;p&gt;Os dewiswch ffeil sy&apos;n bodoli eisoes, gallech ei chyfuno.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/common/RsCollectionDialog.cpp" line="-190"></location>
         <location line="+387"></location>
@@ -18630,7 +18630,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionDialog.ui" line="+167"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected item from collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected item from collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tynnu&apos;r eitem a ddewiswyd o&apos;r casgliad.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>RsCollectionFile</name>
@@ -18667,7 +18667,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18729,7 +18729,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18787,7 +18787,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18796,7 +18796,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+895"></location>
@@ -18838,7 +18838,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation type="unfinished">RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</translation></message>
+        <translation>Mae RetroShare wedi canfod ategyn heb ei gofrestru. Mae hyn yn digwydd mewn dau achos:&lt;UL&gt;&lt;LI&gt;Mae eich ffeil weithredadwy RetroShare wedi newid.&lt;/LI&gt;&lt;LI&gt;Mae&apos;r ategyn wedi newid&lt;/LI&gt;&lt;/UL&gt;Cliciwch Ie i awdurdodi&apos;r ategyn hwn, neu Na i&apos;w wrthod. Gallwch newid eich meddwl yn nes ymlaen yn Dewisiadau -&gt; Ategion, ac yna ailgychwyn.</translation></message>
     <message>
         <location line="+182"></location>
         <source>System time mismatch</source>
@@ -18954,7 +18954,7 @@ yn atal y neges rhag cael ei hanfon ymlaen at eich ffrindiau.</translation></mes
     <message>
         <location line="+1"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -19120,7 +19120,7 @@ a phwyswch "diweddaru" er mwyn trwsio hyn.</translation></message>
     <message>
         <location line="+5"></location>
         <source>RTT (ms)</source>
-        <translation type="unfinished">RTT (ms)</translation>
+        <translation>RTT (ms)</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -19222,7 +19222,7 @@ a phwyswch "diweddaru" er mwyn trwsio hyn.</translation></message>
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -19430,16 +19430,16 @@ a phwyswch "diweddaru" er mwyn trwsio hyn.</translation></message>
     <message>
         <location line="-81"></location>
         <source>&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Dyma&apos;r IP allanol y mae eich nod Retroshare yn credu ei fod yn ei ddefnyddio.&lt;/p&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Dyma&apos;r IP y mae eich ffrind yn honni ei fod wedi&apos;i gysylltu ag ef. Os ydych newydd newid IP, rhybudd ffug yw hwn. Os nad ydych, mae hynny&apos;n golygu bod eich cysylltiad â&apos;r ffrind hwn yn cael ei anfon ymlaen gan gymar canolraddol, a fyddai&apos;n amheus.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/feeds/SecurityIpItem.ui" line="-112"></location>
         <location line="+99"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you're connected to will not see your external IP, but the attacker's IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing's wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you're connected to will not see your external IP, but the attacker's IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing's wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r rhybudd hwn yma i&apos;ch diogelu rhag ymosodiadau anfon traffig ymlaen. Mewn achos o&apos;r fath, ni fydd y ffrind rydych wedi cysylltu ag ef yn gweld eich IP allanol, ond IP yr ymosodwr. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Fodd bynnag, os ydych newydd newid IP am ryw reswm (mae rhai darparwyr rhyngrwyd yn gorfodi newid IP yn rheolaidd) dim ond dweud wrthych y mae&apos;r rhybudd hwn fod ffrind wedi cysylltu â&apos;r IP newydd cyn i Retroshare sylweddoli bod yr IP wedi newid. Does dim o&apos;i le yn yr achos hwn.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Gallwch atal rhybuddion ffug yn hawdd drwy roi eich IP-au eich hun ar y rhestr wen (e.e. ystod eich darparwr rhyngrwyd), neu drwy analluogi&apos;r rhybuddion hyn yn llwyr yn Dewisiadau-&amp;gt;Hysbysu-&amp;gt;Ffrwd Newyddion.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>SecurityItem</name>
@@ -19623,7 +19623,7 @@ a phwyswch "diweddaru" er mwyn trwsio hyn.</translation></message>
     <message>
         <location line="-962"></location>
         <source>NAT</source>
-        <translation type="unfinished">NAT</translation>
+        <translation>NAT</translation>
     </message>
     <message>
         <location line="+14"></location>
@@ -19649,7 +19649,7 @@ a phwyswch "diweddaru" er mwyn trwsio hyn.</translation></message>
     <message>
         <location line="+93"></location>
         <source>UPnP</source>
-        <translation type="unfinished">UPnP</translation>
+        <translation>UPnP</translation>
     </message>
     <message>
         <location line="+314"></location>
@@ -19672,7 +19672,7 @@ y tu ôl i wal dân neu VPN.</translation></message>
         <location line="+44"></location>
         <location line="+44"></location>
         <source>kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation>kB/s</translation>
     </message>
     <message>
         <location line="-1992"></location>
@@ -19685,7 +19685,7 @@ y tu ôl i wal dân neu VPN.</translation></message>
     <message>
         <location filename="../gui/settings/ServerPage.cpp" line="+508"></location>
         <source>Onion Address</source>
-        <translation type="unfinished">Onion Address</translation>
+        <translation>Cyfeiriad Onion</translation>
     </message>
     <message>
         <location line="-90"></location>
@@ -19699,17 +19699,17 @@ y tu ôl i wal dân neu VPN.</translation></message>
     <message>
         <location line="+829"></location>
         <source>sec</source>
-        <translation type="unfinished">sec</translation>
+        <translation>eil</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>local</source>
-        <translation type="unfinished">local</translation>
+        <translation>lleol</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>external</source>
-        <translation type="unfinished">external</translation>
+        <translation>allanol</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -19722,12 +19722,12 @@ List of found external IP:
     <message>
         <location line="+197"></location>
         <source>Discovery Off</source>
-        <translation type="unfinished">Discovery Off</translation>
+        <translation>Darganfod i ffwrdd</translation>
     </message>
     <message>
         <location line="+32"></location>
         <source>Hidden - See Config</source>
-        <translation type="unfinished">Hidden - See Config</translation>
+        <translation>Cudd - Gweler y ffurfweddiad</translation>
     </message>
     <message>
         <location line="+47"></location>
@@ -19870,7 +19870,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
     <message>
         <location line="+267"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae hyn yn clirio&apos;r rhestr o gyfeiriadau hysbys. Mae&apos;r weithred hon yn ddefnyddiol os yw eich rhestr gyfeiriadau, am ryw reswm, yn cynnwys cyfeiriad annilys/amherthnasol/wedi dod i ben nad ydych am ei roi i&apos;ch ffrindiau fel cyfeiriad cyswllt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Clear</source>
@@ -19883,7 +19883,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This download limit covers the whole application. However, in some situations, such as when transfering many small files at once, the estimated bandwidth becomes unreliable and the total value reported by Retroshare might exceed that limit. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This download limit covers the whole application. However, in some situations, such as when transfering many small files at once, the estimated bandwidth becomes unreliable and the total value reported by Retroshare might exceed that limit. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r terfyn llwytho i lawr hwn yn cwmpasu&apos;r rhaglen gyfan. Fodd bynnag, mewn rhai sefyllfaoedd, fel wrth drosglwyddo llawer o ffeiliau bach ar unwaith, mae&apos;r lled band amcangyfrifedig yn mynd yn annibynadwy a gall y cyfanswm a adroddir gan Retroshare fod yn uwch na&apos;r terfyn hwnnw. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-20"></location>
         <source>Upload limit (KB/s) </source>
@@ -19892,7 +19892,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation></message>
     <message>
         <location line="+239"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The upload limit covers the entire software. Too small an upload limit might eventually block low priority services (forums, channels). A minimum recommended value is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The upload limit covers the entire software. Too small an upload limit might eventually block low priority services (forums, channels). A minimum recommended value is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r terfyn llwytho i fyny yn cwmpasu&apos;r feddalwedd gyfan. Gall terfyn llwytho i fyny rhy fach rwystro gwasanaethau blaenoriaeth isel (fforymau, sianeli) yn y pen draw. Y gwerth lleiaf a argymhellir yw 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+336"></location>
         <source>WARNING:
@@ -19908,13 +19908,13 @@ Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; le
 Now enter the address (e.g. 127.0.0.1) and the port you've picked before for the I2P Proxy.
 
 You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</source>
-        <translation type="unfinished">Tor Socks Proxy default: 127.0.0.1:9050.  Set in torrc config and update here.
+        <translation>Dirprwy Socks Tor diofyn: 127.0.0.1:9050.  Gosodwch yn ffurfweddiad torrc a diweddarwch yma.
 
-I2P Socks Proxy: see http://127.0.0.1:7657/i2ptunnelmgr for setting up a client tunnel:
-Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; leave 'Outproxies' empty -&gt; enter port (memorize!) [you may also want to set the reachability to 127.0.0.1] -&gt; Next -&gt; check 'Auto Start' -&gt; finish!
-Now enter the address (e.g. 127.0.0.1) and the port you've picked before for the I2P Proxy.
+Dirprwy Socks I2P: gweler http://127.0.0.1:7657/i2ptunnelmgr i osod twnnel cleient:
+Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; rhowch enw -&gt; gadewch &apos;Outproxies&apos; yn wag -&gt; rhowch borth (cofiwch ef!) [efallai yr hoffech hefyd osod y cyrhaeddadwyedd i 127.0.0.1] -&gt; Next -&gt; ticiwch &apos;Auto Start&apos; -&gt; finish!
+Nawr rhowch y cyfeiriad (e.e. 127.0.0.1) a&apos;r porth a ddewisoch yn gynharach ar gyfer y Dirprwy I2P.
 
-You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</translation></message>
+Gallwch gysylltu â Nodau Cudd, hyd yn oed os ydych yn rhedeg Nod safonol, felly beth am osod Tor a/neu I2P?</translation></message>
     <message>
         <location line="+253"></location>
         <source>enableds advanced settings</source>
@@ -19930,7 +19930,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+13"></location>
         <source>127.0.0.1</source>
-        <translation type="unfinished">127.0.0.1</translation>
+        <translation>127.0.0.1</translation>
     </message>
     <message>
         <location line="+54"></location>
@@ -19939,7 +19939,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+13"></location>
         <source>.b32.i2p</source>
-        <translation type="unfinished">.b32.i2p</translation>
+        <translation>.b32.i2p</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -19960,7 +19960,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+56"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Allwedd Gweinydd - Pan fydd allwedd wedi&apos;i gosod, caiff ei defnyddio i osod gwasanaeth&lt;br/&gt;cudd ar gyfer I2P. Fel arall dim ond twnnel cleient sy&apos;n cael ei greu.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>load key</source>
@@ -19984,11 +19984,11 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+6"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gosodwch eich cyfeiriad cudd (a&apos;r porth os oes angen)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+21"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button simulates a SSL connection to your hidden address using the corresponding proxy. If your hidden node is reachable, it should cause a SSL handshake error, which RS will interpret as a valid connection state. This operation might also cause several &amp;quot;security warning&amp;quot; about connections from your local host IP (127.0.0.1) in the News Feed if you enabled it, which you should interpret as a sign of good communication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button simulates a SSL connection to your hidden address using the corresponding proxy. If your hidden node is reachable, it should cause a SSL handshake error, which RS will interpret as a valid connection state. This operation might also cause several &amp;quot;security warning&amp;quot; about connections from your local host IP (127.0.0.1) in the News Feed if you enabled it, which you should interpret as a sign of good communication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r botwm hwn yn efelychu cysylltiad SSL â&apos;ch cyfeiriad cudd gan ddefnyddio&apos;r dirprwy cyfatebol. Os gellir cyrraedd eich nod cudd, dylai achosi gwall ysgwyd llaw SSL, y bydd RS yn ei ddehongli fel cyflwr cysylltiad dilys. Gall y weithred hon hefyd achosi sawl &amp;quot;rhybudd diogelwch&amp;quot; am gysylltiadau o IP eich gwesteiwr lleol (127.0.0.1) yn y Ffrwd Newyddion os ydych wedi&apos;i galluogi, y dylech eu dehongli fel arwydd o gyfathrebu da.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Test</source>
@@ -20007,18 +20007,18 @@ This is your external address on the Tor/I2P network.
 Finally make sure that the Ports match the configuration.
 
 If you have issues connecting over Tor check the Tor logs too.</source>
-        <translation type="unfinished">To Receive Connections, you must first setup a Tor/I2P Hidden Service. 
+        <translation>I Dderbyn Cysylltiadau, rhaid i chi yn gyntaf osod Gwasanaeth Cudd Tor/I2P. 
 
-For Tor: See torrc and documentation for HOWTO details.
+Ar gyfer Tor: Gweler torrc a&apos;r ddogfennaeth am fanylion SUT I.
 
-For I2P: See http://127.0.0.1:7657/i2ptunnelmgr for setting up a server tunnel:
-Tunnel Wizard -&gt; Server Tunnel -&gt; Standard -&gt; enter a name -&gt; enter the address and port your RS is using (see Local Address above) -&gt; check 'Auto Start' -&gt; finish!
+Ar gyfer I2P: Gweler http://127.0.0.1:7657/i2ptunnelmgr i osod twnnel gweinydd:
+Tunnel Wizard -&gt; Server Tunnel -&gt; Standard -&gt; rhowch enw -&gt; rhowch y cyfeiriad a&apos;r porth y mae eich RS yn eu defnyddio (gweler Cyfeiriad Lleol uchod) -&gt; ticiwch &apos;Auto Start&apos; -&gt; finish!
 
-Once this is done, paste the Onion/I2P (Base32) Address in the box above.
-This is your external address on the Tor/I2P network.
-Finally make sure that the Ports match the configuration.
+Unwaith y bydd hyn wedi&apos;i wneud, gludwch y Cyfeiriad Onion/I2P (Base32) yn y blwch uchod.
+Dyma eich cyfeiriad allanol ar rwydwaith Tor/I2P.
+Yn olaf gwnewch yn siŵr bod y Pyrth yn cyfateb i&apos;r ffurfweddiad.
 
-If you have issues connecting over Tor check the Tor logs too.</translation></message>
+Os oes gennych broblemau&apos;n cysylltu dros Tor, gwiriwch logiau Tor hefyd.</translation></message>
     <message>
         <location line="+32"></location>
         <source>Automatic I2P</source>
@@ -20108,9 +20108,9 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
         <source>&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they're firewalled.&lt;/p&gt;
 &lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
 &lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they're firewalled.&lt;/p&gt;
-&lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
-&lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Drwy weithredu trosglwyddyddion, rydych yn caniatáu i&apos;ch nod Retroshare weithredu fel pont rhwng defnyddwyr Retroshare  na allant gysylltu&apos;n uniongyrchol, e.e. oherwydd eu bod y tu ôl i fur cadarn.&lt;/p&gt;
+&lt;p&gt;Gallwch ddewis gweithredu fel trosglwyddydd drwy dicio &lt;i&gt;galluogi cysylltiadau trosglwyddo&lt;/i&gt;, neu elwa&apos;n syml ar gymheiriaid eraill sy&apos;n gweithredu fel trosglwyddydd, drwy dicio &lt;i&gt;defnyddio gweinyddion trosglwyddo&lt;/i&gt;. Ar gyfer y cyntaf,  gallwch nodi&apos;r lled band a neilltuir wrth weithredu fel trosglwyddydd ar gyfer eich ffrindiau, ar gyfer ffrindiau eich ffrindiau, neu unrhyw un yn rhwydwaith Retroshare.&lt;/p&gt;
+&lt;p&gt;Beth bynnag, ni all nod Retroshare sy&apos;n gweithredu fel trosglwyddydd weld y traffig a drosglwyddir, gan ei fod wedi&apos;i amgryptio a&apos;i ddilysu gan y ddau nod dan sylw.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/settings/ServerPage.h" line="+62"></location>
         <source>Network</source>
@@ -20171,11 +20171,11 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter an IP range.  Accepted formats:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter an IP range.  Accepted formats:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhowch ystod IP.  Fformatau a dderbynnir:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter any comment you'd like&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter any comment you'd like&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Rhowch unrhyw sylw yr hoffech&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Add to blacklist</source>
@@ -20200,15 +20200,15 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+49"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ffurfweddwch eich dirprwy SOCKS Tor ac I2P yma. Bydd yn caniatáu i chi hefyd gysylltu &lt;/p&gt;&lt;p&gt;â nodau cudd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the Tor Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though Tor. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the Tor Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though Tor. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma borth dirprwy Socks Tor. Gall eich nod Retroshare ddefnyddio&apos;r porth hwn i gysylltu â&lt;/p&gt;&lt;p&gt;nodau cudd. Mae&apos;r golau ar y dde yn troi&apos;n wyrdd pan fydd y porth hwn yn weithredol ar eich cyfrifiadur. &lt;/p&gt;&lt;p&gt;Nid yw hyn yn golygu, fodd bynnag, bod eich traffig Retroshare yn mynd drwy Tor. Dim ond os &lt;/p&gt;&lt;p&gt;byddwch yn cysylltu â nodau cudd, neu os ydych yn rhedeg nod cudd eich hun, y mae&apos;n gwneud hynny.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r golau hwn yn wyrdd pan fydd y porth gwrando ar y chwith yn weithredol ar eich cyfrifiadur. Nid yw&apos;n&lt;/p&gt;&lt;p&gt;golygu bod eich traffig Retroshare yn mynd drwy Tor. Dim ond os &lt;/p&gt;&lt;p&gt;byddwch yn cysylltu â nodau cudd, neu os ydych yn rhedeg nod cudd eich hun, y bydd yn gwneud hynny.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>I2P Socks Proxy</source>
@@ -20216,12 +20216,12 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the I2P Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though I2P. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the I2P Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though I2P. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma borth dirprwy Socks I2P. Gall eich nod Retroshare ddefnyddio&apos;r porth hwn i gysylltu â&lt;/p&gt;&lt;p&gt;nodau cudd. Mae&apos;r golau ar y dde yn troi&apos;n wyrdd pan fydd y porth hwn yn weithredol ar eich cyfrifiadur. &lt;/p&gt;&lt;p&gt;Nid yw hyn yn golygu, fodd bynnag, bod eich traffig Retroshare yn mynd drwy I2P. Dim ond os &lt;/p&gt;&lt;p&gt;byddwch yn cysylltu â nodau cudd, neu os ydych yn rhedeg nod cudd eich hun, y mae&apos;n gwneud hynny.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+25"></location>
         <location line="+356"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r golau hwn yn wyrdd pan fydd y porth gwrando ar y chwith yn weithredol ar eich cyfrifiadur. Nid yw&apos;n&lt;/p&gt;&lt;p&gt;golygu bod eich traffig Retroshare yn mynd drwy I2P. Dim ond os &lt;/p&gt;&lt;p&gt;byddwch yn cysylltu â nodau cudd, neu os ydych yn rhedeg nod cudd eich hun, y bydd yn gwneud hynny.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-353"></location>
         <source>I2P outgoing Okay</source>
@@ -20234,15 +20234,15 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your hidden address. It should look like &lt;span style=" font-weight:600;"&gt;[something].onion&lt;/span&gt; or &lt;span style=" font-weight:600;"&gt;[something].b32.i2p. &lt;/span&gt;If you configured a hidden service with Tor, the onion address is generated automatically by Tor. You can get it in e.g. &lt;span style=" font-weight:600;"&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. For I2P: Setup a server tunnel ( http://127.0.0.1:7657/i2ptunnelmgr ) and copy it's base32 address when it is started (should end with .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your hidden address. It should look like &lt;span style=" font-weight:600;"&gt;[something].onion&lt;/span&gt; or &lt;span style=" font-weight:600;"&gt;[something].b32.i2p. &lt;/span&gt;If you configured a hidden service with Tor, the onion address is generated automatically by Tor. You can get it in e.g. &lt;span style=" font-weight:600;"&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. For I2P: Setup a server tunnel ( http://127.0.0.1:7657/i2ptunnelmgr ) and copy it's base32 address when it is started (should end with .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma eich cyfeiriad cudd. Dylai edrych fel &lt;span style=&quot; font-weight:600;&quot;&gt;[something].onion&lt;/span&gt; neu &lt;span style=&quot; font-weight:600;&quot;&gt;[something].b32.i2p. &lt;/span&gt;Os gwnaethoch ffurfweddu gwasanaeth cudd gyda Tor, caiff y cyfeiriad onion ei gynhyrchu&apos;n awtomatig gan Tor. Gallwch ei gael e.e. yn &lt;span style=&quot; font-weight:600;&quot;&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. Ar gyfer I2P: Gosodwch dwnnel gweinydd ( http://127.0.0.1:7657/i2ptunnelmgr ) a chopïwch ei gyfeiriad base32 pan fydd wedi cychwyn (dylai orffen gyda .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the local address to which the hidden service points at your localhost. Most of the time, &lt;span style=" font-weight:600;"&gt;127.0.0.1&lt;/span&gt; is the right answer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the local address to which the hidden service points at your localhost. Most of the time, &lt;span style=" font-weight:600;"&gt;127.0.0.1&lt;/span&gt; is the right answer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dyma&apos;r cyfeiriad lleol y mae&apos;r gwasanaeth cudd yn pwyntio ato ar eich gwesteiwr lleol. Y rhan fwyaf o&apos;r amser, &lt;span style=&quot; font-weight:600;&quot;&gt;127.0.0.1&lt;/span&gt; yw&apos;r ateb cywir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+25"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r golau hwn yn troi&apos;n wyrdd dim ond os byddwch yn lansio prawf gweithredol gan ddefnyddio&apos;r botwm uchod. &lt;/p&gt;&lt;p&gt;Pan fydd yn gwneud hynny, mae&apos;n golygu y gellir cyrraedd eich nod cudd o unrhyw le, gan ddefnyddio rhwydwaith Tor (neu I2P).&lt;/p&gt;&lt;p&gt;Llongyfarchiadau!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>incoming  ok</source>
@@ -20281,23 +20281,23 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location filename="../gui/settings/ServerPage.ui" line="+678"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;White listed IPs are gathered from the following sources: IPs coming inside a manually exchanged certificate, IP ranges entered by you in this window, or in the security feed items.&lt;/p&gt;&lt;p&gt;The default behavior for Retroshare is to (1) always allow connection to peers with IP in the whitelist, even if that IP is also blacklisted; (2) optionally require IPs to be  in the whitelist. You can change this behavior for each peer in the &amp;quot;Details&amp;quot; window of each Retroshare node. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;White listed IPs are gathered from the following sources: IPs coming inside a manually exchanged certificate, IP ranges entered by you in this window, or in the security feed items.&lt;/p&gt;&lt;p&gt;The default behavior for Retroshare is to (1) always allow connection to peers with IP in the whitelist, even if that IP is also blacklisted; (2) optionally require IPs to be  in the whitelist. You can change this behavior for each peer in the &amp;quot;Details&amp;quot; window of each Retroshare node. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Cesglir IP-au ar y rhestr wen o&apos;r ffynonellau canlynol: IP-au mewn tystysgrif a gyfnewidiwyd â llaw, ystodau IP a roddwyd gennych yn y ffenestr hon, neu yn eitemau&apos;r ffrwd ddiogelwch.&lt;/p&gt;&lt;p&gt;Ymddygiad diofyn Retroshare yw (1) caniatáu cysylltiad â chymheiriaid sydd ag IP ar y rhestr wen bob amser, hyd yn oed os yw&apos;r IP hwnnw hefyd ar y rhestr ddu; (2) yn ddewisol, mynnu bod IP-au  ar y rhestr wen. Gallwch newid yr ymddygiad hwn ar gyfer pob cymar yn y ffenestr &amp;quot;Manylion&amp;quot; ar gyfer pob nod Retroshare. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-1560"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent's DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent's DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r DHT yn caniatáu i chi ateb ceisiadau cysylltu gan eich ffrindiau gan ddefnyddio DHT BitTorrent. Mae&apos;n gwella&apos;r cysylltedd yn fawr. Nid oes unrhyw wybodaeth yn cael ei storio yn y DHT mewn gwirionedd. Fe&apos;i defnyddir yn unig fel system ddirprwy i gysylltu â nodau Retroshare eraill.&lt;/p&gt;&lt;p&gt;Mae&apos;r gwasanaeth Darganfod yn anfon enw nod ac ID-au eich cysylltiadau dibynadwy at gymheiriaid cysylltiedig, i&apos;w helpu i ddewis ffrindiau newydd. Nid yw&apos;r cyfeillgarwch byth yn awtomatig, fodd bynnag, ac mae angen i&apos;r ddau gymar ymddiried yn ei gilydd o hyd i ganiatáu cysylltiad. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+60"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r pwynt yn troi&apos;n wyrdd cyn gynted ag y bydd Retroshare yn llwyddo i gael eich IP eich hun o&apos;r gwefannau a restrir isod, os ydych wedi galluogi&apos;r weithred honno. Bydd Retroshare hefyd yn defnyddio dulliau eraill i ganfod eich IP eich hun.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+1386"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This list gets automatically filled with information gathered at multiple sources: masquerading peers reported by the DHT, IP ranges entered by you, and IP ranges reported by your friends. Default settings should protect you against large scale traffic relaying.&lt;/p&gt;&lt;p&gt;Automatically guessing masquerading IPs can put your friends IPs in the blacklist. In this case, use the context menu to whitelist them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This list gets automatically filled with information gathered at multiple sources: masquerading peers reported by the DHT, IP ranges entered by you, and IP ranges reported by your friends. Default settings should protect you against large scale traffic relaying.&lt;/p&gt;&lt;p&gt;Automatically guessing masquerading IPs can put your friends IPs in the blacklist. In this case, use the context menu to whitelist them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Caiff y rhestr hon ei llenwi&apos;n awtomatig â gwybodaeth a gesglir o sawl ffynhonnell: cymheiriaid ffug a adroddir gan y DHT, ystodau IP a roddwyd gennych, ac ystodau IP a adroddir gan eich ffrindiau. Dylai&apos;r gosodiadau diofyn eich diogelu rhag trosglwyddo traffig ar raddfa fawr.&lt;/p&gt;&lt;p&gt;Gall dyfalu IP-au ffug yn awtomatig roi IP-au eich ffrindiau ar y rhestr ddu. Yn yr achos hwn, defnyddiwch y ddewislen cyd-destun i&apos;w rhoi ar y rhestr wen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+44"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is very drastic, be careful. Since masquerading IPs might be actual real IPs, this option might cause disconnection, and will probably force you to add your friends' IPs into the whitelist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is very drastic, be careful. Since masquerading IPs might be actual real IPs, this option might cause disconnection, and will probably force you to add your friends' IPs into the whitelist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae hyn yn llym iawn, byddwch yn ofalus. Gan y gallai IP-au ffug fod yn IP-au go iawn, gall y dewis hwn achosi datgysylltu, a bydd yn debygol o&apos;ch gorfodi i ychwanegu IP-au eich ffrindiau at y rhestr wen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ban every  IP reported by your friends</source>
@@ -20305,7 +20305,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Another drastic option. If you use it, be prepared to add your friends' IPs into the whitelist when needed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Another drastic option. If you use it, be prepared to add your friends' IPs into the whitelist when needed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dewis llym arall. Os byddwch yn ei ddefnyddio, byddwch yn barod i ychwanegu IP-au eich ffrindiau at y rhestr wen pan fo angen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ban every masquerading IP reported by your DHT</source>
@@ -20313,7 +20313,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Os caiff ei ddefnyddio ar ei ben ei hun, mae&apos;r dewis hwn yn eich diogelu&apos;n eithaf da rhag ffugio IP ar raddfa fawr.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Automatically ban ranges of DHT masquerading IPs starting at</source>
@@ -20379,7 +20379,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location filename="../gui/settings/ServicePermissionsPage.cpp" line="+49"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Permissions&lt;/h1&gt;      &lt;p&gt;Permissions allow you to control which services are available to which friends.&lt;/p&gt;    &lt;p&gt;Each interruptor shows two lights, indicating whether you or your friend has enabled             that service. Both need to be ON (showing &lt;img height=20 src=":/images/switch11.png"/&gt;) to                   let information transfer for a specific service/friend combination.&lt;/p&gt;                   &lt;p&gt;For each service, the global switch &lt;img height=20 src=":/images/global_switch_on.png"&gt; / &lt;img height=20 src=":/images/global_switch_off.png"&gt;                   allows you to turn a service ON/OFF for all friends at once.&lt;/p&gt;                   &lt;p&gt;Be very careful: Some services depend on each other. For instance turning turtle OFF will also                   stop all anonymous transfer, distant chat and distant messaging.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Permissions&lt;/h1&gt;      &lt;p&gt;Permissions allow you to control which services are available to which friends.&lt;/p&gt;    &lt;p&gt;Each interruptor shows two lights, indicating whether you or your friend has enabled             that service. Both need to be ON (showing &lt;img height=20 src=":/images/switch11.png"/&gt;) to                   let information transfer for a specific service/friend combination.&lt;/p&gt;                   &lt;p&gt;For each service, the global switch &lt;img height=20 src=":/images/global_switch_on.png"&gt; / &lt;img height=20 src=":/images/global_switch_off.png"&gt;                   allows you to turn a service ON/OFF for all friends at once.&lt;/p&gt;                   &lt;p&gt;Be very careful: Some services depend on each other. For instance turning turtle OFF will also                   stop all anonymous transfer, distant chat and distant messaging.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Caniatâd&lt;/h1&gt;      &lt;p&gt;Mae caniatâd yn eich galluogi i reoli pa wasanaethau sydd ar gael i ba ffrindiau.&lt;/p&gt;    &lt;p&gt;Mae pob switsh yn dangos dau olau, sy&apos;n nodi a ydych chi neu eich ffrind wedi galluogi             y gwasanaeth hwnnw. Rhaid i&apos;r ddau fod YMLAEN (yn dangos &lt;img height=20 src=&quot;:/images/switch11.png&quot;/&gt;) i                   ganiatáu trosglwyddo gwybodaeth ar gyfer cyfuniad penodol o wasanaeth/ffrind.&lt;/p&gt;                   &lt;p&gt;Ar gyfer pob gwasanaeth, mae&apos;r switsh byd-eang &lt;img height=20 src=&quot;:/images/global_switch_on.png&quot;&gt; / &lt;img height=20 src=&quot;:/images/global_switch_off.png&quot;&gt;                   yn caniatáu i chi droi gwasanaeth YMLAEN/I FFWRDD ar gyfer pob ffrind ar unwaith.&lt;/p&gt;                   &lt;p&gt;Byddwch yn ofalus iawn: Mae rhai gwasanaethau&apos;n dibynnu ar ei gilydd. Er enghraifft, bydd diffodd turtle hefyd                   yn atal pob trosglwyddiad dienw, sgwrsio pell a negeseuon pell.&lt;/p&gt;</translation></message>
 </context>
 <context>
     <name>Settings</name>
@@ -20593,7 +20593,7 @@ Dewiswch y Ffrindiau rydych chi am Rannu'ch Sianel â nhw.</translation></messag
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yn gorfodi ailwirio pob cyfeiriadur a rennir. Er mai dim ond ffeiliau newydd/wedi&apos;u tynnu y mae&apos;r gwirio ffeiliau awtomatig yn ymwneud â nhw am resymau effeithlonrwydd, bydd y botwm hwn yn gorfodi ail-sganio pob ffeil, gan ail-stwnsio ffeiliau presennol a allai fod wedi newid. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>check files</source>
@@ -20782,7 +20782,7 @@ Dewiswch y Ffrindiau rydych chi am Rannu'ch Sianel â nhw.</translation></messag
     <message>
         <location filename="../gui/StartDialog.ui" line="+14"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+268"></location>
@@ -20812,11 +20812,11 @@ Ni fydd hyn yn effeithio ar yr hunaniaeth/lleoliadau presennol.</translation></m
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:13pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="Create new Profile..."&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; text-decoration: underline; color:#366fe0;"&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:13pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="Create new Profile..."&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; text-decoration: underline; color:#366fe0;"&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;Proffil/Nod newydd&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/StartDialog.cpp" line="+17"></location>
         <source>Load Person Failure</source>
@@ -20962,7 +20962,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
         <location line="+22"></location>
         <location line="+28"></location>
         <source>Uptime</source>
-        <translation type="unfinished">Uptime</translation>
+        <translation>Amser rhedeg</translation>
     </message>
     <message>
         <location line="-20"></location>
@@ -20987,7 +20987,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
     <message>
         <location line="+24"></location>
         <source>Uptime:</source>
-        <translation type="unfinished">Uptime:</translation>
+        <translation>Amser rhedeg:</translation>
     </message>
     <message>
         <location line="+70"></location>
@@ -21013,7 +21013,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
     <message>
         <location line="+78"></location>
         <source>100</source>
-        <translation type="unfinished">100</translation>
+        <translation>100</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -21069,7 +21069,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
     <message>
         <location line="+5"></location>
         <source>SMPlayer</source>
-        <translation type="unfinished">SMPlayer</translation>
+        <translation>SMPlayer</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -21091,7 +21091,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
     <message>
         <location filename="../gui/statistics/StatisticsWindow.cpp" line="+183"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="-27"></location>
@@ -21270,11 +21270,11 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Status message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Status message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Neges statws&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -21282,11 +21282,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; color:#666666;"&gt;Enter your message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; color:#666666;"&gt;Enter your message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; color:#666666;&quot;&gt;Rhowch eich neges&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>StyleDialog</name>
@@ -21319,7 +21319,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Solid</source>
-        <translation type="unfinished">Solid</translation>
+        <translation>Solet</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -21331,7 +21331,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/SubFileItem.ui" line="+61"></location>
         <source>%p Kb</source>
-        <translation type="unfinished">%p Kb</translation>
+        <translation>%p Kb</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -21449,7 +21449,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"></location>
         <source>iplabel</source>
-        <translation type="unfinished">iplabel</translation>
+        <translation>iplabel</translation>
     </message>
     <message>
         <location line="+45"></location>
@@ -21463,7 +21463,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+32"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r eitem hon yn cofnodi ymdrechion cysylltu nad ydynt yn cael eu gwneud gan enghreifftiau Retroshare. Gan amlaf mae&apos;r rhain yn deillio o fotiau sy&apos;n cropian y rhyngrwyd am byrth TLS agored. Mae Retroshare yn eu gwrthod yn gynnar gan nad ydynt yn darparu tystysgrifau priodol.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Non-Retroshare connection attempt (TLS)</source>
@@ -21502,7 +21502,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>I&apos;w wneud</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -21637,12 +21637,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statusbar/torstatus.cpp" line="+46"></location>
         <source>Tor</source>
-        <translation type="unfinished">Tor</translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Mae&apos;r fersiwn hon o Retroshare yn defnyddio Tor i gysylltu â&apos;ch nodau dibynadwy.&lt;/p&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>Tor is currently offline</source>
@@ -21667,7 +21667,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>I2P</source>
-        <translation type="unfinished">I2P</translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -21713,7 +21713,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd Retroshare yn sganio cyfeiriaduron a rennir yn gyflym am ffeiliau newydd/wedi&apos;u tynnu. Ni fydd yn canfod newidiadau mewn ffeiliau presennol am resymau effeithlonrwydd. Mae&apos;n bosibl, fodd bynnag, gorfodi ail-sgan llawn o&apos;r hierarchaeth gyfan gan gynnwys ffeiliau a allai fod wedi&apos;u newid drwy ddefnyddio&apos;r botwm &amp;quot;gwirio ffeiliau&amp;quot; yn y tab ffeiliau a rennir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source> minute(s)</source>
@@ -21722,7 +21722,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tells Retroshare to follow the links. Loops and duplicate directories are automatically taken care of. If unchecked, Retroshare will just ignore symbolic links to both files and directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tells Retroshare to follow the links. Loops and duplicate directories are automatically taken care of. If unchecked, Retroshare will just ignore symbolic links to both files and directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yn dweud wrth Retroshare am ddilyn y dolenni. Ymdrinnir â dolenni cylchol a chyfeiriaduron dyblyg yn awtomatig. Os nad yw wedi&apos;i dicio, bydd Retroshare yn anwybyddu dolenni symbolaidd i ffeiliau a chyfeiriaduron.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>follow symbolic links</source>
@@ -21730,7 +21730,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wrth ddilyn dolenni symbolaidd, gall Retroshare ddod ar draws yr un cyfeiriadur/ffeil fwy nag unwaith. Os yw wedi&apos;i dicio, bydd y dewis hwn yn dweud wrth Retroshare am anwybyddu&apos;r ffeil yn dawel. Mae&apos;r dewis hwn yn diogelu mynegeio Retroshare rhag dolenni cylchol cyfeiriaduron.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ignore duplicate files/directories</source>
@@ -21742,7 +21742,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r gwerth hwn yn caniatáu i chi gyfyngu ar ddyfnder hierarchaeth y cyfeiriaduron rydych yn eu mynegeio, gan ddechrau o&apos;r cyfeiriadur sylfaen. Os ydych yn caniatáu i Retroshare ddilyn dolenni symbolaidd ac wedi dad-dicio &amp;quot;Anwybyddu ffeiliau/cyfeiriaduron dyblyg&amp;quot;, bydd y dewis hwn yn atal Retroshare rhag mynd mewn cylchoedd yn ddiddiwedd wrth ddosrannu cyfeiriaduron.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>Ignore files ending with:</source>
@@ -21750,7 +21750,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ychwanegwch unrhyw gyfuniad o ôl-ddodiaid wedi&apos;u gwahanu gan &amp;quot;;&amp;quot; er enghraifft &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>ignore files starting with:</source>
@@ -21758,7 +21758,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ychwanegwch unrhyw gyfuniad o ragddodiaid, wedi&apos;u gwahanu gan &amp;quot;;&amp;quot; er enghraifft &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>Incoming Directory</source>
@@ -21771,7 +21771,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;RHYBUDD&lt;/span&gt;: Gall rhai casgliadau gynnwys llawer o ffeiliau.&lt;/p&gt;&lt;p&gt;Gyda&apos;r dewis hwn ni allwch wirio cynnwys y casgliad cyn llwytho i lawr.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
@@ -21796,7 +21796,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Caiff ystadegau llwytho i fyny sy&apos;n hŷn na&apos;r nifer hwn o ddiwrnodau eu dileu. Gosodwch i 0 i&apos;w cadw am byth.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Clear upload statistics</source>
@@ -21812,15 +21812,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Ubuntu'; font-size:11pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;RetroShare&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt; is capable of transferring data and search requests between peers that are not necessarily friends. This traffic however only transits through a connected list of friends and is anonymous.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
-&lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
-&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroShare&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt; yn gallu trosglwyddo data a cheisiadau chwilio rhwng cymheiriaid nad ydynt o reidrwydd yn ffrindiau. Fodd bynnag, dim ond drwy restr gysylltiedig o ffrindiau y mae&apos;r traffig hwn yn teithio ac mae&apos;n ddienw.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;Gallwch osod fflagiau rhannu ar wahân ar gyfer pob cyfeiriadur a rennir yn y deialog ffeiliau a rennir i fod yn:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Gall ffrindiau bori&lt;/span&gt;: mae eich ffrindiau&apos;n gweld y ffeiliau.&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Rhennir yn ddienw&lt;/span&gt;: gellir cyrraedd y ffeiliau&apos;n ddienw drwy dwneli F2F pell.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Minimum font size for Shared Files</source>
@@ -21848,7 +21848,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=" font-weight:600;"&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=" font-weight:600;"&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=" font-weight:600;"&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=" font-weight:600;"&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Ffrydio &lt;/span&gt;yn peri i&apos;r trosglwyddiad ofyn am ddarnau ffeil 1MB mewn trefn esgynnol, gan hwyluso rhagolwg wrth lwytho i lawr. &lt;span style=&quot; font-weight:600;&quot;&gt;Ar hap&lt;/span&gt; yn gwbl ar hap ac yn ffafrio ymddygiad haid (er nad yw&apos;n cael ei argymell ar systemau Windows). &lt;span style=&quot; font-weight:600;&quot;&gt;Graddol&lt;/span&gt; yn gyfaddawd da, gan ddewis y darn nesaf ar hap o fewn llai na 50MB ar ôl diwedd y ffeil rannol. Mae hynny&apos;n caniatáu rhywfaint o hapnodrwydd gan atal amseroedd cychwyn hir ar gyfer ffeiliau mawr gwag.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Streaming</source>
@@ -21869,7 +21869,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sut mae RS yn rheoli&apos;r gosodiad llwytho i lawr uniongyrchol.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Yes</source>
@@ -21889,11 +21889,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bydd Retroshare yn atal pob trosglwyddiad a chadw ffeiliau ffurfweddu os bydd y gofod ar y ddisg yn mynd yn is na&apos;r terfyn hwn. Mae hynny&apos;n atal colli gwybodaeth ar rai systemau. Bydd ffenestr naid yn eich rhybuddio pan fydd hynny&apos;n digwydd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you're not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you're not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mae&apos;r gwerth hwn yn rheoli faint o geisiadau twnnel y gall eich cymar eu hanfon ymlaen bob eiliad. &lt;/p&gt;&lt;p&gt;Os oes gennych led band rhyngrwyd mawr, gallwch ei godi i 30-40, i ganiatáu i dwneli ystadegol hirach basio. Byddwch yn ofalus iawn, fodd bynnag, gan fod hyn yn cynhyrchu  llawer o becynnau bach a all arafu eich trosglwyddiadau ffeiliau eich hun yn sylweddol. &lt;/p&gt;&lt;p&gt;Y gwerth diofyn yw 20. Os nad ydych yn siŵr, cadwch ef felly.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"></location>
         <source>Warning</source>
@@ -22004,7 +22004,7 @@ p, li { white-space: pre-wrap; }
         <location line="+156"></location>
         <location line="+26"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="-196"></location>
@@ -22163,7 +22163,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+293"></location>
@@ -22318,7 +22318,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=":/images/directoryadd_24x24_shadow.png" width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends' file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=":/images/directoryadd_24x24_shadow.png" width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends' file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Trosglwyddo Ffeiliau&lt;/h1&gt;&lt;p&gt;Mae Retroshare yn cynnig dwy ffordd o drosglwyddo ffeiliau: trosglwyddiadau uniongyrchol    gan eich ffrindiau, a throsglwyddiadau dienw pell drwy dwneli.    Yn ogystal, mae trosglwyddo ffeiliau yn aml-ffynhonnell ac    yn caniatáu heidio (gallwch fod yn ffynhonnell wrth lwytho i lawr)&lt;/p&gt;&lt;p&gt;Gallwch rannu ffeiliau gan ddefnyddio&apos;r    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   eicon o&apos;r bar ochr chwith. Caiff y ffeiliau hyn eu rhestru yn    y tab Fy Ffeiliau. Gallwch benderfynu ar gyfer pob grŵp ffrindiau a allant   weld y ffeiliau hyn yn eu tab Ffeiliau Ffrindiau ai peidio&lt;/p&gt;&lt;p&gt;Mae&apos;r tab chwilio yn adrodd ffeiliau o restrau ffeiliau eich ffrindiau,   a ffeiliau pell y gellir eu cyrraedd yn ddienw gan ddefnyddio&apos;r    system dwnelu aml-naid.&lt;/p&gt;</translation></message>
     <message>
         <location line="+362"></location>
         <location line="+57"></location>
@@ -22412,7 +22412,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-860"></location>
         <source>DIR</source>
-        <translation type="unfinished">DIR</translation>
+        <translation>CYF</translation>
     </message>
     <message>
         <location line="-686"></location>
@@ -22749,22 +22749,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/ULListDelegate.cpp" line="+41"></location>
         <source>B</source>
-        <translation type="unfinished">B</translation>
+        <translation>B</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
 </context>
 <context>
@@ -22807,7 +22807,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Help</source>
-        <translation type="unfinished">Help</translation>
+        <translation>Cymorth</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -22863,7 +22863,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dewiswch gyfeiriadur ar gyfer ffeiliau&apos;r rhyngwyneb gwe (uwch)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+33"></location>
         <source>Apply settings</source>
@@ -22875,7 +22875,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sylwer: nid yw&apos;r gosodiadau hyn yn effeithio ar retroshare-service, sydd â switsh llinell orchymyn i weithredu&apos;r rhyngwyneb gwe a dewis y porth gwrando.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-28"></location>
         <source>Allow access from all IP addresses (Default: localhost only)</source>
@@ -22895,7 +22895,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+43"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;The webinterface allows you to control Retroshare from the browser. Multiple devices can share control over one Retroshare instance. So you could start a conversation on a tablet computer and later use a desktop computer to continue it.&lt;/p&gt;     &lt;p&gt;Warning: don't expose the webinterface to the internet, because there is no access control and no encryption. If you want to use the webinterface over the internet, use a SSH tunnel or a proxy to secure the connection.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;The webinterface allows you to control Retroshare from the browser. Multiple devices can share control over one Retroshare instance. So you could start a conversation on a tablet computer and later use a desktop computer to continue it.&lt;/p&gt;     &lt;p&gt;Warning: don't expose the webinterface to the internet, because there is no access control and no encryption. If you want to use the webinterface over the internet, use a SSH tunnel or a proxy to secure the connection.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Rhyngwyneb gwe&lt;/h1&gt;       &lt;p&gt;Mae&apos;r rhyngwyneb gwe yn caniatáu i chi reoli Retroshare o&apos;r porwr. Gall sawl dyfais rannu rheolaeth dros un enghraifft Retroshare. Felly gallech ddechrau sgwrs ar gyfrifiadur llechen ac yn nes ymlaen ddefnyddio cyfrifiadur bwrdd gwaith i&apos;w pharhau.&lt;/p&gt;     &lt;p&gt;Rhybudd: peidiwch â gwneud y rhyngwyneb gwe yn agored i&apos;r rhyngrwyd, oherwydd nid oes rheolaeth mynediad nac amgryptio. Os ydych am ddefnyddio&apos;r rhyngwyneb gwe dros y rhyngrwyd, defnyddiwch dwnnel SSH neu ddirprwy i ddiogelu&apos;r cysylltiad.&lt;/p&gt;</translation></message>
     <message>
         <location line="+32"></location>
         <source>Webinterface not enabled</source>
@@ -23028,16 +23028,16 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Orig Id</source>
-        <translation type="unfinished">Orig Id</translation>
+        <translation>ID gwreiddiol</translation>
     </message>
     <message>
         <location line="+56"></location>
         <source>&lt;&lt;</source>
-        <translation type="unfinished">&lt;&lt;</translation></message>
+        <translation>&lt;&lt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>&gt;&gt;</source>
-        <translation type="unfinished">&gt;&gt;</translation>
+        <translation>&gt;&gt;</translation>
     </message>
     <message>
         <location line="+27"></location>
@@ -23155,7 +23155,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+25"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+23"></location>
@@ -23291,7 +23291,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation type="unfinished">&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
+        <translation>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </translation></message>
     <message>
@@ -23302,7 +23302,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <location line="+2"></location>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation type="unfinished">&lt;!-- Edit by %1 on %2 --&gt;
+        <translation>&lt;!-- Edit by %1 on %2 --&gt;
 </translation></message>
     <message>
         <location line="+19"></location>
@@ -23355,7 +23355,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+0"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -23508,11 +23508,11 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+24"></location>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation></message>
+        <translation>&lt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&gt;</source>
-        <translation type="unfinished">&gt;</translation>
+        <translation>&gt;</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -23568,7 +23568,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <location line="+312"></location>
         <location line="+94"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-94"></location>
@@ -23646,7 +23646,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+32"></location>
         <source>Tagline:</source>
-        <translation type="unfinished">Tagline:</translation>
+        <translation>Arwyddair:</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -23675,12 +23675,12 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <location line="+53"></location>
         <location line="+65"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Afatar</translation>
     </message>
     <message>
         <location line="-49"></location>
         <source>WireGroupName</source>
-        <translation type="unfinished">WireGroupName</translation>
+        <translation>WireGroupName</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -23689,7 +23689,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+7"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -23703,7 +23703,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+3"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+11"></location>
@@ -23751,7 +23751,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dilyn y defnyddiwr&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Follow</source>
@@ -23943,7 +23943,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <location line="+3"></location>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
-        <translation type="unfinished">&lt; 1m</translation></message>
+        <translation>&lt; 1mun</translation></message>
     <message>
         <location line="+4"></location>
         <source>%1 minutes</source>
@@ -23968,25 +23968,25 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
         <location line="+36"></location>
         <source>k</source>
         <comment>e.g: 3.1 k</comment>
-        <translation type="unfinished">k</translation>
+        <translation>k</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>M</source>
         <comment>e.g: 3.1 M</comment>
-        <translation type="unfinished">M</translation>
+        <translation>M</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>G</source>
         <comment>e.g: 3.1 G</comment>
-        <translation type="unfinished">G</translation>
+        <translation>G</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>T</source>
         <comment>e.g: 3.1 T</comment>
-        <translation type="unfinished">T</translation>
+        <translation>T</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -24043,7 +24043,7 @@ Ceisiwch eto yn nes ymlaen.</translation></message>
     <message>
         <location line="+3"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -24168,7 +24168,7 @@ ymddygiad maleisus o ategion crefftus.</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               "Enable" button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               "Enable" button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ategion&lt;/h1&gt;                   &lt;p&gt;Caiff ategion eu llwytho o&apos;r cyfeiriaduron a restrir yn y rhestr isaf.&lt;/p&gt;                       &lt;p&gt;Am resymau diogelwch, mae ategion a dderbyniwyd yn llwytho&apos;n awtomatig nes bod                              prif ffeil weithredadwy Retroshare neu lyfrgell yr ategyn yn newid. Mewn                                achos o&apos;r fath, mae angen i&apos;r defnyddiwr eu cadarnhau eto.                                              Ar ôl i&apos;r rhaglen gychwyn, gallwch alluogi ategyn â llaw drwy glicio ar y               botwm &quot;Galluogi&quot; ac yna ailgychwyn Retroshare.&lt;/p&gt;                                              &lt;p&gt;Os hoffech ddatblygu eich ategion eich hun, cysylltwch â&apos;r tîm datblygwyr;                        byddant yn hapus i&apos;ch helpu!&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"></location>
         <source>Plugins</source>

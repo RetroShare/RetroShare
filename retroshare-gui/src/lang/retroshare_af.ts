@@ -87,7 +87,7 @@
     <message>
         <location line="+80"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -137,12 +137,12 @@
         <location filename="../gui/PhotoShare/AlbumDialog.ui" line="+14"></location>
         <location filename="../gui/PhotoShare/AlbumDialog.cpp" line="+37"></location>
         <source>Album</source>
-        <translation type="unfinished">Album</translation>
+        <translation>Album</translation>
     </message>
     <message>
         <location line="+27"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+67"></location>
@@ -163,11 +163,11 @@
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt; Drag &amp;amp; Drop to insert pictures. Click on a picture to edit details below.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt; Drag &amp;amp; Drop to insert pictures. Click on a picture to edit details below.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt; Sleep en los om prente in te voeg. Klik op &apos;n prent om die besonderhede hieronder te wysig.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+70"></location>
         <source>Add Photo</source>
@@ -198,7 +198,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"></location>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation type="unfinished">Embedded Only (&lt;50Kb)</translation></message>
+        <translation>Slegs ingebed (&lt;50Kb)</translation></message>
     <message>
         <location line="+5"></location>
         <source>Share Original Images</source>
@@ -210,11 +210,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation type="unfinished">Resize Images (&lt; 200Kb)</translation></message>
+        <translation>Verander prentgrootte (&lt; 200Kb)</translation></message>
     <message>
         <location line="+5"></location>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation type="unfinished">Resize Images (&lt; 1Mb)</translation></message>
+        <translation>Verander prentgrootte (&lt; 1Mb)</translation></message>
     <message>
         <location line="+15"></location>
         <source>Caption:</source>
@@ -245,7 +245,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>Album</source>
-        <translation type="unfinished">Album</translation>
+        <translation>Album</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -275,7 +275,7 @@ p, li { white-space: pre-wrap; }
         <location line="+63"></location>
         <location line="+7"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-33"></location>
@@ -284,11 +284,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Album Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Album Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Albumtitel :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -296,11 +296,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Fotograaf :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>AppearancePage</name>
@@ -476,7 +476,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>ISO 8601</source>
-        <translation type="unfinished">ISO 8601</translation>
+        <translation>ISO 8601</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -489,7 +489,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/unfinished/ApplicationWindow.ui" line="+14"></location>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+66"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+140"></location>
@@ -531,7 +531,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/AttachFileItem.ui" line="+103"></location>
         <source>%p Kb</source>
-        <translation type="unfinished">%p Kb</translation>
+        <translation>%p Kb</translation>
     </message>
     <message>
         <location line="+16"></location>
@@ -551,7 +551,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+52"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+33"></location>
@@ -594,7 +594,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/BWGraph.cpp" line="+425"></location>
         <source>KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation>KB/s</translation>
     </message>
 </context>
 <context>
@@ -633,7 +633,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-30"></location>
@@ -650,7 +650,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+89"></location>
         <source>100</source>
-        <translation type="unfinished">100</translation>
+        <translation>100</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -676,7 +676,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation>KB/s</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -696,7 +696,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=" font-weight:600;"&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=" font-weight:600;"&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Gesamentlike lêerbestuur&lt;/span&gt;: die lys hieronder bevat lêers wat jy gekies het om in jou &lt;span style=&quot; font-weight:600;&quot;&gt;plaaslike&lt;/span&gt; netwerk te blokkeer: jy sal nie soekresultate of data van hierdie lêers aan jou vriende aanstuur nie. Hierdie lys word veilig met jou vriende gedeel, tensy hulle die opsie &amp;quot;Vertrou my vriende om ongewenste inhoud te blokkeer&amp;quot; ontmerk. Hierdie funksie kan nie &apos;n lêer wêreldwyd versteek nie, tensy &apos;n beduidende deel van die gebruikers in dieselfde netwerk besluit om dit te blokkeer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>Filename</source>
@@ -704,7 +704,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -748,7 +748,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+27"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Die outeur van hierdie boodskap (met ID %1) is verban.&lt;/b&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>ago</source>
@@ -763,7 +763,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -772,7 +772,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+49"></location>
@@ -789,12 +789,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+60"></location>
         <source>PictureLabel</source>
-        <translation type="unfinished">PictureLabel</translation>
+        <translation>Prentetiket</translation>
     </message>
     <message>
         <location line="+25"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+18"></location>
@@ -814,7 +814,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -823,7 +823,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+30"></location>
@@ -832,7 +832,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>PictureLabel_compact</source>
-        <translation type="unfinished">PictureLabel_compact</translation>
+        <translation>Prentetiket (kompak)</translation>
     </message>
     <message>
         <location line="+74"></location>
@@ -861,7 +861,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+66"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
 </context>
 <context>
@@ -873,7 +873,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -886,7 +886,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -980,12 +980,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>In (kB/s)</source>
-        <translation type="unfinished">In (kB/s)</translation>
+        <translation>In (kB/s)</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -1014,12 +1014,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>OutAllowed (kB/s)</source>
-        <translation type="unfinished">OutAllowed (kB/s)</translation>
+        <translation>Uit toegelaat (kB/s)</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>OutQueue items</source>
-        <translation type="unfinished">OutQueue items</translation>
+        <translation>Uit-tou items</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -1178,12 +1178,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+46"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+9"></location>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -1200,7 +1200,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"></location>
         <source>&lt;Disabled&gt;</source>
-        <translation type="unfinished">&lt;Disabled&gt;</translation></message>
+        <translation>&lt;Gedeaktiveer&gt;</translation></message>
     <message>
         <location line="+28"></location>
         <source>Add</source>
@@ -1276,7 +1276,7 @@ in die beeld, sodat
     <message>
         <location line="+16"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -1289,7 +1289,7 @@ in die beeld, sodat
     <message>
         <location line="+16"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -1383,7 +1383,7 @@ in die beeld, sodat
     <message>
         <location line="-265"></location>
         <source>Right click to mute/unmute participants&lt;br/&gt;Double click to address this person&lt;br/&gt;</source>
-        <translation type="unfinished">Right click to mute/unmute participants&lt;br/&gt;Double click to address this person&lt;br/&gt;</translation></message>
+        <translation>Regskliek om deelnemers stil te maak/weer te laat praat&lt;br/&gt;Dubbelkliek om hierdie persoon aan te spreek&lt;br/&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>This participant is not active since:</source>
@@ -1636,7 +1636,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
     <message>
         <location line="-708"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can't see it, unless you   invite them with &lt;img src=":/icons/png/add.png" width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can't see it, unless you   invite them with &lt;img src=":/icons/png/add.png" width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kletskamers&lt;/h1&gt;&lt;p&gt;Kletskamers werk baie soos IRC. Hulle laat jou toe om anoniem met baie mense te praat sonder om vriende te maak.&lt;/p&gt;&lt;p&gt;&apos;n Kletskamer kan publiek wees (jou vriende sien dit) of privaat (jou vriende kan dit nie sien nie, tensy jy   hulle nooi met &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Sodra jy na &apos;n privaat kamer genooi is, sal jy dit kan sien wanneer jou vriende   dit gebruik.&lt;/p&gt;&lt;p&gt;Die lys aan die linkerkant wys   kletskamers waaraan jou vriende deelneem. Jy kan óf   &lt;ul&gt;     &lt;li&gt;Regskliek om &apos;n nuwe kletskamer te skep&lt;/li&gt;     &lt;li&gt;Dubbelkliek op &apos;n kletskamer om in te gaan, te klets en dit aan jou vriende te wys&lt;/li&gt;   &lt;/ul&gt;   Let wel: Vir kletskamers om reg te werk, moet jou rekenaar se tyd korrek wees. Kontroleer dus jou stelselhorlosie!&lt;/p&gt;</translation></message>
     <message>
         <location line="+709"></location>
         <source>Anonymous IDs accepted</source>
@@ -1668,7 +1668,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
     <message>
         <location line="+87"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Skep nuwe kletskamer&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+80"></location>
         <source>Chat Room info</source>
@@ -1705,7 +1705,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
         <location line="+21"></location>
         <location line="+27"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/ChatLobbyWidget.cpp" line="+508"></location>
@@ -1864,7 +1864,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
         <location line="+198"></location>
         <location line="+451"></location>
         <source>Variant:</source>
-        <translation type="unfinished">Variant:</translation>
+        <translation>Variant:</translation>
     </message>
     <message>
         <location line="-556"></location>
@@ -1921,7 +1921,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
     <message>
         <location filename="../gui/settings/ChatPage.ui" line="+237"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;In this tab you can setup how many chat messages Retroshare will keep saved on the disc and how much of the previous conversation it will display, for the different chat systems. The max storage period allows to discard old messages and prevents the chat history from filling up with volatile chat (e.g. chat lobbies and distant chat).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;In this tab you can setup how many chat messages Retroshare will keep saved on the disc and how much of the previous conversation it will display, for the different chat systems. The max storage period allows to discard old messages and prevents the chat history from filling up with volatile chat (e.g. chat lobbies and distant chat).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;In hierdie oortjie kan jy instel hoeveel kletsboodskappe Retroshare op die skyf sal hou en hoeveel van die vorige gesprek dit sal vertoon, vir die verskillende kletsstelsels. Die maksimum bewaartydperk laat toe dat ou boodskappe verwyder word en voorkom dat die kletsgeskiedenis met vlugtige klets (bv. kletskamers en afstandsklets) volloop.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Enabled:</source>
@@ -2188,7 +2188,7 @@ Dubbelklik 'n kletskamer om in te gaan en te gesels.</translation></message>
     <message>
         <location line="-616"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kletsmenu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+412"></location>
         <source>Insert emoticon</source>
@@ -2364,19 +2364,19 @@ na HTML-omskakeling.</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="-1765"></location>
         <source>&lt;b&gt;Find Previous &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find Previous &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Vind vorige &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+Shift+G&lt;/i&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Find Next &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find Next &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Vind volgende &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+G&lt;/i&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>&lt;b&gt;Find &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Find &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Vind &lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ctrl+F&lt;/i&gt;</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.ui" line="-911"></location>
         <source>(Status)</source>
-        <translation type="unfinished">(Status)</translation>
+        <translation>(Status)</translation>
     </message>
     <message>
         <location line="+672"></location>
@@ -2394,7 +2394,7 @@ na HTML-omskakeling.</translation></message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+11"></location>
         <location line="+1380"></location>
         <source>&lt;b&gt;Mark this selected text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Mark this selected text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Merk hierdie gekose teks&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
     <message>
         <location line="-870"></location>
         <source>Person id: </source>
@@ -2423,7 +2423,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+36"></location>
         <source>&lt;b&gt;Return to marked text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Return to marked text&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
+        <translation>&lt;b&gt;Keer terug na gemerkte teks&lt;/b&gt;&lt;br&gt;&lt;i&gt;Ctrl+M&lt;/i&gt;</translation></message>
     <message>
         <location filename="../gui/chat/ChatWidget.ui" line="-365"></location>
         <source>Type a message here</source>
@@ -2442,7 +2442,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/People/CircleWidget.ui" line="+71"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleWidget.cpp" line="+40"></location>
@@ -2485,12 +2485,12 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+15"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+21"></location>
@@ -2536,7 +2536,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+7"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>Om te doen</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CirclesDialog.cpp" line="+4"></location>
@@ -2591,7 +2591,7 @@ Double click on it to add his name on text writer.</source>
         <location line="+20"></location>
         <location line="+7"></location>
         <source>Port</source>
-        <translation type="unfinished">Port</translation>
+        <translation>Poort</translation>
     </message>
     <message>
         <location line="+56"></location>
@@ -2612,29 +2612,29 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-102"></location>
         <source>Retroshare ID</source>
-        <translation type="unfinished">Retroshare ID</translation>
+        <translation>Retroshare ID</translation>
     </message>
     <message>
         <location line="+31"></location>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation type="unfinished">&lt;p&gt;This Retroshare ID contains:</translation></message>
+        <translation>&lt;p&gt;Hierdie Retroshare ID bevat:</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;This certificate contains:</source>
-        <translation type="unfinished">&lt;p&gt;This certificate contains:</translation></message>
+        <translation>&lt;p&gt;Hierdie sertifikaat bevat:</translation></message>
     <message>
         <location line="+24"></location>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</translation></message>
+        <translation>&lt;li&gt; &lt;b&gt;onion-adres&lt;/b&gt; en &lt;b&gt;poort&lt;/b&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <location line="+3"></location>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </translation></message>
+        <translation>&lt;li&gt;&lt;b&gt;IP-adres&lt;/b&gt; en &lt;b&gt;poort&lt;/b&gt;: </translation></message>
     <message>
         <location line="-9"></location>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </translation></message>
+        <translation>&lt;b&gt;IP-adres&lt;/b&gt; en &lt;b&gt;poort&lt;/b&gt;: </translation></message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"></location>
         <source>Encryption</source>
@@ -2708,27 +2708,27 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+132"></location>
         <source>&lt;li&gt;a &lt;b&gt;node ID&lt;/b&gt; and &lt;b&gt;name&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;li&gt;a &lt;b&gt;node ID&lt;/b&gt; and &lt;b&gt;name&lt;/b&gt;</translation></message>
+        <translation>&lt;li&gt;&apos;n &lt;b&gt;nodus-ID&lt;/b&gt; en &lt;b&gt;naam&lt;/b&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation></message>
+        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation></message>
     <message>
         <location line="+8"></location>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Jy kan hierdie Retroshare ID gebruik om nuwe vriende te maak. Stuur dit per e-pos, of gee dit persoonlik.&lt;/p&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;You can use this certificate to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;You can use this certificate to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Jy kan hierdie sertifikaat gebruik om nuwe vriende te maak. Stuur dit per e-pos, of gee dit persoonlik.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-236"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the ID of the node's &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt; certifcate, which is signed by the above &lt;span style=" font-weight:600;"&gt;PGP&lt;/span&gt; key. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the ID of the node's &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt; certifcate, which is signed by the above &lt;span style=" font-weight:600;"&gt;PGP&lt;/span&gt; key. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is die ID van die nodus se &lt;span style=&quot; font-weight:600;&quot;&gt;OpenSSL&lt;/span&gt;-sertifikaat, wat deur die &lt;span style=&quot; font-weight:600;&quot;&gt;PGP&lt;/span&gt;-sleutel hierbo onderteken is. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the encryption method used by &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt;. The connection to friend nodes&lt;/p&gt;&lt;p&gt;is always heavily encrypted and if DHE is present the connection further uses&lt;/p&gt;&lt;p&gt;&amp;quot;perfect forward secrecy&amp;quot;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the encryption method used by &lt;span style=" font-weight:600;"&gt;OpenSSL&lt;/span&gt;. The connection to friend nodes&lt;/p&gt;&lt;p&gt;is always heavily encrypted and if DHE is present the connection further uses&lt;/p&gt;&lt;p&gt;&amp;quot;perfect forward secrecy&amp;quot;.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is die enkripsiemetode wat deur &lt;span style=&quot; font-weight:600;&quot;&gt;OpenSSL&lt;/span&gt; gebruik word. Die verbinding met vriende se nodusse&lt;/p&gt;&lt;p&gt;is altyd sterk geënkripteer, en as DHE teenwoordig is, gebruik die verbinding ook&lt;/p&gt;&lt;p&gt;&amp;quot;volmaakte voorwaartse geheimhouding&amp;quot; (perfect forward secrecy).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-38"></location>
         <source>with</source>
@@ -2736,7 +2736,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+0"></location>
         <source>external signatures&lt;/li&gt;</source>
-        <translation type="unfinished">external signatures&lt;/li&gt;</translation></message>
+        <translation>eksterne handtekeninge&lt;/li&gt;</translation></message>
 </context>
 <context>
     <name>ConnectFriendWizard</name>
@@ -2751,7 +2751,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-59"></location>
         <source>RetroShare ID</source>
-        <translation type="unfinished">RetroShare ID</translation>
+        <translation>RetroShare ID</translation>
     </message>
     <message>
         <location line="+120"></location>
@@ -2769,22 +2769,22 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+20"></location>
         <source>Yahoo</source>
-        <translation type="unfinished">Yahoo</translation>
+        <translation>Yahoo</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>Outlook</source>
-        <translation type="unfinished">Outlook</translation>
+        <translation>Outlook</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>AOL</source>
-        <translation type="unfinished">AOL</translation>
+        <translation>AOL</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>Yandex</source>
-        <translation type="unfinished">Yandex</translation>
+        <translation>Yandex</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -2823,7 +2823,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-643"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This box expects your friend's Retroshare certificate. WARNING: this is different from your friend's profile key. Do not paste your friend's profile key here (not even a part of it). It's not going to work.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This box expects your friend's Retroshare certificate. WARNING: this is different from your friend's profile key. Do not paste your friend's profile key here (not even a part of it). It's not going to work.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie blokkie verwag jou vriend se Retroshare-sertifikaat. WAARSKUWING: dit verskil van jou vriend se profielsleutel. Moenie jou vriend se profielsleutel hier plak nie (ook nie &apos;n deel daarvan nie). Dit sal nie werk nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+627"></location>
         <source>Add friend to group:</source>
@@ -2891,7 +2891,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+65"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Om &apos;n vriend se sleutel te onderteken is &apos;n manier om jou vertroue in hierdie vriend aan jou ander vriende te toon. Die handtekeninge hieronder bevestig kriptografies dat die eienaars van die gelyste sleutels die huidige PGP-sleutel as eg erken.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-153"></location>
         <source>This peer is already on your friend list. Adding it might just set it's ip address.</source>
@@ -3054,15 +3054,15 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Om &apos;n vriend se sleutel te onderteken is &apos;n manier om jou vertroue in hierdie vriend aan jou ander vriende te toon. Dit help hulle besluit of hulle verbindings van daardie sleutel op grond van jou vertroue moet toelaat. Om &apos;n sleutel te onderteken is heeltemal opsioneel en kan nie ongedaan gemaak word nie, doen dit dus verstandig.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+65"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this node. This can be used for instance to send files between your own nodes. Applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this node. This can be used for instance to send files between your own nodes. Applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie opsie laat jou toe om outomaties &apos;n lêer af te laai wat aanbeveel word in &apos;n boodskap wat van hierdie nodus kom. Dit kan byvoorbeeld gebruik word om lêers tussen jou eie nodusse te stuur. Geld vir alle liggings van dieselfde nodus.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eweknieë met hierdie opsie kan nie koppel as hul verbindingsadres nie op die witlys is nie. Dit beskerm jou teen verkeer-aanstuuraanvalle. Wanneer dit gebruik word, sal geweierde eweknieë as &amp;quot;sekuriteitsitems&amp;quot; in die Nuusvoer-afdeling aangemeld word. Van daar af kan jy hul IP op die wit-/swartlys plaas. Geld vir alle liggings van dieselfde nodus.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-82"></location>
         <source>Add key to keyring</source>
@@ -3100,7 +3100,7 @@ al maak jy nie vriende nie.</translation></message>
     <message>
         <location line="-3"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare kontroleer gereeld jou vriende se lêerlyste vir blaaibare lêers wat by jou oordragte pas, om &apos;n direkte oordrag te begin. In hierdie geval weet jou vriend dat jy die lêer aflaai.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Om dit slegs vir hierdie vriend te verhoed, ontmerk hierdie blokkie. Jy kan steeds &apos;n direkte oordrag doen as jy uitdruklik daarvoor vra, bv. deur van jou vriend se lêerlys af te laai. Hierdie instelling geld vir alle nodusse met dieselfde profielsleutel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Require whitelist clearance to connect</source>
@@ -3116,7 +3116,7 @@ al maak jy nie vriende nie.</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;This certificate has no IP. You will rely on discovery and DHT to find it. Because you require whitelist clearance, the peer will raise a security warning in the NewsFeed tab. From there, you can whitelist his IP.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This certificate has no IP. You will rely on discovery and DHT to find it. Because you require whitelist clearance, the peer will raise a security warning in the NewsFeed tab. From there, you can whitelist his IP.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Hierdie sertifikaat het geen IP nie. Jy sal op ontdekking en DHT staatmaak om dit te vind. Omdat jy witlysgoedkeuring vereis, sal die eweknie &apos;n sekuriteitswaarskuwing in die Nuusvoer-oortjie veroorsaak. Van daar af kan jy sy IP op die witlys plaas.&lt;/p&gt;</translation></message>
     <message>
         <location line="+333"></location>
         <source>Added with certificate from %1</source>
@@ -3135,7 +3135,7 @@ al maak jy nie vriende nie.</translation></message>
     <message>
         <location line="+158"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-145"></location>
@@ -3183,7 +3183,7 @@ al maak jy nie vriende nie.</translation></message>
     <message>
         <location line="+132"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+12"></location>
@@ -3196,15 +3196,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;This Widget shows the progress of your connection to your new peer.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;It is helpful for problem-solving.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt;"&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;Hierdie legstuk wys die vordering van jou verbinding met jou nuwe eweknie.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;Dit is nuttig vir probleemoplossing.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;As jy &apos;n ervare RS-gebruiker is, of vertrou dat RS die regte ding sal doen,&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;kan jy dit toemaak.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/connect/ConnectProgressDialog.cpp" line="-551"></location>
         <source>Connection Assistant</source>
@@ -3295,12 +3295,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-284"></location>
         <source>Peer Firewalled</source>
-        <translation type="unfinished">Peer Firewalled</translation>
+        <translation>Eweknie agter brandmuur</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>Peer Online</source>
-        <translation type="unfinished">Peer Online</translation>
+        <translation>Eweknie aanlyn</translation>
     </message>
     <message>
         <location line="+136"></location>
@@ -3352,7 +3352,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-137"></location>
         <source>DHT Lookup Timeout</source>
-        <translation type="unfinished">DHT Lookup Timeout</translation>
+        <translation>DHT-soektyd verstreke</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -3361,7 +3361,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"></location>
         <source>UDP Connection Timeout</source>
-        <translation type="unfinished">UDP Connection Timeout</translation>
+        <translation>UDP-verbindingstyd verstreke</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -3532,7 +3532,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+65"></location>
         <source>UDP Connect Timeout</source>
-        <translation type="unfinished">UDP Connect Timeout</translation>
+        <translation>UDP-koppeltyd verstreke</translation>
     </message>
     <message>
         <location line="+192"></location>
@@ -3563,11 +3563,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-193"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The circle name, contact author and invited member list will be visible to all invited members. If the circle is not private, it will also be visible to neighbor nodes of the nodes who host the invited members.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The circle name, contact author and invited member list will be visible to all invited members. If the circle is not private, it will also be visible to neighbor nodes of the nodes who host the invited members.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die kringnaam, kontakouteur en lys van genooide lede sal vir alle genooide lede sigbaar wees. As die kring nie privaat is nie, sal dit ook sigbaar wees vir buurnodusse van die nodusse wat die genooide lede huisves.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die skepper van &apos;n kring is heeltemal opsioneel. Dit is egter nuttig vir openbare kringe sodat mense weet met wie om lidmaatskapsake te bespreek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+70"></location>
         <source>Public</source>
@@ -3591,7 +3591,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>Filter</source>
-        <translation type="unfinished">Filter</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <location line="+44"></location>
@@ -3609,7 +3609,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Members of this list will be automatically proposed to join the circle (by accepting membership). They will&lt;/p&gt;&lt;p&gt;not receive data that is restricted to this circle until they do so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Members of this list will be automatically proposed to join the circle (by accepting membership). They will&lt;/p&gt;&lt;p&gt;not receive data that is restricted to this circle until they do so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lede van hierdie lys sal outomaties voorgestel word om by die kring aan te sluit (deur lidmaatskap te aanvaar). Hulle sal nie&lt;/p&gt;&lt;p&gt;data ontvang wat tot hierdie kring beperk is voordat hulle dit doen nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+81"></location>
         <source>Known People</source>
@@ -3633,11 +3633,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publicly distributed circles are visible to your friends, which will get to know the circle data (Creator, members, etc)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publicly distributed circles are visible to your friends, which will get to know the circle data (Creator, members, etc)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publiek versprei kringe is sigbaar vir jou vriende, wat die kringdata (skepper, lede, ens.) sal leer ken&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Private (a.k.a. self-restricted) circles  are only visible to the invited members of these circles. In practice the circle uses its own list of invited members to limit its own distribution. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Private (a.k.a. self-restricted) circles  are only visible to the invited members of these circles. In practice the circle uses its own list of invited members to limit its own distribution. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Privaat (oftewel selfbeperkte) kringe is slegs sigbaar vir die genooide lede van hierdie kringe. In die praktyk gebruik die kring sy eie lys van genooide lede om sy eie verspreiding te beperk. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Private</source>
@@ -3645,13 +3645,13 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Circles can be restricted to the members of another circle. Only the members of that second circle will be allowed to see the new circle and its content (list of members, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Circles can be restricted to the members of another circle. Only the members of that second circle will be allowed to see the new circle and its content (list of members, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kringe kan beperk word tot die lede van &apos;n ander kring. Slegs die lede van daardie tweede kring sal die nuwe kring en sy inhoud (lys van lede, ens.) kan sien.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-522"></location>
         <location line="+130"></location>
         <location line="+6"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-136"></location>
@@ -3808,41 +3808,41 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:10pt; font-weight:600;"&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Ubuntu'; font-size:11pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:10pt; font-weight:600;"&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/images/feedback_arrow.png" /&gt;&lt;span style=" font-family:''; font-size:;"&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Aanhegsels:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Gebruik sleep en los / die knoppie Voeg lêers by om nuwe lêers te hash.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Kopieer/plak RetroShare-skakels uit jou gedeelde lêers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+31"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In 'Auto' mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In 'Auto' mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kies die beeldverhoudingsbeleid. In &apos;Outo&apos;-modus word die mees geskikte beeldverhouding vir jou gekies.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>Auto</source>
-        <translation type="unfinished">Auto</translation>
+        <translation>Outo</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>1:1</source>
-        <translation type="unfinished">1:1</translation>
+        <translation>1:1</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>3:4</source>
-        <translation type="unfinished">3:4</translation>
+        <translation>3:4</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>16:9</source>
-        <translation type="unfinished">16:9</translation>
+        <translation>16:9</translation>
     </message>
     <message>
         <location line="+8"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verwyder duimnael&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+57"></location>
         <source>Channel Post to:</source>
@@ -3868,19 +3868,19 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Versteek&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+43"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voeg lêer by&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Plak retroshare-skakel(s) vanaf knipbord.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verwyder lêer&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Auto Thumbnail</source>
@@ -3922,7 +3922,7 @@ p, li { white-space: pre-wrap; }
         <location line="+37"></location>
         <location line="+242"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-242"></location>
@@ -4003,7 +4003,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+103"></location>
         <source>Forum</source>
-        <translation type="unfinished">Forum</translation>
+        <translation>Forum</translation>
     </message>
     <message>
         <location line="+26"></location>
@@ -4012,11 +4012,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:''; font-size:; font-weight:400; font-style:normal;"&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:''; font-size:; font-weight:400; font-style:normal;"&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+44"></location>
         <source>Attach File</source>
@@ -4090,7 +4090,7 @@ p, li { white-space: pre-wrap; }
         <location line="+56"></location>
         <location line="+7"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-63"></location>
@@ -4173,7 +4173,7 @@ Wil jy hierdie boodskap weggooi?</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer's node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer's node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;As jy dit merk, kan slegs PGP-ondertekende ID&apos;s gebruik word om by hierdie kamer aan te sluit en te praat. Hierdie beperking voorkom anonieme strooipos, aangesien dit vir ten minste sommige mense in die kamer moontlik word om die strooiposter se nodus op te spoor.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+116"></location>
         <source>Create</source>
@@ -4245,7 +4245,7 @@ Wil jy hierdie boodskap weggooi?</translation></message>
     <message>
         <location line="-248"></location>
         <source>Retroshare ID:</source>
-        <translation type="unfinished">Retroshare ID:</translation>
+        <translation>Retroshare ID:</translation>
     </message>
     <message>
         <location line="+210"></location>
@@ -4274,7 +4274,7 @@ Wil jy hierdie boodskap weggooi?</translation></message>
     <message>
         <location line="+468"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie opsie sluit al die handtekeninge van jou profielsleutel in. Handtekeninge is nie verpligtend nie, maar slegs &apos;n manier om jou vertroue in &apos;n spesifieke profiel uit te druk.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Include signatures</source>
@@ -4334,7 +4334,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+6"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -4369,7 +4369,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gebruik hierdie knoppie om jou profielsleutel uit te voer. Jy kan dit dan op &apos;n ander rekenaar invoer en &apos;n nuwe nodus met dieselfde profiel maak. Sodoende sal bestaande vriende wat jy ook by die nuwe nodus voeg, daardie nuwe nodus outomaties as vriend herken.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Export profile</source>
@@ -4385,7 +4385,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+82"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die kort formaat bevat slegs die profiel se vingerafdruk, en verifikasie is gebaseer op die nodus-ID (ID van die SSL-sleutel). As jy die ou (lang) formaat kies, bevat die sertifikaat die volledige openbare profielsleutel. Daar is geen fundamentele verskil tussen vriende maak met enige van die twee metodes nie, want die openbare profielsleutels sal na verbinding uitgeruil en teen die vingerafdruk gekontroleer word.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Short format</source>
@@ -4393,7 +4393,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP-geskiedenis is die lys IP&apos;s wat jy oor tyd gebruik het. Om dit in te sluit kan jou vriende help om jou te bereik. Dit is opsioneel om privaatheidsredes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Include IP history</source>
@@ -4405,7 +4405,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Stoor jou profielsleutelpaar in &apos;n lêer. Dit laat jou toe om &apos;n nuwe nodus vir dieselfde profiel te skep, deur hierdie sleutelpaar op &apos;n ander rekenaar in te voer. Vriende wat reeds verbindings van jou aanvaar, sal outomaties verbindings van daardie nuwe nodus aanvaar nadat jy hulle self bygevoeg het. Jou sleutel word geënkripteer uitgevoer en jy sal jou aanmeldwagwoord nodig hê om &apos;n nuwe profiel te skep.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Save certificate to file</source>
@@ -4413,7 +4413,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location filename="../gui/settings/CryptoPage.h" line="+41"></location>
         <source>Node</source>
-        <translation type="unfinished">Node</translation>
+        <translation>Nodus</translation>
     </message>
 </context>
 <context>
@@ -4428,12 +4428,12 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location filename="../gui/statusbar/dhtstatus.cpp" line="+43"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;Retroshare uses Bittorrent's DHT as a proxy for connexions. It does not "store" your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Retroshare uses Bittorrent's DHT as a proxy for connexions. It does not "store" your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Retroshare gebruik Bittorrent se DHT as &apos;n instaanbediener vir verbindings. Dit &quot;stoor&quot; nie jou IP in die DHT nie. 				                        In plaas daarvan word die DHT deur jou vertroude nodusse gebruik om jou te bereik terwyl standaard DHT-versoeke verwerk word. 												Die statuskolletjie sal groen word sodra Retroshare &apos;n DHT-antwoord van een van jou vertroude nodusse kry.&lt;/p&gt;</translation></message>
     <message>
         <location line="+45"></location>
         <source>DHT Off</source>
@@ -4461,22 +4461,22 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location filename="../gui/FileTransfer/DLListDelegate.cpp" line="+45"></location>
         <source>B</source>
-        <translation type="unfinished">B</translation>
+        <translation>B</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
     <message>
         <location line="+156"></location>
@@ -4567,7 +4567,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+24"></location>
         <source>Nat Hole</source>
-        <translation type="unfinished">Nat Hole</translation>
+        <translation>NAT-gat</translation>
     </message>
     <message>
         <location line="+80"></location>
@@ -4580,17 +4580,17 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+5"></location>
         <source>PeerId</source>
-        <translation type="unfinished">PeerId</translation>
+        <translation>Eweknie-ID</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>DHT Status</source>
-        <translation type="unfinished">DHT Status</translation>
+        <translation>DHT-status</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>ConnectLogic</source>
-        <translation type="unfinished">ConnectLogic</translation>
+        <translation>Verbindingslogika</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -4607,12 +4607,12 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+5"></location>
         <source>Cb Status</source>
-        <translation type="unfinished">Cb Status</translation>
+        <translation>Cb-status</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>RsId</source>
-        <translation type="unfinished">RsId</translation>
+        <translation>RsId</translation>
     </message>
     <message>
         <location line="-107"></location>
@@ -4674,7 +4674,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location filename="../gui/statistics/DhtWindow.cpp" line="+58"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -4889,7 +4889,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="-92"></location>
         <source>%1B/s</source>
-        <translation type="unfinished">%1B/s</translation>
+        <translation>%1B/s</translation>
     </message>
     <message>
         <location line="+14"></location>
@@ -4898,7 +4898,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+65"></location>
         <source>0x%1 EX:0x%2</source>
-        <translation type="unfinished">0x%1 EX:0x%2</translation>
+        <translation>0x%1 EX:0x%2</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -4910,7 +4910,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
         <location line="+441"></location>
         <location filename="../gui/statistics/DhtWindow.cpp" line="+24"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="-423"></location>
@@ -4971,7 +4971,7 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
     <message>
         <location line="+99"></location>
         <source>Filter:</source>
-        <translation type="unfinished">Filter:</translation>
+        <translation>Filter:</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -5025,19 +5025,19 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Vriende&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+31"></location>
         <source>#</source>
-        <translation type="unfinished">#</translation>
+        <translation>#</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -5109,19 +5109,19 @@ p, li { white-space: pre-wrap; }
         <location line="-48"></location>
         <location line="+72"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="-71"></location>
         <location line="+72"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="-71"></location>
         <location line="+72"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
 </context>
 <context>
@@ -5277,7 +5277,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"></location>
         <source>Video</source>
-        <translation type="unfinished">Video</translation>
+        <translation>Video</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -5290,7 +5290,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"></location>
         <source>Program</source>
-        <translation type="unfinished">Program</translation>
+        <translation>Program</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -5312,7 +5312,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Nintendo DS Rom</source>
-        <translation type="unfinished">Nintendo DS Rom</translation>
+        <translation>Nintendo DS Rom</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -5321,7 +5321,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>C++</source>
-        <translation type="unfinished">C++</translation>
+        <translation>C++</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -5519,11 +5519,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Actions/Graphics/Actions/OpenDownloadFolder.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Actions/Graphics/Actions/OpenDownloadFolder.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Blaai deur my gedeelde vouers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+74"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -5531,11 +5531,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Icons/Resource/Folder Libary_32.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;img src=":/Icons/Resource/Folder Libary_32.png" /&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;span style=" font-size:10pt; font-weight:600;"&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Blaai met die organiseerder&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+105"></location>
         <source>Create Album</source>
@@ -5566,7 +5566,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-24"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option is costly and it's in the dev's plans to improve it. In the mean time it's disabled by default. If you enable it and long forum posts take a while to display, then disable it again. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option is costly and it's in the dev's plans to improve it. In the mean time it's disabled by default. If you enable it and long forum posts take a while to display, then disable it again. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie opsie is duur en die ontwikkelaars beplan om dit te verbeter. Intussen is dit by verstek gedeaktiveer. As jy dit aktiveer en lang forumplasings neem lank om te vertoon, deaktiveer dit weer. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Load emoticons (costly)</source>
@@ -5590,7 +5590,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/ForumPage.h" line="+40"></location>
         <source>Forums</source>
-        <translation type="unfinished">Forums</translation>
+        <translation>Forums</translation>
     </message>
 </context>
 <context>
@@ -5607,7 +5607,7 @@ p, li { white-space: pre-wrap; }
         <location line="+10"></location>
         <location filename="../gui/common/FriendList.cpp" line="+151"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+11"></location>
@@ -5810,7 +5810,7 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/common/FriendList.ui" line="-38"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location filename="../gui/common/FriendList.cpp" line="-1823"></location>
@@ -5827,7 +5827,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-131"></location>
         <source>Node</source>
-        <translation type="unfinished">Node</translation>
+        <translation>Nodus</translation>
     </message>
     <message>
         <location line="+122"></location>
@@ -5933,7 +5933,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voer hier die onion-adres in van die Vriendebediener wat aan jou gegee is. Die adres sal outomaties gekontroleer word nadat jy dit ingevoer het, en &apos;n groen kolletjie sal verskyn as die bediener aanlyn is.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Onion address of the friend server</source>
@@ -5941,7 +5941,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kommunikasiepoort van die bediener. Jy kry gewoonlik &apos;n bedieneradres as iets.onion:poort. Die poort is die getal direk ná &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+66"></location>
         <source>Retroshare passphrase:</source>
@@ -5949,7 +5949,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jou Retroshare-aanmeldwagfrase is nodig om die sekuriteit van data-uitruiling met die vriendebediener te verseker.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+6"></location>
         <source>Your retroshare passphrase</source>
@@ -5978,7 +5978,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+5"></location>
         <source>Node ID</source>
-        <translation type="unfinished">Node ID</translation>
+        <translation>Nodus-ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -5987,12 +5987,12 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+5"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"></location>
         <source>                          &lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn't know your IP address.&lt;/p&gt;                            </source>
-        <translation type="unfinished">                          &lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn't know your IP address.&lt;/p&gt;                            </translation></message>
+        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Vriendebediener&lt;/h1&gt;                                                     &lt;p&gt;Hierdie konfigurasiepaneel laat jou toe om die onion-adres van &apos;n                                                               vriendebediener te spesifiseer. Retroshare sal anoniem via Tor met daardie bediener praat                                                           en dit gebruik om &apos;n vaste aantal vriende te verkry.&lt;/p&gt;                                                                               &lt;p&gt;Die vriendebediener sal aanhou om nuwe vriende te verskaf totdat daardie getal bereik is;                                                  veral as jy jou eie vriende handmatig byvoeg, kan die vriendebediener nutteloos word                                             en jy sal bandwydte bespaar deur dit te deaktiveer. Wanneer jy dit deaktiveer, sal jy bestaande vriende behou.&lt;/p&gt;                                                                                      &lt;p&gt;Die vriendebediener ken slegs jou eweknie-ID en openbare profielsleutel. Dit ken nie jou IP-adres nie.&lt;/p&gt;                            </translation></message>
     <message>
         <location line="+41"></location>
         <source>Make friend</source>
@@ -6050,7 +6050,7 @@ Kontroleer ook jou poorte!</translation></message>
     <message>
         <location line="+3"></location>
         <source>A</source>
-        <translation type="unfinished">A</translation>
+        <translation>A</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -6123,7 +6123,7 @@ Kontroleer ook jou poorte!</translation></message>
     <message>
         <location line="+33"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Netwerk&lt;/h1&gt;&lt;p&gt;Die Netwerk-oortjie wys jou vriende se Retroshare-nodusse: die naburige Retroshare-nodusse wat aan jou gekoppel is.&lt;/p&gt;&lt;p&gt;Jy kan nodusse saam groepeer om &apos;n fyner vlak van toegang tot inligting toe te laat, byvoorbeeld om slegs   sommige nodusse toe te laat om sommige van jou lêers te sien.&lt;/p&gt;&lt;p&gt;Aan die regterkant vind jy 3 nuttige oortjies:   &lt;ul&gt;    &lt;li&gt;Uitsending stuur boodskappe gelyktydig aan alle gekoppelde nodusse&lt;/li&gt;    &lt;li&gt;Plaaslike netwerkgrafiek wys die netwerk rondom jou, gebaseer op ontdekkingsinligting&lt;/li&gt;    &lt;li&gt;Sleutelring bevat nodussleutels wat jy versamel het, meestal deur jou vriende se nodusse aan jou aangestuur&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
     <message>
         <location line="+131"></location>
         <source>Set your status message here.</source>
@@ -6141,10 +6141,10 @@ Kontroleer ook jou poorte!</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Speletjie-lanseerder&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>Game:</source>
@@ -6184,7 +6184,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -6193,7 +6193,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>GameID</source>
-        <translation type="unfinished">GameID</translation>
+        <translation>Speletjie-ID</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -6297,7 +6297,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="+492"></location>
         <source>Port</source>
-        <translation type="unfinished">Port</translation>
+        <translation>Poort</translation>
     </message>
     <message>
         <location line="+202"></location>
@@ -6324,11 +6324,11 @@ p, li { white-space: pre-wrap; }
         <location line="+57"></location>
         <location line="+196"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Put a strong password here. This password protects your private node key!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Put a strong password here. This password protects your private node key!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sit &apos;n sterk wagwoord hier. Hierdie wagwoord beskerm jou nodus se privaat sleutel!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-174"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please move your mouse around in order to collect as much randomness as possible. A minimum of 20% is needed to create your node keys.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please move your mouse around in order to collect as much randomness as possible. A minimum of 20% is needed to create your node keys.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Beweeg asseblief jou muis rond om soveel ewekansigheid as moontlik te versamel. &apos;n Minimum van 20% is nodig om jou nodussleutels te skep.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-154"></location>
         <source>Standard node</source>
@@ -6336,7 +6336,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+196"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your node name designates the Retroshare instance that&lt;/p&gt;&lt;p&gt;will run on this computer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your node name designates the Retroshare instance that&lt;/p&gt;&lt;p&gt;will run on this computer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Jou nodusnaam dui die Retroshare-instansie aan wat&lt;/p&gt;&lt;p&gt;op hierdie rekenaar sal loop.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-501"></location>
         <source>Node name</source>
@@ -6360,7 +6360,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+221"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The profile name identifies you over the network.&lt;/p&gt;&lt;p&gt;It is used by your friends to accept connections from you.&lt;/p&gt;&lt;p&gt;You can create multiple Retroshare nodes with the&lt;/p&gt;&lt;p&gt;same profile on different computers.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The profile name identifies you over the network.&lt;/p&gt;&lt;p&gt;It is used by your friends to accept connections from you.&lt;/p&gt;&lt;p&gt;You can create multiple Retroshare nodes with the&lt;/p&gt;&lt;p&gt;same profile on different computers.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die profielnaam identifiseer jou op die netwerk.&lt;/p&gt;&lt;p&gt;Dit word deur jou vriende gebruik om verbindings van jou te aanvaar.&lt;/p&gt;&lt;p&gt;Jy kan verskeie Retroshare-nodusse met dieselfde&lt;/p&gt;&lt;p&gt;profiel op verskillende rekenaars skep.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+41"></location>
         <source>Export this profle</source>
@@ -6372,7 +6372,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This should be a Tor Onion address of the form: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;or an I2P address in the form: [52 characters].b32.i2p &lt;/p&gt;&lt;p&gt;In order to get one, you must configure either Tor or I2P to create a new hidden service / server tunnel. &lt;/p&gt;&lt;p&gt;You can also leave this blank now, but your node will only work if you correctly set the Tor/I2P service address in Options-&amp;gt;Network-&amp;gt;Hidden Service configuration panel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This should be a Tor Onion address of the form: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;or an I2P address in the form: [52 characters].b32.i2p &lt;/p&gt;&lt;p&gt;In order to get one, you must configure either Tor or I2P to create a new hidden service / server tunnel. &lt;/p&gt;&lt;p&gt;You can also leave this blank now, but your node will only work if you correctly set the Tor/I2P service address in Options-&amp;gt;Network-&amp;gt;Hidden Service configuration panel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit moet &apos;n Tor Onion-adres wees in die vorm: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;of &apos;n I2P-adres in die vorm: [52 karakters].b32.i2p &lt;/p&gt;&lt;p&gt;Om een te kry, moet jy Tor of I2P konfigureer om &apos;n nuwe versteekte diens / bedienertonnel te skep. &lt;/p&gt;&lt;p&gt;Jy kan dit ook nou leeg laat, maar jou nodus sal slegs werk as jy die Tor/I2P-diensadres korrek instel in die paneel Opsies-&amp;gt;Netwerk-&amp;gt;Versteekte diens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+45"></location>
         <source>Use I2P</source>
@@ -6380,7 +6380,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identities are used when you write in chat rooms, forums and channel comments. &lt;/p&gt;&lt;p&gt;They also receive/send email over the Retroshare network. You can create&lt;/p&gt;&lt;p&gt;a signed identity now, or do it later on when you get to need it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identities are used when you write in chat rooms, forums and channel comments. &lt;/p&gt;&lt;p&gt;They also receive/send email over the Retroshare network. You can create&lt;/p&gt;&lt;p&gt;a signed identity now, or do it later on when you get to need it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identiteite word gebruik wanneer jy in kletskamers, forums en kanaalkommentaar skryf. &lt;/p&gt;&lt;p&gt;Hulle ontvang/stuur ook e-pos oor die Retroshare-netwerk. Jy kan nou &apos;n&lt;/p&gt;&lt;p&gt;ondertekende identiteit skep, of dit later doen wanneer jy dit nodig het.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>Go!</source>
@@ -6389,7 +6389,7 @@ p, li { white-space: pre-wrap; }
         <location line="-503"></location>
         <location line="+693"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="+273"></location>
@@ -6402,7 +6402,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+138"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your connection port.&lt;/p&gt;&lt;p&gt;Any value between 1024 and 65535 &lt;/p&gt;&lt;p&gt;should be ok. You can change it later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your connection port.&lt;/p&gt;&lt;p&gt;Any value between 1024 and 65535 &lt;/p&gt;&lt;p&gt;should be ok. You can change it later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is jou verbindingspoort.&lt;/p&gt;&lt;p&gt;Enige waarde tussen 1024 en 65535 &lt;/p&gt;&lt;p&gt;behoort reg te wees. Jy kan dit later verander.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-81"></location>
         <source>Click to create your node and/or profile</source>
@@ -6471,31 +6471,31 @@ en gebruik die invoerknoppie om dit te laai</translation></message>
     <message>
         <location line="+107"></location>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Jou IP is slegs vir vertroude nodusse sigbaar. Jy kan ook aan versteekte nodusse koppel as Tor op jou masjien loop. Beste keuse om met vertroude vriende te deel.&lt;/b&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Jou IP is versteek. Alle verkeer gebeur oor die Tor-netwerk. Beste keuse as jy nie vriende se nodusse met jou eie IP kan vertrou nie.&lt;/b&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;Versteekte nodus slegs vir gevorderde gebruikers. Laat toe om ander instaanbedieneroplossings soos I2P te gebruik.&lt;/b&gt;</translation></message>
     <message>
         <location line="+28"></location>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;p&gt;Sit &apos;n sterk wagwoord hier. Hierdie wagwoord sal nodig wees om jou Retroshare-nodus te begin en beskerm al jou data.&lt;/p&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;p&gt;Verskaf asseblief die bestaande wagwoord vir die profiel wat hierbo gekies is.&lt;/p&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Skep van nodus is gedeaktiveer totdat alle velde korrek ingestel is.&lt;/p&gt;</translation></message>
     <message>
         <location line="+9"></location>
         <source>&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Skep van nodus is gedeaktiveer totdat genoeg ewekansigheid versamel is. Beweeg asseblief jou muis rond totdat jy ten minste 20% bereik.&lt;/p&gt;</translation></message>
     <message>
         <location line="+87"></location>
         <source>I2P instance address</source>
@@ -6606,7 +6606,7 @@ en gebruik die invoerknoppie om dit te laai</translation></message>
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wanneer gemerk, sal hierdie retroshare-instansie oproepe van jou bedryfstelsel aanvaar om Retroshare-versamelingslêers en aflaaiskakels oop te maak.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Accept operating systems calls</source>
@@ -6618,7 +6618,7 @@ en gebruik die invoerknoppie om dit te laai</translation></message>
     <message>
         <location line="-32"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Installeer RetroShare met &apos;n pakketinstalleerder om&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop te kry&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>!!!The RetroShare's desktop file is missing or wrong!!!</source>
@@ -6626,7 +6626,7 @@ en gebruik die invoerknoppie om dit te laai</translation></message>
     <message>
         <location line="+10"></location>
         <source>Idle</source>
-        <translation type="unfinished">Idle</translation>
+        <translation>Ledig</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -6720,16 +6720,16 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;RetroShare is nothing without your Friends. Click on the Button to start the process.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Email an Invitation with your &amp;quot;ID Certificate&amp;quot; to your friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;RetroShare is niks sonder jou Vriende nie. Klik op die knoppie om die proses te begin.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;E-pos &apos;n uitnodiging met jou &amp;quot;ID-sertifikaat&amp;quot; aan jou vriende.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Maak seker jy kry ook hulle uitnodiging terug... &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Jy kan slegs met vriende koppel as julle mekaar albei bygevoeg het.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+76"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -6739,13 +6739,13 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Paste your Friends' &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Paste your Friends' &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Wanneer jou vriende hul uitnodigings stuur, klik om die venster Voeg vriende by oop te maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Plak jou vriende se &amp;quot;ID-sertifikate&amp;quot; in die venster en voeg hulle as vriende by.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+85"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -6763,21 +6763,21 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Be Online at the same time as your friends, and RetroShare will automatically connect you!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Your client needs to find the RetroShare Network before it can make connections.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;This takes 5-30 minutes the first time you start up RetroShare&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;The DHT indicator (in the Status Bar) turns Green when it can make connections.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;After a couple of minutes, the NAT indicator (also in the Status Bar) switch to Yellow or Green.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Wees op dieselfde tyd as jou vriende aanlyn, en RetroShare sal julle outomaties verbind!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Jou kliënt moet die RetroShare-netwerk vind voordat dit verbindings kan maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Dit neem 5-30 minute die eerste keer dat jy RetroShare begin&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Die DHT-aanwyser (in die statusbalk) word groen wanneer dit verbindings kan maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Na &apos;n paar minute word die NAT-aanwyser (ook in die statusbalk) geel of groen.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;As dit rooi bly, het jy &apos;n lastige brandmuur waardeur RetroShare sukkel om te koppel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Kyk in die afdeling Verdere hulp vir meer raad oor koppeling.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+36"></location>
         <source>Advanced: Open Firewall Port</source>
@@ -6797,19 +6797,19 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If none of this makes sense to you, don't worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;You can improve your Retroshare performance by opening an External Port. &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;This will speed up connections and allow more people to connect with you. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;The easiest way to do this is by enabling UPnP on your Wireless Box or Router.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;As each router is different, you will need to find out your Router Model and search the Internet for instructions.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;If none of this makes sense to you, don't worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Jy kan Retroshare se werkverrigting verbeter deur &apos;n eksterne poort oop te maak. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Dit sal verbindings versnel en meer mense toelaat om met jou te koppel. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Die maklikste manier is om UPnP op jou draadlose toestel of roeteerder te aktiveer.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Aangesien elke roeteerder verskil, sal jy jou roeteerdermodel moet uitvind en op die internet na instruksies soek.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;As niks hiervan vir jou sin maak nie, moenie bekommer nie; Retroshare sal steeds werk.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+42"></location>
         <source>Further Help and Support</source>
@@ -6832,22 +6832,22 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Having trouble getting started with RetroShare?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;1) Look at the FAQ Wiki. This is a bit old, we are trying to bring it up to date.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;2) Check out the Online Forums. Ask questions and discuss features.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;3) Try the Internal RetroShare Forums &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;	- These come online once you are connected to friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:12pt;"&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Sukkel jy om met RetroShare te begin?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;1) Kyk na die Gereelde Vrae-wiki. Dit is &apos;n bietjie oud; ons probeer dit bywerk.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;2) Besoek die aanlyn forums. Vra vrae en bespreek funksies.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;3) Probeer die interne RetroShare-forums &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;	- Hierdie kom aanlyn sodra jy aan vriende gekoppel is.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) As jy steeds vassit, stuur vir ons &apos;n e-pos.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Geniet Retroshare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <source>Open RS Website</source>
@@ -6926,12 +6926,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>GroupBox</source>
-        <translation type="unfinished">GroupBox</translation>
+        <translation>GroupBox</translation>
     </message>
     <message>
         <location line="+13"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -6940,7 +6940,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Destinaton</source>
-        <translation type="unfinished">Destinaton</translation>
+        <translation>Bestemming</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -7216,7 +7216,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+15"></location>
@@ -7249,7 +7249,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Soek &apos;n enkele sleutelwoord in die bereikbare netwerk.&lt;/p&gt;&lt;p&gt;Voorwerpe wat reeds deur vriende se nodusse verskaf word, word nie gerapporteer nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"></location>
         <source>Subscribe to download and read messages</source>
@@ -7284,7 +7284,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+4"></location>
@@ -7309,7 +7309,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+1"></location>
         <source>is</source>
-        <translation type="unfinished">is</translation>
+        <translation>is</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -7358,7 +7358,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="-61"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel's creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable "Allow Comments" if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel's creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable "Allow Comments" if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kanale&lt;/h1&gt;&lt;p&gt;Kanale laat jou toe om data (bv. flieks, musiek) te plaas wat in die netwerk sal versprei&lt;/p&gt;&lt;p&gt;Jy kan die kanale sien waarop jou vriende ingeteken is, en jy stuur outomaties kanale waarop jy ingeteken is aan   jou vriende. Dit bevorder goeie kanale in die netwerk.&lt;/p&gt;&lt;p&gt;Slegs die kanaal se skepper kan op daardie kanaal plaas. Ander eweknieë   in die netwerk kan slegs daaruit lees, tensy die kanaal privaat is. Jy kan egter   die plaasregte of die leesregte met vriende se Retroshare-nodusse deel.&lt;/p&gt;&lt;p&gt;Kanale kan anoniem gemaak word, of aan &apos;n Retroshare-identiteit gekoppel word sodat lesers jou kan kontak indien nodig.   Aktiveer &quot;Laat kommentaar toe&quot; as jy gebruikers wil toelaat om op jou plasings kommentaar te lewer.&lt;/p&gt;&lt;p&gt;Kanaalplasings word vir %2 dae bewaar en oor die laaste %3 dae gesinchroniseer, tensy jy dit verander.&lt;/p&gt;&lt;p&gt;Wenk: gebruik Control + muiswiel om die prentgrootte in die duimnaelaansig te beheer.&lt;/p&gt;</translation></message>
     <message>
         <location line="+63"></location>
         <source>Subscribed Channels</source>
@@ -7406,7 +7406,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+26"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+49"></location>
@@ -7494,7 +7494,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+14"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -7619,7 +7619,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+100"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -7669,7 +7669,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
         <location line="+39"></location>
         <location line="+10"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+35"></location>
@@ -7689,7 +7689,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
         <location line="+16"></location>
         <location line="+42"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-302"></location>
@@ -7699,7 +7699,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
         <location line="+7"></location>
         <location line="+84"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sluit alle plasings, kommentaar en stemme in. Hierdie getal word geleidelik bygewerk wanneer nuwe vriende koppel. Die verskil tussen plaaslik en by vriende kan aandui dat jy ouer plasings sou kry deur die sinchronisasietydperk te verleng.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-74"></location>
         <location line="+20"></location>
@@ -7711,7 +7711,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
         <location line="-107"></location>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit sluit plasings, kommentaar op plasings en stemme op kommentaar in.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Last activity:</source>
@@ -7739,7 +7739,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+16"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik om plasing te sien. &lt;/p&gt;&lt;p&gt;Gebruik Ctrl+muiswiel &lt;/p&gt;&lt;p&gt;om in/uit te zoem.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+41"></location>
         <source>Details</source>
@@ -8035,7 +8035,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+3"></location>
         <source>Revoke membership for that identity</source>
-        <translation type="unfinished">Revoke membership for that identity</translation>
+        <translation>Herroep lidmaatskap vir daardie identiteit</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -8049,7 +8049,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+6"></location>
         <source>Cancel membership request</source>
-        <translation type="unfinished">Cancel membership request</translation>
+        <translation>Kanselleer lidmaatskapversoek</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -8066,12 +8066,12 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+1"></location>
         <source>Cancel your membership from that circle</source>
-        <translation type="unfinished">Cancel your membership from that circle</translation>
+        <translation>Kanselleer jou lidmaatskap van daardie kring</translation>
     </message>
     <message>
         <location line="+9"></location>
         <source>Received event from unknown Circle:</source>
-        <translation type="unfinished">Received event from unknown Circle:</translation>
+        <translation>Gebeurtenis van onbekende kring ontvang:</translation>
     </message>
 </context>
 <context>
@@ -8090,7 +8090,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+88"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14px; color:#24292e; background-color:#ffffff;"&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14px; color:#24292e; background-color:#ffffff;"&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sorteer volgens&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>Hot</source>
@@ -8102,7 +8102,7 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
     <message>
         <location line="+9"></location>
         <source>Top</source>
-        <translation type="unfinished">Top</translation>
+        <translation>Top</translation>
     </message>
     <message>
         <location line="+25"></location>
@@ -8191,11 +8191,11 @@ en druk "Update" om dit weer in die nuwe formaat te onderteken.</translation></m
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:12pt; font-weight:600;"&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:12pt; font-weight:600;"&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Skryf nuwe kommentaar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+80"></location>
         <source>Type in your comment</source>
@@ -8207,7 +8207,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -8232,14 +8232,14 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"></location>
         <source>Comment Signing Error</source>
-        <translation type="unfinished">Comment Signing Error</translation>
+        <translation>Fout met ondertekening van kommentaar</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>You need to create an Identity
 before you can comment</source>
-        <translation type="unfinished">You need to create an Identity
-before you can comment</translation>
+        <translation>Jy moet &apos;n identiteit skep
+voordat jy kommentaar kan lewer</translation>
     </message>
     <message>
         <location line="+19"></location>
@@ -8255,7 +8255,7 @@ before you can comment</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"></location>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Sit een van jou identiteite hier om ander toe te laat om terugvoer te stuur en ook moderatorregte op die forum te hê. Jy kan daardie veld ook leeg laat en die forum anoniem bestuur.&lt;/p&gt;</translation></message>
     <message>
         <location line="+14"></location>
         <source>Create New Forum</source>
@@ -8263,7 +8263,7 @@ before you can comment</translation>
     <message>
         <location line="+4"></location>
         <source>Forum</source>
-        <translation type="unfinished">Forum</translation>
+        <translation>Forum</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -8276,7 +8276,7 @@ before you can comment</translation>
     <message>
         <location line="+4"></location>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation type="unfinished">Forum moderators can edit/delete/pinup others posts</translation>
+        <translation>Forummoderators kan ander se plasings wysig/skrap/vaspen</translation>
     </message>
     <message>
         <location line="-11"></location>
@@ -8317,7 +8317,7 @@ before you can comment</translation>
     <message>
         <location line="+21"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"></location>
@@ -8381,7 +8381,7 @@ before you can comment</translation>
     <message>
         <location line="+165"></location>
         <source>Forum Feed</source>
-        <translation type="unfinished">Forum Feed</translation>
+        <translation>Forumvoer</translation>
     </message>
     <message>
         <location line="+70"></location>
@@ -8397,7 +8397,7 @@ before you can comment</translation>
     <message>
         <location line="+90"></location>
         <source>Start new Thread for Selected Forum</source>
-        <translation type="unfinished">Start new Thread for Selected Forum</translation>
+        <translation>Begin nuwe draad vir gekose forum</translation>
     </message>
     <message>
         <location line="+97"></location>
@@ -8408,7 +8408,7 @@ before you can comment</translation>
         <location line="+20"></location>
         <location line="+20"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-23"></location>
@@ -8417,7 +8417,7 @@ before you can comment</translation>
     <message>
         <location line="+20"></location>
         <source>Latest post in thread</source>
-        <translation type="unfinished">Latest post in thread</translation>
+        <translation>Nuutste plasing in draad</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -8448,7 +8448,7 @@ before you can comment</translation>
     <message>
         <location line="-29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik hier om die huidige gekose draad uit te vee en meer inligting oor hierdie forum te vertoon.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Forum Name</source>
@@ -8497,7 +8497,7 @@ before you can comment</translation>
     <message>
         <location line="-286"></location>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Om op die forum in te teken sal                                             beskikbare plasings van jou ingetekende vriende versamel, en die                                             forum sigbaar maak vir alle ander vriende.&lt;/p&gt;&lt;p&gt;Daarna kan jy uitteken via die kontekskieslys van die forumlys aan die linkerkant.&lt;/p&gt;</translation></message>
     <message>
         <location line="+153"></location>
         <source>Loading...</source>
@@ -8548,7 +8548,7 @@ before you can comment</translation>
     <message>
         <location line="+9"></location>
         <source>Restricted to members of circle "</source>
-        <translation type="unfinished">Restricted to members of circle "</translation>
+        <translation>Beperk tot lede van kring &quot;</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -8563,40 +8563,40 @@ before you can comment</translation>
     <message>
         <location line="+11"></location>
         <source>Your eyes only</source>
-        <translation type="unfinished">Your eyes only</translation>
+        <translation>Slegs vir jou oë</translation>
     </message>
     <message>
         <location line="-289"></location>
         <location line="+295"></location>
         <source>Distribution</source>
-        <translation type="unfinished">Distribution</translation>
+        <translation>Verspreiding</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>Owner</source>
-        <translation type="unfinished">Owner</translation>
+        <translation>Eienaar</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>Anti-spam</source>
-        <translation type="unfinished">Anti-spam</translation>
+        <translation>Teen-strooipos</translation>
     </message>
     <message>
         <location line="+194"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Die outeur van hierdie boodskap (met ID %1) is verban.&lt;/b&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are not forwarded. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</source>
-        <translation type="unfinished">&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are not forwarded. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation></message>
+        <translation>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Boodskappe van hierdie outeur word nie aangestuur nie. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are replaced by this text. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation type="unfinished">&lt;li&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;Messages from this author are replaced by this text. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation></message>
+        <translation>&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Boodskappe van hierdie outeur word deur hierdie teks vervang. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation></message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;b&gt;&lt;font color="#ff0000"&gt;You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Jy kan die sigbaarheid en aanstuur van boodskappe afdwing deur &apos;n ander mening vir daardie ID in die Mense-oortjie te stel.&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;</translation></message>
     <message>
         <location line="+10"></location>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
@@ -8608,7 +8608,7 @@ before you can comment</translation>
     <message>
         <location line="+1"></location>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.</source>
-        <translation type="unfinished">You can force the visibility and forwarding of messages by setting a different opinion for that Id in People's tab.</translation>
+        <translation>Jy kan die sigbaarheid en aanstuur van boodskappe afdwing deur &apos;n ander mening vir daardie ID in die Mense-oortjie te stel.</translation>
     </message>
     <message>
         <location line="+288"></location>
@@ -8617,7 +8617,7 @@ before you can comment</translation>
         <location line="+72"></location>
         <location line="+42"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-166"></location>
@@ -8705,11 +8705,11 @@ before you can comment</translation>
     <message>
         <location line="+158"></location>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;Loading...&lt;b&gt;</translation></message>
+        <translation>&lt;b&gt;Laai tans...&lt;b&gt;</translation></message>
     <message>
         <location line="+65"></location>
         <source>Anonymous/unknown posts forwarded if reputation is positive</source>
-        <translation type="unfinished">Anonymous/unknown posts forwarded if reputation is positive</translation>
+        <translation>Anonieme/onbekende plasings word aangestuur as reputasie positief is</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -8718,7 +8718,7 @@ before you can comment</translation>
     <message>
         <location line="+3"></location>
         <source>[None]&lt;br/&gt;</source>
-        <translation type="unfinished">[None]&lt;br/&gt;</translation></message>
+        <translation>[Geen]&lt;br/&gt;</translation></message>
     <message>
         <location line="+5"></location>
         <location line="+2"></location>
@@ -8743,7 +8743,7 @@ before you can comment</translation>
     <message>
         <location line="+60"></location>
         <source>Moderators</source>
-        <translation type="unfinished">Moderators</translation>
+        <translation>Moderators</translation>
     </message>
     <message>
         <location line="+116"></location>
@@ -8831,12 +8831,12 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare-forums lyk soos internetforums, maar hulle werk op &apos;n gedesentraliseerde manier&lt;/p&gt;&lt;p&gt;Jy sien forums waarop jou vriende ingeteken is, en jy stuur forums waarop jy ingeteken is aan   jou vriende. Dit bevorder outomaties interessante forums in die netwerk.&lt;/p&gt;&lt;p&gt;Forumboodskappe word vir %2 dae bewaar en oor die laaste %3 dae gesinchroniseer, tensy jy dit anders konfigureer.&lt;/p&gt;</translation></message>
     <message>
         <location line="+40"></location>
         <location filename="../gui/gxsforums/GxsForumsDialog.h" line="+37"></location>
         <source>Forums</source>
-        <translation type="unfinished">Forums</translation>
+        <translation>Forums</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -8845,7 +8845,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+9"></location>
         <source>My Forums</source>
-        <translation type="unfinished">My Forums</translation>
+        <translation>My forums</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -8945,7 +8945,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
         <location line="+60"></location>
         <location line="+47"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-28"></location>
@@ -8954,7 +8954,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="-93"></location>
         <source>Anti Spam:</source>
-        <translation type="unfinished">Anti Spam:</translation>
+        <translation>Teen-strooipos:</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"></location>
@@ -9043,12 +9043,12 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.ui" line="+421"></location>
         <source>Info</source>
-        <translation type="unfinished">Info</translation>
+        <translation>Inligting</translation>
     </message>
     <message>
         <location line="+94"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="-69"></location>
@@ -9057,11 +9057,11 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="-140"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you're creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you're creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Boodskappe sal ver buite jou vriende se nodusse versprei, solank mense inteken op die kanaal/forum/bord wat jy skep.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread among Retroshare nodes that host one of the identities listed as member of the circle and who also subscribe the media. Only these nodes will be able to see that this forum/channel/posted media exists. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread among Retroshare nodes that host one of the identities listed as member of the circle and who also subscribe the media. Only these nodes will be able to see that this forum/channel/posted media exists. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Boodskappe sal versprei onder Retroshare-nodusse wat een van die identiteite huisves wat as lid van die kring gelys is en wat ook op die media ingeteken is. Slegs hierdie nodusse sal kan sien dat hierdie forum/kanaal/bord bestaan. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Restricted to Circle</source>
@@ -9069,7 +9069,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will only be distributed to the selected subset of your friend nodes. They will not forward messages with each other, but only use your own node as a central hub to distribute them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will only be distributed to the selected subset of your friend nodes. They will not forward messages with each other, but only use your own node as a central hub to distribute them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Boodskappe sal slegs aan die gekose deelversameling van jou vriende se nodusse versprei word. Hulle sal nie boodskappe aan mekaar aanstuur nie, maar slegs jou eie nodus as sentrale spil gebruik om dit te versprei.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Restricted node group </source>
@@ -9082,11 +9082,11 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="-272"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik om &apos;n logo by te voeg&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+52"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die identiteit hier kan gebruik word om terugvoer te stuur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>Add moderators</source>
@@ -9102,7 +9102,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+130"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie keuseblokkie laat jou kies hoe plasings hanteer word, afhangend van die nodus waaraan die plaser behoort.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Alles toegelaat&lt;/span&gt;: alle plasings word gelyk behandel.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Benadeel plasings van ongetekende ID&apos;s&lt;/span&gt;: anonieme ID&apos;s sal &apos;n reputasie van 0.4 benodig om ontvang/aangestuur te word.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Benadeel plasings van ongetekende ID&apos;s en ID&apos;s van onbekende nodusse&lt;/span&gt;: anonieme ID&apos;s en ID&apos;s onderteken deur onbekende Retroshare-nodusse sal &apos;n reputasie van 0.4 benodig om ontvang/aangestuur te word.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>All allowed</source>
@@ -9131,7 +9131,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
         <location line="+59"></location>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"></location>
         <source>Moderators:</source>
-        <translation type="unfinished">Moderators:</translation>
+        <translation>Moderators:</translation>
     </message>
     <message>
         <location line="+24"></location>
@@ -9148,7 +9148,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="-173"></location>
         <source>GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation>GxsIdLabel</translation>
     </message>
 </context>
 <context>
@@ -9160,7 +9160,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+7"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>Om te doen</translation>
     </message>
     <message>
         <location line="+53"></location>
@@ -9278,7 +9278,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+453"></location>
         <source>AUTHD</source>
-        <translation type="unfinished">AUTHD</translation>
+        <translation>AUTHD</translation>
     </message>
 </context>
 <context>
@@ -9445,7 +9445,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+5"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -9454,7 +9454,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+8"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
 </context>
 <context>
@@ -9474,12 +9474,12 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+15"></location>
         <source>GroupBox</source>
-        <translation type="unfinished">GroupBox</translation>
+        <translation>GroupBox</translation>
     </message>
     <message>
         <location line="+22"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -9654,7 +9654,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Backspace</source>
-        <translation type="unfinished">Backspace</translation>
+        <translation>Backspace</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -9679,7 +9679,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Ctrl+H</source>
-        <translation type="unfinished">Ctrl+H</translation>
+        <translation>Ctrl+H</translation>
     </message>
     <message>
         <location line="+12"></location>
@@ -9694,7 +9694,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Ctrl+F</source>
-        <translation type="unfinished">Ctrl+F</translation>
+        <translation>Ctrl+F</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -9707,7 +9707,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation></messa
     <message>
         <location line="+3"></location>
         <source>Esc</source>
-        <translation type="unfinished">Esc</translation>
+        <translation>Esc</translation>
     </message>
     <message>
         <location filename="../gui/help/browser/helpbrowser.cpp" line="+153"></location>
@@ -9759,22 +9759,22 @@ p, li { white-space: pre-wrap; }
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://github.com/RetroShare/RetroShare"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshareteam.wordpress.com/"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://twitter.com/retroshare"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;RetroShare is an Open Source cross-platform, &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;private and secure decentralized communication platform.	&lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;It lets you share securely your friends, &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;using a web-of-trust to authenticate peers and OpenSSL to encrypt all communication. &lt;/span&gt;&lt;/p&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;RetroShare provides file sharing, chat, messages and channels&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Useful external links to more information:&lt;/span&gt;&lt;/p&gt;
-&lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:8pt;" align="justify" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshare.cc/"&gt;&lt;span style=" font-size:12pt; text-decoration: underline; color:#007af4;"&gt;Retroshare Webpage&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retrosharedocs.readthedocs.io/en/latest/"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Wiki&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://github.com/RetroShare/RetroShare"&gt;&lt;span style=" color:#007af4;"&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://retroshareteam.wordpress.com/"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-&lt;li style=" font-family:'MS Shell Dlg 2'; font-size:12pt; text-decoration: underline; color:#0000ff;" align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="https://twitter.com/retroshare"&gt;&lt;span style=" color:#007af4;"&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;RetroShare is &apos;n oopbron-, kruisplatform-, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;privaat en veilige gedesentraliseerde kommunikasieplatform.	&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Dit laat jou toe om veilig met jou vriende te deel, &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;met &apos;n web van vertroue om eweknieë te verifieer en OpenSSL om alle kommunikasie te enkripteer. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;RetroShare bied lêerdeling, klets, boodskappe en kanale&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Nuttige eksterne skakels vir meer inligting:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot; align=&quot;justify&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshare.cc/&quot;&gt;&lt;span style=&quot; font-size:12pt; text-decoration: underline; color:#007af4;&quot;&gt;Retroshare-webblad&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retrosharedocs.readthedocs.io/en/latest/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare-wiki&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare-projekblad&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare-spanblog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare-ontwikkelaars se Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>Authors</source>
@@ -9803,20 +9803,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Swedish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; Daniel Wester&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;German: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Jan&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Keller&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Polish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;RetroShare Translations:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://retroshare.sourceforge.net/wiki/index.php/Translation"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#0000ff;"&gt;http://retroshare.sourceforge.net/wiki/index.php/Translation&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#0000ff;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;RetroShare Website Translators:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;Swedish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt; Daniel Wester&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt;German: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Jan&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:600;"&gt; &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Keller&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt; &amp;lt;&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-weight:600;"&gt;Polish: &lt;/span&gt;&lt;span style=" font-family:'MS Shell Dlg 2';"&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroShare-vertalings:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://retroshare.sourceforge.net/wiki/index.php/Translation&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;http://retroshare.sourceforge.net/wiki/index.php/Translation&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroShare-webwerfvertalers:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Sweeds: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Duits: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Pools: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+30"></location>
         <source>License Agreement</source>
@@ -9828,11 +9828,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;About RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-size:8pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:9pt; font-weight:600;"&gt;About RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Oor RetroShare&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-97"></location>
         <source>Libraries</source>
@@ -9890,7 +9890,7 @@ private and secure decentralized communication platform.</translation>
     <message>
         <location line="-239"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Deel jou RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+81"></location>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
@@ -9899,12 +9899,12 @@ private and secure decentralized communication platform.</translation>
         <location line="+10"></location>
         <location line="+33"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-3"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kopieer jou RetroShare ID na die knipbord&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+182"></location>
         <source>Did you receive a Retroshare ID from a friend?</source>
@@ -9960,7 +9960,7 @@ private and secure decentralized communication platform.</translation>
     <message>
         <location line="+12"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you'll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align="center"&gt;&lt;IMG width="%2" height="%3" src=":/images/network_map.png" style="display: block; margin-left: auto; margin-right: auto; "/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends' Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for "Retroshare chat servers" (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you'll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align="center"&gt;&lt;IMG width="%2" height="%3" src=":/images/network_map.png" style="display: block; margin-left: auto; margin-right: auto; "/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends' Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for "Retroshare chat servers" (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welkom by Retroshare!&lt;/h1&gt;&lt;p&gt;Jy moet &lt;b&gt;vriende maak&lt;/b&gt;! Nadat jy &apos;n netwerk van vriende geskep het of by &apos;n bestaande netwerk aangesluit het,   sal jy lêers kan uitruil, klets, in forums praat, ens. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Om dit te doen, kopieer jou Retroshare ID op hierdie bladsy en stuur dit aan vriende, en voeg jou vriende se Retroshare ID by.&lt;/p&gt;&lt;p&gt;Nog &apos;n opsie is om op die internet na &quot;Retroshare chat servers&quot; (onafhanklik bestuur) te soek. Hierdie bedieners laat jou toe om   Retroshare ID uit te ruil met &apos;n toegewyde Retroshare-nodus, waardeur   jy anoniem ander mense sal kan ontmoet.&lt;/p&gt;</translation></message>
     <message>
         <location line="+72"></location>
         <source>Include all your known IPs</source>
@@ -10028,12 +10028,12 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the average of your friend's opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -0.6, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a higher reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 30 days). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the average of your friend's opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -0.6, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a higher reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 30 days). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Jou eie mening oor &apos;n identiteit bepaal die sigbaarheid van daardie identiteit vir jou en jou vriende se nodusse. Jou mening word met vriende gedeel en gebruik om &apos;n reputasietelling te bereken: as jou mening oor &apos;n identiteit neutraal is, is die reputasietelling die gemiddeld van jou vriende se menings. Indien nie, gee jou eie mening die telling.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Die totale telling word in kletskamers, forums en kanale gebruik om te besluit watter aksies vir elke spesifieke identiteit geneem moet word. Wanneer die totale telling laer as -0.6 is, word die identiteit verban, wat verhoed dat alle boodskappe en forums/kanale van hierdie identiteit in albei rigtings aangestuur word. Sommige forums het ook spesiale teen-strooiposvlae wat &apos;n hoër reputasievlak vereis, wat hulle meer sensitief vir slegte menings maak. Verbanne identiteite verloor geleidelik hul aktiwiteit en verdwyn uiteindelik (na 30 dae). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-237"></location>
         <source>Owner node ID :</source>
@@ -10083,7 +10083,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -10092,7 +10092,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+150"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gemiddelde mening van buurnodusse oor hierdie identiteit. Negatief is sleg,&lt;/p&gt;&lt;p&gt;positief is goed. Nul is neutraal.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Created :</source>
@@ -10118,7 +10118,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-314"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Totale reputasietelling, met inagneming van joune en jou vriende s&apos;n.&lt;/p&gt;&lt;p&gt;Negatief is sleg, positief is goed. Nul is neutraal. As die telling te laag is,&lt;/p&gt;&lt;p&gt;word die identiteit as sleg gemerk en sal dit uitgefilter word in forums, kletskamers,&lt;/p&gt;&lt;p&gt;kanale, ens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+23"></location>
         <source>Overall:</source>
@@ -10171,7 +10171,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"></location>
         <source>+5 Anon Id</source>
-        <translation type="unfinished">+5 Anon Id</translation>
+        <translation>+5 anonieme ID</translation>
     </message>
     <message>
         <location line="+15"></location>
@@ -10202,7 +10202,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+99"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Hallo,&lt;br&gt;Ek wil graag op RetroShare met jou vriende wees.&lt;br&gt;</translation></message>
     <message>
         <location line="+8"></location>
         <source>You have a friend invite</source>
@@ -10214,7 +10214,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>Thanks, &lt;br&gt;</source>
-        <translation type="unfinished">Thanks, &lt;br&gt;</translation></message>
+        <translation>Dankie, &lt;br&gt;</translation></message>
 </context>
 <context>
     <name>IdDialog</name>
@@ -10274,7 +10274,7 @@ p, li { white-space: pre-wrap; }
         <location line="+57"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -10291,7 +10291,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+64"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend's positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend's positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=" font-family:'Sans'; font-size:9pt;"&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Jou eie mening oor &apos;n identiteit bepaal die sigbaarheid van daardie identiteit vir jou en jou vriende se nodusse. Jou mening word met vriende gedeel en gebruik om &apos;n reputasietelling te bereken: as jou mening oor &apos;n identiteit neutraal is, is die reputasietelling die verskil tussen vriende se positiewe en negatiewe menings. Indien nie, gee jou eie mening die telling.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Die totale telling word in kletskamers, forums en kanale gebruik om te besluit watter aksies vir elke spesifieke identiteit geneem moet word. Wanneer die totale telling laer as -1 is, word die identiteit verban, wat verhoed dat alle boodskappe en forums/kanale van hierdie identiteit in albei rigtings aangestuur word. Sommige forums het ook spesiale teen-strooiposvlae wat &apos;n nie-negatiewe reputasievlak vereis, wat hulle meer sensitief vir slegte menings maak. Verbanne identiteite verloor geleidelik hul aktiwiteit en verdwyn uiteindelik (na 5 dae).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Jy kan die drempels en die tyd van onaktiwiteit vir die skrap van identiteite verander in voorkeure -&amp;gt; mense. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+277"></location>
         <source>Usage statistics</source>
@@ -10344,7 +10344,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-444"></location>
         <source>()</source>
-        <translation type="unfinished">()</translation>
+        <translation>()</translation>
     </message>
     <message>
         <location filename="../gui/Identity/IdDialog.cpp" line="-29"></location>
@@ -10373,7 +10373,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+155"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gemiddelde mening van buurnodusse oor hierdie identiteit. Negatief is sleg,&lt;/p&gt;&lt;p&gt;positief is goed. Nul is neutraal.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+93"></location>
         <source>Your opinion:</source>
@@ -10395,7 +10395,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends'.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Totale reputasietelling, met inagneming van joune en jou vriende s&apos;n.&lt;/p&gt;&lt;p&gt;Negatief is sleg, positief is goed. Nul is neutraal. As die telling te laag is,&lt;/p&gt;&lt;p&gt;word die identiteit as sleg gemerk en sal dit uitgefilter word in forums, kletskamers,&lt;/p&gt;&lt;p&gt;kanale, ens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+40"></location>
         <source>Overall:</source>
@@ -10423,7 +10423,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node's certificate.   Signed identities are easier to trust but are easily linked to your node's IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node's certificate.   Signed identities are easier to trust but are easily linked to your node's IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identiteite&lt;/h1&gt;&lt;p&gt;In hierdie oortjie kan jy &lt;b&gt;pseudo-anonieme identiteite&lt;/b&gt; en &lt;b&gt;kringe&lt;/b&gt; skep/wysig.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identiteite&lt;/b&gt; word gebruik om jou data veilig te identifiseer: boodskappe in kletskamers, forum- en kanaalplasings onderteken,   terugvoer ontvang met die ingeboude Retroshare-e-posstelsel, kommentaar plaas   na kanaalplasings, klets met veilige tonnels, ens.&lt;/p&gt;&lt;p&gt;Identiteite kan opsioneel deur jou Retroshare-nodus se sertifikaat &lt;b&gt;onderteken&lt;/b&gt; word.   Ondertekende identiteite is makliker om te vertrou, maar word maklik aan jou nodus se IP-adres gekoppel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonieme identiteite&lt;/b&gt; laat jou toe om anoniem met ander gebruikers te kommunikeer. Hulle kan nie   vervals word nie, maar niemand kan bewys wie werklik &apos;n gegewe identiteit besit nie.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Kringe&lt;/b&gt; is groepe identiteite (anoniem of onderteken) wat op &apos;n afstand oor die netwerk gedeel word. Hulle kan   gebruik word om die sigbaarheid van forums, kanale, ens. te beperk. &lt;/p&gt;&lt;p&gt;&apos;n &lt;b&gt;Kring&lt;/b&gt; kan tot &apos;n ander kring beperk word, en sodoende sy sigbaarheid tot lede van daardie kring beperk,   of selfs selfbeperk wees, wat beteken dat dit slegs vir genooide lede sigbaar is.&lt;/p&gt;</translation></message>
     <message>
         <location line="+298"></location>
         <source>Other circles</source>
@@ -10731,7 +10731,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+32"></location>
         <source>&lt;b&gt;[No record in current session]&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;b&gt;[No record in current session]&lt;/b&gt;</translation></message>
+        <translation>&lt;b&gt;[Geen rekord in huidige sessie nie]&lt;/b&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>Channels</source>
@@ -10739,7 +10739,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+1"></location>
         <source>Forums</source>
-        <translation type="unfinished">Forums</translation>
+        <translation>Forums</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -10808,7 +10808,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+47"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -10857,11 +10857,11 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+0"></location>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Dit word nie aanbeveel om &apos;n boodskap aan meer as 20 mense gelyktydig te stuur nie. Grootskaalse verspreiding van data (insluitend vriendeuitnodigings) word baie doeltreffender deur forums hanteer. Klik OK om in elk geval voort te gaan.&lt;/p&gt;</translation></message>
     <message>
         <location line="+18"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Hallo,&lt;br&gt;Ek wil graag op RetroShare met jou vriende wees.&lt;br&gt;</translation></message>
     <message>
         <location filename="../gui/Identity/IdDialog.ui" line="-602"></location>
         <location line="+358"></location>
@@ -10952,7 +10952,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="-81"></location>
         <source>PGP Hash</source>
-        <translation type="unfinished">PGP Hash</translation>
+        <translation>PGP-hash</translation>
     </message>
     <message>
         <location line="+74"></location>
@@ -11091,7 +11091,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
         <location line="+14"></location>
         <location line="+23"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-65"></location>
@@ -11100,7 +11100,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
         <location line="+14"></location>
         <location line="+14"></location>
         <source>RM</source>
-        <translation type="unfinished">RM</translation>
+        <translation>RM</translation>
     </message>
     <message>
         <location line="+23"></location>
@@ -11145,12 +11145,12 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+25"></location>
         <source>KeyId</source>
-        <translation type="unfinished">KeyId</translation>
+        <translation>Sleutel-ID</translation>
     </message>
     <message>
         <location line="+22"></location>
         <source>GXSId</source>
-        <translation type="unfinished">GXSId</translation>
+        <translation>GXSId</translation>
     </message>
     <message>
         <location line="+75"></location>
@@ -11160,7 +11160,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
         <location line="+3"></location>
         <location line="+41"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -11274,12 +11274,12 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="-21"></location>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <location line="+28"></location>
         <source>127.0.0.1</source>
-        <translation type="unfinished">127.0.0.1</translation>
+        <translation>127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"></location>
@@ -11288,7 +11288,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens moet geskryf word as &amp;quot;gebruiker:wagwoord&amp;quot; waar beide gebruiker en wagwoord alfanumeriese stringe is.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Add</source>
@@ -11316,7 +11316,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you're doing, you shouldn't need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you're doing, you shouldn't need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webkoppelvlak&lt;/h1&gt;       &lt;p&gt;Retroshare bied &apos;n JSON API wat ander sagteware toelaat om met sy kern te kommunikeer deur token-beheerde HTTP-versoeke na http://localhost:[port].         Raadpleeg asseblief die Retroshare-dokumentasie oor hoe om hierdie funksie te gebruik. &lt;/p&gt;        &lt;p&gt;Tensy jy weet wat jy doen, behoort jy niks op hierdie bladsy te verander nie.        Die webkoppelvlak sal byvoorbeeld outomaties sy eie token by die JSON API registreer, wat sigbaar sal wees         in die lys van geverifieerde tokens nadat jy dit geaktiveer het.&lt;/p&gt;</translation></message>
 </context>
 <context>
     <name>LocalSharedFilesDialog</name>
@@ -11389,7 +11389,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+5"></location>
         <source>SMPlayer</source>
-        <translation type="unfinished">SMPlayer</translation>
+        <translation>SMPlayer</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -11417,7 +11417,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
         <location line="+4"></location>
         <location line="+87"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="-83"></location>
@@ -11445,7 +11445,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
         <location line="+3"></location>
         <location line="+59"></location>
         <source>Help</source>
-        <translation type="unfinished">Help</translation>
+        <translation>Hulp</translation>
     </message>
     <message>
         <location line="-57"></location>
@@ -11463,7 +11463,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+5"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -11639,7 +11639,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+32"></location>
         <source>Tags:</source>
-        <translation type="unfinished">Tags:</translation>
+        <translation>Etikette:</translation>
     </message>
     <message>
         <location line="-82"></location>
@@ -11677,7 +11677,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+65"></location>
@@ -11754,7 +11754,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+312"></location>
         <source>Hello,&lt;br&gt;I recommend a good friend of mine; you can trust them too when you trust me. &lt;br&gt;</source>
-        <translation type="unfinished">Hello,&lt;br&gt;I recommend a good friend of mine; you can trust them too when you trust me. &lt;br&gt;</translation></message>
+        <translation>Hallo,&lt;br&gt;Ek beveel &apos;n goeie vriend van my aan; jy kan hulle ook vertrou as jy my vertrou. &lt;br&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <source>You have a friend recommendation</source>
@@ -11770,7 +11770,7 @@ Dit kan nie ongedaan gemaak word nie.</translation></message>
     <message>
         <location line="+16"></location>
         <source>Hi %1,&lt;br&gt;&lt;br&gt;%2 wants to be friends with you on RetroShare.&lt;br&gt;&lt;br&gt;Respond now:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Thanks,&lt;br&gt;The RetroShare Team</source>
-        <translation type="unfinished">Hi %1,&lt;br&gt;&lt;br&gt;%2 wants to be friends with you on RetroShare.&lt;br&gt;&lt;br&gt;Respond now:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Thanks,&lt;br&gt;The RetroShare Team</translation></message>
+        <translation>Hallo %1,&lt;br&gt;&lt;br&gt;%2 wil graag op RetroShare met jou vriende wees.&lt;br&gt;&lt;br&gt;Reageer nou:&lt;br&gt;%3&lt;br&gt;&lt;br&gt;Dankie,&lt;br&gt;Die RetroShare-span</translation></message>
     <message>
         <location line="+12"></location>
         <location line="+1813"></location>
@@ -11829,7 +11829,7 @@ Wil jy boodskap in konsepboks stoor?</translation></message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="-507"></location>
         <location line="+508"></location>
         <source>Cc</source>
-        <translation type="unfinished">Cc</translation>
+        <translation>Cc</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="-505"></location>
@@ -11846,19 +11846,19 @@ Wil jy boodskap in konsepboks stoor?</translation></message>
     <message>
         <location line="+166"></location>
         <source>Re:</source>
-        <translation type="unfinished">Re:</translation>
+        <translation>Re:</translation>
     </message>
     <message>
         <location line="+7"></location>
         <source>Fwd:</source>
-        <translation type="unfinished">Fwd:</translation>
+        <translation>Fwd:</translation>
     </message>
     <message>
         <location line="+31"></location>
         <location line="+134"></location>
         <location line="+52"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-186"></location>
@@ -11872,7 +11872,7 @@ Wil jy boodskap in konsepboks stoor?</translation></message>
         <location filename="../gui/msgs/MessageComposer.ui" line="+26"></location>
         <location filename="../gui/msgs/MessageComposer.cpp" line="+112"></location>
         <source>Bcc</source>
-        <translation type="unfinished">Bcc</translation>
+        <translation>Bcc</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageComposer.cpp" line="+37"></location>
@@ -11925,12 +11925,12 @@ Wil jy boodskap in konsepboks stoor?</translation></message>
     <message>
         <location line="+3"></location>
         <source>&amp;Redo</source>
-        <translation type="unfinished">&amp;Redo</translation>
+        <translation>&amp;Herdoen</translation>
     </message>
     <message>
         <location line="+4"></location>
         <source>Cu&amp;t</source>
-        <translation type="unfinished">Cu&amp;t</translation>
+        <translation>Kn&amp;ip</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -12010,7 +12010,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+243"></location>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation type="unfinished">Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</translation></message>
+        <translation>Hallo,&lt;br&gt;Ek wil graag op RetroShare met jou vriende wees.&lt;br&gt;</translation></message>
     <message>
         <location line="+8"></location>
         <source>Invite message</source>
@@ -12076,7 +12076,7 @@ Wil jy boodskap stoor?</translation></message>
         <location line="+356"></location>
         <location line="+2276"></location>
         <source>Thanks, &lt;br&gt;</source>
-        <translation type="unfinished">Thanks, &lt;br&gt;</translation></message>
+        <translation>Dankie, &lt;br&gt;</translation></message>
     <message>
         <location line="-1262"></location>
         <source>Distant identity:</source>
@@ -12195,7 +12195,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location filename="../gui/toaster/MessageToaster.cpp" line="+41"></location>
         <source>Sub:</source>
-        <translation type="unfinished">Sub:</translation>
+        <translation>Ond:</translation>
     </message>
 </context>
 <context>
@@ -12246,17 +12246,17 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="-35"></location>
         <source>Cc:</source>
-        <translation type="unfinished">Cc:</translation>
+        <translation>Cc:</translation>
     </message>
     <message>
         <location line="+19"></location>
         <source>Bcc:</source>
-        <translation type="unfinished">Bcc:</translation>
+        <translation>Bcc:</translation>
     </message>
     <message>
         <location line="-51"></location>
         <source>Tags:</source>
-        <translation type="unfinished">Tags:</translation>
+        <translation>Etikette:</translation>
     </message>
     <message>
         <location line="-126"></location>
@@ -12265,7 +12265,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Antwoord almal&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Reply all</source>
@@ -12273,7 +12273,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Stuur gekose boodskap aan&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Forward</source>
@@ -12285,7 +12285,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Meer aksies&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>More</source>
@@ -12310,7 +12310,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -12614,7 +12614,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+65"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people's Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel's owner.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people's Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel's owner.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boodskappe&lt;/h1&gt;&lt;p&gt;Retroshare het sy eie interne e-posstelsel. Jy kan e-posse na/van gekoppelde vriende se nodusse stuur/ontvang.&lt;/p&gt;&lt;p&gt;Dit is ook moontlik om boodskappe aan ander mense se identiteite te stuur met die globale roeteerstelsel. Hierdie boodskappe   is altyd geënkripteer en onderteken, en word deur tussenliggende nodusse aangestuur totdat hulle hul finale bestemming bereik. &lt;/p&gt;&lt;p&gt;Afstandsboodskappe bly in jou Uitboks totdat &apos;n ontvangsbewys ontvang is.&lt;/p&gt;&lt;p&gt;Oor die algemeen kan jy boodskappe gebruik om lêers aan jou vriende aan te beveel deur lêerskakels te plak,   of vriende se nodusse aan ander vriende se nodusse aan te beveel om jou netwerk te versterk, of terugvoer te stuur   aan &apos;n kanaal se eienaar.&lt;/p&gt;</translation></message>
     <message>
         <location line="+268"></location>
         <source>Starred</source>
@@ -12626,7 +12626,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location line="+10"></location>
         <source>Spam</source>
-        <translation type="unfinished">Spam</translation>
+        <translation>Strooipos</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -12735,7 +12735,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location filename="../gui/MessengerWindow.ui" line="+14"></location>
         <source>RetroShare Messenger</source>
-        <translation type="unfinished">RetroShare Messenger</translation>
+        <translation>RetroShare Messenger</translation>
     </message>
     <message>
         <location filename="../gui/MessengerWindow.cpp" line="+132"></location>
@@ -12846,7 +12846,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location filename="../gui/statusbar/natstatus.cpp" line="+37"></location>
         <source>&lt;strong&gt;NAT:&lt;/strong&gt;</source>
-        <translation type="unfinished">&lt;strong&gt;NAT:&lt;/strong&gt;</translation></message>
+        <translation>&lt;strong&gt;NAT:&lt;/strong&gt;</translation></message>
     <message>
         <location line="+30"></location>
         <source>Network Status Unknown</source>
@@ -12896,7 +12896,7 @@ Wil jy boodskap stoor?</translation></message>
     <message>
         <location filename="../gui/NetworkDialog.ui" line="+19"></location>
         <source>Filter:</source>
-        <translation type="unfinished">Filter:</translation>
+        <translation>Filter:</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -13059,7 +13059,7 @@ Gerapporteerde fout:</translation></message>
     <message>
         <location line="+8"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -13105,7 +13105,7 @@ Gerapporteerde fout:</translation></message>
     <message>
         <location line="+173"></location>
         <source>ID</source>
-        <translation type="unfinished">ID</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location line="-145"></location>
@@ -13122,7 +13122,7 @@ Gerapporteerde fout:</translation></message>
     <message>
         <location line="+7"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+255"></location>
@@ -13135,7 +13135,7 @@ Gerapporteerde fout:</translation></message>
     <message>
         <location line="+4"></location>
         <source>Node</source>
-        <translation type="unfinished">Node</translation>
+        <translation>Nodus</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -13314,7 +13314,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+23"></location>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -13346,7 +13346,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+11"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who's trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who's trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Aktiwiteitsvoer&lt;/h1&gt;&lt;p&gt;Die Aktiwiteitsvoer vertoon die jongste gebeure op jou netwerk, gesorteer volgens die tyd wat jy dit ontvang het.   Dit gee jou &apos;n opsomming van jou vriende se aktiwiteit.   Jy kan kies watter gebeure om te wys deur op &lt;b&gt;Opsies&lt;/b&gt; te druk. &lt;/p&gt;&lt;p&gt;Die verskillende gebeure wat gewys word, is:   &lt;ul&gt;    &lt;li&gt;Verbindingspogings (nuttig om met nuwe mense vriende te maak en te beheer wie probeer om jou te bereik)&lt;/li&gt;    &lt;li&gt;Kanaal-, forum- en bordplasings&lt;/li&gt;    &lt;li&gt;Kringlidmaatskapversoeke en -uitnodigings&lt;/li&gt;    &lt;li&gt;Nuwe kanale, forums en borde waarop jy kan inteken&lt;/li&gt;    &lt;li&gt;Kanaal- en bordkommentaar&lt;/li&gt;    &lt;li&gt;Nuwe posboodskappe&lt;/li&gt;    &lt;li&gt;Privaat boodskappe van jou vriende&lt;/li&gt;    &lt;li&gt;Nuwe Wire-pulse en vermeldings&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"></location>
         <source>Activity</source>
@@ -13384,7 +13384,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"></location>
         <source>Forums</source>
-        <translation type="unfinished">Forums</translation>
+        <translation>Forums</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -13393,7 +13393,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"></location>
         <source>Blogs</source>
-        <translation type="unfinished">Blogs</translation>
+        <translation>Blogs</translation>
     </message>
     <message>
         <location line="+56"></location>
@@ -13420,7 +13420,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+16"></location>
         <source>Friend Connect</source>
-        <translation type="unfinished">Friend Connect</translation>
+        <translation>Vriend koppel</translation>
     </message>
     <message>
         <location line="-111"></location>
@@ -13515,7 +13515,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+88"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kennisgewings&lt;/h1&gt; 		  &lt;p&gt;Retroshare sal jou in kennis stel oor wat in jou netwerk gebeur.         		  Afhangend van jou gebruik, wil jy dalk sommige van die kennisgewings aktiveer of deaktiveer.    		  Hierdie bladsy is presies daarvoor ontwerp!&lt;/p&gt;                        		  </translation></message>
     <message>
         <location line="+125"></location>
         <source>Top Left</source>
@@ -13547,7 +13547,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+229"></location>
         <source>Systray</source>
-        <translation type="unfinished">Systray</translation>
+        <translation>Stelselbalk</translation>
     </message>
 </context>
 <context>
@@ -13588,7 +13588,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"></location>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Waarskuwing: Hierdie bedryfsmodus deaktiveer die tonneldiens. Dit beteken dat jy nie afstandsklets kan gebruik of lêers anoniem kan aflaai nie, en die posdiens sal stadiger wees.&lt;/p&gt;&lt;p&gt;Hierdie toestand sal ná herbegin gestoor word, moet dus nie vergeet dat jy dit verander het nie!&lt;/p&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <location line="+5"></location>
@@ -13627,7 +13627,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you're dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you're dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die PGP-sleutel se vingerafdruk is &apos;n — kwansuis onvervalsbare — kenmerk van die PGP-sleutel. Om seker te maak dat jy met die regte sleutel te doen het, vergelyk die vingerafdrukke.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+85"></location>
         <source>Trust level:</source>
@@ -13635,7 +13635,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-61"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The trust level is an optional and local parameter that you can set in order to remember your option about a given PGP key. It is not used whatsoever to authorize connections. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The trust level is an optional and local parameter that you can set in order to remember your option about a given PGP key. It is not used whatsoever to authorize connections. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die vertrouensvlak is &apos;n opsionele en plaaslike parameter wat jy kan stel om jou mening oor &apos;n gegewe PGP-sleutel te onthou. Dit word glad nie gebruik om verbindings te magtig nie. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Unset</source>
@@ -13667,7 +13667,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="-15"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. The signatures below cryptographically attest that owners of the listed keys recognise the current PGP key as authentic.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Om &apos;n vriend se sleutel te onderteken is &apos;n manier om jou vertroue in hierdie vriend aan jou ander vriende te toon. Die handtekeninge hieronder bevestig kriptografies dat die eienaars van die gelyste sleutels die huidige PGP-sleutel as eg erken.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-144"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -13675,11 +13675,11 @@ at least one peer was not added to a group</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
 &lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="justify" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:10pt;"&gt;Signing a friend's key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Om &apos;n vriend se sleutel te onderteken is &apos;n manier om jou vertroue in hierdie vriend aan jou ander vriende te toon. Dit help hulle besluit of hulle verbindings van daardie sleutel op grond van jou vertroue moet toelaat. Om &apos;n sleutel te onderteken is heeltemal opsioneel en kan nie ongedaan gemaak word nie, doen dit dus verstandig.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Sign this key</source>
@@ -13703,7 +13703,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here if you want to refuse connections to nodes authenticated by this key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here if you want to refuse connections to nodes authenticated by this key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik hier as jy verbindings met nodusse wat deur hierdie sleutel geverifieer is, wil weier.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Deny connections</source>
@@ -13711,7 +13711,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Klik hier as jy wil hê jou nodus moet verbindings aanvaar met Retroshare-nodusse wat deur hierdie PGP-sleutel geverifieer is. Dit gebeur outomaties wanneer jy jou Retroshare-sertifikaat met iemand uitruil. Om vriende te maak, is dit beter om sertifikate uit te ruil as om verbindings van &apos;n gegewe sleutel te aanvaar, aangesien die sertifikaat ook nuttige verbindingsinligting bevat (IP, DNS, SSL-ID&apos;s, ens.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Accept connections</source>
@@ -13723,7 +13723,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button will toggle the inclusion of signatures in the ascii display of the PGP key. See the comments about signatures in the other tab. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button will toggle the inclusion of signatures in the ascii display of the PGP key. See the comments about signatures in the other tab. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie knoppie skakel die insluiting van handtekeninge in die ascii-vertoning van die PGP-sleutel aan of af. Sien die opmerkings oor handtekeninge in die ander oortjie. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Include signatures</source>
@@ -13731,7 +13731,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align="justify"&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you're downloading the file.&lt;/p&gt;&lt;p align="justify"&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend's file list. This setting is applied to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare kontroleer gereeld jou vriende se lêerlyste vir blaaibare lêers wat by jou oordragte pas, om &apos;n direkte oordrag te begin. In hierdie geval weet jou vriend dat jy die lêer aflaai.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Om dit slegs vir hierdie vriend te verhoed, ontmerk hierdie blokkie. Jy kan steeds &apos;n direkte oordrag doen as jy uitdruklik daarvoor vra, bv. deur van jou vriend se lêerlys af te laai. Hierdie instelling geld vir alle liggings van dieselfde nodus.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Use as direct source, when available</source>
@@ -13739,7 +13739,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie opsie laat jou toe om outomaties &apos;n lêer af te laai wat aanbeveel word in &apos;n boodskap wat van hierdie profiel kom (bv. wanneer die boodskap se outeur &apos;n ondertekende identiteit is wat aan hierdie profiel behoort). Dit kan byvoorbeeld gebruik word om lêers tussen jou eie nodusse te stuur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Auto-download recommended files from this node</source>
@@ -13747,7 +13747,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Peers that have this option cannot connect if their connection address is not in the whitelist. This protects you from traffic forwarding attacks. When used, rejected peers will be reported by &amp;quot;security feed items&amp;quot; in the News Feed section. From there, you can whitelist/blacklist their IP. Applies to all locations of the same node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Eweknieë met hierdie opsie kan nie koppel as hul verbindingsadres nie op die witlys is nie. Dit beskerm jou teen verkeer-aanstuuraanvalle. Wanneer dit gebruik word, sal geweierde eweknieë as &amp;quot;sekuriteitsitems&amp;quot; in die Nuusvoer-afdeling aangemeld word. Van daar af kan jy hul IP op die wit-/swartlys plaas. Geld vir alle liggings van dieselfde nodus.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Require white list clearance</source>
@@ -13771,7 +13771,7 @@ p, li { white-space: pre-wrap; }
         <location line="+142"></location>
         <location line="+40"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-181"></location>
@@ -13824,7 +13824,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+47"></location>
         <source>&lt;p&gt;This PGP key (ID=</source>
-        <translation type="unfinished">&lt;p&gt;This PGP key (ID=</translation></message>
+        <translation>&lt;p&gt;Hierdie PGP-sleutel (ID=</translation></message>
     <message>
         <location line="+4"></location>
         <source>You have chosen to accept connections from Retroshare nodes signed by this key.</source>
@@ -13930,7 +13930,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+20"></location>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -14074,7 +14074,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+6"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enigiemand in jou kontaklys sal outomaties &apos;n positiewe mening hê indien nie gestel nie. Dit laat toe om die reputasie van gebruikte nodusse outomaties te verhoog. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>use "positive" as the default opinion for contacts (instead of neutral)</source>
@@ -14090,11 +14090,11 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wanneer &apos;n identiteit meer negatiewe as positiewe stemme ontvang, verander dit van &amp;quot;Neutraal&amp;quot; na &amp;quot;Negatief (volgens jou vriende)&amp;quot;. By verstek is &apos;n verskil van een stem genoeg, maar jy kan dit moeiliker maak deur hier &apos;n hoër getal te kies.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more positive votes than negative votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Positive (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more positive votes than negative votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Positive (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wanneer &apos;n identiteit meer positiewe as negatiewe stemme ontvang, verander dit van &amp;quot;Neutraal&amp;quot; na &amp;quot;Positief (volgens jou vriende)&amp;quot;. By verstek is &apos;n verskil van een stem genoeg, maar jy kan dit moeiliker maak deur hier &apos;n hoër getal te kies.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <source>Difference in votes (+/-) to rate an ID positively:</source>
@@ -14110,7 +14110,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Banned identities are not stamped and therefore lose activity. They get deleted automatically after a finit period of time.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Banned identities are not stamped and therefore lose activity. They get deleted automatically after a finit period of time.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verbanne identiteite word nie van &apos;n tydstempel voorsien nie en verloor dus aktiwiteit. Hulle word outomaties ná &apos;n bepaalde tydperk geskrap.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <location line="+16"></location>
@@ -14120,7 +14120,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="-3"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;In order to prevent deleted banned IDs to come back because they are used in e.g. forums or channels, banned identities are kept in a list for some time. After that, they are &amp;quot;cleared&amp;quot; from the banning list, and will be downloaded again as unbanned if used in forus, chat rooms, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;In order to prevent deleted banned IDs to come back because they are used in e.g. forums or channels, banned identities are kept in a list for some time. After that, they are &amp;quot;cleared&amp;quot; from the banning list, and will be downloaded again as unbanned if used in forus, chat rooms, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Om te verhoed dat geskrapte verbanne ID&apos;s terugkom omdat hulle bv. in forums of kanale gebruik word, word verbanne identiteite vir &apos;n tyd lank in &apos;n lys gehou. Daarna word hulle uit die verbanlys &amp;quot;verwyder&amp;quot;, en sal weer as nie-verbanne afgelaai word as hulle in forums, kletskamers, ens. gebruik word.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PhotoDialog</name>
@@ -14131,7 +14131,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+86"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-52"></location>
@@ -14144,22 +14144,22 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+12"></location>
         <source>50 %</source>
-        <translation type="unfinished">50 %</translation>
+        <translation>50 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>75 %</source>
-        <translation type="unfinished">75 %</translation>
+        <translation>75 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>100 %</source>
-        <translation type="unfinished">100 %</translation>
+        <translation>100 %</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>200 %</source>
-        <translation type="unfinished">200 %</translation>
+        <translation>200 %</translation>
     </message>
     <message>
         <location line="+8"></location>
@@ -14184,12 +14184,12 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="-151"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"></location>
         <source>Album</source>
-        <translation type="unfinished">Album</translation>
+        <translation>Album</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"></location>
@@ -14197,10 +14197,10 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Foto-aansig&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+38"></location>
         <source>Peer</source>
@@ -14243,7 +14243,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>PeerId</source>
-        <translation type="unfinished">PeerId</translation>
+        <translation>Eweknie-ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14321,7 +14321,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+34"></location>
@@ -14330,11 +14330,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photo Title :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Fototitel :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -14342,11 +14342,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Photographer :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Fotograaf :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -14354,11 +14354,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Author :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; font-weight:600;"&gt;Author :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Outeur :&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PhotoShare</name>
@@ -14389,7 +14389,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+65"></location>
         <source>My Albums</source>
-        <translation type="unfinished">My Albums</translation>
+        <translation>My albums</translation>
     </message>
     <message>
         <location line="+31"></location>
@@ -14443,12 +14443,12 @@ versoek om dit te wysig!</translation></message>
     <message>
         <location line="+8"></location>
         <source>320 x 320</source>
-        <translation type="unfinished">320 x 320</translation>
+        <translation>320 x 320</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>640 x 640</source>
-        <translation type="unfinished">640 x 640</translation>
+        <translation>640 x 640</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -14481,7 +14481,7 @@ versoek om dit te wysig!</translation></message>
     <message>
         <location line="+5"></location>
         <source>1 Min</source>
-        <translation type="unfinished">1 Min</translation>
+        <translation>1 min</translation>
     </message>
     <message>
         <location line="+21"></location>
@@ -14534,17 +14534,17 @@ versoek om dit te wysig!</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;&lt;</source>
-        <translation type="unfinished">&lt;&lt;</translation></message>
+        <translation>&lt;&lt;</translation></message>
     <message>
         <location line="+10"></location>
         <location filename="../gui/PhotoShare/PhotoSlideShow.cpp" line="+127"></location>
         <source>Stop</source>
-        <translation type="unfinished">Stop</translation>
+        <translation>Stop</translation>
     </message>
     <message>
         <location line="+7"></location>
         <source>&gt;&gt;</source>
-        <translation type="unfinished">&gt;&gt;</translation>
+        <translation>&gt;&gt;</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -14574,12 +14574,12 @@ versoek om dit te wysig!</translation></message>
         <location line="+121"></location>
         <location line="+12"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-63"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Vorige&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>Posted by</source>
@@ -14599,11 +14599,11 @@ versoek om dit te wysig!</translation></message>
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Volgende&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>&gt;</source>
-        <translation type="unfinished">&gt;</translation>
+        <translation>&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"></location>
@@ -14638,11 +14638,11 @@ versoek om dit te wysig!</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="more"&gt;&lt;span style=" font-size:8pt; text-decoration: underline; color:#0000ff;"&gt;More&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="more"&gt;&lt;span style=" font-size:8pt; text-decoration: underline; color:#0000ff;"&gt;More&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;more&quot;&gt;&lt;span style=&quot; font-size:8pt; text-decoration: underline; color:#0000ff;&quot;&gt;Meer&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <source>Enable this plugin (restart required)</source>
@@ -14782,7 +14782,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/chat/PopupChatWindow.ui" line="+80"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -14906,7 +14906,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -14915,7 +14915,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -14937,7 +14937,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"></location>
         <source>PictureLabel</source>
-        <translation type="unfinished">PictureLabel</translation>
+        <translation>Prentetiket</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCardView.cpp" line="-261"></location>
@@ -14964,7 +14964,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Die outeur van hierdie boodskap (met ID %1) is verban.&lt;/b&gt;</translation></message>
 </context>
 <context>
     <name>PostedCreatePostDialog</name>
@@ -14975,7 +14975,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+86"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -14984,7 +14984,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"></location>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation type="unfinished">Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</translation></message>
+        <translation>Boodskap is te groot.&lt;br /&gt;werklike grootte: %1 grepe, maksimum grootte: %2 grepe.</translation></message>
     <message>
         <location line="+17"></location>
         <source>Error while creating post</source>
@@ -15037,7 +15037,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+3"></location>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation type="unfinished">You already added a link.&lt;br /&gt;Do you want to replace it?</translation></message>
+        <translation>Jy het reeds &apos;n skakel bygevoeg.&lt;br /&gt;Wil jy dit vervang?</translation></message>
     <message>
         <location line="+38"></location>
         <source>No clipboard image found.</source>
@@ -15089,7 +15089,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+69"></location>
         <source>Url</source>
-        <translation type="unfinished">Url</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -15122,7 +15122,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Borde&lt;/h1&gt;&lt;p&gt;Die Borde-diens laat jou toe om prente, blogplasings en internetskakels te deel, wat soos forums en   kanale tussen Retroshare-nodusse versprei&lt;/p&gt;&lt;p&gt;Ingetekende gebruikers kan kommentaar op plasings lewer. &apos;n Bevorderingstelsel gee ook die geleentheid om   belangrike skakels uit te lig.&lt;/p&gt;&lt;p&gt;Daar is geen beperking op watter skakels gedeel word nie. Wees versigtig wanneer jy daarop klik.&lt;/p&gt;&lt;p&gt;Borde word vir %2 dae bewaar en oor die laaste %3 dae gesinchroniseer, tensy jy dit verander.&lt;/p&gt;</translation></message>
     <message>
         <location line="+19"></location>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"></location>
@@ -15189,7 +15189,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+14"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -15238,7 +15238,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="+135"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+370"></location>
@@ -15266,7 +15266,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+18"></location>
         <source>&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation type="unfinished">&lt;p&gt;&lt;font color="#ff0000"&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</translation></message>
+        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Die outeur van hierdie boodskap (met ID %1) is verban.&lt;/b&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>Click to view Picture</source>
@@ -15331,7 +15331,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+49"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-340"></location>
@@ -15351,7 +15351,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Kies sortering&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+13"></location>
         <source>Hot</source>
@@ -15363,7 +15363,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+9"></location>
         <source>Top</source>
-        <translation type="unfinished">Top</translation>
+        <translation>Top</translation>
     </message>
     <message>
         <location line="+30"></location>
@@ -15380,7 +15380,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+14"></location>
         <source>1-10</source>
-        <translation type="unfinished">1-10</translation>
+        <translation>1-10</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -15389,7 +15389,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verstekidentiteit wat gebruik word wanneer gestem word&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+37"></location>
         <source>Board Details</source>
@@ -15401,7 +15401,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+13"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+19"></location>
@@ -15432,16 +15432,16 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+44"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"></location>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Om op die skakels in te teken sal 	                                        beskikbare plasings van jou ingetekende vriende versamel, en die 	                                        skakels sigbaar maak vir alle ander vriende.&lt;/p&gt;&lt;p&gt;Daarna kan jy uitteken via die kontekskieslys van die skakellys aan die linkerkant.&lt;/p&gt;</translation></message>
     <message>
         <location line="+238"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -15490,7 +15490,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+49"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maksimum aantal data-items (insluitend plasings, kommentaar, stemme) oor vriende se nodusse.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Items (at friends):</source>
@@ -15498,7 +15498,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+118"></location>
         <source>0</source>
-        <translation type="unfinished">0</translation>
+        <translation>0</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -15526,7 +15526,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+91"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-137"></location>
@@ -15551,7 +15551,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-family:'-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol'; font-size:14pt; color:#24292e; background-color:#ffffff;"&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Kies sortering&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>New</source>
@@ -15559,7 +15559,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+9"></location>
         <source>Top</source>
-        <translation type="unfinished">Top</translation>
+        <translation>Top</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -15580,7 +15580,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+14"></location>
         <source>1-10</source>
-        <translation type="unfinished">1-10</translation>
+        <translation>1-10</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -15589,7 +15589,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verstekidentiteit wat gebruik word wanneer gestem word&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"></location>
         <source>No files in this post, or no post selected</source>
@@ -15754,7 +15754,7 @@ Gebruik asseblief eerder 'n kleiner geanimeerde prent of 'n statiese prent.</tra
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"></location>
         <source>Board Post</source>
-        <translation type="unfinished">Board Post</translation>
+        <translation>Bordplasing</translation>
     </message>
     <message>
         <location line="+18"></location>
@@ -15898,15 +15898,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Select a Retroshare node key from the list below to be used on another computer, and press &amp;quot;Export selected key.&amp;quot;&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Ubuntu'; font-size:11pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Ubuntu'; font-size:11pt;"&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Kies &apos;n Retroshare-nodussleutel uit die lys hieronder om op &apos;n ander rekenaar te gebruik, en druk &amp;quot;Voer gekose sleutel uit.&amp;quot;&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Om &apos;n nuwe ligging op &apos;n ander rekenaar te skep,  kies die identiteitsbestuurder in die aanmeldvenster. Van daar af kan jy die sleutellêer invoer en &apos;n nuwe ligging vir daardie sleutel skep. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Om &apos;n nuwe nodus met dieselfde sleutel te skep, laat jou vriende se nodusse toe om jou outomaties te aanvaar.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>Name</source>
@@ -15918,7 +15918,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>GID</source>
-        <translation type="unfinished">GID</translation>
+        <translation>GID</translation>
     </message>
     <message>
         <location filename="../gui/profile/ProfileManager.cpp" line="+16"></location>
@@ -16021,11 +16021,11 @@ en gebruik die invoer-knoppie om dit te laai</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:600; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:16pt; vertical-align:sub;"&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans Serif'; font-size:9pt; font-weight:600; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:16pt; vertical-align:sub;"&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profiel&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+24"></location>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"></location>
@@ -16050,7 +16050,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+26"></location>
@@ -16083,7 +16083,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -16161,7 +16161,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/profile/ProfileWidget.cpp" line="+98"></location>
         <location line="+10"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-9"></location>
@@ -16185,7 +16185,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>URL</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location line="-308"></location>
@@ -16194,7 +16194,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-25"></location>
         <source>IDLabel</source>
-        <translation type="unfinished">IDLabel</translation>
+        <translation>ID-etiket</translation>
     </message>
     <message>
         <location line="-7"></location>
@@ -16329,7 +16329,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"></location>
         <source>icn</source>
-        <translation type="unfinished">icn</translation>
+        <translation>icn</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -16344,7 +16344,7 @@ p, li { white-space: pre-wrap; }
         <location line="+54"></location>
         <location line="+54"></location>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"></location>
@@ -16353,7 +16353,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+54"></location>
         <source>LIKE</source>
-        <translation type="unfinished">LIKE</translation>
+        <translation>HOU VAN</translation>
     </message>
     <message>
         <location line="+54"></location>
@@ -16371,11 +16371,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+56"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+15"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>Toggle Message Read Status</source>
@@ -16387,15 +16387,15 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  13 Apr ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kop&lt;/p&gt;&lt;p&gt;Foto&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+99"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Antwoord aan @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>PulseTopLevel</name>
@@ -16418,20 +16418,20 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+86"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+96"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kop&lt;/p&gt;&lt;p&gt;Foto&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-106"></location>
         <source>open Group</source>
@@ -16451,28 +16451,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Apr 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+47"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Antwoorde&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Herpublikasies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Hou van&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>REPLY</source>
@@ -16482,7 +16482,7 @@ p, li { white-space: pre-wrap; }
         <location line="+54"></location>
         <location line="+54"></location>
         <source>1</source>
-        <translation type="unfinished">1</translation>
+        <translation>1</translation>
     </message>
     <message>
         <location line="-71"></location>
@@ -16491,7 +16491,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+54"></location>
         <source>LIKE</source>
-        <translation type="unfinished">LIKE</translation>
+        <translation>HOU VAN</translation>
     </message>
     <message>
         <location line="+54"></location>
@@ -16515,15 +16515,15 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+85"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#555753;"&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-35"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+157"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Apr 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-38"></location>
         <source>Location</source>
@@ -16545,40 +16545,40 @@ p, li { white-space: pre-wrap; }
         <location line="+34"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-61"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulse&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Antwoorde&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Herpublikasies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Hou van&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+27"></location>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-27"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Volg&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" color:#2e3436;"&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Volgelinge&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+83"></location>
         <source>FOLLOW</source>
@@ -16755,7 +16755,7 @@ and open the Make Friend Wizard.</translation>
     <message>
         <location line="+185"></location>
         <source>%1 (%2)</source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation>%1 (%2)</translation>
     </message>
     <message>
         <location line="+23"></location>
@@ -16793,8 +16793,8 @@ and open the Make Friend Wizard.</translation>
         <location line="+4"></location>
         <source>Warning: forbidden characters found in filenames. 
 Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by '_'.</source>
-        <translation type="unfinished">Warning: forbidden characters found in filenames. 
-Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by '_'.</translation></message>
+        <translation>Waarskuwing: verbode karakters in lêername gevind. 
+Karakters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; sal deur &apos;_&apos; vervang word.</translation></message>
     <message>
         <location line="+3"></location>
         <source>Result</source>
@@ -16827,16 +16827,16 @@ Characters &lt;b&gt;",|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replaced by 
     <message>
         <location line="+52"></location>
         <source>This version of RetroShare is using OpenPGP-SDK. As a side effect, it's not using the system shared PGP keyring, but has it's own keyring shared by all RetroShare instances. &lt;br&gt;&lt;br&gt;You do not appear to have such a keyring, although PGP keys are mentioned by existing RetroShare accounts, probably because you just changed to this new version of the software.</source>
-        <translation type="unfinished">This version of RetroShare is using OpenPGP-SDK. As a side effect, it's not using the system shared PGP keyring, but has it's own keyring shared by all RetroShare instances. &lt;br&gt;&lt;br&gt;You do not appear to have such a keyring, although PGP keys are mentioned by existing RetroShare accounts, probably because you just changed to this new version of the software.</translation></message>
+        <translation>Hierdie weergawe van RetroShare gebruik OpenPGP-SDK. As &apos;n newe-effek gebruik dit nie die stelsel se gedeelde PGP-sleutelring nie, maar het sy eie sleutelring wat deur alle RetroShare-instansies gedeel word. &lt;br&gt;&lt;br&gt;Dit lyk nie of jy so &apos;n sleutelring het nie, hoewel PGP-sleutels deur bestaande RetroShare-rekeninge genoem word, waarskynlik omdat jy pas na hierdie nuwe weergawe van die sagteware oorgeskakel het.</translation></message>
     <message>
         <location line="+1"></location>
         <source>Choose between:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ok&lt;/b&gt; to copy the existing keyring from gnupg (safest bet), or &lt;/li&gt;&lt;li&gt;&lt;b&gt;Close without saving&lt;/b&gt; to start fresh with an empty keyring (you will be asked to create a new PGP key to work with RetroShare, or import a previously saved pgp keypair). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Cancel&lt;/b&gt; to quit and forge a keyring by yourself (needs some PGP skills)&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation type="unfinished">Choose between:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;Ok&lt;/b&gt; to copy the existing keyring from gnupg (safest bet), or &lt;/li&gt;&lt;li&gt;&lt;b&gt;Close without saving&lt;/b&gt; to start fresh with an empty keyring (you will be asked to create a new PGP key to work with RetroShare, or import a previously saved pgp keypair). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Cancel&lt;/b&gt; to quit and forge a keyring by yourself (needs some PGP skills)&lt;/li&gt;&lt;/ul&gt;</translation></message>
+        <translation>Kies tussen:&lt;br&gt;&lt;ul&gt;&lt;li&gt;&lt;b&gt;OK&lt;/b&gt; om die bestaande sleutelring van gnupg te kopieer (veiligste keuse), of &lt;/li&gt;&lt;li&gt;&lt;b&gt;Maak toe sonder om te stoor&lt;/b&gt; om vars te begin met &apos;n leë sleutelring (jy sal gevra word om &apos;n nuwe PGP-sleutel te skep om met RetroShare te werk, of &apos;n voorheen gestoorde pgp-sleutelpaar in te voer). &lt;/li&gt;&lt;li&gt;&lt;b&gt;Kanselleer&lt;/b&gt; om op te hou en self &apos;n sleutelring te maak (vereis &apos;n bietjie PGP-kennis)&lt;/li&gt;&lt;/ul&gt;</translation></message>
     <message>
         <location line="+33"></location>
         <location line="+90"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-83"></location>
@@ -16961,7 +16961,7 @@ Die fout aangemeld is:"</translation></message>
     <message>
         <location line="+1"></location>
         <source>TR dn</source>
-        <translation type="unfinished">TR dn</translation>
+        <translation>TR af</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -16970,7 +16970,7 @@ Die fout aangemeld is:"</translation></message>
     <message>
         <location line="+1"></location>
         <source>Data dn</source>
-        <translation type="unfinished">Data dn</translation>
+        <translation>Data af</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17244,7 +17244,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"></location>
         <source>Node</source>
-        <translation type="unfinished">Node</translation>
+        <translation>Nodus</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17254,12 +17254,12 @@ Security: no anonymous IDs</source>
         <location line="+1"></location>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"></location>
         <source>NXS</source>
-        <translation type="unfinished">NXS</translation>
+        <translation>NXS</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17272,17 +17272,17 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"></location>
         <source>GXS Wiki</source>
-        <translation type="unfinished">GXS Wiki</translation>
+        <translation>GXS-wiki</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>GXS TheWire</source>
-        <translation type="unfinished">GXS TheWire</translation>
+        <translation>GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>Forums</source>
-        <translation type="unfinished">Forums</translation>
+        <translation>Forums</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17311,7 +17311,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"></location>
         <source>JSon API</source>
-        <translation type="unfinished">JSon API</translation>
+        <translation>JSON API</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -17420,7 +17420,7 @@ Security: no anonymous IDs</source>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"></location>
         <source>Idle</source>
-        <translation type="unfinished">Idle</translation>
+        <translation>Ledig</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -17526,23 +17526,23 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Choose which files you share.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Get started using RetroShare.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;Welcome to RetroShare!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This QuickStart wizard can help you configure your RetroShare in a few simple steps.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;If you're a more advanced user, you can access the full range of RetroShare's options via the ToolBar. Click Exit to close the wizard at any time.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This wizard will assist you to:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Tell RetroShare about your internet connection.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Choose which files you share.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;    &lt;/span&gt;&lt;img src=":/images/list_bullet_arrow.png" /&gt;&lt;span style=" font-size:8pt;"&gt;  Get started using RetroShare.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Welkom by RetroShare!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Hierdie Vinnige-begin-assistent kan jou help om RetroShare in &apos;n paar eenvoudige stappe op te stel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;As jy &apos;n meer gevorderde gebruiker is, kan jy al RetroShare se opsies via die nutsbalk bereik. Klik Verlaat om die assistent enige tyd toe te maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Hierdie assistent sal jou help om:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  RetroShare van jou internetverbinding te vertel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  Te kies watter lêers jy deel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;    &lt;/span&gt;&lt;img src=&quot;:/images/list_bullet_arrow.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;  RetroShare te begin gebruik.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+66"></location>
         <location line="+271"></location>
@@ -17595,7 +17595,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Firewalled</source>
-        <translation type="unfinished">Firewalled</translation>
+        <translation>Agter brandmuur</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -17630,7 +17630,7 @@ p, li { white-space: pre-wrap; }
         <location line="+161"></location>
         <location line="+255"></location>
         <source>&lt; Back</source>
-        <translation type="unfinished">&lt; Back</translation></message>
+        <translation>&lt; Terug</translation></message>
     <message>
         <location line="-493"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17641,14 +17641,14 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory:&lt;/span&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;This is a list of shared folders . You can add and remove folders using the button on the left. When you add a new folder, initially all file in that folder are shared.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory:&lt;/span&gt;&lt;span style=" font-size:8pt;"&gt; &lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Dit is &apos;n lys van gedeelde vouers. Jy kan vouers byvoeg en verwyder met die knoppie aan die linkerkant. Wanneer jy &apos;n nuwe vouer byvoeg, word aanvanklik alle lêers in daardie vouer gedeel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;Jy kan deelvlae afsonderlik vir elke gedeelde vouer instel:&lt;/span&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Blaaibaar deur vriende&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;: jou direkte vriende kan deur die lêers blaai.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;Anoniem gedeel&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;: enigiemand kan die lêers deur anonieme tonnels aflaai.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+50"></location>
         <location filename="../gui/QuickStartWizard2.ui" line="-153"></location>
@@ -17705,13 +17705,13 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Enjoy using RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'DejaVu Sans'; font-size:10pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:8pt;"&gt;Enjoy using RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;DejaVu Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Geniet RetroShare!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+16"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17722,14 +17722,14 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;These settings configure how and when RetroShare starts .&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;Just one more step! You're almost done configuring RetroShare to work with your computer.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt;"&gt;These settings configure how and when RetroShare starts .&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Net nog een stap! Jy is amper klaar om RetroShare op te stel om met jou rekenaar te werk.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt;Hierdie instellings bepaal hoe en wanneer RetroShare begin.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:8pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+22"></location>
         <source>Do not show a message when Closing RetroShare</source>
@@ -17824,35 +17824,35 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
 &lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://www.retroshare.org"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt; text-decoration: underline; color:#0000ff;"&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Welcome to RetroShare.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;The QuickStart wizard helps you get started with RetroShare.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;This Wizard helps you &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add Friends&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; and &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Add Shared Folders&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:13pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You can restart the Wizard at anytime from the Toolbar.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Click Exit to close the wizard at any time.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Help I don't know what I'm doing! Someone just sent me a link...&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Firstly, &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Don't Panic... &lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare is easy to use. Most things are handled automatically for you.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare is a &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Secure Social Network&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; which allows you to privately share stuff with your friends. &lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Follow the Instructions on each page of this wizard to setup Retroshare. (Click the &amp;quot;Next&amp;quot; Button!)&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Retroshare References&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://www.retroshare.org"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:13pt; text-decoration: underline; color:#0000ff;"&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Welkom by RetroShare.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Geen vrae, geen beperkings, suiwer privaatheid. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Die Vinnige-begin-assistent help jou om met RetroShare te begin.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Hierdie assistent help jou om &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Vriende by te voeg&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; en &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Gedeelde vouers by te voeg&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jy kan die assistent enige tyd vanaf die nutsbalk herbegin.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Klik Verlaat om die assistent enige tyd toe te maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Help! Ek weet nie wat ek doen nie! Iemand het pas vir my &apos;n skakel gestuur...&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Eerstens, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;moenie paniekerig raak nie... &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare is maklik om te gebruik. Die meeste dinge word outomaties vir jou hanteer.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare is &apos;n &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;veilige sosiale netwerk&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; wat jou toelaat om dinge privaat met jou vriende te deel. &lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Volg die instruksies op elke bladsy van hierdie assistent om Retroshare op te stel. (Klik die &amp;quot;Volgende&amp;quot;-knoppie!)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retroshare-verwysings&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jy sal meer inligting oor Retroshare op die volgende webblaaie vind:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Amptelike Retroshare-webwerf&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+133"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17881,32 +17881,32 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Invite Your Friends To Retroshare&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Increasing your number of friends makes Retroshare a more powerful tool. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Each person provides a some content, &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;together with Retroshare&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; you form a &lt;/span&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;secure social network.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;How do I invite with Friends?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Retroshare uses a Web of Trust to identify people. To connect with a friend,  you must exchange &amp;quot;Certificates&amp;quot;&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;This is easy to do: Click on the &amp;quot;Launch Invite Email&amp;quot; button below and an email will be created.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Select your closest friends, add their email address, and send it!&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;How do I add Friends Certificates?&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;If someone has sent you a Retroshare Invite Email, Click the &amp;quot;Add Friend&amp;quot; button below.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Nooi jou vriende na Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Geen vrae, geen beperkings, suiwer privaatheid. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Hoe meer vriende jy het, hoe kragtiger word Retroshare. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Elke persoon verskaf &apos;n bietjie inhoud, &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;saam met Retroshare&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; vorm julle &apos;n &lt;/span&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;veilige sosiale netwerk.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-weight:600;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Hoe nooi ek vriende?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Retroshare gebruik &apos;n web van vertroue om mense te identifiseer. Om met &apos;n vriend te koppel,  moet julle &amp;quot;sertifikate&amp;quot; uitruil&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Dit is maklik: klik op die &amp;quot;Begin uitnodigings-e-pos&amp;quot;-knoppie hieronder en &apos;n e-pos sal geskep word.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Kies jou naaste vriende, voeg hul e-posadres by, en stuur dit!&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Hoe voeg ek vriende se sertifikate by?&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;As iemand vir jou &apos;n Retroshare-uitnodigings-e-pos gestuur het, klik die &amp;quot;Voeg vriend by&amp;quot;-knoppie hieronder.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Knip en plak hul uitnodiging in die nuwe venster en klik OK. Klik dan Maak vriend om hulle by te voeg.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Maak seker jy stuur ook jou sertifikaat aan hulle, anders sal julle nie koppel nie.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+34"></location>
         <source>Add Friend</source>
@@ -17931,20 +17931,20 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Setup your Shared Folders.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Click the &amp;quot;Add&amp;quot; Button, and select which Folder you want to share with your Friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;You can Share Folders in two different Modes:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Browsable by friends&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files are browsable from your direct friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:14pt; font-weight:600;"&gt;	Anonymously shared&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:14pt;"&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
-&lt;p style=" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Stel jou gedeelde vouers op.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Geen vrae, geen beperkings, suiwer privaatheid. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Klik die &amp;quot;Voeg by&amp;quot;-knoppie en kies watter vouer jy met jou vriende wil deel.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Jy kan vouers op twee verskillende maniere deel:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Blaaibaar deur vriende&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: jou direkte vriende kan deur die lêers blaai.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anoniem gedeel&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: enigiemand kan die lêers deur anonieme tonnels aflaai.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Wanneer jy &apos;n nuwe vouer byvoeg, sal dit aanvanklik anoniem gedeel word en deur jou vriende blaaibaar wees.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Maak seker jy verander die deelvlae na jou voorkeurinstellings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+126"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -17976,52 +17976,52 @@ p, li { white-space: pre-wrap; }
 &lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
 &lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Congratulations, you have just configured Retroshare.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;No Questions, No Limits, Pure Privacy. &lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;When your Friends reply with Invitations, Launch the Wizard again, Add Your Friends and Start Retrosharing!&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Getting the Most Out of Retroshare&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Invite your friends:&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt; We suggest you get at least 5 friends to make Retroshare really useful.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Keep Retroshare running&lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;: You help make the network better by running Retroshare in the background.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Open a External Port &lt;/span&gt;&lt;span style=" font-size:14pt;"&gt;on your Router via uPnP, this improves the Network Performance.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Retroshare Tutorials&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt;"&gt;If you want to learn a little bit more about using Retroshare. Have a look at the following Websites:&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://pclosmag.com/html/Issues/201105/page14.html"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;PcLinuxOS Tutorial. Part 1 getting started with Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="http://pclosmag.com/html/Issues/201104/page20.html"&gt;&lt;span style=" font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;PcLinuxOS Tutorial. Part 2 explaining the Windows&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Lucida Grande'; font-size:14pt; text-decoration: underline; color:#0000ff;"&gt;&lt;/p&gt;
-&lt;p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:18pt; font-weight:600; font-style:italic;"&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
-&lt;p align="center" style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;"&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Baie geluk, jy het pas Retroshare opgestel.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Geen vrae, geen beperkings, suiwer privaatheid. &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Wanneer jou vriende met uitnodigings antwoord, begin die assistent weer, voeg jou vriende by en begin Retroshare gebruik!&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Kry die meeste uit Retroshare&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Nooi jou vriende:&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt; Ons stel voor dat jy minstens 5 vriende kry om Retroshare regtig nuttig te maak.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Hou Retroshare aan die gang&lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;: jy help om die netwerk beter te maak deur Retroshare in die agtergrond te laat loop.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Maak &apos;n eksterne poort oop &lt;/span&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;op jou roeteerder via uPnP; dit verbeter die netwerk se werkverrigting.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Retroshare-tutoriale&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt; font-style:italic;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;As jy &apos;n bietjie meer oor die gebruik van Retroshare wil leer, kyk na die volgende webwerwe:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201105/page14.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS-tutoriaal. Deel 1: begin met Retroshare&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://pclosmag.com/html/Issues/201104/page20.html&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;PcLinuxOS-tutoriaal. Deel 2: die vensters verduidelik&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Dankie dat jy Retroshare uitprobeer. Ons hoop jy vind dit nuttig.&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>RSGraphWidget</name>
     <message>
         <location filename="../gui/common/RSGraphWidget.cpp" line="+626"></location>
         <source>%1 KB</source>
-        <translation type="unfinished">%1 KB</translation>
+        <translation>%1 KB</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>%1 MB</source>
-        <translation type="unfinished">%1 MB</translation>
+        <translation>%1 MB</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>%1 GB</source>
-        <translation type="unfinished">%1 GB</translation>
+        <translation>%1 GB</translation>
     </message>
 </context>
 <context>
@@ -18072,7 +18072,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"></location>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation type="unfinished">Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</translation></message>
+        <translation>Uitruil van ligginginligting tussen vriende. Help om die werklike adres te vind in die geval van dinamiese IP&apos;s&lt;br&gt;Daarsonder sal jy slegs op DHT moet staatmaak om vars adresse te kry</translation></message>
     <message>
         <location line="+1"></location>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
@@ -18084,7 +18084,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation type="unfinished">Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</translation></message>
+        <translation>Anonieme roetering. Gebruik deur lêeroordragte en lêersoektogte,&lt;br&gt; afstandsklets, afstandspos en sinchronisasie van afstandskanale/ens.</translation></message>
     <message>
         <location line="+1"></location>
         <source>Checks if peers alive</source>
@@ -18128,12 +18128,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18245,7 +18245,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-15"></location>
         <source>&lt;strong&gt;Down:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;Up:&lt;/strong&gt; 0.00 (kB/s)</source>
-        <translation type="unfinished">&lt;strong&gt;Down:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;Up:&lt;/strong&gt; 0.00 (kB/s)</translation></message>
+        <translation>&lt;strong&gt;Af:&lt;/strong&gt; 0.00 (kB/s) | &lt;strong&gt;Op:&lt;/strong&gt; 0.00 (kB/s)</translation></message>
 </context>
 <context>
     <name>RemoteSharedFilesDialog</name>
@@ -18304,7 +18304,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"></location>
         <location line="+19"></location>
         <source>.</source>
-        <translation type="unfinished">.</translation>
+        <translation>.</translation>
     </message>
     <message>
         <location line="-3"></location>
@@ -18410,7 +18410,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location filename="../util/RichTextEdit.cpp" line="+69"></location>
@@ -18435,7 +18435,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Monospace</source>
-        <translation type="unfinished">Monospace</translation>
+        <translation>Monospasie</translation>
     </message>
     <message>
         <location line="+59"></location>
@@ -18576,20 +18576,20 @@ p, li { white-space: pre-wrap; }
         <location line="+34"></location>
         <location line="+252"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="-140"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voeg gekose item een vir een by die versameling.&lt;/p&gt;&lt;p&gt;Kies die ouervouer om dit ook by te voeg.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+26"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection.&lt;/p&gt;&lt;p&gt;If a directory is selected, all of his children will be added.&lt;/p&gt;&lt;p&gt;&lt;span style=" text-decoration: underline; vertical-align:sub;"&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection.&lt;/p&gt;&lt;p&gt;If a directory is selected, all of his children will be added.&lt;/p&gt;&lt;p&gt;&lt;span style=" text-decoration: underline; vertical-align:sub;"&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voeg gekose item by die versameling.&lt;/p&gt;&lt;p&gt;As &apos;n vouer gekies is, sal al sy inhoud bygevoeg word.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; vertical-align:sub;&quot;&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+52"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Make a new directory in the collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Make a new directory in the collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maak &apos;n nuwe vouer in die versameling.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;+&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+112"></location>
         <source>Save</source>
@@ -18698,7 +18698,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionDialog.ui" line="-305"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Change the file where collection will be saved.&lt;/p&gt;&lt;p&gt;If you select an existing file, you could merge it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Change the file where collection will be saved.&lt;/p&gt;&lt;p&gt;If you select an existing file, you could merge it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verander die lêer waarin die versameling gestoor sal word.&lt;/p&gt;&lt;p&gt;As jy &apos;n bestaande lêer kies, kan jy dit saamvoeg.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/common/RsCollectionDialog.cpp" line="-190"></location>
         <location line="+387"></location>
@@ -18707,7 +18707,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionDialog.ui" line="+167"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected item from collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove selected item from collection.&lt;/p&gt;&lt;p&gt;&lt;span style=" font-style:italic; vertical-align:sub;"&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Verwyder gekose item uit die versameling.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Del&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>RsCollectionFile</name>
@@ -18744,7 +18744,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18789,7 +18789,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18807,7 +18807,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18865,7 +18865,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -18874,7 +18874,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>IP</source>
-        <translation type="unfinished">IP</translation>
+        <translation>IP</translation>
     </message>
     <message>
         <location line="+895"></location>
@@ -18916,7 +18916,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation type="unfinished">RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</translation></message>
+        <translation>RetroShare het &apos;n ongeregistreerde inprop opgespoor. Dit gebeur in twee gevalle:&lt;UL&gt;&lt;LI&gt;Jou RetroShare-uitvoerlêer het verander.&lt;/LI&gt;&lt;LI&gt;Die inprop het verander&lt;/LI&gt;&lt;/UL&gt;Klik Ja om hierdie inprop te magtig, of Nee om dit te weier. Jy kan later van besluit verander in Opsies -&gt; Inproppe, en dan herbegin.</translation></message>
     <message>
         <location line="+182"></location>
         <source>System time mismatch</source>
@@ -19032,7 +19032,7 @@ verhoed dat die boodskap na jou vriende aangestuur word.</translation></message>
     <message>
         <location line="+1"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -19198,12 +19198,12 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+5"></location>
         <source>RTT (ms)</source>
-        <translation type="unfinished">RTT (ms)</translation>
+        <translation>RTT (ms)</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>Node ID</source>
-        <translation type="unfinished">Node ID</translation>
+        <translation>Nodus-ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -19301,12 +19301,12 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+5"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="+10"></location>
         <source>Filter:</source>
-        <translation type="unfinished">Filter:</translation>
+        <translation>Filter:</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -19343,12 +19343,12 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+9"></location>
         <source>Program</source>
-        <translation type="unfinished">Program</translation>
+        <translation>Program</translation>
     </message>
     <message>
         <location line="+9"></location>
         <source>Video</source>
-        <translation type="unfinished">Video</translation>
+        <translation>Video</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -19512,16 +19512,16 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="-81"></location>
         <source>&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Dit is die eksterne IP wat jou Retroshare-nodus dink hy gebruik.&lt;/p&gt;</translation></message>
     <message>
         <location line="+2"></location>
         <source>&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Dit is die IP waaraan jou vriend beweer hy gekoppel is. As jy pas IP verander het, is dit &apos;n vals waarskuwing. Indien nie, beteken dit dat jou verbinding met hierdie vriend deur &apos;n tussenliggende eweknie aangestuur word, wat verdag sou wees.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/feeds/SecurityIpItem.ui" line="-112"></location>
         <location line="+99"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you're connected to will not see your external IP, but the attacker's IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing's wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you're connected to will not see your external IP, but the attacker's IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing's wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie waarskuwing is hier om jou teen verkeer-aanstuuraanvalle te beskerm. In so &apos;n geval sal die vriend met wie jy gekoppel is nie jou eksterne IP sien nie, maar die aanvaller s&apos;n. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;As jy egter om een of ander rede pas IP verander het (sommige internetverskaffers dwing gereeld IP-veranderings af), sê hierdie waarskuwing net dat &apos;n vriend aan die nuwe IP gekoppel het voordat Retroshare agtergekom het dat die IP verander het. Niks is in hierdie geval verkeerd nie.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Jy kan vals waarskuwings maklik onderdruk deur jou eie IP&apos;s op die witlys te plaas (bv. jou internetverskaffer se reeks), of deur hierdie waarskuwings heeltemal te deaktiveer in Opsies-&amp;gt;Kennisgewings-&amp;gt;Nuusvoer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>SecurityItem</name>
@@ -19586,7 +19586,7 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+20"></location>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <location line="+115"></location>
@@ -19677,7 +19677,7 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+5"></location>
         <source>Firewalled</source>
-        <translation type="unfinished">Firewalled</translation>
+        <translation>Agter brandmuur</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -19707,7 +19707,7 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="-962"></location>
         <source>NAT</source>
-        <translation type="unfinished">NAT</translation>
+        <translation>NAT</translation>
     </message>
     <message>
         <location line="+14"></location>
@@ -19733,7 +19733,7 @@ en druk "updateer" om dit reg te stel.</translation></message>
     <message>
         <location line="+93"></location>
         <source>UPnP</source>
-        <translation type="unfinished">UPnP</translation>
+        <translation>UPnP</translation>
     </message>
     <message>
         <location line="+314"></location>
@@ -19756,7 +19756,7 @@ agter 'n firewall of 'n VPN.</translation></message>
         <location line="+44"></location>
         <location line="+44"></location>
         <source>kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation>kB/s</translation>
     </message>
     <message>
         <location line="-1992"></location>
@@ -19948,7 +19948,7 @@ Kontroleer ook jou poorte!</translation></message>
     <message>
         <location line="+267"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit vee die lys van bekende adresse uit. Hierdie aksie is nuttig as jou adreslys om een of ander rede &apos;n ongeldige/irrelevante/verouderde adres bevat wat jy nie as kontakadres aan jou vriende wil gee nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Clear</source>
@@ -19961,7 +19961,7 @@ Kontroleer ook jou poorte!</translation></message>
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This download limit covers the whole application. However, in some situations, such as when transfering many small files at once, the estimated bandwidth becomes unreliable and the total value reported by Retroshare might exceed that limit. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This download limit covers the whole application. However, in some situations, such as when transfering many small files at once, the estimated bandwidth becomes unreliable and the total value reported by Retroshare might exceed that limit. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie aflaaibeperking geld vir die hele toepassing. In sommige situasies, soos wanneer baie klein lêers gelyktydig oorgedra word, word die geskatte bandwydte egter onbetroubaar en kan die totale waarde wat Retroshare rapporteer daardie beperking oorskry. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-20"></location>
         <source>Upload limit (KB/s) </source>
@@ -19970,7 +19970,7 @@ Kontroleer ook jou poorte!</translation></message>
     <message>
         <location line="+239"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The upload limit covers the entire software. Too small an upload limit might eventually block low priority services (forums, channels). A minimum recommended value is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The upload limit covers the entire software. Too small an upload limit might eventually block low priority services (forums, channels). A minimum recommended value is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die oplaaibeperking geld vir die hele sagteware. &apos;n Te klein oplaaibeperking kan uiteindelik lae-prioriteitsdienste (forums, kanale) blokkeer. &apos;n Aanbevole minimum waarde is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+336"></location>
         <source>WARNING:
@@ -19980,7 +19980,7 @@ Hierdie waardes neem nie die Relays in ag nie.</translation></message>
     <message>
         <location line="+127"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Stel jou Tor- en I2P-SOCKS-instaanbediener hier op. Dit sal jou toelaat om ook aan &lt;/p&gt;&lt;p&gt;versteekte nodusse te koppel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+130"></location>
         <source>Tor Socks Proxy default: 127.0.0.1:9050.  Set in torrc config and update here.
@@ -19990,13 +19990,13 @@ Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; le
 Now enter the address (e.g. 127.0.0.1) and the port you've picked before for the I2P Proxy.
 
 You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</source>
-        <translation type="unfinished">Tor Socks Proxy default: 127.0.0.1:9050.  Set in torrc config and update here.
+        <translation>Tor Socks-instaanbediener verstek: 127.0.0.1:9050.  Stel in torrc-konfigurasie en werk hier by.
 
-I2P Socks Proxy: see http://127.0.0.1:7657/i2ptunnelmgr for setting up a client tunnel:
-Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; leave 'Outproxies' empty -&gt; enter port (memorize!) [you may also want to set the reachability to 127.0.0.1] -&gt; Next -&gt; check 'Auto Start' -&gt; finish!
-Now enter the address (e.g. 127.0.0.1) and the port you've picked before for the I2P Proxy.
+I2P Socks-instaanbediener: sien http://127.0.0.1:7657/i2ptunnelmgr om &apos;n kliënttonnel op te stel:
+Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; voer &apos;n naam in -&gt; laat &apos;Outproxies&apos; leeg -&gt; voer poort in (onthou dit!) [jy wil dalk ook die bereikbaarheid op 127.0.0.1 stel] -&gt; Next -&gt; merk &apos;Auto Start&apos; -&gt; finish!
+Voer nou die adres (bv. 127.0.0.1) en die poort in wat jy vroeër vir die I2P-instaanbediener gekies het.
 
-You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</translation></message>
+Jy kan aan versteekte nodusse koppel, selfs as jy &apos;n standaard nodus gebruik, so hoekom nie Tor en/of I2P opstel nie?</translation></message>
     <message>
         <location line="+253"></location>
         <source>enableds advanced settings</source>
@@ -20012,7 +20012,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+13"></location>
         <source>127.0.0.1</source>
-        <translation type="unfinished">127.0.0.1</translation>
+        <translation>127.0.0.1</translation>
     </message>
     <message>
         <location line="+54"></location>
@@ -20021,7 +20021,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+13"></location>
         <source>.b32.i2p</source>
-        <translation type="unfinished">.b32.i2p</translation>
+        <translation>.b32.i2p</translation>
     </message>
     <message>
         <location line="+13"></location>
@@ -20042,7 +20042,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+56"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bedienersleutel - Wanneer &apos;n sleutel gestel is, sal dit gebruik word om &apos;n versteekte&lt;br/&gt;diens vir I2P op te stel. Andersins word slegs &apos;n kliënttonnel geskep.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+20"></location>
         <source>load key</source>
@@ -20058,7 +20058,7 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+7"></location>
         <source>Stop</source>
-        <translation type="unfinished">Stop</translation>
+        <translation>Stop</translation>
     </message>
     <message>
         <location line="-633"></location>
@@ -20067,11 +20067,11 @@ You can connect to Hidden Nodes, even if you are running a standard Node, so why
     <message>
         <location line="+6"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Stel jou versteekte adres op (en poort indien nodig)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+21"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button simulates a SSL connection to your hidden address using the corresponding proxy. If your hidden node is reachable, it should cause a SSL handshake error, which RS will interpret as a valid connection state. This operation might also cause several &amp;quot;security warning&amp;quot; about connections from your local host IP (127.0.0.1) in the News Feed if you enabled it, which you should interpret as a sign of good communication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button simulates a SSL connection to your hidden address using the corresponding proxy. If your hidden node is reachable, it should cause a SSL handshake error, which RS will interpret as a valid connection state. This operation might also cause several &amp;quot;security warning&amp;quot; about connections from your local host IP (127.0.0.1) in the News Feed if you enabled it, which you should interpret as a sign of good communication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie knoppie simuleer &apos;n SSL-verbinding met jou versteekte adres met die ooreenstemmende instaanbediener. As jou versteekte nodus bereikbaar is, behoort dit &apos;n SSL-handdrukfout te veroorsaak, wat RS as &apos;n geldige verbindingstoestand sal interpreteer. Hierdie bewerking kan ook verskeie &amp;quot;sekuriteitswaarskuwings&amp;quot; oor verbindings vanaf jou plaaslike gasheer-IP (127.0.0.1) in die Nuusvoer veroorsaak as jy dit geaktiveer het, wat jy as &apos;n teken van goeie kommunikasie moet beskou.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Test</source>
@@ -20090,18 +20090,18 @@ This is your external address on the Tor/I2P network.
 Finally make sure that the Ports match the configuration.
 
 If you have issues connecting over Tor check the Tor logs too.</source>
-        <translation type="unfinished">To Receive Connections, you must first setup a Tor/I2P Hidden Service. 
+        <translation>Om verbindings te ontvang, moet jy eers &apos;n Tor/I2P-versteekte diens opstel. 
 
-For Tor: See torrc and documentation for HOWTO details.
+Vir Tor: Sien torrc en dokumentasie vir besonderhede.
 
-For I2P: See http://127.0.0.1:7657/i2ptunnelmgr for setting up a server tunnel:
-Tunnel Wizard -&gt; Server Tunnel -&gt; Standard -&gt; enter a name -&gt; enter the address and port your RS is using (see Local Address above) -&gt; check 'Auto Start' -&gt; finish!
+Vir I2P: Sien http://127.0.0.1:7657/i2ptunnelmgr om &apos;n bedienertonnel op te stel:
+Tunnel Wizard -&gt; Server Tunnel -&gt; Standard -&gt; voer &apos;n naam in -&gt; voer die adres en poort in wat jou RS gebruik (sien Plaaslike adres hierbo) -&gt; merk &apos;Auto Start&apos; -&gt; finish!
 
-Once this is done, paste the Onion/I2P (Base32) Address in the box above.
-This is your external address on the Tor/I2P network.
-Finally make sure that the Ports match the configuration.
+Sodra dit gedoen is, plak die Onion/I2P (Base32)-adres in die blokkie hierbo.
+Dit is jou eksterne adres op die Tor/I2P-netwerk.
+Maak laastens seker dat die poorte by die konfigurasie pas.
 
-If you have issues connecting over Tor check the Tor logs too.</translation></message>
+As jy probleme het om oor Tor te koppel, kyk ook na die Tor-logboeke.</translation></message>
     <message>
         <location line="+32"></location>
         <source>Automatic I2P</source>
@@ -20173,7 +20173,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+10"></location>
         <source>Relay Server Setup</source>
-        <translation type="unfinished">Relay Server Setup</translation>
+        <translation>Opstelling van aflosbediener</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -20192,9 +20192,9 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
         <source>&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they're firewalled.&lt;/p&gt;
 &lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
 &lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they're firewalled.&lt;/p&gt;
-&lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
-&lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Deur aflossers te aktiveer, laat jy jou Retroshare-nodus toe om as &apos;n brug op te tree tussen Retroshare-  gebruikers wat nie direk kan koppel nie, bv. omdat hulle agter &apos;n brandmuur is.&lt;/p&gt;
+&lt;p&gt;Jy kan kies om as &apos;n aflosser op te tree deur &lt;i&gt;aktiveer aflosverbindings&lt;/i&gt; te merk, of bloot  voordeel te trek uit ander eweknieë wat as aflossers optree, deur &lt;i&gt;gebruik aflosbedieners&lt;/i&gt; te merk. Vir eersgenoemde  kan jy die bandwydte spesifiseer wat toegeken word wanneer jy as aflosser optree vir jou vriende, vir jou vriende se vriende, of vir enigiemand in die Retroshare-netwerk.&lt;/p&gt;
+&lt;p&gt;In elk geval kan &apos;n Retroshare-nodus wat as aflosser optree nie die afgeloste verkeer sien nie, aangesien dit deur die twee afgeloste nodusse geënkripteer en geverifieer word.&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/settings/ServerPage.h" line="+62"></location>
         <source>Network</source>
@@ -20221,7 +20221,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
         <location line="+114"></location>
         <location filename="../gui/settings/ServerPage.cpp" line="-1791"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="-109"></location>
@@ -20256,11 +20256,11 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter an IP range.  Accepted formats:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter an IP range.  Accepted formats:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voer &apos;n IP-reeks in.  Aanvaarde formate:&lt;/p&gt;&lt;p&gt;193.190.209.15&lt;/p&gt;&lt;p&gt;193.190.209.15/24&lt;/p&gt;&lt;p&gt;193.190.209.15/16&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter any comment you'd like&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter any comment you'd like&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voer enige kommentaar in wat jy wil&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Add to blacklist</source>
@@ -20285,11 +20285,11 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+58"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the Tor Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though Tor. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the Tor Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though Tor. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is die poort van die Tor Socks-instaanbediener. Jou Retroshare-nodus kan hierdie poort gebruik om aan&lt;/p&gt;&lt;p&gt;versteekte nodusse te koppel. Die lig regs word groen wanneer hierdie poort op jou rekenaar aktief is. &lt;/p&gt;&lt;p&gt;Dit beteken egter nie dat jou Retroshare-verkeer deur Tor gaan nie. Dit gebeur slegs as &lt;/p&gt;&lt;p&gt;jy aan versteekte nodusse koppel, of as jy self &apos;n versteekte nodus bedryf.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+35"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie lig is groen wanneer die luisterpoort aan die linkerkant op jou rekenaar aktief is. Dit beteken nie&lt;/p&gt;&lt;p&gt;dat jou Retroshare-verkeer deur Tor gaan nie. Dit sal slegs gebeur as &lt;/p&gt;&lt;p&gt;jy aan versteekte nodusse koppel, of as jy self &apos;n versteekte nodus bedryf.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>I2P Socks Proxy</source>
@@ -20297,12 +20297,12 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+17"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the I2P Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though I2P. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the I2P Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though I2P. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is die poort van die I2P Socks-instaanbediener. Jou Retroshare-nodus kan hierdie poort gebruik om aan&lt;/p&gt;&lt;p&gt;versteekte nodusse te koppel. Die lig regs word groen wanneer hierdie poort op jou rekenaar aktief is. &lt;/p&gt;&lt;p&gt;Dit beteken egter nie dat jou Retroshare-verkeer deur I2P gaan nie. Dit gebeur slegs as &lt;/p&gt;&lt;p&gt;jy aan versteekte nodusse koppel, of as jy self &apos;n versteekte nodus bedryf.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+25"></location>
         <location line="+356"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie lig is groen wanneer die luisterpoort aan die linkerkant op jou rekenaar aktief is. Dit beteken nie&lt;/p&gt;&lt;p&gt;dat jou Retroshare-verkeer deur I2P gaan nie. Dit sal slegs gebeur as &lt;/p&gt;&lt;p&gt;jy aan versteekte nodusse koppel, of as jy self &apos;n versteekte nodus bedryf.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-353"></location>
         <source>I2P outgoing Okay</source>
@@ -20315,15 +20315,15 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your hidden address. It should look like &lt;span style=" font-weight:600;"&gt;[something].onion&lt;/span&gt; or &lt;span style=" font-weight:600;"&gt;[something].b32.i2p. &lt;/span&gt;If you configured a hidden service with Tor, the onion address is generated automatically by Tor. You can get it in e.g. &lt;span style=" font-weight:600;"&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. For I2P: Setup a server tunnel ( http://127.0.0.1:7657/i2ptunnelmgr ) and copy it's base32 address when it is started (should end with .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your hidden address. It should look like &lt;span style=" font-weight:600;"&gt;[something].onion&lt;/span&gt; or &lt;span style=" font-weight:600;"&gt;[something].b32.i2p. &lt;/span&gt;If you configured a hidden service with Tor, the onion address is generated automatically by Tor. You can get it in e.g. &lt;span style=" font-weight:600;"&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. For I2P: Setup a server tunnel ( http://127.0.0.1:7657/i2ptunnelmgr ) and copy it's base32 address when it is started (should end with .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is jou versteekte adres. Dit behoort te lyk soos &lt;span style=&quot; font-weight:600;&quot;&gt;[something].onion&lt;/span&gt; of &lt;span style=&quot; font-weight:600;&quot;&gt;[something].b32.i2p. &lt;/span&gt;As jy &apos;n versteekte diens met Tor opgestel het, word die onion-adres outomaties deur Tor gegenereer. Jy kan dit vind in bv. &lt;span style=&quot; font-weight:600;&quot;&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. Vir I2P: stel &apos;n bedienertonnel op ( http://127.0.0.1:7657/i2ptunnelmgr ) en kopieer sy base32-adres wanneer dit begin het (behoort op .b32.i2p te eindig)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the local address to which the hidden service points at your localhost. Most of the time, &lt;span style=" font-weight:600;"&gt;127.0.0.1&lt;/span&gt; is the right answer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the local address to which the hidden service points at your localhost. Most of the time, &lt;span style=" font-weight:600;"&gt;127.0.0.1&lt;/span&gt; is the right answer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is die plaaslike adres waarna die versteekte diens op jou plaaslike gasheer wys. Meestal is &lt;span style=&quot; font-weight:600;&quot;&gt;127.0.0.1&lt;/span&gt; die regte antwoord.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+25"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie lig word slegs groen as jy &apos;n aktiewe toets met die knoppie hierbo begin. &lt;/p&gt;&lt;p&gt;Wanneer dit gebeur, beteken dit dat jou versteekte nodus van enige plek af bereik kan word, via die Tor- (of I2P-) netwerk.&lt;/p&gt;&lt;p&gt;Baie geluk!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>incoming  ok</source>
@@ -20362,23 +20362,23 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location filename="../gui/settings/ServerPage.ui" line="+678"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;White listed IPs are gathered from the following sources: IPs coming inside a manually exchanged certificate, IP ranges entered by you in this window, or in the security feed items.&lt;/p&gt;&lt;p&gt;The default behavior for Retroshare is to (1) always allow connection to peers with IP in the whitelist, even if that IP is also blacklisted; (2) optionally require IPs to be  in the whitelist. You can change this behavior for each peer in the &amp;quot;Details&amp;quot; window of each Retroshare node. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;White listed IPs are gathered from the following sources: IPs coming inside a manually exchanged certificate, IP ranges entered by you in this window, or in the security feed items.&lt;/p&gt;&lt;p&gt;The default behavior for Retroshare is to (1) always allow connection to peers with IP in the whitelist, even if that IP is also blacklisted; (2) optionally require IPs to be  in the whitelist. You can change this behavior for each peer in the &amp;quot;Details&amp;quot; window of each Retroshare node. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP&apos;s op die witlys word uit die volgende bronne versamel: IP&apos;s in &apos;n handmatig uitgeruilde sertifikaat, IP-reekse wat jy in hierdie venster ingevoer het, of in die sekuriteitsvoer-items.&lt;/p&gt;&lt;p&gt;Retroshare se verstekgedrag is om (1) altyd verbinding toe te laat met eweknieë wie se IP op die witlys is, selfs as daardie IP ook op die swartlys is; (2) opsioneel te vereis dat IP&apos;s  op die witlys is. Jy kan hierdie gedrag vir elke eweknie verander in die &amp;quot;Besonderhede&amp;quot;-venster van elke Retroshare-nodus. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-1560"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent's DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent's DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die DHT laat jou toe om verbindingsversoeke van jou vriende te beantwoord met BitTorrent se DHT. Dit verbeter die verbindbaarheid aansienlik. Geen inligting word werklik in die DHT gestoor nie. Dit word slegs as &apos;n instaanstelsel gebruik om met ander Retroshare-nodusse in aanraking te kom.&lt;/p&gt;&lt;p&gt;Die Ontdekkingsdiens stuur die nodusnaam en ID&apos;s van jou vertroude kontakte aan gekoppelde eweknieë, om hulle te help om nuwe vriende te kies. Vriendskap is egter nooit outomaties nie, en albei eweknieë moet steeds mekaar vertrou om verbinding toe te laat. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+60"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Die kolletjie word groen sodra Retroshare daarin slaag om jou eie IP van die webwerwe hieronder te kry, as jy daardie aksie geaktiveer het. Retroshare sal ook ander maniere gebruik om jou eie IP uit te vind.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+1386"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This list gets automatically filled with information gathered at multiple sources: masquerading peers reported by the DHT, IP ranges entered by you, and IP ranges reported by your friends. Default settings should protect you against large scale traffic relaying.&lt;/p&gt;&lt;p&gt;Automatically guessing masquerading IPs can put your friends IPs in the blacklist. In this case, use the context menu to whitelist them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This list gets automatically filled with information gathered at multiple sources: masquerading peers reported by the DHT, IP ranges entered by you, and IP ranges reported by your friends. Default settings should protect you against large scale traffic relaying.&lt;/p&gt;&lt;p&gt;Automatically guessing masquerading IPs can put your friends IPs in the blacklist. In this case, use the context menu to whitelist them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie lys word outomaties gevul met inligting wat uit verskeie bronne versamel word: vermomde eweknieë wat deur die DHT gerapporteer word, IP-reekse wat jy ingevoer het, en IP-reekse wat deur jou vriende gerapporteer word. Verstekinstellings behoort jou teen grootskaalse verkeeraflossing te beskerm.&lt;/p&gt;&lt;p&gt;Om vermomde IP&apos;s outomaties te raai, kan jou vriende se IP&apos;s op die swartlys plaas. Gebruik in hierdie geval die kontekskieslys om hulle op die witlys te plaas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+44"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is very drastic, be careful. Since masquerading IPs might be actual real IPs, this option might cause disconnection, and will probably force you to add your friends' IPs into the whitelist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is very drastic, be careful. Since masquerading IPs might be actual real IPs, this option might cause disconnection, and will probably force you to add your friends' IPs into the whitelist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dit is baie drasties, wees versigtig. Aangesien vermomde IP&apos;s werklike IP&apos;s kan wees, kan hierdie opsie ontkoppeling veroorsaak, en sal jou waarskynlik dwing om jou vriende se IP&apos;s op die witlys te plaas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ban every  IP reported by your friends</source>
@@ -20386,7 +20386,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Another drastic option. If you use it, be prepared to add your friends' IPs into the whitelist when needed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Another drastic option. If you use it, be prepared to add your friends' IPs into the whitelist when needed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nog &apos;n drastiese opsie. As jy dit gebruik, wees voorbereid om jou vriende se IP&apos;s op die witlys te plaas wanneer nodig.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ban every masquerading IP reported by your DHT</source>
@@ -20394,7 +20394,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;As dit alleen gebruik word, beskerm hierdie opsie jou redelik goed teen grootskaalse IP-vermomming.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Automatically ban ranges of DHT masquerading IPs starting at</source>
@@ -20406,7 +20406,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location line="+31"></location>
         <source>Tor Socks Proxy</source>
-        <translation type="unfinished">Tor Socks Proxy</translation>
+        <translation>Tor Socks-instaanbediener</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -20461,7 +20461,7 @@ If you have issues connecting over Tor check the Tor logs too.</translation></me
     <message>
         <location filename="../gui/settings/ServicePermissionsPage.cpp" line="+49"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Permissions&lt;/h1&gt;      &lt;p&gt;Permissions allow you to control which services are available to which friends.&lt;/p&gt;    &lt;p&gt;Each interruptor shows two lights, indicating whether you or your friend has enabled             that service. Both need to be ON (showing &lt;img height=20 src=":/images/switch11.png"/&gt;) to                   let information transfer for a specific service/friend combination.&lt;/p&gt;                   &lt;p&gt;For each service, the global switch &lt;img height=20 src=":/images/global_switch_on.png"&gt; / &lt;img height=20 src=":/images/global_switch_off.png"&gt;                   allows you to turn a service ON/OFF for all friends at once.&lt;/p&gt;                   &lt;p&gt;Be very careful: Some services depend on each other. For instance turning turtle OFF will also                   stop all anonymous transfer, distant chat and distant messaging.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Permissions&lt;/h1&gt;      &lt;p&gt;Permissions allow you to control which services are available to which friends.&lt;/p&gt;    &lt;p&gt;Each interruptor shows two lights, indicating whether you or your friend has enabled             that service. Both need to be ON (showing &lt;img height=20 src=":/images/switch11.png"/&gt;) to                   let information transfer for a specific service/friend combination.&lt;/p&gt;                   &lt;p&gt;For each service, the global switch &lt;img height=20 src=":/images/global_switch_on.png"&gt; / &lt;img height=20 src=":/images/global_switch_off.png"&gt;                   allows you to turn a service ON/OFF for all friends at once.&lt;/p&gt;                   &lt;p&gt;Be very careful: Some services depend on each other. For instance turning turtle OFF will also                   stop all anonymous transfer, distant chat and distant messaging.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Toestemmings&lt;/h1&gt;      &lt;p&gt;Toestemmings laat jou beheer watter dienste vir watter vriende beskikbaar is.&lt;/p&gt;    &lt;p&gt;Elke skakelaar wys twee ligte, wat aandui of jy of jou vriend             daardie diens geaktiveer het. Albei moet AAN wees (wat &lt;img height=20 src=&quot;:/images/switch11.png&quot;/&gt; wys) om                   inligtingsoordrag vir &apos;n spesifieke diens/vriend-kombinasie toe te laat.&lt;/p&gt;                   &lt;p&gt;Vir elke diens laat die globale skakelaar &lt;img height=20 src=&quot;:/images/global_switch_on.png&quot;&gt; / &lt;img height=20 src=&quot;:/images/global_switch_off.png&quot;&gt;                   jou toe om &apos;n diens gelyktydig vir alle vriende AAN/AF te skakel.&lt;/p&gt;                   &lt;p&gt;Wees baie versigtig: Sommige dienste hang van mekaar af. Om turtle AF te skakel sal byvoorbeeld ook                   alle anonieme oordragte, afstandsklets en afstandsboodskappe stop.&lt;/p&gt;</translation></message>
 </context>
 <context>
     <name>Settings</name>
@@ -20675,7 +20675,7 @@ Kies die vriende waarmee jy jou kanaal wil deel.</translation></message>
     <message>
         <location line="+19"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dwing die herkontrole van alle gedeelde vouers af. Terwyl outomatiese lêerkontrole om doeltreffendheidsredes slegs na nuwe/verwyderde lêers kyk, sal hierdie knoppie &apos;n herskandering van alle lêers afdwing, en moontlik bestaande lêers wat verander het weer hash. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>check files</source>
@@ -20864,7 +20864,7 @@ Kies die vriende waarmee jy jou kanaal wil deel.</translation></message>
     <message>
         <location filename="../gui/StartDialog.ui" line="+14"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+268"></location>
@@ -20894,11 +20894,11 @@ Die huidige identiteite/liggings sal nie geraak word nie.</translation></message
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:13pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="Create new Profile..."&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; text-decoration: underline; color:#366fe0;"&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Sans'; font-size:13pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;a href="Create new Profile..."&gt;&lt;span style=" font-family:'MS Shell Dlg 2'; font-size:14pt; text-decoration: underline; color:#366fe0;"&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;Nuwe profiel/nodus&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/StartDialog.cpp" line="+17"></location>
         <source>Load Person Failure</source>
@@ -21052,27 +21052,27 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+9"></location>
         <source>Cumulative</source>
-        <translation type="unfinished">Cumulative</translation>
+        <translation>Kumulatief</translation>
     </message>
     <message>
         <location line="+21"></location>
         <source>Records</source>
-        <translation type="unfinished">Records</translation>
+        <translation>Rekords</translation>
     </message>
     <message>
         <location line="+11"></location>
         <source>Uploadspeed:</source>
-        <translation type="unfinished">Uploadspeed:</translation>
+        <translation>Oplaaispoed:</translation>
     </message>
     <message>
         <location line="+8"></location>
         <source>Downloadspeed:</source>
-        <translation type="unfinished">Downloadspeed:</translation>
+        <translation>Aflaaispoed:</translation>
     </message>
     <message>
         <location line="+24"></location>
         <source>Uptime:</source>
-        <translation type="unfinished">Uptime:</translation>
+        <translation>Bedryfstyd:</translation>
     </message>
     <message>
         <location line="+70"></location>
@@ -21086,12 +21086,12 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+80"></location>
         <source>Receive Rate</source>
-        <translation type="unfinished">Receive Rate</translation>
+        <translation>Ontvangstempo</translation>
     </message>
     <message>
         <location line="+19"></location>
         <source>Send Rate</source>
-        <translation type="unfinished">Send Rate</translation>
+        <translation>Stuurtempo</translation>
     </message>
     <message>
         <location line="+16"></location>
@@ -21100,7 +21100,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+78"></location>
         <source>100</source>
-        <translation type="unfinished">100</translation>
+        <translation>100</translation>
     </message>
     <message>
         <location line="+10"></location>
@@ -21156,7 +21156,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+5"></location>
         <source>SMPlayer</source>
-        <translation type="unfinished">SMPlayer</translation>
+        <translation>SMPlayer</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -21178,7 +21178,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location filename="../gui/statistics/StatisticsWindow.cpp" line="+183"></location>
         <source>DHT</source>
-        <translation type="unfinished">DHT</translation>
+        <translation>DHT</translation>
     </message>
     <message>
         <location line="-27"></location>
@@ -21195,7 +21195,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+3"></location>
         <source>Global Router</source>
-        <translation type="unfinished">Global Router</translation>
+        <translation>Globale roeteerder</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -21228,7 +21228,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+2"></location>
         <source>Idle</source>
-        <translation type="unfinished">Idle</translation>
+        <translation>Ledig</translation>
     </message>
     <message>
         <location line="+72"></location>
@@ -21280,17 +21280,17 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="-59"></location>
         <source>Connected: TCP</source>
-        <translation type="unfinished">Connected: TCP</translation>
+        <translation>Gekoppel: TCP</translation>
     </message>
     <message>
         <location line="+4"></location>
         <source>Connected: UDP</source>
-        <translation type="unfinished">Connected: UDP</translation>
+        <translation>Gekoppel: UDP</translation>
     </message>
     <message>
         <location line="+8"></location>
         <source>Connected: I2P</source>
-        <translation type="unfinished">Connected: I2P</translation>
+        <translation>Gekoppel: I2P</translation>
     </message>
     <message>
         <location line="+4"></location>
@@ -21303,42 +21303,42 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
     <message>
         <location line="+42"></location>
         <source>TCP-in</source>
-        <translation type="unfinished">TCP-in</translation>
+        <translation>TCP-in</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>TCP-out</source>
-        <translation type="unfinished">TCP-out</translation>
+        <translation>TCP-uit</translation>
     </message>
     <message>
         <location line="-59"></location>
         <source>inbound connection</source>
-        <translation type="unfinished">inbound connection</translation>
+        <translation>inkomende verbinding</translation>
     </message>
     <message>
         <location line="+2"></location>
         <source>outbound connection</source>
-        <translation type="unfinished">outbound connection</translation>
+        <translation>uitgaande verbinding</translation>
     </message>
     <message>
         <location line="+61"></location>
         <source>UDP</source>
-        <translation type="unfinished">UDP</translation>
+        <translation>UDP</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>Tor-in</source>
-        <translation type="unfinished">Tor-in</translation>
+        <translation>Tor-in</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>Tor-out</source>
-        <translation type="unfinished">Tor-out</translation>
+        <translation>Tor-uit</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>I2P-in</source>
-        <translation type="unfinished">I2P-in</translation>
+        <translation>I2P-in</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -21370,11 +21370,11 @@ Hierdie keuse kan in instellings teruggedraai word.</translation></message>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Status message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:14pt; font-weight:600;"&gt;Status message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:600;&quot;&gt;Statusboodskap&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
@@ -21382,11 +21382,11 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; color:#666666;"&gt;Enter your message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'MS Shell Dlg 2'; font-size:8.25pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-size:8pt; color:#666666;"&gt;Enter your message&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; color:#666666;&quot;&gt;Voer jou boodskap in&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
 </context>
 <context>
     <name>StyleDialog</name>
@@ -21430,7 +21430,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/SubFileItem.ui" line="+61"></location>
         <source>%p Kb</source>
-        <translation type="unfinished">%p Kb</translation>
+        <translation>%p Kb</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -21548,7 +21548,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"></location>
         <source>iplabel</source>
-        <translation type="unfinished">iplabel</translation>
+        <translation>iplabel</translation>
     </message>
     <message>
         <location line="+45"></location>
@@ -21562,7 +21562,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+32"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie item teken verbindingspogings aan wat nie deur Retroshare-instansies gemaak word nie. Meestal word dit veroorsaak deur bots wat die internet deursoek vir oop TLS-poorte. Retroshare weier hulle vroeg omdat hulle nie behoorlike sertifikate verskaf nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Non-Retroshare connection attempt (TLS)</source>
@@ -21601,12 +21601,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Todo</source>
-        <translation type="unfinished">Todo</translation>
+        <translation>Om te doen</translation>
     </message>
     <message>
         <location line="+2"></location>
         <source>Later</source>
-        <translation type="unfinished">Later</translation>
+        <translation>Later</translation>
     </message>
 </context>
 <context>
@@ -21737,12 +21737,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statusbar/torstatus.cpp" line="+46"></location>
         <source>Tor</source>
-        <translation type="unfinished">Tor</translation>
+        <translation>Tor</translation>
     </message>
     <message>
         <location line="+1"></location>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</translation></message>
+        <translation>&lt;p&gt;Hierdie weergawe van Retroshare gebruik Tor om aan jou vertroude nodusse te koppel.&lt;/p&gt;</translation></message>
     <message>
         <location line="+78"></location>
         <source>Tor is currently offline</source>
@@ -21750,7 +21750,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Tor is OK</source>
-        <translation type="unfinished">Tor is OK</translation>
+        <translation>Tor is OK</translation>
     </message>
     <message>
         <location line="+6"></location>
@@ -21768,7 +21768,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>I2P</source>
-        <translation type="unfinished">I2P</translation>
+        <translation>I2P</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -21814,7 +21814,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare sal gedeelde vouers vinnig skandeer vir nuwe/verwyderde lêers. Dit sal om doeltreffendheidsredes nie veranderinge in bestaande lêers opspoor nie. Dit is egter moontlik om &apos;n volledige herskandering van die hele hiërargie af te dwing, insluitend moontlik gewysigde lêers, met die &amp;quot;kontroleer lêers&amp;quot;-knoppie in die gedeelde lêers-oortjie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source> minute(s)</source>
@@ -21823,7 +21823,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tells Retroshare to follow the links. Loops and duplicate directories are automatically taken care of. If unchecked, Retroshare will just ignore symbolic links to both files and directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tells Retroshare to follow the links. Loops and duplicate directories are automatically taken care of. If unchecked, Retroshare will just ignore symbolic links to both files and directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sê vir Retroshare om die skakels te volg. Lusse en duplikaatvouers word outomaties hanteer. As dit nie gemerk is nie, sal Retroshare simboliese skakels na sowel lêers as vouers eenvoudig ignoreer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>follow symbolic links</source>
@@ -21831,7 +21831,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Wanneer simboliese skakels gevolg word, kan Retroshare dieselfde vouer/lêer meer as een keer teëkom. As dit gemerk is, sal hierdie opsie Retroshare stilweg die lêer laat ignoreer. Hierdie opsie beskerm Retroshare se indeksering teen vouerlusse.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Ignore duplicate files/directories</source>
@@ -21843,7 +21843,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie waarde laat jou toe om die diepte van die vouerhiërargie wat jy indekseer te beperk, vanaf die basisvouer. As jy Retroshare toelaat om simboliese skakels te volg en &amp;quot;Ignoreer duplikaatlêers/-vouers&amp;quot; ontmerk het, sal hierdie opsie verhoed dat Retroshare eindeloos in lusse loop terwyl vouers ontleed word.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>Ignore files ending with:</source>
@@ -21851,7 +21851,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voeg enige kombinasie van agtervoegsels by, geskei deur &amp;quot;;&amp;quot;, byvoorbeeld &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>ignore files starting with:</source>
@@ -21859,7 +21859,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Voeg enige kombinasie van voorvoegsels by, geskei deur &amp;quot;;&amp;quot;, byvoorbeeld &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+12"></location>
         <source>Incoming Directory</source>
@@ -21872,7 +21872,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WAARSKUWING&lt;/span&gt;: Sommige versamelings kan baie lêers bevat.&lt;/p&gt;&lt;p&gt;Met hierdie opsie kan jy nie die versameling se inhoud voor aflaai kontroleer nie.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
@@ -21897,7 +21897,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oplaaistatistieke ouer as hierdie aantal dae sal geskrap word. Stel op 0 om dit vir altyd te hou.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+7"></location>
         <source>Clear upload statistics</source>
@@ -21913,15 +21913,15 @@ p, li { white-space: pre-wrap; }
 &lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd"&gt;
-&lt;html&gt;&lt;head&gt;&lt;meta name="qrichtext" content="1" /&gt;&lt;style type="text/css"&gt;
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=" font-family:'Ubuntu'; font-size:11pt; font-weight:400; font-style:normal;"&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt; font-weight:600;"&gt;RetroShare&lt;/span&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt; is capable of transferring data and search requests between peers that are not necessarily friends. This traffic however only transits through a connected list of friends and is anonymous.&lt;/span&gt;&lt;/p&gt;
-&lt;p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans'; font-size:8pt;"&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-family:'Sans'; font-size:8pt;"&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
-&lt;ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"&gt;&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
-&lt;li style=" font-family:'Sans'; font-size:8pt;" style=" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"&gt;&lt;span style=" font-weight:600;"&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt; font-weight:600;&quot;&gt;RetroShare&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt; kan data en soekversoeke oordra tussen eweknieë wat nie noodwendig vriende is nie. Hierdie verkeer gaan egter slegs deur &apos;n gekoppelde lys vriende en is anoniem.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;Jy kan deelvlae afsonderlik vir elke gedeelde vouer in die gedeelde lêers-dialoog instel om te wees:&lt;/span&gt;&lt;/p&gt;
+&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Blaaibaar deur vriende&lt;/span&gt;: jou vriende sien die lêers.&lt;/li&gt;
+&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anoniem gedeel&lt;/span&gt;: lêers is anoniem bereikbaar deur afstand-F2F-tonnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+17"></location>
         <source>Minimum font size for Shared Files</source>
@@ -21945,7 +21945,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=" font-weight:600;"&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=" font-weight:600;"&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=" font-weight:600;"&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=" font-weight:600;"&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=" font-weight:600;"&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Stroming &lt;/span&gt;laat die oordrag lêerstukke van 1MB in stygende volgorde aanvra, wat voorskou tydens aflaai vergemaklik. &lt;span style=&quot; font-weight:600;&quot;&gt;Lukraak&lt;/span&gt; is heeltemal lukraak en bevoordeel swermgedrag (hoewel nie aanbeveel op Windows-stelsels nie). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressief&lt;/span&gt; is &apos;n goeie kompromie, wat die volgende stuk lukraak kies binne minder as 50MB ná die einde van die gedeeltelike lêer. Dit laat &apos;n mate van ewekansigheid toe terwyl lang inisialiseringstye vir groot leë lêers voorkom word.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Streaming</source>
@@ -21966,7 +21966,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hoe RS die direkte aflaai-instelling bestuur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+4"></location>
         <source>Yes</source>
@@ -21990,11 +21990,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare sal alle oordragte en die stoor van konfigurasielêers opskort as die skyfspasie onder hierdie limiet daal. Dit voorkom verlies van inligting op sommige stelsels. &apos;n Opspringvenster sal jou waarsku wanneer dit gebeur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+22"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you're not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you're not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hierdie waarde bepaal hoeveel tonnelversoeke jou eweknie per sekonde kan aanstuur. &lt;/p&gt;&lt;p&gt;As jy &apos;n groot internetbandwydte het, kan jy dit tot 30-40 verhoog, om statisties langer tonnels deur te laat. Wees egter baie versigtig, aangesien dit  baie klein pakkies genereer wat jou eie lêeroordrag aansienlik kan vertraag. &lt;/p&gt;&lt;p&gt;Die verstekwaarde is 20. As jy nie seker is nie, hou dit so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"></location>
         <source>Warning</source>
@@ -22076,7 +22076,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -22106,7 +22106,7 @@ p, li { white-space: pre-wrap; }
         <location line="+156"></location>
         <location line="+26"></location>
         <source>Hash</source>
-        <translation type="unfinished">Hash</translation>
+        <translation>Hash</translation>
     </message>
     <message>
         <location line="-196"></location>
@@ -22142,7 +22142,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"></location>
         <source>Force Check</source>
-        <translation type="unfinished">Force Check</translation>
+        <translation>Dwing kontrole af</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -22189,7 +22189,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>Top</source>
-        <translation type="unfinished">Top</translation>
+        <translation>Top</translation>
     </message>
     <message>
         <location line="+2"></location>
@@ -22234,7 +22234,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"></location>
         <source>&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=":/images/directoryadd_24x24_shadow.png" width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends' file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="%1" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=":/images/directoryadd_24x24_shadow.png" width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends' file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Lêeroordrag&lt;/h1&gt;&lt;p&gt;Retroshare bied twee maniere om lêers oor te dra: direkte    oordragte van jou vriende, en anonieme afstandsoordragte    deur tonnels. Daarbenewens is lêeroordrag uit veelvuldige bronne en    laat swerming toe (jy kan &apos;n bron wees terwyl jy aflaai)&lt;/p&gt;&lt;p&gt;Jy kan lêers deel met die    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   ikoon in die linker sybalk. Hierdie lêers sal gelys word in    die My lêers-oortjie. Jy kan vir elke vriendegroep besluit of   hulle hierdie lêers in hul Vriende se lêers-oortjie kan sien of nie&lt;/p&gt;&lt;p&gt;Die soekoortjie rapporteer lêers uit jou vriende se lêerlyste,   en afstandslêers wat anoniem bereik kan word met die    multi-sprong-tonnelstelsel.&lt;/p&gt;</translation></message>
     <message>
         <location line="+168"></location>
         <source>Move in Queue...</source>
@@ -22271,7 +22271,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="+293"></location>
@@ -22520,7 +22520,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-860"></location>
         <source>DIR</source>
-        <translation type="unfinished">DIR</translation>
+        <translation>VOU</translation>
     </message>
     <message>
         <location line="+180"></location>
@@ -22584,7 +22584,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TrustView.ui" line="+33"></location>
         <source>Zoom :</source>
-        <translation type="unfinished">Zoom :</translation>
+        <translation>Zoem :</translation>
     </message>
     <message>
         <location line="+17"></location>
@@ -22602,7 +22602,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+138"></location>
         <source>Self</source>
-        <translation type="unfinished">Self</translation>
+        <translation>Self</translation>
     </message>
     <message>
         <location line="+0"></location>
@@ -22615,7 +22615,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Half</source>
-        <translation type="unfinished">Half</translation>
+        <translation>Half</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -22677,7 +22677,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -22741,7 +22741,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"></location>
         <source>String</source>
-        <translation type="unfinished">String</translation>
+        <translation>String</translation>
     </message>
     <message>
         <location line="+9"></location>
@@ -22750,7 +22750,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+22"></location>
         <source>Hashes \ Tunnel ID</source>
-        <translation type="unfinished">Hashes \ Tunnel ID</translation>
+        <translation>Hashes \ Tonnel-ID</translation>
     </message>
     <message>
         <location line="+5"></location>
@@ -22859,22 +22859,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/ULListDelegate.cpp" line="+41"></location>
         <source>B</source>
-        <translation type="unfinished">B</translation>
+        <translation>B</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>KB</source>
-        <translation type="unfinished">KB</translation>
+        <translation>KB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation>MB</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>GB</source>
-        <translation type="unfinished">GB</translation>
+        <translation>GB</translation>
     </message>
 </context>
 <context>
@@ -22901,7 +22901,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/vmessagebox.cpp" line="+88"></location>
         <source>OK</source>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -22918,7 +22918,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"></location>
         <source>Help</source>
-        <translation type="unfinished">Help</translation>
+        <translation>Hulp</translation>
     </message>
     <message>
         <location line="+1"></location>
@@ -22958,7 +22958,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"></location>
         <source>Status:</source>
-        <translation type="unfinished">Status:</translation>
+        <translation>Status:</translation>
     </message>
     <message>
         <location line="+22"></location>
@@ -22975,7 +22975,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kies vouer vir webkoppelvlaklêers (gevorderd)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+33"></location>
         <source>Apply settings</source>
@@ -22987,7 +22987,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Let wel: hierdie instellings beïnvloed nie retroshare-service nie, wat &apos;n opdragreëlskakelaar het om die webkoppelvlak te aktiveer en die luisterpoort te kies.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="-28"></location>
         <source>Allow access from all IP addresses (Default: localhost only)</source>
@@ -23007,7 +23007,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+43"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;The webinterface allows you to control Retroshare from the browser. Multiple devices can share control over one Retroshare instance. So you could start a conversation on a tablet computer and later use a desktop computer to continue it.&lt;/p&gt;     &lt;p&gt;Warning: don't expose the webinterface to the internet, because there is no access control and no encryption. If you want to use the webinterface over the internet, use a SSH tunnel or a proxy to secure the connection.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;The webinterface allows you to control Retroshare from the browser. Multiple devices can share control over one Retroshare instance. So you could start a conversation on a tablet computer and later use a desktop computer to continue it.&lt;/p&gt;     &lt;p&gt;Warning: don't expose the webinterface to the internet, because there is no access control and no encryption. If you want to use the webinterface over the internet, use a SSH tunnel or a proxy to secure the connection.&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webkoppelvlak&lt;/h1&gt;       &lt;p&gt;Die webkoppelvlak laat jou toe om Retroshare vanuit die blaaier te beheer. Verskeie toestelle kan beheer oor een Retroshare-instansie deel. Jy kan dus &apos;n gesprek op &apos;n tablet begin en later &apos;n tafelrekenaar gebruik om dit voort te sit.&lt;/p&gt;     &lt;p&gt;Waarskuwing: moenie die webkoppelvlak aan die internet blootstel nie, want daar is geen toegangsbeheer en geen enkripsie nie. As jy die webkoppelvlak oor die internet wil gebruik, gebruik &apos;n SSH-tonnel of &apos;n instaanbediener om die verbinding te beveilig.&lt;/p&gt;</translation></message>
     <message>
         <location line="+32"></location>
         <source>Webinterface not enabled</source>
@@ -23143,11 +23143,11 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+56"></location>
         <source>&lt;&lt;</source>
-        <translation type="unfinished">&lt;&lt;</translation></message>
+        <translation>&lt;&lt;</translation></message>
     <message>
         <location line="+29"></location>
         <source>&gt;&gt;</source>
-        <translation type="unfinished">&gt;&gt;</translation>
+        <translation>&gt;&gt;</translation>
     </message>
     <message>
         <location line="+27"></location>
@@ -23230,7 +23230,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"></location>
         <source>Wiki</source>
-        <translation type="unfinished">Wiki</translation>
+        <translation>Wiki</translation>
     </message>
 </context>
 <context>
@@ -23266,12 +23266,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+25"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+23"></location>
         <source>/\</source>
-        <translation type="unfinished">/\</translation>
+        <translation>/\</translation>
     </message>
     <message>
         <location line="+24"></location>
@@ -23301,7 +23301,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.ui" line="+23"></location>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -23404,7 +23404,7 @@ Probeer asseblief later weer.</translation></message>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation type="unfinished">&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
+        <translation>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </translation></message>
     <message>
@@ -23415,7 +23415,7 @@ Probeer asseblief later weer.</translation></message>
         <location line="+2"></location>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation type="unfinished">&lt;!-- Edit by %1 on %2 --&gt;
+        <translation>&lt;!-- Edit by %1 on %2 --&gt;
 </translation></message>
     <message>
         <location line="+19"></location>
@@ -23456,7 +23456,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+9"></location>
         <source>Moderators</source>
-        <translation type="unfinished">Moderators</translation>
+        <translation>Moderators</translation>
     </message>
     <message>
         <location line="+4"></location>
@@ -23465,12 +23465,12 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+2"></location>
         <source>Moderator</source>
-        <translation type="unfinished">Moderator</translation>
+        <translation>Moderator</translation>
     </message>
     <message>
         <location line="+0"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -23527,7 +23527,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+8"></location>
         <source>Moderators:</source>
-        <translation type="unfinished">Moderators:</translation>
+        <translation>Moderators:</translation>
     </message>
     <message>
         <location line="+72"></location>
@@ -23581,7 +23581,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"></location>
         <source>Wiki</source>
-        <translation type="unfinished">Wiki</translation>
+        <translation>Wiki</translation>
     </message>
 </context>
 <context>
@@ -23621,11 +23621,11 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+24"></location>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation></message>
+        <translation>&lt;</translation></message>
     <message>
         <location line="+11"></location>
         <source>&gt;</source>
-        <translation type="unfinished">&gt;</translation>
+        <translation>&gt;</translation>
     </message>
     <message>
         <location line="+32"></location>
@@ -23685,7 +23685,7 @@ Probeer asseblief later weer.</translation></message>
         <location line="+312"></location>
         <location line="+94"></location>
         <source>RetroShare</source>
-        <translation type="unfinished">RetroShare</translation>
+        <translation>RetroShare</translation>
     </message>
     <message>
         <location line="-94"></location>
@@ -23791,12 +23791,12 @@ Probeer asseblief later weer.</translation></message>
         <location line="+53"></location>
         <location line="+65"></location>
         <source>Avatar</source>
-        <translation type="unfinished">Avatar</translation>
+        <translation>Avatar</translation>
     </message>
     <message>
         <location line="-49"></location>
         <source>WireGroupName</source>
-        <translation type="unfinished">WireGroupName</translation>
+        <translation>Wire-groepnaam</translation>
     </message>
     <message>
         <location line="+20"></location>
@@ -23805,7 +23805,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+7"></location>
         <source>\/</source>
-        <translation type="unfinished">\/</translation>
+        <translation>\/</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -23819,12 +23819,12 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+3"></location>
         <source>...</source>
-        <translation type="unfinished">...</translation>
+        <translation>...</translation>
     </message>
     <message>
         <location line="+11"></location>
         <source>Sub/Un</source>
-        <translation type="unfinished">Sub/Un</translation>
+        <translation>In/uitteken</translation>
     </message>
     <message>
         <location line="+7"></location>
@@ -23864,12 +23864,12 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+14"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="+20"></location>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Volg gebruiker&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation></message>
     <message>
         <location line="+3"></location>
         <source>Follow</source>
@@ -23923,7 +23923,7 @@ Probeer asseblief later weer.</translation></message>
         <location line="+37"></location>
         <location line="+74"></location>
         <source>TextLabel</source>
-        <translation type="unfinished">TextLabel</translation>
+        <translation>Teksetiket</translation>
     </message>
     <message>
         <location line="-14"></location>
@@ -24008,7 +24008,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"></location>
         <source>Wire Post</source>
-        <translation type="unfinished">Wire Post</translation>
+        <translation>Wire-plasing</translation>
     </message>
 </context>
 <context>
@@ -24063,7 +24063,7 @@ Probeer asseblief later weer.</translation></message>
         <location line="+3"></location>
         <source>&lt; 1m</source>
         <comment>&lt; 1 minute</comment>
-        <translation type="unfinished">&lt; 1m</translation></message>
+        <translation>&lt; 1m</translation></message>
     <message>
         <location line="+4"></location>
         <source>%1 minutes</source>
@@ -24073,43 +24073,43 @@ Probeer asseblief later weer.</translation></message>
         <location line="+5"></location>
         <source>%1h %2m</source>
         <comment>e.g: 3hours 5minutes</comment>
-        <translation type="unfinished">%1h %2m</translation>
+        <translation>%1u %2m</translation>
     </message>
     <message>
         <location line="+5"></location>
         <source>%1d %2h</source>
         <comment>e.g: 2days 10hours</comment>
-        <translation type="unfinished">%1d %2h</translation>
+        <translation>%1d %2u</translation>
     </message>
     <message>
         <location line="+4"></location>
         <source>%1y %2d</source>
         <comment>e.g: 2 years 2days </comment>
-        <translation type="unfinished">%1y %2d</translation>
+        <translation>%1j %2d</translation>
     </message>
     <message>
         <location line="+36"></location>
         <source>k</source>
         <comment>e.g: 3.1 k</comment>
-        <translation type="unfinished">k</translation>
+        <translation>k</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>M</source>
         <comment>e.g: 3.1 M</comment>
-        <translation type="unfinished">M</translation>
+        <translation>M</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>G</source>
         <comment>e.g: 3.1 G</comment>
-        <translation type="unfinished">G</translation>
+        <translation>G</translation>
     </message>
     <message>
         <location line="+3"></location>
         <source>T</source>
         <comment>e.g: 3.1 T</comment>
-        <translation type="unfinished">T</translation>
+        <translation>T</translation>
     </message>
     <message>
         <location line="+29"></location>
@@ -24166,7 +24166,7 @@ Probeer asseblief later weer.</translation></message>
     <message>
         <location line="+3"></location>
         <source>Id</source>
-        <translation type="unfinished">Id</translation>
+        <translation>Id</translation>
     </message>
     <message>
         <location line="+3"></location>
@@ -24291,7 +24291,7 @@ kwaadwillige gedrag van vervaardigde inproppe.</translation></message>
     <message>
         <location line="+7"></location>
         <source>&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               "Enable" button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width="24" src=":/icons/help_64.png"&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               "Enable" button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</translation></message>
+        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Inproppe&lt;/h1&gt;                   &lt;p&gt;Inproppe word gelaai uit die vouers wat in die onderste lys gelys is.&lt;/p&gt;                       &lt;p&gt;Om sekuriteitsredes laai aanvaarde inproppe outomaties totdat                              die hoof-Retroshare-uitvoerlêer of die inpropbiblioteek verander. In                                so &apos;n geval moet die gebruiker hulle weer bevestig.                                              Nadat die program begin het, kan jy &apos;n inprop handmatig aktiveer deur op die               &quot;Aktiveer&quot;-knoppie te klik en dan Retroshare te herbegin.&lt;/p&gt;                                              &lt;p&gt;As jy jou eie inproppe wil ontwikkel, kontak die ontwikkelaarspan;                        hulle sal jou graag help!&lt;/p&gt;</translation></message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"></location>
         <source>Plugins</source>
