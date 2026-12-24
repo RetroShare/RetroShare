@@ -53,6 +53,7 @@
 #define SETTING_TOOLBUTTONSTYLE     "ToolButtonStyle"
 #define SETTING_TOOLBUTTONSIZE      "ToolButtonSize"
 #define SETTING_LISTITEMICONSIZE    "ListItemIconSize"
+#define SETTING_NOTIFYCOUNTERSTYLE  "NotifyCounterStyle"
 
 #define SETTING_DATA_DIRECTORY      "DataDirectory"
 #define SETTING_BWGRAPH_FILTER        "StatisticDialog/BWLineFilter"
@@ -345,6 +346,18 @@ void RshareSettings::setListItemIconSize(int size)
         setValue(SETTING_LISTITEMICONSIZE, 128);
         break ;
     }
+}
+
+/** Gets how the number of new items is shown on the main page buttons.*/
+RshareSettings::NotifyCounterStyle RshareSettings::getNotifyCounterStyle()
+{
+	return value(SETTING_NOTIFYCOUNTERSTYLE, NotifyCounter_Text).toInt() == NotifyCounter_Badge ? NotifyCounter_Badge : NotifyCounter_Text;
+}
+
+/** Sets how the number of new items is shown on the main page buttons.*/
+void RshareSettings::setNotifyCounterStyle(NotifyCounterStyle style)
+{
+	setValue(SETTING_NOTIFYCOUNTERSTYLE, (int)style);
 }
 
 static QString getKeyForLastDir(RshareSettings::enumLastDir type)

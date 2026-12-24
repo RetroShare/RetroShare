@@ -118,6 +118,12 @@ public:
 	        DateFormat_Text   = 2
 	};
 
+	/** How the number of new items is shown on the main page buttons */
+	enum NotifyCounterStyle {
+		NotifyCounter_Text  = 0, // "Channels (3)", bold and colored
+		NotifyCounter_Badge = 1  // number in a badge on the icon
+	};
+
 	/** Get the date format (0=System, 1=ISO, 2=Text) */
 	int getDateFormat();
 	/** Set the date format */
@@ -179,6 +185,11 @@ public:
 	int getListItemIconSize();
 	/** Sets the list item icon's size.*/
 	void setListItemIconSize(int size);
+
+	/** Gets how the number of new items is shown on the main page buttons.*/
+	NotifyCounterStyle getNotifyCounterStyle();
+	/** Sets how the number of new items is shown on the main page buttons.*/
+	void setNotifyCounterStyle(NotifyCounterStyle style);
 
 	/** Returns true if RetroShare's main window should be visible when the
   * application starts. */

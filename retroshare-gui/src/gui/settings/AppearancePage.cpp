@@ -119,6 +119,7 @@ AppearancePage::AppearancePage(QWidget * parent, Qt::WindowFlags flags)
 	connect(ui.cmboTollButtonsSize,           SIGNAL(currentIndexChanged(int)), this, SLOT(updateCmboToolButtonSize() ));
 //	connect(ui.cmboListItemSize,              SIGNAL(currentIndexChanged(int)), this, SLOT(updateCmboListItemSize()   ));
 	connect(ui.cmboTollButtonsStyle,          SIGNAL(currentIndexChanged(int)), this, SLOT(updateCmboToolButtonStyle()));
+	connect(ui.cmboNotifyCounterStyle,        SIGNAL(currentIndexChanged(int)), this, SLOT(updateNotifyCounterStyle() ));
 	connect(ui.cmboLanguage,                  SIGNAL(currentIndexChanged(int)), this, SLOT(updateLanguageCode()       ));
 	connect(ui.cmboStyle,                     SIGNAL(currentIndexChanged(int)), this, SLOT(updateInterfaceStyle()     ));
 	connect(ui.cmboStyleSheet,                SIGNAL(currentIndexChanged(int)), this, SLOT(updateSheetName()          ));
@@ -254,6 +255,13 @@ void AppearancePage::updateCmboToolButtonSize()
     }
     RsGUIEventManager::getInstance()->notifySettingsChanged();
 }
+
+void AppearancePage::updateNotifyCounterStyle()
+{
+	Settings->setNotifyCounterStyle(ui.cmboNotifyCounterStyle->currentIndex() == 1 ? RshareSettings::NotifyCounter_Badge : RshareSettings::NotifyCounter_Text);
+	RsGUIEventManager::getInstance()->notifySettingsChanged();
+}
+
 // void AppearancePage::updateCmboListItemSize()
 // {
 // 	switch (ui.cmboListItemSize->currentIndex())
@@ -353,6 +361,8 @@ void AppearancePage::load()
         case 128:
             whileBlocking(ui.cmboTollButtonsSize)->setCurrentIndex(5);
     }
+	whileBlocking(ui.cmboNotifyCounterStyle)->setCurrentIndex(Settings->getNotifyCounterStyle() == RshareSettings::NotifyCounter_Badge ? 1 : 0);
+
 //	switch (Settings->getListItemIconSize())
 //	{
 //		case 8:
