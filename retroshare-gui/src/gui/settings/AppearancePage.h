@@ -69,6 +69,7 @@ private slots:
 
 	void updateCmboToolButtonStyle();
 	void updateCmboToolButtonSize();
+	void updateNotifyCounterStyle();
 //	void updateCmboListItemSize();
 
 	void updateStyle() ;
