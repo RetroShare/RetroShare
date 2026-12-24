@@ -26377,7 +26377,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">Ufaj węzłom przyjaciół z zablokowanymi plikami</translation>
+        <translation type="unfinished">Ufaj węzłom przyjaciół w kwestii zablokowanych plików</translation>
     </message>
     <message>
         <location line="-129"/>

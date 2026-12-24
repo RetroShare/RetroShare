@@ -16336,7 +16336,7 @@ mindst én peer blev ikke tilføjet til en gruppe</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Advarsel: Denne driftstilstand deaktiverer tunneltjenesten. Det betyder, at du kan bruge fjernchat, ikke kan downloade filer anonymt, og at mailtjenesten bliver langsommere.&lt;/p&gt;&lt;p&gt;Tilstanden gemmes efter genstart, så glem ikke, at du har ændret den!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Advarsel: Denne driftstilstand deaktiverer tunneltjenesten. Det betyder, at du ikke kan bruge fjernchat eller downloade filer anonymt, og at mailtjenesten bliver langsommere.&lt;/p&gt;&lt;p&gt;Tilstanden gemmes efter genstart, så glem ikke, at du har ændret den!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>

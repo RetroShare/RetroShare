@@ -7230,7 +7230,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation type="unfinished">您的個人資料密碼遺失。請在啟用好友伺服器之前在下面的欄位中輸入 。</translation>
+        <translation type="unfinished">缺少您的個人資料密碼。請在啟用好友伺服器之前在下面的欄位中輸入。</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -14546,7 +14546,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+8"/>
         <source>Accept encrypted distant messages from</source>
-        <translation type="unfinished">接受加密的遠端訊息</translation>
+        <translation type="unfinished">接受來自以下對象的加密遠端訊息</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -15591,7 +15591,7 @@ Do you want to delete them permanently ?
 
 Notes: Your old keyring will be backed up.
     The removal may fail when running multiple Retroshare instances on the same machine.</source>
-        <translation type="unfinished">以下所選按鍵在過去 3 個月內未使用過。 
+        <translation type="unfinished">以下所選金鑰在過去 3 個月內未使用過。 
 您想永久刪除它們嗎？ 
 
 注意：您的舊鑰匙圈將會備份。
@@ -16959,7 +16959,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+13"/>
         <source>Delete banned identities after (0 means never):</source>
-        <translation type="unfinished">之後刪除被禁止的身份（0 表示從不）：</translation>
+        <translation type="unfinished">在此時間後刪除被禁止的身份（0 表示從不）：</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23597,7 +23597,7 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
-        <translation type="unfinished">證書簽章錯誤！ ！這位同行並不是他所聲稱的那個人。</translation>
+        <translation type="unfinished">憑證簽章錯誤！！此對等節點並不是他所聲稱的那個人。</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26379,7 +26379,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">信任帶有禁止檔案的好友節點</translation>
+        <translation type="unfinished">在封鎖檔案方面信任好友節點</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -28950,7 +28950,7 @@ Please try again later.</source>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation type="unfinished">此列指示您指定的信任等級以及您是否簽署了設定檔 PGP 金鑰</translation>
+        <translation type="unfinished">此欄指示您指定的信任等級以及您是否簽署了設定檔 PGP 金鑰</translation>
     </message>
     <message>
         <location line="+3"/>

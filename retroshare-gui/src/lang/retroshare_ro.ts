@@ -16335,7 +16335,7 @@ cel puțin un peer nu a fost adăugat într-un grup</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Atenție: acest mod de funcționare dezactivează serviciul de tuneluri. Asta înseamnă că poți folosi chatul la distanță, dar nu poți descărca fișiere anonim, iar serviciul de e-mail va fi mai lent.&lt;/p&gt;&lt;p&gt;Această stare va fi păstrată după repornire, deci nu uita că ai schimbat-o!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Atenție: acest mod de funcționare dezactivează serviciul de tuneluri. Asta înseamnă că nu poți folosi chatul la distanță și nici descărca fișiere anonim, iar serviciul de e-mail va fi mai lent.&lt;/p&gt;&lt;p&gt;Această stare va fi păstrată după repornire, deci nu uita că ai schimbat-o!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26378,7 +26378,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">Ai încredere în nodurile prietene cu fișiere blocate</translation>
+        <translation type="unfinished">Ai încredere în nodurile prietene pentru fișierele blocate</translation>
     </message>
     <message>
         <location line="-129"/>

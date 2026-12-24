@@ -23597,7 +23597,7 @@ un nospiediet &quot;atjaunināt&quot;, lai to labotu.</translation>
     <message>
         <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
-        <translation type="unfinished">Sertifikātā ir nepareizs paraksts!! Šis vienaudzis nav tas, par ko viņš apgalvo.</translation>
+        <translation type="unfinished">Sertifikātā ir nepareizs paraksts!! Šis partneris nav tas, par ko uzdodas.</translation>
     </message>
     <message>
         <location line="+34"/>

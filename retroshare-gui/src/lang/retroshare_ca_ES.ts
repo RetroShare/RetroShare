@@ -3641,7 +3641,7 @@ Avís: En les opcions de Transferència d&apos;arxius, has marcat descarrega dir
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation type="unfinished">La signatura ha fallat. Desmarca la casella de signatura de la clau si vols fer amistat sense signar el certificat d’amistat</translation>
+        <translation type="unfinished">La signatura ha fallat. Desmarca la casella de signatura de la clau si vols fer amistat sense signar el certificat dels amics</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -15612,8 +15612,8 @@ L&apos;eliminació potser falli si tens múltiples instancies de RetroShare a la
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation type="unfinished">S&apos;ha esborrat %1 claus del teu clauer. 
-Per seguretat, s&apos;ha fet una copia de seguretat del teu clauer 
+        <translation type="unfinished">S&apos;han esborrat %1 claus del teu clauer. 
+Per seguretat, prèviament s&apos;ha fet una còpia de seguretat del teu clauer al fitxer 
 
 </translation>
     </message>
@@ -24448,10 +24448,7 @@ Si tens problemes connectant-te sobre Tor comprova també els registres de Tor.<
     <message>
         <location line="-1560"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent&apos;s DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La DHT et permet respondre les peticions 
-de connexió dels teus amics utilitzant el protocol
- DHT de BitTorrent. Millora molt la connectivitat. Cap informació s&apos;emmagatzema a la DHT. Només s&apos;utilitza com a repetidor per contactar amb altres nodes de Retroshare.
-&lt;/p&gt;&lt;p&gt;El servei de descobriment envia els noms dels nodes i les identitats dels teus contactes de confiança als nodes contactats, per ajudar a que escullin amics nous. No obstant, l&apos;amistat mai és automàtica i els dos contactes encara haurien de confiar entre ells per permetre la connexió.  &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La DHT et permet respondre les peticions de connexió dels teus amics utilitzant la DHT de BitTorrent. Millora molt la connectivitat. En realitat, no s&apos;emmagatzema cap informació a la DHT. Només s&apos;utilitza com a sistema intermediari per contactar amb altres nodes de Retroshare.&lt;/p&gt;&lt;p&gt;El servei de descobriment envia el nom i els identificadors dels nodes dels teus contactes de confiança als nodes connectats, per ajudar-los a triar amics nous. Tanmateix, l&apos;amistat mai no és automàtica i els dos contactes encara han de confiar l&apos;un en l&apos;altre per permetre la connexió. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -26377,7 +26374,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">Confia en els nodes d’amics que tinguin fitxers prohibits</translation>
+        <translation type="unfinished">Confia en els nodes d&apos;amics pel que fa als fitxers prohibits</translation>
     </message>
     <message>
         <location line="-129"/>

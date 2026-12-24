@@ -7230,7 +7230,7 @@ ten minste een eweknie is nie by &apos;n groep gevoeg nie</translation>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation type="unfinished">Jou profielwagfrase ontbreek. Voer asseblief in is in die veld hieronder voordat die vriendbediener geaktiveer word.</translation>
+        <translation type="unfinished">Jou profielwagfrase ontbreek. Voer dit asseblief in die veld hieronder in voordat jy die vriendebediener aktiveer.</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -14546,7 +14546,7 @@ Wil jy boodskap stoor?</translation>
     <message>
         <location line="+8"/>
         <source>Accept encrypted distant messages from</source>
-        <translation type="unfinished">Aanvaar geënkripteerde boodskappe vanaf</translation>
+        <translation type="unfinished">Aanvaar geënkripteerde afstandsboodskappe vanaf</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -15595,7 +15595,7 @@ Notes: Your old keyring will be backed up.
 Wil jy hulle permanent uitvee? 
 
 Notas: Jou ou sleutelring sal gerugsteun word.
-    Die verwydering kan misluk wanneer verskeie Retroshare-gevalle op dieselfde masjien uitgevoer word.</translation>
+    Die verwydering kan misluk wanneer verskeie Retroshare-instansies op dieselfde masjien loop.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -22677,7 +22677,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation type="unfinished">Voer asseblief jou Retroshare-wagfrase</translation>
+        <translation type="unfinished">Voer asseblief jou Retroshare-wagfrase in</translation>
     </message>
     <message>
         <location line="+59"/>
@@ -28950,12 +28950,12 @@ Probeer asseblief later weer.</translation>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation type="unfinished">Hierdie kolom dui die vertrouensvlak aan wat jy aangedui het en of jy die profiel PGP-sleutel</translation>
+        <translation type="unfinished">Hierdie kolom dui die vertrouensvlak aan wat jy aangedui het en of jy die profiel se PGP-sleutel onderteken het</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Did that peer sign your own profile PGP key</source>
-        <translation type="unfinished">onderteken het Het daardie eweknie jou eie profiel PGP-sleutel onderteken</translation>
+        <translation type="unfinished">Het daardie eweknie jou eie profiel se PGP-sleutel onderteken</translation>
     </message>
     <message>
         <location line="+3"/>

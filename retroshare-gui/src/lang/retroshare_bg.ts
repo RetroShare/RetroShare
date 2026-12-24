@@ -25160,7 +25160,7 @@ This choice can be reverted in settings.</source>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished">Паролата за SSL сертификата Ви (Вашия възел) ще бъде съхранена шифрована в файла keys/help.dta. Това не е сигурно. 
+        <translation type="unfinished">Паролата за SSL сертификата Ви (Вашия възел) ще бъде съхранена шифрована във файла keys/help.dta. Това не е сигурно. 
 
  Вашата PGP парола няма да бъде съхранена.
 
