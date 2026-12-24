@@ -1048,7 +1048,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+575"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1102,7 +1102,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+533"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1117,12 +1117,12 @@ p, li { white-space: pre-wrap; }
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-390"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+199"/>
         <source>Board</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1531,7 +1531,7 @@ into the image, so as to
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+428"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8897,7 +8897,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+260"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8912,12 +8912,12 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-138"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-141"/>
         <source>Loading</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Publish permission received for channel: </source>
         <translation type="unfinished"></translation>
     </message>
@@ -8961,7 +8961,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+470"/>
         <source>Play</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9042,12 +9042,12 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-464"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location line="+202"/>
         <source>Post</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9837,7 +9837,7 @@ before you can comment</source>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+314"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9862,12 +9862,12 @@ before you can comment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>Moderator list changed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9907,7 +9907,7 @@ before you can comment</source>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+375"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9927,12 +9927,12 @@ before you can comment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+180"/>
         <source>Forum Feed</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11666,7 +11666,7 @@ p, li { white-space: pre-wrap; }
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+243"/>
+        <location line="+221"/>
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
@@ -11688,7 +11688,7 @@ private and secure decentralized communication platform.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+81"/>
+        <location line="-63"/>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11714,7 +11714,7 @@ private and secure decentralized communication platform.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+205"/>
+        <location filename="../gui/HomePage.cpp" line="+179"/>
         <source>Copy your Cert to Clipboard</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11729,7 +11729,7 @@ private and secure decentralized communication platform.
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="-9"/>
         <source>Invite via WebMail</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11821,7 +11821,7 @@ new short format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+47"/>
+        <location filename="../gui/HomePage.h" line="+46"/>
         <source>Home</source>
         <translation type="unfinished"></translation>
     </message>
@@ -18029,7 +18029,7 @@ Please use a smaller animated image or a static image instead.</source>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+243"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -18044,12 +18044,12 @@ Please use a smaller animated image or a static image instead.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Never</source>
         <translation type="unfinished"></translation>
     </message>
@@ -18073,7 +18073,7 @@ Please use a smaller animated image or a static image instead.</source>
     </message>
     <message>
         <location line="+370"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+638"/>
         <source>Comments</source>
         <translation type="unfinished"></translation>
     </message>
@@ -22625,6 +22625,29 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+5"/>
         <source>IP Address</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>SFListDelegate</name>
+    <message>
+        <location filename="../Unused/SFListDelegate.cpp" line="+42"/>
+        <source>B</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>KB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>GB</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -28147,7 +28170,7 @@ Please try again later.</source>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+258"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -28162,12 +28185,12 @@ Please try again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-167"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Never</source>
         <translation type="unfinished"></translation>
     </message>
@@ -28228,7 +28251,7 @@ Please try again later.</source>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+338"/>
         <source>Expand</source>
         <translation type="unfinished"></translation>
     </message>
@@ -28243,7 +28266,7 @@ Please try again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-207"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -28253,7 +28276,7 @@ Please try again later.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+130"/>
         <source>Hide</source>
         <translation type="unfinished"></translation>
     </message>

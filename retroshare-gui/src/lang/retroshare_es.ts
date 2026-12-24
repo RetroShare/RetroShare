@@ -7,12 +7,12 @@
         <location filename="../gui/AboutWidget.cpp" line="+231"/>
         <location line="+2"/>
         <source>RetroShare version</source>
-        <translation>Versión de RetroShare</translation>
+        <translation type="unfinished">Versión de RetroShare</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>libretroshare version</source>
-        <translation>Versión de libretroshare</translation>
+        <translation type="unfinished">Versión de libretroshare</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -224,57 +224,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Quality:</source>
-        <translation>Calidad:</translation>
+        <translation type="unfinished">Calidad:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation>Solo incrustadas (&lt;50Kb)</translation>
+        <translation type="unfinished">Solo incrustadas (&lt;50Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Share Original Images</source>
-        <translation>Compartir imágenes originales</translation>
+        <translation type="unfinished">Compartir imágenes originales</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Copy Original Images (extra disk space)</source>
-        <translation>Copiar imágenes originales (espacio extra en disco)</translation>
+        <translation type="unfinished">Copiar imágenes originales (espacio extra en disco)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation>Redimensionar imágenes (&lt; 200Kb)</translation>
+        <translation type="unfinished">Redimensionar imágenes (&lt; 200Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation>Redimensionar imágenes (&lt; 1Mb)</translation>
+        <translation type="unfinished">Redimensionar imágenes (&lt; 1Mb)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Caption:</source>
-        <translation>Leyenda:</translation>
+        <translation type="unfinished">Leyenda:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Photographer:</source>
-        <translation>Fotógrafo:</translation>
+        <translation type="unfinished">Fotógrafo:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Where:</source>
-        <translation>Dónde:</translation>
+        <translation type="unfinished">Dónde:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>When:</source>
-        <translation>Cuándo:</translation>
+        <translation type="unfinished">Cuándo:</translation>
     </message>
 </context>
 <context>
@@ -282,37 +282,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumGroupDialog.cpp" line="+81"/>
         <source>Create New Album</source>
-        <translation>Crear nuevo álbum</translation>
+        <translation type="unfinished">Crear nuevo álbum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Crear</translation>
+        <translation type="unfinished">Crear</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Album</source>
-        <translation>Álbum</translation>
+        <translation type="unfinished">Álbum</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit ALbum</source>
-        <translation>Editar álbum</translation>
+        <translation type="unfinished">Editar álbum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Album</source>
-        <translation>Actualizar álbum</translation>
+        <translation type="unfinished">Actualizar álbum</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Album Admins</source>
-        <translation>Añadir administradores del álbum</translation>
+        <translation type="unfinished">Añadir administradores del álbum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Album Admins</source>
-        <translation>Seleccionar administradores del álbum</translation>
+        <translation type="unfinished">Seleccionar administradores del álbum</translation>
     </message>
 </context>
 <context>
@@ -376,12 +376,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Date Format</source>
-        <translation>Formato de fecha</translation>
+        <translation type="unfinished">Formato de fecha</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose the date display format</source>
-        <translation>Elija el formato de visualización de la fecha</translation>
+        <translation type="unfinished">Elija el formato de visualización de la fecha</translation>
     </message>
     <message>
         <location line="+385"/>
@@ -461,12 +461,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Fonts</source>
-        <translation>Fuentes</translation>
+        <translation type="unfinished">Fuentes</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation>Tamaño mínimo de fuente </translation>
+        <translation type="unfinished">Tamaño mínimo de fuente </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -566,17 +566,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/AppearancePage.cpp" line="+100"/>
         <source>System Default</source>
-        <translation>Predeterminado del sistema</translation>
+        <translation type="unfinished">Predeterminado del sistema</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ISO 8601</source>
-        <translation>ISO 8601</translation>
+        <translation type="unfinished">ISO 8601</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Text</source>
-        <translation>Texto</translation>
+        <translation type="unfinished">Texto</translation>
     </message>
 </context>
 <context>
@@ -620,12 +620,12 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../util/AspectRatioPixmapLabel.cpp" line="+78"/>
         <source>Save image</source>
-        <translation>Guardar imagen</translation>
+        <translation type="unfinished">Guardar imagen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy image</source>
-        <translation>Copiar imagen</translation>
+        <translation type="unfinished">Copiar imagen</translation>
     </message>
 </context>
 <context>
@@ -656,7 +656,7 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+52"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -666,7 +666,7 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+10"/>
         <source>Browse...</source>
-        <translation>Examinar...</translation>
+        <translation type="unfinished">Examinar...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -681,17 +681,17 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+25"/>
         <source>Import image</source>
-        <translation>Importar imagen</translation>
+        <translation type="unfinished">Importar imagen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Archivos de imagen (*.jpg *.png);;Todos los archivos (*)</translation>
+        <translation type="unfinished">Archivos de imagen (*.jpg *.png);;Todos los archivos (*)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use the mouse to zoom and adjust the image for your avatar.</source>
-        <translation>Use el ratón para hacer zoom y ajustar la imagen de su avatar.</translation>
+        <translation type="unfinished">Use el ratón para hacer zoom y ajustar la imagen de su avatar.</translation>
     </message>
 </context>
 <context>
@@ -728,22 +728,22 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+47"/>
         <source>PushButton</source>
-        <translation>PushButton</translation>
+        <translation type="unfinished">PushButton</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Up</source>
-        <translation>Subida</translation>
+        <translation type="unfinished">Subida</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Down</source>
-        <translation>Bajada</translation>
+        <translation type="unfinished">Bajada</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Clears the graph</source>
-        <translation>Borra la gráfica</translation>
+        <translation type="unfinished">Borra la gráfica</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -753,7 +753,7 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+23"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -826,32 +826,32 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Control colaborativo de archivos&lt;/span&gt;: la lista de abajo contiene archivos que usted decide bloquear en su red &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt;: no reenviará resultados de búsqueda ni datos de estos archivos a sus amigos. Esta lista se comparte de forma segura con sus amigos, a menos que desmarquen la opción &amp;quot;Confiar en mis amigos para bloquear contenido no deseado&amp;quot;. Esta función no puede ocultar un archivo globalmente a menos que una proporción significativa de usuarios de la misma red decida bloquearlo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Control colaborativo de archivos&lt;/span&gt;: la lista de abajo contiene archivos que usted decide bloquear en su red &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt;: no reenviará resultados de búsqueda ni datos de estos archivos a sus amigos. Esta lista se comparte de forma segura con sus amigos, a menos que desmarquen la opción &amp;quot;Confiar en mis amigos para bloquear contenido no deseado&amp;quot;. Esta función no puede ocultar un archivo globalmente a menos que una proporción significativa de usuarios de la misma red decida bloquearlo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filename</source>
-        <translation>Nombre de archivo</translation>
+        <translation type="unfinished">Nombre de archivo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Size</source>
-        <translation>Tamaño</translation>
+        <translation type="unfinished">Tamaño</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Banned since...</source>
-        <translation>Bloqueado desde...</translation>
+        <translation type="unfinished">Bloqueado desde...</translation>
     </message>
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+65"/>
         <source>Remove</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
 </context>
 <context>
@@ -859,42 +859,42 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+69"/>
         <source>Comment</source>
-        <translation>Comentario</translation>
+        <translation type="unfinished">Comentario</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>1 comment</source>
-        <translation>1 comentario</translation>
+        <translation type="unfinished">1 comentario</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 comments</source>
-        <translation>%1 comentarios</translation>
+        <translation type="unfinished">%1 comentarios</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No comments yet. Click to add one.</source>
-        <translation>Aún no hay comentarios. Haga clic para añadir uno.</translation>
+        <translation type="unfinished">Aún no hay comentarios. Haga clic para añadir uno.</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Loading</source>
-        <translation>Cargando</translation>
+        <translation type="unfinished">Cargando</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>ago</source>
-        <translation>atrás</translation>
+        <translation type="unfinished">atrás</translation>
     </message>
 </context>
 <context>
@@ -902,57 +902,57 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_card.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Votar positivo</translation>
+        <translation type="unfinished">Votar positivo</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Votar negativo</translation>
+        <translation type="unfinished">Votar negativo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Posted by</source>
-        <translation>Publicado por</translation>
+        <translation type="unfinished">Publicado por</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Compartir</translation>
+        <translation type="unfinished">Compartir</translation>
     </message>
 </context>
 <context>
@@ -960,67 +960,67 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_compact.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Votar positivo</translation>
+        <translation type="unfinished">Votar positivo</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Votar negativo</translation>
+        <translation type="unfinished">Votar negativo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Click to view picture</source>
-        <translation>Haga clic para ver la imagen</translation>
+        <translation type="unfinished">Haga clic para ver la imagen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PictureLabel_compact</source>
-        <translation>PictureLabel_compact</translation>
+        <translation type="unfinished">PictureLabel_compact</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Posted by</source>
-        <translation>Publicado por</translation>
+        <translation type="unfinished">Publicado por</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Compartir</translation>
+        <translation type="unfinished">Compartir</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
 </context>
 <context>
@@ -1028,78 +1028,78 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.ui" line="+67"/>
         <source>I like this</source>
-        <translation>Esto me gusta</translation>
+        <translation type="unfinished">Esto me gusta</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Esto no me gusta</translation>
+        <translation type="unfinished">Esto no me gusta</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Nuevo comentario</translation>
+        <translation type="unfinished">Nuevo comentario</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+575"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Marcar como leído y quitar elemento</translation>
+        <translation type="unfinished">Marcar como leído y quitar elemento</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
         <location line="+198"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Comm value</source>
-        <translation>Valor com.</translation>
+        <translation type="unfinished">Valor com.</translation>
     </message>
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="-116"/>
         <source>Comment</source>
-        <translation>Comentario</translation>
+        <translation type="unfinished">Comentario</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation>Comentarios </translation>
+        <translation type="unfinished">Comentarios </translation>
     </message>
     <message>
         <location line="+106"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
 </context>
 <context>
@@ -1107,48 +1107,48 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/feeds/BoardsPostItem.ui" line="+122"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+533"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Marcar como leído y quitar elemento</translation>
+        <translation type="unfinished">Marcar como leído y quitar elemento</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-390"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+199"/>
         <source>Board</source>
-        <translation>Tablón</translation>
+        <translation type="unfinished">Tablón</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Post</source>
-        <translation>Publicación</translation>
+        <translation type="unfinished">Publicación</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
 </context>
 <context>
@@ -1166,122 +1166,122 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+5"/>
         <source>In (kB/s)</source>
-        <translation>Entrada (kB/s)</translation>
+        <translation type="unfinished">Entrada (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total In</source>
-        <translation>Total entrada</translation>
+        <translation type="unfinished">Total entrada</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InMax (kB/s)</source>
-        <translation>Máx. entrada (kB/s)</translation>
+        <translation type="unfinished">Máx. entrada (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InQueue items</source>
-        <translation>Elementos en cola de entrada</translation>
+        <translation type="unfinished">Elementos en cola de entrada</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Out (kB/s)</source>
-        <translation>Salida (kB/s)</translation>
+        <translation type="unfinished">Salida (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total Out</source>
-        <translation>Total salida</translation>
+        <translation type="unfinished">Total salida</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutMax (kB/s)</source>
-        <translation>Máx. salida (kB/s)</translation>
+        <translation type="unfinished">Máx. salida (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutAllowed (kB/s)</source>
-        <translation>Salida permitida (kB/s)</translation>
+        <translation type="unfinished">Salida permitida (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue items</source>
-        <translation>Elementos en cola de salida</translation>
+        <translation type="unfinished">Elementos en cola de salida</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue bytes</source>
-        <translation>Bytes en cola de salida</translation>
+        <translation type="unfinished">Bytes en cola de salida</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Drain (s)</source>
-        <translation>Vaciado (s)</translation>
+        <translation type="unfinished">Vaciado (s)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
         <source>The name of this peer.</source>
-        <translation>El nombre de este vecino.</translation>
+        <translation type="unfinished">El nombre de este vecino.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The unique RetroShare Peer ID for this peer.</source>
-        <translation>El ID de vecino de RetroShare único de este vecino.</translation>
+        <translation type="unfinished">El ID de vecino de RetroShare único de este vecino.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time download speed from this peer.</source>
-        <translation>Velocidad actual de descarga desde este vecino en tiempo real.</translation>
+        <translation type="unfinished">Velocidad actual de descarga desde este vecino en tiempo real.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum download speed currently allocated to this peer. This value is passed to the peer.</source>
-        <translation>Velocidad máxima de descarga asignada actualmente a este vecino. Este valor se transmite al vecino.</translation>
+        <translation type="unfinished">Velocidad máxima de descarga asignada actualmente a este vecino. Este valor se transmite al vecino.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of incoming data packets waiting to be processed.</source>
-        <translation>Número de paquetes de datos entrantes en espera de ser procesados.</translation>
+        <translation type="unfinished">Número de paquetes de datos entrantes en espera de ser procesados.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time upload speed to this peer.</source>
-        <translation>Velocidad actual de subida a este vecino en tiempo real.</translation>
+        <translation type="unfinished">Velocidad actual de subida a este vecino en tiempo real.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum upload speed currently allocated to this peer.</source>
-        <translation>Velocidad máxima de subida asignada actualmente a este vecino.</translation>
+        <translation type="unfinished">Velocidad máxima de subida asignada actualmente a este vecino.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Upload limit requested by the remote peer (their own InMax).</source>
-        <translation>Límite de subida solicitado por el vecino remoto (su propio máx. de entrada).</translation>
+        <translation type="unfinished">Límite de subida solicitado por el vecino remoto (su propio máx. de entrada).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of data packets waiting to be sent to this peer.</source>
-        <translation>Número de paquetes de datos en espera de ser enviados a este vecino.</translation>
+        <translation type="unfinished">Número de paquetes de datos en espera de ser enviados a este vecino.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total size of data currently buffered in the output queue.</source>
-        <translation>Tamaño total de los datos almacenados actualmente en la cola de salida.</translation>
+        <translation type="unfinished">Tamaño total de los datos almacenados actualmente en la cola de salida.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Estimated time to empty the current output queue at the current speed.</source>
-        <translation>Tiempo estimado para vaciar la cola de salida actual a la velocidad actual.</translation>
+        <translation type="unfinished">Tiempo estimado para vaciar la cola de salida actual a la velocidad actual.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data received during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Total de datos recibidos durante esta sesión. Para la fila de totales, incluye el tráfico de vecinos desconectados.</translation>
+        <translation type="unfinished">Total de datos recibidos durante esta sesión. Para la fila de totales, incluye el tráfico de vecinos desconectados.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data sent during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Total de datos enviados durante esta sesión. Para la fila de totales, incluye el tráfico de vecinos desconectados.</translation>
+        <translation type="unfinished">Total de datos enviados durante esta sesión. Para la fila de totales, incluye el tráfico de vecinos desconectados.</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -1291,7 +1291,7 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+1"/>
         <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
-        <translation>Datos agregados de los vecinos activos. Nota: Total entrada/salida también incluye el tráfico de vecinos anteriores.</translation>
+        <translation type="unfinished">Datos agregados de los vecinos activos. Nota: Total entrada/salida también incluye el tráfico de vecinos anteriores.</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
@@ -1359,12 +1359,12 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation>Predeterminado</translation>
+        <translation type="unfinished">Predeterminado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Dark</source>
-        <translation>Oscuro</translation>
+        <translation type="unfinished">Oscuro</translation>
     </message>
 </context>
 <context>
@@ -1372,77 +1372,77 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/unfinished/CalDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Local Calendars</source>
-        <translation>Calendarios locales</translation>
+        <translation type="unfinished">Calendarios locales</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Shared Calendar List</source>
-        <translation>Lista de calendarios compartidos</translation>
+        <translation type="unfinished">Lista de calendarios compartidos</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Share Details</source>
-        <translation>Detalles de compartición</translation>
+        <translation type="unfinished">Detalles de compartición</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Name:</source>
-        <translation>Nombre:</translation>
+        <translation type="unfinished">Nombre:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Location:</source>
-        <translation>Ubicación:</translation>
+        <translation type="unfinished">Ubicación:</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Status:</source>
-        <translation>Estado:</translation>
+        <translation type="unfinished">Estado:</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Private</source>
-        <translation>Privado</translation>
+        <translation type="unfinished">Privado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Public</source>
-        <translation>Público</translation>
+        <translation type="unfinished">Público</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Allow List:</source>
-        <translation>Lista de permitidos:</translation>
+        <translation type="unfinished">Lista de permitidos:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&lt;Disabled&gt;</source>
-        <translation>&lt;Desactivado&gt;</translation>
+        <translation type="unfinished">&lt;Desactivado&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Add</source>
-        <translation>Añadir</translation>
+        <translation type="unfinished">Añadir</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Quitar</translation>
+        <translation type="unfinished">Quitar</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Peer Calendars</source>
-        <translation>Calendarios de vecinos</translation>
+        <translation type="unfinished">Calendarios de vecinos</translation>
     </message>
 </context>
 <context>
@@ -1465,17 +1465,17 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location line="+6"/>
         <source>Load Emoticons</source>
-        <translation>Cargar emoticonos</translation>
+        <translation type="unfinished">Cargar emoticonos</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Downloads</source>
-        <translation>Descargas</translation>
+        <translation type="unfinished">Descargas</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Maximum Auto Download Size (in GBs)</source>
-        <translation>Tamaño máximo de descarga automática (en GB)</translation>
+        <translation type="unfinished">Tamaño máximo de descarga automática (en GB)</translation>
     </message>
     <message>
         <location filename="../gui/settings/ChannelPage.cpp" line="+33"/>
@@ -1488,12 +1488,12 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+282"/>
         <source>files</source>
-        <translation>archivos</translation>
+        <translation type="unfinished">archivos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>file</source>
-        <translation>archivo</translation>
+        <translation type="unfinished">archivo</translation>
     </message>
 </context>
 <context>
@@ -1503,7 +1503,7 @@ Pero recuerde: Todos los datos aquí *SE PERDERÁN* cuando se actualicen los pro
         <source>Use mouse to center and zoom
 into the image, so as to
  crop it for your post.</source>
-        <translation>Use el ratón para centrar y ampliar
+        <translation type="unfinished">Use el ratón para centrar y ampliar
 la imagen, para así
  recortarla para su publicación.</translation>
     </message>
@@ -1513,73 +1513,73 @@ la imagen, para así
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+204"/>
         <source>I like this</source>
-        <translation>Esto me gusta</translation>
+        <translation type="unfinished">Esto me gusta</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Esto no me gusta</translation>
+        <translation type="unfinished">Esto no me gusta</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Nuevo comentario</translation>
+        <translation type="unfinished">Nuevo comentario</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+428"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Marcar como leído y quitar elemento</translation>
+        <translation type="unfinished">Marcar como leído y quitar elemento</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation>Nuevo comentario de </translation>
+        <translation type="unfinished">Nuevo comentario de </translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Comm value</source>
-        <translation>Valor com.</translation>
+        <translation type="unfinished">Valor com.</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-8"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
 </context>
 <context>
@@ -1765,12 +1765,12 @@ la imagen, para así
     <message>
         <location line="+75"/>
         <source>Redock to Main window</source>
-        <translation>Volver a acoplar a la ventana principal</translation>
+        <translation type="unfinished">Volver a acoplar a la ventana principal</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Undock to a new window</source>
-        <translation>Desacoplar a una nueva ventana</translation>
+        <translation type="unfinished">Desacoplar a una nueva ventana</translation>
     </message>
 </context>
 <context>
@@ -1791,22 +1791,22 @@ la imagen, para así
     <message>
         <location line="+97"/>
         <source>You have %1 mentions</source>
-        <translation>Tiene %1 menciones</translation>
+        <translation type="unfinished">Tiene %1 menciones</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>Tiene %1 mención</translation>
+        <translation type="unfinished">Tiene %1 mención</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 menciones</translation>
+        <translation type="unfinished">%1 menciones</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 mención</translation>
+        <translation type="unfinished">%1 mención</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1882,7 +1882,7 @@ la imagen, para así
     <message>
         <location line="+46"/>
         <source>You&apos;re subscribed to this chat room; Double click to show window and chat.</source>
-        <translation>Está suscrito a esta sala de chat; haga doble clic para mostrar la ventana y chatear.</translation>
+        <translation type="unfinished">Está suscrito a esta sala de chat; haga doble clic para mostrar la ventana y chatear.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1945,7 +1945,7 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="-708"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can&apos;t see it, unless you   invite them with &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Salas de chat&lt;/h1&gt;&lt;p&gt;Las salas de chat funcionan de forma muy parecida a IRC. Le permiten hablar de forma anónima con montones de personas sin necesidad de hacer amigos.&lt;/p&gt;&lt;p&gt;Una sala de chat puede ser pública (sus amigos la ven) o privada (sus amigos no pueden verla, a menos que   los invite con &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Una vez que haya sido invitado a una sala privada, podrá verla cuando sus amigos   la estén usando.&lt;/p&gt;&lt;p&gt;La lista de la izquierda muestra   las salas de chat en las que participan sus amigos. Puede   &lt;ul&gt;     &lt;li&gt;Hacer clic derecho para crear una nueva sala de chat&lt;/li&gt;     &lt;li&gt;Hacer doble clic en una sala de chat para entrar, chatear y mostrarla a sus amigos&lt;/li&gt;   &lt;/ul&gt;   Nota: para que las salas de chat funcionen correctamente, su ordenador debe tener la hora correcta. ¡Así que compruebe el reloj del sistema!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Salas de chat&lt;/h1&gt;&lt;p&gt;Las salas de chat funcionan de forma muy parecida a IRC. Le permiten hablar de forma anónima con montones de personas sin necesidad de hacer amigos.&lt;/p&gt;&lt;p&gt;Una sala de chat puede ser pública (sus amigos la ven) o privada (sus amigos no pueden verla, a menos que   los invite con &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Una vez que haya sido invitado a una sala privada, podrá verla cuando sus amigos   la estén usando.&lt;/p&gt;&lt;p&gt;La lista de la izquierda muestra   las salas de chat en las que participan sus amigos. Puede   &lt;ul&gt;     &lt;li&gt;Hacer clic derecho para crear una nueva sala de chat&lt;/li&gt;     &lt;li&gt;Hacer doble clic en una sala de chat para entrar, chatear y mostrarla a sus amigos&lt;/li&gt;   &lt;/ul&gt;   Nota: para que las salas de chat funcionen correctamente, su ordenador debe tener la hora correcta. ¡Así que compruebe el reloj del sistema!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+709"/>
@@ -1985,12 +1985,12 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+87"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Crear nueva sala de chat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Crear nueva sala de chat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chat Room info</source>
-        <translation>Información de la sala de chat</translation>
+        <translation type="unfinished">Información de la sala de chat</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -2051,13 +2051,13 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="-50"/>
         <source>Private Subscribed</source>
-        <translation>Privadas suscritas</translation>
+        <translation type="unfinished">Privadas suscritas</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+581"/>
         <source>Public Subscribed</source>
-        <translation>Públicas suscritas</translation>
+        <translation type="unfinished">Públicas suscritas</translation>
     </message>
     <message>
         <location line="-541"/>
@@ -2156,7 +2156,7 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="-294"/>
         <source>General settings</source>
-        <translation>Ajustes generales</translation>
+        <translation type="unfinished">Ajustes generales</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2315,124 +2315,124 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="-879"/>
         <source>Search</source>
-        <translation>Buscar</translation>
+        <translation type="unfinished">Buscar</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>When focus on text browser after showing chat room</source>
-        <translation>Al enfocar el visor de texto tras mostrar la sala de chat</translation>
+        <translation type="unfinished">Al enfocar el visor de texto tras mostrar la sala de chat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Shrink text edit field when not needed</source>
-        <translation>Reducir el campo de edición de texto cuando no se necesite</translation>
+        <translation type="unfinished">Reducir el campo de edición de texto cuando no se necesite</translation>
     </message>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation>Fuentes</translation>
+        <translation type="unfinished">Fuentes</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Enable custom font color</source>
-        <translation>Activar color de fuente personalizado</translation>
+        <translation type="unfinished">Activar color de fuente personalizado</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Minimum displayed font size</source>
-        <translation>Tamaño mínimo de fuente mostrado</translation>
+        <translation type="unfinished">Tamaño mínimo de fuente mostrado</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>If your system is set up correctly, this next square should measure 1 cm.</source>
-        <translation>Si su sistema está configurado correctamente, el siguiente cuadrado debería medir 1 cm.</translation>
+        <translation type="unfinished">Si su sistema está configurado correctamente, el siguiente cuadrado debería medir 1 cm.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>This next square is scaled accordingly to your system font size.</source>
-        <translation>El siguiente cuadrado está escalado según el tamaño de fuente de su sistema.</translation>
+        <translation type="unfinished">El siguiente cuadrado está escalado según el tamaño de fuente de su sistema.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+485"/>
         <source>Chat rooms</source>
-        <translation>Salas de chat</translation>
+        <translation type="unfinished">Salas de chat</translation>
     </message>
     <message>
         <location line="-477"/>
         <source>Checked, if the identity and the text above occurrences must be in the same case to trigger count.</source>
-        <translation>Márquelo, si las apariciones de la identidad y el texto anterior deben coincidir en mayúsculas y minúsculas para incrementar el recuento.</translation>
+        <translation type="unfinished">Márquelo, si las apariciones de la identidad y el texto anterior deben coincidir en mayúsculas y minúsculas para incrementar el recuento.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Case sensitive search</source>
-        <translation>Búsqueda sensible a mayúsculas</translation>
+        <translation type="unfinished">Búsqueda sensible a mayúsculas</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Default identity for chat rooms:</source>
-        <translation>Identidad predeterminada para las salas de chat:</translation>
+        <translation type="unfinished">Identidad predeterminada para las salas de chat:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Hide join/leave messages</source>
-        <translation>Ocultar mensajes de entrada/salida</translation>
+        <translation type="unfinished">Ocultar mensajes de entrada/salida</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Count all unread messages</source>
-        <translation>Contar todos los mensajes no leídos</translation>
+        <translation type="unfinished">Contar todos los mensajes no leídos</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Count occurrences of my current identity</source>
-        <translation>Contar apariciones de mi identidad actual</translation>
+        <translation type="unfinished">Contar apariciones de mi identidad actual</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Count occurrences of any of the following texts (separate by newlines):</source>
-        <translation>Contar apariciones de cualquiera de los siguientes textos (uno por línea):</translation>
+        <translation type="unfinished">Contar apariciones de cualquiera de los siguientes textos (uno por línea):</translation>
     </message>
     <message>
         <location line="+66"/>
         <location line="+202"/>
         <location line="+451"/>
         <source>Author:</source>
-        <translation>Autor:</translation>
+        <translation type="unfinished">Autor:</translation>
     </message>
     <message>
         <location line="-629"/>
         <location line="+208"/>
         <location line="+451"/>
         <source>Description:</source>
-        <translation>Descripción:</translation>
+        <translation type="unfinished">Descripción:</translation>
     </message>
     <message>
         <location line="-605"/>
         <source>Accept chat from:</source>
-        <translation>Aceptar chat de:</translation>
+        <translation type="unfinished">Aceptar chat de:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Contacts only</source>
-        <translation>Solo contactos</translation>
+        <translation type="unfinished">Solo contactos</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+137"/>
         <source>Enable Emoticons</source>
-        <translation>Activar emoticonos</translation>
+        <translation type="unfinished">Activar emoticonos</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation>Difusión</translation>
+        <translation type="unfinished">Difusión</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Node-to-node chat</source>
-        <translation>Chat de nodo a nodo</translation>
+        <translation type="unfinished">Chat de nodo a nodo</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -2447,7 +2447,7 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+74"/>
         <source>Distant chat</source>
-        <translation>Chat a distancia</translation>
+        <translation type="unfinished">Chat a distancia</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -2576,22 +2576,22 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+28"/>
         <source>You have %1 mentions</source>
-        <translation>Tiene %1 menciones</translation>
+        <translation type="unfinished">Tiene %1 menciones</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>Tiene %1 mención</translation>
+        <translation type="unfinished">Tiene %1 mención</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 menciones</translation>
+        <translation type="unfinished">%1 menciones</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 mención</translation>
+        <translation type="unfinished">%1 mención</translation>
     </message>
 </context>
 <context>
@@ -2604,12 +2604,12 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+207"/>
         <source>Insert sticker</source>
-        <translation>Insertar pegatina</translation>
+        <translation type="unfinished">Insertar pegatina</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Set font &amp; color</source>
-        <translation>Establecer fuente y color</translation>
+        <translation type="unfinished">Establecer fuente y color</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -2634,7 +2634,7 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="-616"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Menú del chat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Menú del chat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+412"/>
@@ -2720,7 +2720,7 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+9"/>
         <source>Import sticker</source>
-        <translation>Importar pegatina</translation>
+        <translation type="unfinished">Importar pegatina</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2746,12 +2746,12 @@ Haga doble clic en una sala de chat para entrar y conversar.</translation>
     <message>
         <location line="+12"/>
         <source>Send as CommonMark</source>
-        <translation>Enviar como CommonMark</translation>
+        <translation type="unfinished">Enviar como CommonMark</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Text will be formatted using CommonMark.</source>
-        <translation>El texto se formateará usando CommonMark.</translation>
+        <translation type="unfinished">El texto se formateará usando CommonMark.</translation>
     </message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+1263"/>
@@ -3144,38 +3144,38 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="-102"/>
         <source>Retroshare ID</source>
-        <translation>ID de Retroshare</translation>
+        <translation type="unfinished">ID de Retroshare</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation>&lt;p&gt;Este ID de Retroshare contiene:</translation>
+        <translation type="unfinished">&lt;p&gt;Este ID de Retroshare contiene:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation>&lt;li&gt; &lt;b&gt;dirección onion&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;li&gt; &lt;b&gt;dirección onion&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;li&gt;&lt;b&gt;dirección IP&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;dirección IP&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;b&gt;Dirección IP&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;b&gt;Dirección IP&lt;/b&gt; y &lt;b&gt;puerto&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation>
+        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Puede usar este ID de Retroshare para hacer nuevos amigos. Envíelo por correo electrónico o entréguelo en mano.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Puede usar este ID de Retroshare para hacer nuevos amigos. Envíelo por correo electrónico o entréguelo en mano.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -3230,7 +3230,7 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="+59"/>
         <source>Connectivity</source>
-        <translation>Conectividad</translation>
+        <translation type="unfinished">Conectividad</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -3246,12 +3246,12 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="+18"/>
         <source>short format</source>
-        <translation>formato corto</translation>
+        <translation type="unfinished">formato corto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include IP history</source>
-        <translation>Incluir historial de IP</translation>
+        <translation type="unfinished">Incluir historial de IP</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-104"/>
@@ -3411,37 +3411,37 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="-694"/>
         <source>Please paste below your friend&apos;s Retroshare ID</source>
-        <translation>Pegue abajo el ID de Retroshare de su amigo</translation>
+        <translation type="unfinished">Pegue abajo el ID de Retroshare de su amigo</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Paste ID of your friend from Clipboard</source>
-        <translation>Pegar el ID de su amigo desde el portapapeles</translation>
+        <translation type="unfinished">Pegar el ID de su amigo desde el portapapeles</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Pegar</translation>
+        <translation type="unfinished">Pegar</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Open</source>
-        <translation>Abrir</translation>
+        <translation type="unfinished">Abrir</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Please, paste your friend&apos;s Retroshare ID into the box below</source>
-        <translation>Por favor, pegue el ID de Retroshare de su amigo en el cuadro de abajo</translation>
+        <translation type="unfinished">Por favor, pegue el ID de Retroshare de su amigo en el cuadro de abajo</translation>
     </message>
     <message>
         <location line="+501"/>
         <source>Signers:</source>
-        <translation>Firmantes:</translation>
+        <translation type="unfinished">Firmantes:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Known IP:</source>
-        <translation>IP conocida:</translation>
+        <translation type="unfinished">IP conocida:</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3476,7 +3476,7 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="+60"/>
         <source>Profile ID:</source>
-        <translation>ID de perfil:</translation>
+        <translation type="unfinished">ID de perfil:</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -3491,7 +3491,7 @@ Haga doble clic sobre este para añadir su nombre en el compositor de texto.</tr
     <message>
         <location line="+432"/>
         <source>To accept the Friend Request, click the Accept button.</source>
-        <translation>Para aceptar la solicitud de amistad, haga clic en el botón Aceptar.</translation>
+        <translation type="unfinished">Para aceptar la solicitud de amistad, haga clic en el botón Aceptar.</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-123"/>
@@ -3577,7 +3577,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
         <location line="+38"/>
         <location line="+16"/>
         <source>Accept</source>
-        <translation>Aceptar</translation>
+        <translation type="unfinished">Aceptar</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -3622,37 +3622,37 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+233"/>
         <source>Profile password needed.</source>
-        <translation>Se necesita la contraseña del perfil.</translation>
+        <translation type="unfinished">Se necesita la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Error al crear la identidad</translation>
+        <translation type="unfinished">Error al crear la identidad</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
+        <translation type="unfinished">No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Signature failed</source>
-        <translation>Error de firma</translation>
+        <translation type="unfinished">Error de firma</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation>Error de firma. Desmarque la casilla de firma de clave si quiere hacer amigos sin firmar el certificado de sus amigos</translation>
+        <translation type="unfinished">Error de firma. Desmarque la casilla de firma de clave si quiere hacer amigos sin firmar el certificado de sus amigos</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Valid Retroshare ID</source>
-        <translation>ID de Retroshare válido</translation>
+        <translation type="unfinished">ID de Retroshare válido</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Valid certificate</source>
-        <translation>Certificado válido</translation>
+        <translation type="unfinished">Certificado válido</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3738,7 +3738,7 @@ incluso si no hace amigos.</translation>
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you&apos;re downloading the file.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend&apos;s file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare comprueba periódicamente las listas de archivos de sus amigos en busca de archivos navegables que coincidan con sus transferencias, para establecer una transferencia directa. En este caso, su amigo sabe que usted está descargando el archivo.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Para evitar este comportamiento solo para este amigo, desmarque esta casilla. Aún puede realizar una transferencia directa si la solicita explícitamente, por ejemplo descargando desde la lista de archivos de su amigo. Este ajuste se aplica a todos los nodos con la misma clave de perfil.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare comprueba periódicamente las listas de archivos de sus amigos en busca de archivos navegables que coincidan con sus transferencias, para establecer una transferencia directa. En este caso, su amigo sabe que usted está descargando el archivo.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Para evitar este comportamiento solo para este amigo, desmarque esta casilla. Aún puede realizar una transferencia directa si la solicita explícitamente, por ejemplo descargando desde la lista de archivos de su amigo. Este ajuste se aplica a todos los nodos con la misma clave de perfil.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -3838,7 +3838,7 @@ incluso si no hace amigos.</translation>
     <message>
         <location line="+132"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4307,7 +4307,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Only &amp;visible to members of:</source>
-        <translation>Solo &amp;visible para miembros de:</translation>
+        <translation type="unfinished">Solo &amp;visible para miembros de:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -4317,12 +4317,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>Profile</source>
-        <translation>Perfil</translation>
+        <translation type="unfinished">Perfil</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Signed by friend node</source>
-        <translation>Firmado por un nodo amigo</translation>
+        <translation type="unfinished">Firmado por un nodo amigo</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4332,7 +4332,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -4420,21 +4420,21 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Circle created</source>
-        <translation>Círculo creado</translation>
+        <translation type="unfinished">Círculo creado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your new circle has been created:
    Name: %1
    Id: %2.</source>
-        <translation>Se ha creado su nuevo círculo:
+        <translation type="unfinished">Se ha creado su nuevo círculo:
    Nombre: %1
    Id: %2.</translation>
     </message>
     <message>
         <location line="+247"/>
         <source>[Unknown]</source>
-        <translation>[Desconocido]</translation>
+        <translation type="unfinished">[Desconocido]</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+91"/>
@@ -4471,7 +4471,7 @@ p, li { white-space: pre-wrap; }
         <location line="+145"/>
         <location line="+61"/>
         <source>[Anonymous Id]</source>
-        <translation>[Id anónimo]</translation>
+        <translation type="unfinished">[Id anónimo]</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4572,12 +4572,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -4588,7 +4588,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4599,32 +4599,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In &apos;Auto&apos; mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elija la política de relación de aspecto. En modo &apos;Auto&apos; se elige automáticamente la relación de aspecto más adecuada.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elija la política de relación de aspecto. En modo &apos;Auto&apos; se elige automáticamente la relación de aspecto más adecuada.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation type="unfinished">Auto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1:1</source>
-        <translation>1:1</translation>
+        <translation type="unfinished">1:1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>3:4</source>
-        <translation>3:4</translation>
+        <translation type="unfinished">3:4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>16:9</source>
-        <translation>16:9</translation>
+        <translation type="unfinished">16:9</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Quitar miniatura&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Quitar miniatura&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -4651,27 +4651,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-116"/>
         <source>Title</source>
-        <translation>Título</translation>
+        <translation type="unfinished">Título</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ocultar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ocultar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Añadir archivo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Añadir archivo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pegar enlace(s) de retroshare desde el portapapeles.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Pegar enlace(s) de retroshare desde el portapapeles.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Quitar archivo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Quitar archivo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4712,7 +4712,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+128"/>
         <source>Attachments (%1)</source>
-        <translation>Adjuntos (%1)</translation>
+        <translation type="unfinished">Adjuntos (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4728,27 +4728,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-242"/>
         <source>This file already in this post:</source>
-        <translation>Este archivo ya está en esta publicación:</translation>
+        <translation type="unfinished">Este archivo ya está en esta publicación:</translation>
     </message>
     <message>
         <location line="+218"/>
         <source>Post refers to non shared files</source>
-        <translation>La publicación hace referencia a archivos no compartidos</translation>
+        <translation type="unfinished">La publicación hace referencia a archivos no compartidos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This post contains files that you are currently not sharing. Do you still want to post?</source>
-        <translation>Esta publicación contiene archivos que actualmente no está compartiendo. ¿Aún quiere publicarla?</translation>
+        <translation type="unfinished">Esta publicación contiene archivos que actualmente no está compartiendo. ¿Aún quiere publicarla?</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Post refers to temporary shared files</source>
-        <translation>La publicación hace referencia a archivos compartidos temporalmente</translation>
+        <translation type="unfinished">La publicación hace referencia a archivos compartidos temporalmente</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files will only be shared for 30 days. Think about adding them to a shared directory.</source>
-        <translation>Los siguientes archivos solo se compartirán durante 30 días. Considere añadirlos a una carpeta compartida.</translation>
+        <translation type="unfinished">Los siguientes archivos solo se compartirán durante 30 días. Considere añadirlos a una carpeta compartida.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4758,7 +4758,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Cannot publish post</source>
-        <translation>No se puede publicar</translation>
+        <translation type="unfinished">No se puede publicar</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4768,12 +4768,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+123"/>
         <source>Show</source>
-        <translation>Mostrar</translation>
+        <translation type="unfinished">Mostrar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="-469"/>
@@ -4793,17 +4793,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Actualizar</translation>
+        <translation type="unfinished">Actualizar</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Close this window?</source>
-        <translation>¿Cerrar esta ventana?</translation>
+        <translation type="unfinished">¿Cerrar esta ventana?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>¿Realmente quiere descartar su publicación?</translation>
+        <translation type="unfinished">¿Realmente quiere descartar su publicación?</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4831,7 +4831,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
@@ -4855,7 +4855,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+109"/>
         <source>Attach a Picture</source>
-        <translation>Adjuntar una imagen</translation>
+        <translation type="unfinished">Adjuntar una imagen</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4870,12 +4870,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="+0"/>
@@ -4890,12 +4890,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Update</source>
-        <translation>Actualizar</translation>
+        <translation type="unfinished">Actualizar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Text</source>
-        <translation>Texto</translation>
+        <translation type="unfinished">Texto</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -4910,17 +4910,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Title</source>
-        <translation>Título</translation>
+        <translation type="unfinished">Título</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>Quedan %1 caracteres tras la conversión a HTML.</translation>
+        <translation type="unfinished">Quedan %1 caracteres tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
+        <translation type="unfinished">Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4959,7 +4959,7 @@ Do you want to discard this message?</source>
     <message>
         <location line="+9"/>
         <source>Load Picture File</source>
-        <translation>Cargar archivo de imagen</translation>
+        <translation type="unfinished">Cargar archivo de imagen</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -4998,17 +4998,17 @@ Do you want to discard this message?</source>
     <message>
         <location filename="../gui/chat/CreateLobbyDialog.ui" line="+50"/>
         <source>A chat room is a decentralized and anonymous chat group. All participants receive all messages. Once the room is created you can invite other friend nodes with invite button on top right.</source>
-        <translation>Una sala de chat es un grupo de chat descentralizado y anónimo. Todos los participantes reciben todos los mensajes. Una vez creada la sala, puede invitar a otros nodos amigos con el botón de invitar de la parte superior derecha.</translation>
+        <translation type="unfinished">Una sala de chat es un grupo de chat descentralizado y anónimo. Todos los participantes reciben todos los mensajes. Una vez creada la sala, puede invitar a otros nodos amigos con el botón de invitar de la parte superior derecha.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Room name:</source>
-        <translation>Nombre de la sala:</translation>
+        <translation type="unfinished">Nombre de la sala:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Room topic:</source>
-        <translation>Tema de la sala:</translation>
+        <translation type="unfinished">Tema de la sala:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -5028,17 +5028,17 @@ Do you want to discard this message?</source>
     <message>
         <location line="+11"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer&apos;s node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si marca esto, solo los ids firmados con PGP podrán unirse y hablar en esta sala. Esta limitación evita el spam anónimo, ya que al menos algunas personas de la sala podrán localizar el nodo del spammer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si marca esto, solo los ids firmados con PGP podrán unirse y hablar en esta sala. Esta limitación evita el spam anónimo, ya que al menos algunas personas de la sala podrán localizar el nodo del spammer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Create</source>
-        <translation>Crear</translation>
+        <translation type="unfinished">Crear</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -5117,22 +5117,22 @@ Do you want to discard this message?</source>
     <message>
         <location line="-248"/>
         <source>Retroshare ID:</source>
-        <translation>ID de Retroshare:</translation>
+        <translation type="unfinished">ID de Retroshare:</translation>
     </message>
     <message>
         <location line="+210"/>
         <source>Statistics:</source>
-        <translation>Estadísticas:</translation>
+        <translation type="unfinished">Estadísticas:</translation>
     </message>
     <message>
         <location line="-96"/>
         <source>Export Profile:</source>
-        <translation>Exportar perfil:</translation>
+        <translation type="unfinished">Exportar perfil:</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Show statistics</source>
-        <translation>Mostrar estadísticas</translation>
+        <translation type="unfinished">Mostrar estadísticas</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -5142,17 +5142,17 @@ Do you want to discard this message?</source>
     <message>
         <location line="+157"/>
         <source>Profile path:</source>
-        <translation>Ruta del perfil:</translation>
+        <translation type="unfinished">Ruta del perfil:</translation>
     </message>
     <message>
         <location line="-220"/>
         <source>Profile</source>
-        <translation>Perfil</translation>
+        <translation type="unfinished">Perfil</translation>
     </message>
     <message>
         <location line="+468"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta opción incluye todas las firmas de su clave de perfil. Las firmas no son obligatorias, solo son una forma de expresar su confianza en un perfil concreto.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta opción incluye todas las firmas de su clave de perfil. Las firmas no son obligatorias, solo son una forma de expresar su confianza en un perfil concreto.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5162,17 +5162,17 @@ Do you want to discard this message?</source>
     <message>
         <location filename="../gui/settings/CryptoPage.cpp" line="+85"/>
         <source>Export Identity</source>
-        <translation>Exportar identidad</translation>
+        <translation type="unfinished">Exportar identidad</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>RetroShare Identity files (*.asc)</source>
-        <translation>Archivos de identidad de RetroShare (*.asc)</translation>
+        <translation type="unfinished">Archivos de identidad de RetroShare (*.asc)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Identity saved</source>
-        <translation>Identidad guardada</translation>
+        <translation type="unfinished">Identidad guardada</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5181,7 +5181,7 @@ It is encrypted
 
 You can now copy it to another computer
 and use the import button to load it</source>
-        <translation>Su identidad se ha guardado correctamente
+        <translation type="unfinished">Su identidad se ha guardado correctamente
 Está cifrada
 
 Ahora puede copiarla a otro equipo
@@ -5190,22 +5190,22 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location line="+2"/>
         <source>Identity not saved</source>
-        <translation>Identidad no guardada</translation>
+        <translation type="unfinished">Identidad no guardada</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your identity was not saved. An error occurred.</source>
-        <translation>Su identidad no se ha guardado. Ocurrió un error.</translation>
+        <translation type="unfinished">Su identidad no se ha guardado. Ocurrió un error.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>RetroShare version:</source>
-        <translation>Versión de RetroShare:</translation>
+        <translation type="unfinished">Versión de RetroShare:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>libretroshare version:</source>
-        <translation>Versión de libretroshare:</translation>
+        <translation type="unfinished">Versión de libretroshare:</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -5262,47 +5262,47 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location line="+38"/>
         <source>PGP Id:</source>
-        <translation>ID PGP:</translation>
+        <translation type="unfinished">ID PGP:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use este botón para exportar su clave de perfil. Luego puede importarla en otro ordenador y crear un nuevo nodo con el mismo perfil. Así, los amigos existentes que añada también al nuevo nodo reconocerán automáticamente ese nuevo nodo como amigo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use este botón para exportar su clave de perfil. Luego puede importarla en otro ordenador y crear un nuevo nodo con el mismo perfil. Así, los amigos existentes que añada también al nuevo nodo reconocerán automáticamente ese nuevo nodo como amigo.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Export profile</source>
-        <translation>Exportar perfil</translation>
+        <translation type="unfinished">Exportar perfil</translation>
     </message>
     <message>
         <location line="+221"/>
         <source>Export Friendslist:</source>
-        <translation>Exportar lista de amigos:</translation>
+        <translation type="unfinished">Exportar lista de amigos:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Export friends list</source>
-        <translation>Exportar lista de amigos</translation>
+        <translation type="unfinished">Exportar lista de amigos</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;El formato corto solo contiene la huella del perfil, y la autenticación se basa en el ID del nodo (ID de la clave SSL). Si elige el formato antiguo (largo), el certificado incluye la clave pública completa del perfil. No hay diferencia fundamental entre hacer amigos con uno u otro método, porque las claves públicas de perfil se intercambiarán y se comprobarán respecto a la huella tras la conexión.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;El formato corto solo contiene la huella del perfil, y la autenticación se basa en el ID del nodo (ID de la clave SSL). Si elige el formato antiguo (largo), el certificado incluye la clave pública completa del perfil. No hay diferencia fundamental entre hacer amigos con uno u otro método, porque las claves públicas de perfil se intercambiarán y se comprobarán respecto a la huella tras la conexión.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Short format</source>
-        <translation>Formato corto</translation>
+        <translation type="unfinished">Formato corto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;El historial de IP es la lista de IP que ha usado a lo largo del tiempo. Incluirlo puede ayudar a sus amigos a contactarle. Es opcional por motivos de privacidad.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;El historial de IP es la lista de IP que ha usado a lo largo del tiempo. Incluirlo puede ayudar a sus amigos a contactarle. Es opcional por motivos de privacidad.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Include IP history</source>
-        <translation>Incluir historial de IP</translation>
+        <translation type="unfinished">Incluir historial de IP</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5312,7 +5312,7 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Guarda su par de claves de perfil en un archivo. Esto le permite crear un nuevo nodo para el mismo perfil importando este par de claves en otro ordenador. Los amigos que ya aceptan conexiones suyas aceptarán automáticamente las conexiones de ese nuevo nodo después de que usted los añada. Su clave se exporta cifrada y necesitará su contraseña de inicio de sesión para crear un nuevo perfil.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Guarda su par de claves de perfil en un archivo. Esto le permite crear un nuevo nodo para el mismo perfil importando este par de claves en otro ordenador. Los amigos que ya aceptan conexiones suyas aceptarán automáticamente las conexiones de ese nuevo nodo después de que usted los añada. Su clave se exporta cifrada y necesitará su contraseña de inicio de sesión para crear un nuevo perfil.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5343,7 +5343,7 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;Retroshare uses Bittorrent&apos;s DHT as a proxy for connexions. It does not &quot;store&quot; your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Retroshare usa la DHT de Bittorrent como proxy para las conexiones. No &quot;almacena&quot; su IP en la DHT. 				                        En su lugar, la DHT es usada por sus nodos de confianza para contactarle mientras procesan peticiones DHT estándar. 												El indicador de estado se pondrá verde en cuanto Retroshare reciba una respuesta DHT de uno de sus nodos de confianza.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Retroshare usa la DHT de Bittorrent como proxy para las conexiones. No &quot;almacena&quot; su IP en la DHT. 				                        En su lugar, la DHT es usada por sus nodos de confianza para contactarle mientras procesan peticiones DHT estándar. 												El indicador de estado se pondrá verde en cuanto Retroshare reciba una respuesta DHT de uno de sus nodos de confianza.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -5649,7 +5649,7 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location line="+3"/>
         <source>Restarting</source>
-        <translation>Reiniciando</translation>
+        <translation type="unfinished">Reiniciando</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6056,7 +6056,7 @@ y utilizar el botón Importar para cargarla</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Amigos&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -6064,72 +6064,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>#</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person</source>
-        <translation>Persona</translation>
+        <translation type="unfinished">Persona</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auto Connect</source>
-        <translation>Conexión automática</translation>
+        <translation type="unfinished">Conexión automática</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Trust Level</source>
-        <translation>Nivel de confianza</translation>
+        <translation type="unfinished">Nivel de confianza</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Peer Address</source>
-        <translation>Dirección del vecino</translation>
+        <translation type="unfinished">Dirección del vecino</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Contact</source>
-        <translation>Último contacto</translation>
+        <translation type="unfinished">Último contacto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Organization</source>
-        <translation>Organización</translation>
+        <translation type="unfinished">Organización</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Location</source>
-        <translation>Ubicación</translation>
+        <translation type="unfinished">Ubicación</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Country</source>
-        <translation>País</translation>
+        <translation type="unfinished">País</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person Id</source>
-        <translation>ID de persona</translation>
+        <translation type="unfinished">ID de persona</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auth Code</source>
-        <translation>Código de autorización</translation>
+        <translation type="unfinished">Código de autorización</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ExampleDialog.cpp" line="+95"/>
         <source>Vote Up</source>
-        <translation>Votar positivo</translation>
+        <translation type="unfinished">Votar positivo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Vote Down</source>
-        <translation>Votar negativo</translation>
+        <translation type="unfinished">Votar negativo</translation>
     </message>
 </context>
 <context>
@@ -6150,7 +6150,7 @@ p, li { white-space: pre-wrap; }
         <location line="+20"/>
         <location line="+70"/>
         <source>yyyy-MM-dd</source>
-        <translation>yyyy-MM-dd</translation>
+        <translation type="unfinished">yyyy-MM-dd</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -6189,7 +6189,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+71"/>
         <source>N/A</source>
-        <translation>N/D</translation>
+        <translation type="unfinished">N/D</translation>
     </message>
 </context>
 <context>
@@ -6422,12 +6422,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation>APK </translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation>DLL </translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6475,7 +6475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Subido</translation>
+        <translation type="unfinished">Subido</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6493,151 +6493,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/LibraryDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Manage the physical folders in your library.</source>
-        <translation>Gestione las carpetas físicas de su biblioteca.</translation>
+        <translation type="unfinished">Gestione las carpetas físicas de su biblioteca.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Share Files</source>
-        <translation>Compartir archivos</translation>
+        <translation type="unfinished">Compartir archivos</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Shares</source>
-        <translation>Compartidos</translation>
+        <translation type="unfinished">Compartidos</translation>
     </message>
     <message>
         <location line="+50"/>
         <location line="+24"/>
         <source>Organiser</source>
-        <translation>Organizador</translation>
+        <translation type="unfinished">Organizador</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>All Files</source>
-        <translation>Todos los archivos</translation>
+        <translation type="unfinished">Todos los archivos</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Favorites</source>
-        <translation>Favoritos</translation>
+        <translation type="unfinished">Favoritos</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Ghost Files</source>
-        <translation>Archivos fantasma</translation>
+        <translation type="unfinished">Archivos fantasma</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Applications</source>
-        <translation>Mis aplicaciones</translation>
+        <translation type="unfinished">Mis aplicaciones</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Applications</source>
-        <translation>Todas las aplicaciones</translation>
+        <translation type="unfinished">Todas las aplicaciones</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My eBooks</source>
-        <translation>Mis libros electrónicos</translation>
+        <translation type="unfinished">Mis libros electrónicos</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All eBooks</source>
-        <translation>Todos los libros electrónicos</translation>
+        <translation type="unfinished">Todos los libros electrónicos</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Documents</source>
-        <translation>Mis documentos</translation>
+        <translation type="unfinished">Mis documentos</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Documents</source>
-        <translation>Todos los documentos</translation>
+        <translation type="unfinished">Todos los documentos</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Images</source>
-        <translation>Mis imágenes</translation>
+        <translation type="unfinished">Mis imágenes</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Images</source>
-        <translation>Todas las imágenes</translation>
+        <translation type="unfinished">Todas las imágenes</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Music</source>
-        <translation>Mi música</translation>
+        <translation type="unfinished">Mi música</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Music</source>
-        <translation>Toda la música</translation>
+        <translation type="unfinished">Toda la música</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Album</source>
-        <translation>Por álbum</translation>
+        <translation type="unfinished">Por álbum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Artist</source>
-        <translation>Por artista</translation>
+        <translation type="unfinished">Por artista</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Genre</source>
-        <translation>Por género</translation>
+        <translation type="unfinished">Por género</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Video</source>
-        <translation>Mis vídeos</translation>
+        <translation type="unfinished">Mis vídeos</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Video</source>
-        <translation>Todos los vídeos</translation>
+        <translation type="unfinished">Todos los vídeos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Films</source>
-        <translation>Películas</translation>
+        <translation type="unfinished">Películas</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Music Videos</source>
-        <translation>Vídeos musicales</translation>
+        <translation type="unfinished">Vídeos musicales</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>TV Shows</source>
-        <translation>Series de TV</translation>
+        <translation type="unfinished">Series de TV</translation>
     </message>
     <message>
         <location line="+78"/>
         <location line="+344"/>
         <source>Search</source>
-        <translation>Buscar</translation>
+        <translation type="unfinished">Buscar</translation>
     </message>
     <message>
         <location line="-294"/>
         <location line="+147"/>
         <source>Tile View</source>
-        <translation>Vista de mosaico</translation>
+        <translation type="unfinished">Vista de mosaico</translation>
     </message>
     <message>
         <location line="-124"/>
         <location line="+144"/>
         <source>Show Details</source>
-        <translation>Mostrar detalles</translation>
+        <translation type="unfinished">Mostrar detalles</translation>
     </message>
     <message>
         <location line="-118"/>
@@ -6646,7 +6646,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6659,7 +6659,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6668,12 +6668,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+105"/>
         <source>Create Album</source>
-        <translation>Crear álbum</translation>
+        <translation type="unfinished">Crear álbum</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete Album</source>
-        <translation>Eliminar álbum</translation>
+        <translation type="unfinished">Eliminar álbum</translation>
     </message>
 </context>
 <context>
@@ -6711,12 +6711,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Minimum font size</source>
-        <translation>Tamaño mínimo de fuente</translation>
+        <translation type="unfinished">Tamaño mínimo de fuente</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Minimum text contrast</source>
-        <translation>Contraste de texto mínimo</translation>
+        <translation type="unfinished">Contraste de texto mínimo</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -6739,7 +6739,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendList.ui" line="+84"/>
         <source>Friends</source>
-        <translation>Amigos</translation>
+        <translation type="unfinished">Amigos</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7140,116 +7140,116 @@ al menos un vecino no fue añadido al grupo</translation>
     <message>
         <location filename="../gui/FriendServerControl.ui" line="+19"/>
         <source>Server onion address:</source>
-        <translation>Dirección onion del servidor:</translation>
+        <translation type="unfinished">Dirección onion del servidor:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Introduzca aquí la dirección onion del Servidor de Amigos que le han proporcionado. La dirección se comprobará automáticamente tras introducirla y aparecerá un indicador verde si el servidor está en línea.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Introduzca aquí la dirección onion del Servidor de Amigos que le han proporcionado. La dirección se comprobará automáticamente tras introducirla y aparecerá un indicador verde si el servidor está en línea.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Onion address of the friend server</source>
-        <translation>Dirección onion del servidor de amigos</translation>
+        <translation type="unfinished">Dirección onion del servidor de amigos</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Puerto de comunicación del servidor. Normalmente recibirá una dirección de servidor como algo.onion:puerto. El puerto es el número que va justo después de &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Puerto de comunicación del servidor. Normalmente recibirá una dirección de servidor como algo.onion:puerto. El puerto es el número que va justo después de &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Retroshare passphrase:</source>
-        <translation>Frase de contraseña de Retroshare:</translation>
+        <translation type="unfinished">Frase de contraseña de Retroshare:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Se necesita su frase de contraseña de inicio de sesión de Retroshare para garantizar la seguridad del intercambio de datos con el servidor de amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Se necesita su frase de contraseña de inicio de sesión de Retroshare para garantizar la seguridad del intercambio de datos con el servidor de amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your retroshare passphrase</source>
-        <translation>Su frase de contraseña de retroshare</translation>
+        <translation type="unfinished">Su frase de contraseña de retroshare</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>On/Off</source>
-        <translation>Encendido/Apagado</translation>
+        <translation type="unfinished">Encendido/Apagado</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation>Amigos a solicitar: </translation>
+        <translation type="unfinished">Amigos a solicitar: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Auto accept received certificates as friends</source>
-        <translation>Aceptar automáticamente como amigos los certificados recibidos</translation>
+        <translation type="unfinished">Aceptar automáticamente como amigos los certificados recibidos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Auto-accept</source>
-        <translation>Aceptación automática</translation>
+        <translation type="unfinished">Aceptación automática</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>ID de nodo</translation>
+        <translation type="unfinished">ID de nodo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Address</source>
-        <translation>Dirección</translation>
+        <translation type="unfinished">Dirección</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Servidor de amigos&lt;/h1&gt;                                                     &lt;p&gt;Este panel de configuración le permite especificar la dirección onion de un                                                               servidor de amigos. Retroshare hablará con ese servidor de forma anónima a través de Tor                                                           y lo usará para conseguir un número fijo de amigos.&lt;/p&gt;                                                                               &lt;p&gt;El servidor de amigos seguirá proporcionando nuevos amigos hasta alcanzar ese número;                                                  en particular, si añade sus propios amigos manualmente, el servidor de amigos puede volverse inútil                                             y ahorrará ancho de banda desactivándolo. Al desactivarlo, conservará los amigos existentes.&lt;/p&gt;                                                                                      &lt;p&gt;El servidor de amigos solo conoce su ID de par y su clave pública de perfil. No conoce su dirección IP.&lt;/p&gt;                            </translation>
+        <translation type="unfinished">                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Servidor de amigos&lt;/h1&gt;                                                     &lt;p&gt;Este panel de configuración le permite especificar la dirección onion de un                                                               servidor de amigos. Retroshare hablará con ese servidor de forma anónima a través de Tor                                                           y lo usará para conseguir un número fijo de amigos.&lt;/p&gt;                                                                               &lt;p&gt;El servidor de amigos seguirá proporcionando nuevos amigos hasta alcanzar ese número;                                                  en particular, si añade sus propios amigos manualmente, el servidor de amigos puede volverse inútil                                             y ahorrará ancho de banda desactivándolo. Al desactivarlo, conservará los amigos existentes.&lt;/p&gt;                                                                                      &lt;p&gt;El servidor de amigos solo conoce su ID de par y su clave pública de perfil. No conoce su dirección IP.&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Make friend</source>
-        <translation>Hacer amistad</translation>
+        <translation type="unfinished">Hacer amistad</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Missing profile passphrase.</source>
-        <translation>Falta la frase de contraseña del perfil.</translation>
+        <translation type="unfinished">Falta la frase de contraseña del perfil.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation>Falta la frase de contraseña de su perfil. Introdúzcala en el campo de abajo antes de activar el servidor de amigos.</translation>
+        <translation type="unfinished">Falta la frase de contraseña de su perfil. Introdúzcala en el campo de abajo antes de activar el servidor de amigos.</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Trying to contact friend server
 This may take up to 1 min.</source>
-        <translation>Intentando contactar con el servidor de amigos
+        <translation type="unfinished">Intentando contactar con el servidor de amigos
 Esto puede tardar hasta 1 min.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Friend server is currently reachable.</source>
-        <translation>El servidor de amigos está accesible actualmente.</translation>
+        <translation type="unfinished">El servidor de amigos está accesible actualmente.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation>El proxy no está activado o no funciona.
+        <translation type="unfinished">El proxy no está activado o no funciona.
 ¿Están todos los servicios en marcha y funcionando correctamente?
 ¡Compruebe también sus puertos!</translation>
     </message>
@@ -7364,7 +7364,7 @@ Also check your ports!</source>
     <message>
         <location filename="../gui/FriendsDialog.cpp" line="+60"/>
         <source>Friend Server</source>
-        <translation>Servidor de amigos</translation>
+        <translation type="unfinished">Servidor de amigos</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7374,7 +7374,7 @@ Also check your ports!</source>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Red&lt;/h1&gt;&lt;p&gt;La pestaña Red muestra sus nodos amigos de Retroshare: los nodos vecinos de Retroshare que están conectados a usted.&lt;/p&gt;&lt;p&gt;Puede agrupar nodos para permitir un nivel de acceso a la información más fino, por ejemplo para permitir solo   a algunos nodos ver algunos de sus archivos.&lt;/p&gt;&lt;p&gt;A la derecha encontrará 3 pestañas útiles:   &lt;ul&gt;    &lt;li&gt;Difusión envía mensajes a todos los nodos conectados a la vez&lt;/li&gt;    &lt;li&gt;Gráfico de red local muestra la red a su alrededor, basándose en la información de descubrimiento&lt;/li&gt;    &lt;li&gt;Anillo de claves contiene las claves de nodo que ha recopilado, la mayoría reenviadas por sus nodos amigos&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Red&lt;/h1&gt;&lt;p&gt;La pestaña Red muestra sus nodos amigos de Retroshare: los nodos vecinos de Retroshare que están conectados a usted.&lt;/p&gt;&lt;p&gt;Puede agrupar nodos para permitir un nivel de acceso a la información más fino, por ejemplo para permitir solo   a algunos nodos ver algunos de sus archivos.&lt;/p&gt;&lt;p&gt;A la derecha encontrará 3 pestañas útiles:   &lt;ul&gt;    &lt;li&gt;Difusión envía mensajes a todos los nodos conectados a la vez&lt;/li&gt;    &lt;li&gt;Gráfico de red local muestra la red a su alrededor, basándose en la información de descubrimiento&lt;/li&gt;    &lt;li&gt;Anillo de claves contiene las claves de nodo que ha recopilado, la mayoría reenviadas por sus nodos amigos&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+131"/>
@@ -7387,7 +7387,7 @@ Also check your ports!</source>
     <message>
         <location filename="../gui/unfinished/GamesDialog.ui" line="+13"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -7395,7 +7395,7 @@ Also check your ports!</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Lanzador de juegos&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -7403,151 +7403,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Game:</source>
-        <translation>Juego:</translation>
+        <translation type="unfinished">Juego:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>GameType: 0. Want to Add your Game here?</source>
-        <translation>Tipo de juego: 0. ¿Quiere añadir su juego aquí?</translation>
+        <translation type="unfinished">Tipo de juego: 0. ¿Quiere añadir su juego aquí?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 1. Get In Touch with the developers</source>
-        <translation>Tipo de juego: 1. Contacte con los desarrolladores</translation>
+        <translation type="unfinished">Tipo de juego: 1. Contacte con los desarrolladores</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 2.</source>
-        <translation>Tipo de juego: 2.</translation>
+        <translation type="unfinished">Tipo de juego: 2.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Title / Comment</source>
-        <translation>Título / comentario</translation>
+        <translation type="unfinished">Título / comentario</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Create New Game</source>
-        <translation>Crear nuevo juego</translation>
+        <translation type="unfinished">Crear nuevo juego</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invite All Friends</source>
-        <translation>Invitar a todos los amigos</translation>
+        <translation type="unfinished">Invitar a todos los amigos</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Game Type</source>
-        <translation>Tipo de juego</translation>
+        <translation type="unfinished">Tipo de juego</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Server</source>
-        <translation>Servidor</translation>
+        <translation type="unfinished">Servidor</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Comment</source>
-        <translation>Comentario</translation>
+        <translation type="unfinished">Comentario</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameID</source>
-        <translation>ID de juego</translation>
+        <translation type="unfinished">ID de juego</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Player</source>
-        <translation>Jugador</translation>
+        <translation type="unfinished">Jugador</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+42"/>
         <source>Invite</source>
-        <translation>Invitar</translation>
+        <translation type="unfinished">Invitar</translation>
     </message>
     <message>
         <location line="-37"/>
         <source>Interested</source>
-        <translation>Interesado</translation>
+        <translation type="unfinished">Interesado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Accept</source>
-        <translation>Aceptar</translation>
+        <translation type="unfinished">Aceptar</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Delete</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+16"/>
         <source>Move Player</source>
-        <translation>Mover jugador</translation>
+        <translation type="unfinished">Mover jugador</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Play Game</source>
-        <translation>Jugar</translation>
+        <translation type="unfinished">Jugar</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/GamesDialog.cpp" line="+329"/>
         <source>Cancel Game</source>
-        <translation>Cancelar juego</translation>
+        <translation type="unfinished">Cancelar juego</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Add to Invite List</source>
-        <translation>Añadir a la lista de invitados</translation>
+        <translation type="unfinished">Añadir a la lista de invitados</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove from Invite List</source>
-        <translation>Quitar de la lista de invitados</translation>
+        <translation type="unfinished">Quitar de la lista de invitados</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+15"/>
         <source>Interested in Playing</source>
-        <translation>Interesado en jugar</translation>
+        <translation type="unfinished">Interesado en jugar</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Not Interested in Game</source>
-        <translation>No interesado en el juego</translation>
+        <translation type="unfinished">No interesado en el juego</translation>
     </message>
     <message>
         <location line="+15"/>
         <location line="+30"/>
         <source>Not Interested</source>
-        <translation>No interesado</translation>
+        <translation type="unfinished">No interesado</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Confirm Peer in Game</source>
-        <translation>Confirmar vecino en el juego</translation>
+        <translation type="unfinished">Confirmar vecino en el juego</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Peer from Game</source>
-        <translation>Quitar vecino del juego</translation>
+        <translation type="unfinished">Quitar vecino del juego</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Interested in Game</source>
-        <translation>Interesado en el juego</translation>
+        <translation type="unfinished">Interesado en el juego</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Quit Game</source>
-        <translation>Abandonar juego</translation>
+        <translation type="unfinished">Abandonar juego</translation>
     </message>
 </context>
 <context>
@@ -7565,12 +7565,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+163"/>
         <source>SAMv3 support is not available</source>
-        <translation>El soporte de SAMv3 no está disponible</translation>
+        <translation type="unfinished">El soporte de SAMv3 no está disponible</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>I2P instance address with SAMv3 enabled</source>
-        <translation>Dirección de la instancia I2P con SAMv3 activado</translation>
+        <translation type="unfinished">Dirección de la instancia I2P con SAMv3 activado</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -7642,22 +7642,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-210"/>
         <source>Node type:</source>
-        <translation>Tipo de nodo:</translation>
+        <translation type="unfinished">Tipo de nodo:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Hidden node (over Tor)</source>
-        <translation>Nodo oculto (a través de Tor)</translation>
+        <translation type="unfinished">Nodo oculto (a través de Tor)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hidden node (Tor/I2P - Manually configured)</source>
-        <translation>Nodo oculto (Tor/I2P - configurado manualmente)</translation>
+        <translation type="unfinished">Nodo oculto (Tor/I2P - configurado manualmente)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>advanced options</source>
-        <translation>opciones avanzadas</translation>
+        <translation type="unfinished">opciones avanzadas</translation>
     </message>
     <message>
         <location line="+221"/>
@@ -7672,7 +7672,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Use existing profile...</source>
-        <translation>Usar un perfil existente...</translation>
+        <translation type="unfinished">Usar un perfil existente...</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -7682,7 +7682,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+45"/>
         <source>Use I2P</source>
-        <translation>Usar I2P</translation>
+        <translation type="unfinished">Usar I2P</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -7797,27 +7797,27 @@ y usar el botón Importar para cargarlo</translation>
     <message>
         <location line="+107"/>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Su IP solo es visible para los nodos de confianza. También puede conectarse a nodos ocultos si ejecuta Tor en su equipo. La mejor opción para compartir con amigos de confianza.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Su IP solo es visible para los nodos de confianza. También puede conectarse a nodos ocultos si ejecuta Tor en su equipo. La mejor opción para compartir con amigos de confianza.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Su IP está oculta. Todo el tráfico pasa por la red Tor. La mejor opción si no puede confiar su propia IP a los nodos amigos.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Su IP está oculta. Todo el tráfico pasa por la red Tor. La mejor opción si no puede confiar su propia IP a los nodos amigos.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Nodo oculto solo para usuarios avanzados. Permite usar otras soluciones de proxy como I2P.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Nodo oculto solo para usuarios avanzados. Permite usar otras soluciones de proxy como I2P.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Ponga aquí una contraseña segura. Esta contraseña será necesaria para iniciar su nodo de Retroshare y protege todos sus datos.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Ponga aquí una contraseña segura. Esta contraseña será necesaria para iniciar su nodo de Retroshare y protege todos sus datos.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Introduzca la contraseña existente del perfil seleccionado arriba.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Introduzca la contraseña existente del perfil seleccionado arriba.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -7877,12 +7877,12 @@ y usar el botón Importar para cargarlo</translation>
     <message>
         <location line="+11"/>
         <source>Tor is not available</source>
-        <translation>Tor no está disponible</translation>
+        <translation type="unfinished">Tor no está disponible</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No Tor executable has been found on your system. You need to install Tor before creating a hidden identity.</source>
-        <translation>No se ha encontrado ningún ejecutable de Tor en su sistema. Debe instalar Tor antes de crear una identidad oculta.</translation>
+        <translation type="unfinished">No se ha encontrado ningún ejecutable de Tor en su sistema. Debe instalar Tor antes de crear una identidad oculta.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7963,17 +7963,17 @@ y usar el botón Importar para cargarlo</translation>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si se marca, esta instancia de RetroShare aceptará las peticiones del sistema operativo para abrir archivos de colección de RetroShare y enlaces de descarga.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Si se marca, esta instancia de RetroShare aceptará las peticiones del sistema operativo para abrir archivos de colección de RetroShare y enlaces de descarga.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Accept operating systems calls</source>
-        <translation>Aceptar peticiones del sistema operativo</translation>
+        <translation type="unfinished">Aceptar peticiones del sistema operativo</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="-32"/>
@@ -7998,7 +7998,7 @@ y usar el botón Importar para cargarlo</translation>
     <message>
         <location line="+7"/>
         <source>Maximum time without keyboard or mouse activity before your status is set to &quot;Inactive&quot;. Set to 0 (Never) to disable this feature.</source>
-        <translation>Tiempo máximo sin actividad de teclado o ratón antes de que su estado pase a &quot;Inactivo&quot;. Establezca 0 (Nunca) para desactivar esta función.</translation>
+        <translation type="unfinished">Tiempo máximo sin actividad de teclado o ratón antes de que su estado pase a &quot;Inactivo&quot;. Establezca 0 (Nunca) para desactivar esta función.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8028,7 +8028,7 @@ y usar el botón Importar para cargarlo</translation>
     <message>
         <location line="+8"/>
         <source>No Qt-compatible system tray was found on this system.</source>
-        <translation>No se ha encontrado ninguna bandeja del sistema compatible con Qt en este sistema.</translation>
+        <translation type="unfinished">No se ha encontrado ninguna bandeja del sistema compatible con Qt en este sistema.</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8098,7 +8098,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8118,7 +8118,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Paste your Friends&apos; &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8143,7 +8143,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8179,7 +8179,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If none of this makes sense to you, don&apos;t worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8216,7 +8216,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8364,12 +8364,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Receive time</source>
-        <translation>Hora de recepción</translation>
+        <translation type="unfinished">Hora de recepción</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Hora de envío</translation>
+        <translation type="unfinished">Hora de envío</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8570,7 +8570,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/People/GroupListView.cpp" line="+359"/>
         <source>Anonymous</source>
-        <translation>Anónimo</translation>
+        <translation type="unfinished">Anónimo</translation>
     </message>
 </context>
 <context>
@@ -8598,12 +8598,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"/>
         <source>Share board admin permissions</source>
-        <translation>Compartir permisos de administrador del tablón</translation>
+        <translation type="unfinished">Compartir permisos de administrador del tablón</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to edit the board. Select them in the list below. Note: it is not possible to revoke Board admin permissions.</source>
-        <translation>Puede permitir que sus amigos editen el tablón. Selecciónelos en la lista de abajo. Nota: no es posible revocar los permisos de administrador del tablón.</translation>
+        <translation type="unfinished">Puede permitir que sus amigos editen el tablón. Selecciónelos en la lista de abajo. Nota: no es posible revocar los permisos de administrador del tablón.</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -8644,17 +8644,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-371"/>
         <source>Number of Unread message</source>
-        <translation>Número de mensajes no leídos</translation>
+        <translation type="unfinished">Número de mensajes no leídos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Friend&apos;s Posts</source>
-        <translation>Publicaciones de amigos</translation>
+        <translation type="unfinished">Publicaciones de amigos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Search Score</source>
-        <translation>Puntuación de búsqueda</translation>
+        <translation type="unfinished">Puntuación de búsqueda</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -8664,7 +8664,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Search entire network...</source>
-        <translation>Buscar en toda la red...</translation>
+        <translation type="unfinished">Buscar en toda la red...</translation>
     </message>
     <message>
         <location line="+311"/>
@@ -8679,14 +8679,14 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>This object has been created and stored 
 in a format that is no longer supported. Please &quot;edit&quot; it 
 and press &quot;Update&quot; to re-sign it in the new format.</source>
-        <translation>Este objeto se ha creado y almacenado 
+        <translation type="unfinished">Este objeto se ha creado y almacenado 
 en un formato que ya no está soportado. Por favor, &quot;edítelo&quot; 
 y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</translation>
     </message>
@@ -8701,12 +8701,12 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <location line="-368"/>
         <location line="+7"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popularity</source>
-        <translation>Popularidad</translation>
+        <translation type="unfinished">Popularidad</translation>
     </message>
     <message>
         <location line="+322"/>
@@ -8717,7 +8717,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Busca una sola palabra clave en la red accesible.&lt;/p&gt;&lt;p&gt;No se muestran los objetos ya proporcionados por nodos amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Busca una sola palabra clave en la red accesible.&lt;/p&gt;&lt;p&gt;No se muestran los objetos ya proporcionados por nodos amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"/>
@@ -8849,7 +8849,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="-61"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel&apos;s creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable &quot;Allow Comments&quot; if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Canales&lt;/h1&gt;&lt;p&gt;Los canales le permiten publicar datos (p. ej. películas, música) que se difundirán por la red&lt;/p&gt;&lt;p&gt;Puede ver los canales a los que están suscritos sus amigos, y usted reenvía automáticamente los canales suscritos a   sus amigos. Esto promueve los buenos canales en la red.&lt;/p&gt;&lt;p&gt;Solo el creador del canal puede publicar en ese canal. Los demás pares   de la red solo pueden leerlo, a menos que el canal sea privado. Sin embargo, puede compartir   los derechos de publicación o de lectura con nodos amigos de Retroshare.&lt;/p&gt;&lt;p&gt;Los canales pueden ser anónimos o estar vinculados a una identidad de Retroshare para que los lectores puedan contactarle si es necesario.   Active &quot;Permitir comentarios&quot; si quiere que los usuarios comenten sus publicaciones.&lt;/p&gt;&lt;p&gt;Las publicaciones del canal se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que cambie esto.&lt;/p&gt;&lt;p&gt;Consejo: use Control + rueda del ratón para controlar el tamaño de las imágenes en la vista de miniaturas.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Canales&lt;/h1&gt;&lt;p&gt;Los canales le permiten publicar datos (p. ej. películas, música) que se difundirán por la red&lt;/p&gt;&lt;p&gt;Puede ver los canales a los que están suscritos sus amigos, y usted reenvía automáticamente los canales suscritos a   sus amigos. Esto promueve los buenos canales en la red.&lt;/p&gt;&lt;p&gt;Solo el creador del canal puede publicar en ese canal. Los demás pares   de la red solo pueden leerlo, a menos que el canal sea privado. Sin embargo, puede compartir   los derechos de publicación o de lectura con nodos amigos de Retroshare.&lt;/p&gt;&lt;p&gt;Los canales pueden ser anónimos o estar vinculados a una identidad de Retroshare para que los lectores puedan contactarle si es necesario.   Active &quot;Permitir comentarios&quot; si quiere que los usuarios comenten sus publicaciones.&lt;/p&gt;&lt;p&gt;Las publicaciones del canal se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que cambie esto.&lt;/p&gt;&lt;p&gt;Consejo: use Control + rueda del ratón para controlar el tamaño de las imágenes en la vista de miniaturas.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8914,7 +8914,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <location line="+49"/>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="+102"/>
         <source>Play</source>
-        <translation>Reproducir</translation>
+        <translation type="unfinished">Reproducir</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="-47"/>
@@ -8924,7 +8924,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+45"/>
         <source>Open file</source>
-        <translation>Abrir archivo</translation>
+        <translation type="unfinished">Abrir archivo</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -8959,12 +8959,12 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+49"/>
         <source>Play File</source>
-        <translation>Reproducir archivo</translation>
+        <translation type="unfinished">Reproducir archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File %1 does not exist at location.</source>
-        <translation>El archivo %1 no existe en esa ubicación.</translation>
+        <translation type="unfinished">El archivo %1 no existe en esa ubicación.</translation>
     </message>
 </context>
 <context>
@@ -9010,31 +9010,31 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Última actividad</translation>
+        <translation type="unfinished">Última actividad</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe this Channel</source>
-        <translation>Suscribirse a este canal</translation>
+        <translation type="unfinished">Suscribirse a este canal</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Suscribirse</translation>
+        <translation type="unfinished">Suscribirse</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+260"/>
         <source>Expand</source>
         <translation>Expandir</translation>
     </message>
@@ -9049,24 +9049,24 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <translation>Descripción del canal</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-138"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-141"/>
         <source>Loading</source>
         <translation>Cargando</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation>Permiso de publicación recibido para el canal: </translation>
+        <translation type="unfinished">Permiso de publicación recibido para el canal: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation>Nuevo canal: </translation>
+        <translation type="unfinished">Nuevo canal: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9098,7 +9098,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+470"/>
         <source>Play</source>
         <translation>Reproducir</translation>
     </message>
@@ -9125,7 +9125,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Cancelar suscripción</translation>
+        <translation type="unfinished">Cancelar suscripción</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -9179,19 +9179,19 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <translation>Esto no me gusta</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-464"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location line="+202"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>File</source>
-        <translation>Archivo</translation>
+        <translation type="unfinished">Archivo</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9214,34 +9214,34 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.ui" line="+97"/>
         <source>Post to Channel</source>
-        <translation>Publicar en el canal</translation>
+        <translation type="unfinished">Publicar en el canal</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+251"/>
         <source>Add new post</source>
-        <translation>Añadir nueva publicación</translation>
+        <translation type="unfinished">Añadir nueva publicación</translation>
     </message>
     <message>
         <location line="+39"/>
         <location line="+10"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Search channels</source>
-        <translation>Buscar canales</translation>
+        <translation type="unfinished">Buscar canales</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Channel details</source>
-        <translation>Detalles del canal</translation>
+        <translation type="unfinished">Detalles del canal</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Channel title</source>
-        <translation>Título del canal</translation>
+        <translation type="unfinished">Título del canal</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9249,18 +9249,18 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <location line="+16"/>
         <location line="+42"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Distribution:</source>
-        <translation>Distribución:</translation>
+        <translation type="unfinished">Distribución:</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Incluye todas las publicaciones, comentarios y votos. Este número se actualiza progresivamente cuando se conectan nuevos amigos. La diferencia entre local y en amigos puede indicar que obtendría publicaciones más antiguas aumentando el periodo de sincronización.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Incluye todas las publicaciones, comentarios y votos. Este número se actualiza progresivamente cuando se conectan nuevos amigos. La diferencia entre local y en amigos puede indicar que obtendría publicaciones más antiguas aumentando el periodo de sincronización.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-74"/>
@@ -9268,317 +9268,317 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <location line="+64"/>
         <location line="+33"/>
         <source>unknown</source>
-        <translation>desconocido</translation>
+        <translation type="unfinished">desconocido</translation>
     </message>
     <message>
         <location line="-107"/>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esto incluye publicaciones, comentarios a publicaciones y votos a comentarios.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esto incluye publicaciones, comentarios a publicaciones y votos a comentarios.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last activity:</source>
-        <translation>Última actividad:</translation>
+        <translation type="unfinished">Última actividad:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Administrador:</translation>
+        <translation type="unfinished">Administrador:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Items (locally / at friends):</source>
-        <translation>Elementos (local / en amigos):</translation>
+        <translation type="unfinished">Elementos (local / en amigos):</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Created:</source>
-        <translation>Creado:</translation>
+        <translation type="unfinished">Creado:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Sync period:</source>
-        <translation>Periodo de sincronización:</translation>
+        <translation type="unfinished">Periodo de sincronización:</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Posts</source>
-        <translation>Publicaciones</translation>
+        <translation type="unfinished">Publicaciones</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic para ver la publicación. &lt;/p&gt;&lt;p&gt;Use Ctrl+rueda del ratón &lt;/p&gt;&lt;p&gt;para ampliar/reducir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic para ver la publicación. &lt;/p&gt;&lt;p&gt;Use Ctrl+rueda del ratón &lt;/p&gt;&lt;p&gt;para ampliar/reducir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Details</source>
-        <translation>Detalles</translation>
+        <translation type="unfinished">Detalles</translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+87"/>
         <source>Files</source>
-        <translation>Archivos</translation>
+        <translation type="unfinished">Archivos</translation>
     </message>
     <message>
         <location line="-61"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+559"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All files</source>
-        <translation>Todos los archivos</translation>
+        <translation type="unfinished">Todos los archivos</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Feeds</source>
-        <translation>Novedades</translation>
+        <translation type="unfinished">Novedades</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-631"/>
         <location line="+280"/>
         <source>Click to switch to list view</source>
-        <translation>Haga clic para cambiar a la vista de lista</translation>
+        <translation type="unfinished">Haga clic para cambiar a la vista de lista</translation>
     </message>
     <message>
         <location line="-275"/>
         <source>Show unread posts only</source>
-        <translation>Mostrar solo publicaciones no leídas</translation>
+        <translation type="unfinished">Mostrar solo publicaciones no leídas</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>No files in this post, or no post selected</source>
-        <translation>No hay archivos en esta publicación o no hay ninguna publicación seleccionada</translation>
+        <translation type="unfinished">No hay archivos en esta publicación o no hay ninguna publicación seleccionada</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No files in the channel, or no channel selected</source>
-        <translation>No hay archivos en el canal o no hay ningún canal seleccionado</translation>
+        <translation type="unfinished">No hay archivos en el canal o no hay ningún canal seleccionado</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>No text to display</source>
-        <translation>No hay texto que mostrar</translation>
+        <translation type="unfinished">No hay texto que mostrar</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search...</source>
-        <translation>Buscar...</translation>
+        <translation type="unfinished">Buscar...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No posts available in this channel</source>
-        <translation>No hay publicaciones disponibles en este canal</translation>
+        <translation type="unfinished">No hay publicaciones disponibles en este canal</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Switch to list view</source>
-        <translation>Cambiar a vista de lista</translation>
+        <translation type="unfinished">Cambiar a vista de lista</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Switch to grid view</source>
-        <translation>Cambiar a vista de cuadrícula</translation>
+        <translation type="unfinished">Cambiar a vista de cuadrícula</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Download files</source>
-        <translation>Descargar archivos</translation>
+        <translation type="unfinished">Descargar archivos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as unread</source>
-        <translation>Marcar como no leído</translation>
+        <translation type="unfinished">Marcar como no leído</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit</source>
-        <translation>Editar</translation>
+        <translation type="unfinished">Editar</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Click to switch to grid view</source>
-        <translation>Haga clic para cambiar a la vista de cuadrícula</translation>
+        <translation type="unfinished">Haga clic para cambiar a la vista de cuadrícula</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Link creation error</source>
-        <translation>Error al crear el enlace</translation>
+        <translation type="unfinished">Error al crear el enlace</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation>No se pudo crear el enlace: </translation>
+        <translation type="unfinished">No se pudo crear el enlace: </translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Download this file:</source>
-        <translation>Descargar este archivo:</translation>
+        <translation type="unfinished">Descargar este archivo:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Download All these %1 files:</source>
-        <translation>Descargar todos estos %1 archivos:</translation>
+        <translation type="unfinished">Descargar todos estos %1 archivos:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Totaling: %1</source>
-        <translation>Total: %1</translation>
+        <translation type="unfinished">Total: %1</translation>
     </message>
     <message>
         <location line="+249"/>
         <source>Comments (%1)</source>
-        <translation>Comentarios (%1)</translation>
+        <translation type="unfinished">Comentarios (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>No posts available in this channel.</source>
-        <translation>No hay publicaciones disponibles en este canal.</translation>
+        <translation type="unfinished">No hay publicaciones disponibles en este canal.</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>[No name]</source>
-        <translation>[Sin nombre]</translation>
+        <translation type="unfinished">[Sin nombre]</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 días</translation>
+        <translation type="unfinished">5 días</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 semanas</translation>
+        <translation type="unfinished">2 semanas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 mes</translation>
+        <translation type="unfinished">1 mes</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 meses</translation>
+        <translation type="unfinished">3 meses</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 meses</translation>
+        <translation type="unfinished">6 meses</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 año</translation>
+        <translation type="unfinished">1 año</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 años</translation>
+        <translation type="unfinished">3 años</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 años</translation>
+        <translation type="unfinished">5 años</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>indefinidamente</translation>
+        <translation type="unfinished">indefinidamente</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Desconocido</translation>
+        <translation type="unfinished">Desconocido</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Public</source>
-        <translation>Público</translation>
+        <translation type="unfinished">Público</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Restringido a los miembros del círculo &quot;</translation>
+        <translation type="unfinished">Restringido a los miembros del círculo &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Restringido a los miembros del círculo </translation>
+        <translation type="unfinished">Restringido a los miembros del círculo </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Solo para usted</translation>
+        <translation type="unfinished">Solo para usted</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Usted y sus nodos amigos</translation>
+        <translation type="unfinished">Usted y sus nodos amigos</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+11"/>
         <source>Copy Retroshare link</source>
-        <translation>Copiar enlace de Retroshare</translation>
+        <translation type="unfinished">Copiar enlace de Retroshare</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Subscribed</source>
-        <translation>Suscrito</translation>
+        <translation type="unfinished">Suscrito</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Subscribe</source>
-        <translation>Suscribirse</translation>
+        <translation type="unfinished">Suscribirse</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Channel info missing</source>
-        <translation>Falta la información del canal</translation>
+        <translation type="unfinished">Falta la información del canal</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To subscribe, first request the channel information by right-clicking Request Data in the search results.</source>
-        <translation>Para suscribirse, primero solicite la información del canal haciendo clic derecho en Solicitar datos en los resultados de búsqueda.</translation>
+        <translation type="unfinished">Para suscribirse, primero solicite la información del canal haciendo clic derecho en Solicitar datos en los resultados de búsqueda.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Channel info requested...</source>
-        <translation>Información del canal solicitada...</translation>
+        <translation type="unfinished">Información del canal solicitada...</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No Channel Selected</source>
-        <translation>Ningún canal seleccionado</translation>
+        <translation type="unfinished">Ningún canal seleccionado</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Disable Auto-Download</source>
-        <translation>Desactivar descarga automática</translation>
+        <translation type="unfinished">Desactivar descarga automática</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Enable Auto-Download</source>
-        <translation>Activar descarga automática</translation>
+        <translation type="unfinished">Activar descarga automática</translation>
     </message>
 </context>
 <context>
@@ -9594,23 +9594,23 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location filename="../gui/feeds/GxsCircleItem.ui" line="+173"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Circle name:</source>
-        <translation>Nombre del círculo:</translation>
+        <translation type="unfinished">Nombre del círculo:</translation>
     </message>
     <message>
         <location line="+51"/>
         <location filename="../gui/feeds/GxsCircleItem.cpp" line="+113"/>
         <source>Accept</source>
-        <translation>Aceptar</translation>
+        <translation type="unfinished">Aceptar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Revoke</source>
-        <translation>Revocar</translation>
+        <translation type="unfinished">Revocar</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -9631,27 +9631,27 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
         <location line="+1"/>
         <location line="+54"/>
         <source>Revoke membership</source>
-        <translation>Revocar membresía</translation>
+        <translation type="unfinished">Revocar membresía</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>You received a membership request a circle you&apos;re administrating:</source>
-        <translation>Ha recibido una solicitud de membresía para un círculo que administra:</translation>
+        <translation type="unfinished">Ha recibido una solicitud de membresía para un círculo que administra:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Grant membership</source>
-        <translation>Conceder membresía</translation>
+        <translation type="unfinished">Conceder membresía</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Grant membership to this circle, for this identity</source>
-        <translation>Conceder membresía en este círculo a esta identidad</translation>
+        <translation type="unfinished">Conceder membresía en este círculo a esta identidad</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You received an invitation to join this circle:</source>
-        <translation>Ha recibido una invitación para unirse a este círculo:</translation>
+        <translation type="unfinished">Ha recibido una invitación para unirse a este círculo:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9661,52 +9661,52 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation> ha abandonado este círculo.</translation>
+        <translation type="unfinished"> ha abandonado este círculo.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation> , a quien invitó, se ha unido a este círculo que administra.</translation>
+        <translation type="unfinished"> , a quien invitó, se ha unido a este círculo que administra.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Revoke membership for that identity</source>
-        <translation>Revocar la membresía de esa identidad</translation>
+        <translation type="unfinished">Revocar la membresía de esa identidad</translation>
     </message>
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation> se ha unido a este círculo.</translation>
+        <translation type="unfinished"> se ha unido a este círculo.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Your identity %1 has been revoked from this circle.</source>
-        <translation>Su identidad %1 ha sido revocada de este círculo.</translation>
+        <translation type="unfinished">Su identidad %1 ha sido revocada de este círculo.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership request</source>
-        <translation>Cancelar solicitud de membresía</translation>
+        <translation type="unfinished">Cancelar solicitud de membresía</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership request from that circle</source>
-        <translation>Cancelar su solicitud de membresía en ese círculo</translation>
+        <translation type="unfinished">Cancelar su solicitud de membresía en ese círculo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your identity %1 as been accepted in this circle.</source>
-        <translation>Su identidad %1 ha sido aceptada en este círculo.</translation>
+        <translation type="unfinished">Su identidad %1 ha sido aceptada en este círculo.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership</source>
-        <translation>Cancelar membresía</translation>
+        <translation type="unfinished">Cancelar membresía</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership from that circle</source>
-        <translation>Cancelar su membresía en ese círculo</translation>
+        <translation type="unfinished">Cancelar su membresía en ese círculo</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9732,7 +9732,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;ordenar por&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;ordenar por&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9826,17 +9826,17 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
     <message>
         <location line="+5"/>
         <source>Show Author</source>
-        <translation>Mostrar autor</translation>
+        <translation type="unfinished">Mostrar autor</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Cannot vote</source>
-        <translation>No se puede votar</translation>
+        <translation type="unfinished">No se puede votar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation>Error al votar: </translation>
+        <translation type="unfinished">Error al votar: </translation>
     </message>
 </context>
 <context>
@@ -9853,7 +9853,7 @@ y pulse &quot;Actualizar&quot; para volver a firmarlo en el nuevo formato.</tran
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -9862,42 +9862,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+80"/>
         <source>Type in your comment</source>
-        <translation>Escriba su comentario</translation>
+        <translation type="unfinished">Escriba su comentario</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Post as:</source>
-        <translation>Publicar como:</translation>
+        <translation type="unfinished">Publicar como:</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
         <source>Reply to Comment</source>
-        <translation>Responder al comentario</translation>
+        <translation type="unfinished">Responder al comentario</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Replying to</source>
-        <translation>Respondiendo a</translation>
+        <translation type="unfinished">Respondiendo a</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Type your reply</source>
-        <translation>Escriba su respuesta</translation>
+        <translation type="unfinished">Escriba su respuesta</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -9913,12 +9913,12 @@ before you can comment</source>
     <message>
         <location line="+19"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>Quedan %1 caracteres tras la conversión a HTML.</translation>
+        <translation type="unfinished">Quedan %1 caracteres tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
+        <translation type="unfinished">Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
     </message>
 </context>
 <context>
@@ -9926,7 +9926,7 @@ before you can comment</source>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"/>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ponga aquí una de sus identidades para permitir que otros le envíen comentarios y tener también derechos de moderador en el foro. También puede dejar este campo vacío y mantener el foro administrado de forma anónima.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Ponga aquí una de sus identidades para permitir que otros le envíen comentarios y tener también derechos de moderador en el foro. También puede dejar este campo vacío y mantener el foro administrado de forma anónima.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9951,7 +9951,7 @@ before you can comment</source>
     <message>
         <location line="+4"/>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation>Los moderadores del foro pueden editar/eliminar/fijar publicaciones de otros</translation>
+        <translation type="unfinished">Los moderadores del foro pueden editar/eliminar/fijar publicaciones de otros</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -9969,16 +9969,16 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Suscribirse</translation>
+        <translation type="unfinished">Suscribirse</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+314"/>
         <source>Expand</source>
         <translation>Expandir</translation>
     </message>
@@ -9995,27 +9995,27 @@ before you can comment</source>
     <message>
         <location line="+36"/>
         <source>Moderator list</source>
-        <translation>Lista de moderadores</translation>
+        <translation type="unfinished">Lista de moderadores</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>Moderator list changed</source>
-        <translation>Lista de moderadores cambiada</translation>
+        <translation type="unfinished">Lista de moderadores cambiada</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Forum updated</source>
-        <translation>Foro actualizado</translation>
+        <translation type="unfinished">Foro actualizado</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10044,11 +10044,11 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Cancelar suscripción</translation>
+        <translation type="unfinished">Cancelar suscripción</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+375"/>
         <source>Expand</source>
         <translation>Expandir</translation>
     </message>
@@ -10068,12 +10068,12 @@ before you can comment</source>
         <translation>En respuesta a:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+180"/>
         <source>Forum Feed</source>
         <translation>Novedad (feed) del canal</translation>
     </message>
@@ -10098,24 +10098,24 @@ before you can comment</source>
     <message>
         <location line="+97"/>
         <source>Threaded</source>
-        <translation>En hilos</translation>
+        <translation type="unfinished">En hilos</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+20"/>
         <location line="+20"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Flat</source>
-        <translation>Plano</translation>
+        <translation type="unfinished">Plano</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Latest post in thread</source>
-        <translation>Última publicación en el hilo</translation>
+        <translation type="unfinished">Última publicación en el hilo</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10152,12 +10152,12 @@ before you can comment</source>
     <message>
         <location line="-29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic aquí para borrar el hilo seleccionado y mostrar más información sobre este foro.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic aquí para borrar el hilo seleccionado y mostrar más información sobre este foro.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forum Name</source>
-        <translation>Nombre del foro</translation>
+        <translation type="unfinished">Nombre del foro</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -10177,7 +10177,7 @@ before you can comment</source>
     <message>
         <location line="+23"/>
         <source>Next unread message</source>
-        <translation>Siguiente mensaje no leído</translation>
+        <translation type="unfinished">Siguiente mensaje no leído</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10213,12 +10213,12 @@ before you can comment</source>
     <message>
         <location line="-286"/>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Al suscribirse al foro se recopilarán                                             las publicaciones disponibles de sus amigos suscritos, y el                                             foro será visible para todos sus demás amigos.&lt;/p&gt;&lt;p&gt;Después puede cancelar la suscripción desde el menú contextual de la lista de foros de la izquierda.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Al suscribirse al foro se recopilarán                                             las publicaciones disponibles de sus amigos suscritos, y el                                             foro será visible para todos sus demás amigos.&lt;/p&gt;&lt;p&gt;Después puede cancelar la suscripción desde el menú contextual de la lista de foros de la izquierda.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+153"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -10302,7 +10302,7 @@ before you can comment</source>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Propietario</translation>
+        <translation type="unfinished">Propietario</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10332,17 +10332,17 @@ before you can comment</source>
     <message>
         <location line="+10"/>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
-        <translation>El autor de este mensaje (con ID %1) está bloqueado. Y su nombre es ( %2 )</translation>
+        <translation type="unfinished">El autor de este mensaje (con ID %1) está bloqueado. Y su nombre es ( %2 )</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages from this author are not forwarded.</source>
-        <translation>Los mensajes de este autor no se reenvían.</translation>
+        <translation type="unfinished">Los mensajes de este autor no se reenvían.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People&apos;s tab.</source>
-        <translation>Puede forzar la visibilidad y el reenvío de los mensajes estableciendo una opinión diferente para ese Id en la pestaña Personas.</translation>
+        <translation type="unfinished">Puede forzar la visibilidad y el reenvío de los mensajes estableciendo una opinión diferente para ese Id en la pestaña Personas.</translation>
     </message>
     <message>
         <location line="+288"/>
@@ -10388,12 +10388,12 @@ before you can comment</source>
     <message>
         <location line="+4"/>
         <source>Un-pin this post</source>
-        <translation>Desfijar esta publicación</translation>
+        <translation type="unfinished">Desfijar esta publicación</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pin this post up</source>
-        <translation>Fijar esta publicación</translation>
+        <translation type="unfinished">Fijar esta publicación</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10429,7 +10429,7 @@ before you can comment</source>
     <message>
         <location line="+13"/>
         <source>Expand subtree</source>
-        <translation>Expandir subárbol</translation>
+        <translation type="unfinished">Expandir subárbol</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -10444,22 +10444,22 @@ before you can comment</source>
     <message>
         <location line="+21"/>
         <source>Show column</source>
-        <translation>Mostrar columna</translation>
+        <translation type="unfinished">Mostrar columna</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Read</source>
-        <translation>Leído</translation>
+        <translation type="unfinished">Leído</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show text from banned persons</source>
-        <translation>Mostrar texto de personas bloqueadas</translation>
+        <translation type="unfinished">Mostrar texto de personas bloqueadas</translation>
     </message>
     <message>
         <location line="+158"/>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation>&lt;b&gt;Cargando...&lt;b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Cargando...&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -10474,7 +10474,7 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>[None]&lt;br/&gt;</source>
-        <translation>[Ninguno]&lt;br/&gt;</translation>
+        <translation type="unfinished">[Ninguno]&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -10500,44 +10500,44 @@ before you can comment</source>
     <message>
         <location line="+5"/>
         <source>Last seen at friends:</source>
-        <translation>Visto por última vez en amigos:</translation>
+        <translation type="unfinished">Visto por última vez en amigos:</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Moderators</source>
-        <translation>Moderadores</translation>
+        <translation type="unfinished">Moderadores</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Missing Message:
 This message is missing. You should receive it later.</source>
-        <translation>Mensaje que falta:
+        <translation type="unfinished">Mensaje que falta:
 Este mensaje falta. Debería recibirlo más tarde.</translation>
     </message>
     <message>
         <location line="+632"/>
         <source>No result.</source>
-        <translation>Sin resultados.</translation>
+        <translation type="unfinished">Sin resultados.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>Se encontraron %1 resultados.</translation>
+        <translation type="unfinished">Se encontraron %1 resultados.</translation>
     </message>
     <message>
         <location line="+180"/>
         <source>Failed to retrieve this message. Is the database currently overloaded?</source>
-        <translation>No se pudo recuperar este mensaje. ¿Está la base de datos sobrecargada?</translation>
+        <translation type="unfinished">No se pudo recuperar este mensaje. ¿Está la base de datos sobrecargada?</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No data for this message. Is the database corrupted?</source>
-        <translation>No hay datos para este mensaje. ¿Está dañada la base de datos?</translation>
+        <translation type="unfinished">No hay datos para este mensaje. ¿Está dañada la base de datos?</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>More than one entry for this message. Is the database corrupted?</source>
-        <translation>Hay más de una entrada para este mensaje. ¿Está dañada la base de datos?</translation>
+        <translation type="unfinished">Hay más de una entrada para este mensaje. ¿Está dañada la base de datos?</translation>
     </message>
     <message>
         <location line="-855"/>
@@ -10608,7 +10608,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Foros&lt;/h1&gt;&lt;p&gt;Los foros de Retroshare se parecen a los foros de internet, pero funcionan de forma descentralizada&lt;/p&gt;&lt;p&gt;Ve los foros a los que están suscritos sus amigos, y usted reenvía los foros suscritos a   sus amigos. Esto promueve automáticamente los foros interesantes en la red.&lt;/p&gt;&lt;p&gt;Los mensajes de los foros se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que lo configure de otro modo.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Foros&lt;/h1&gt;&lt;p&gt;Los foros de Retroshare se parecen a los foros de internet, pero funcionan de forma descentralizada&lt;/p&gt;&lt;p&gt;Ve los foros a los que están suscritos sus amigos, y usted reenvía los foros suscritos a   sus amigos. Esto promueve automáticamente los foros interesantes en la red.&lt;/p&gt;&lt;p&gt;Los mensajes de los foros se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que lo configure de otro modo.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -10760,12 +10760,12 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"/>
         <source>All People</source>
-        <translation>Todas las personas</translation>
+        <translation type="unfinished">Todas las personas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Mis contactos</translation>
+        <translation type="unfinished">Mis contactos</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10820,7 +10820,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation>Error al preparar los metadatos del grupo: </translation>
+        <translation type="unfinished">Error al preparar los metadatos del grupo: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10836,7 +10836,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
         <location line="+4"/>
         <location line="+169"/>
         <source>[None]</source>
-        <translation>[Ninguno]</translation>
+        <translation type="unfinished">[Ninguno]</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -10906,27 +10906,27 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="-272"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic para añadir un logotipo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Haga clic para añadir un logotipo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La identidad indicada aquí puede usarse para enviar comentarios.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;La identidad indicada aquí puede usarse para enviar comentarios.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Add moderators</source>
-        <translation>Añadir moderadores</translation>
+        <translation type="unfinished">Añadir moderadores</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation>Re&amp;querido</translation>
+        <translation type="unfinished">Re&amp;querido</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Encrypted &amp;Msgs</source>
-        <translation>&amp;Mensajes cifrados</translation>
+        <translation type="unfinished">&amp;Mensajes cifrados</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -10951,7 +10951,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+201"/>
         <source>Author:</source>
-        <translation>Autor:</translation>
+        <translation type="unfinished">Autor:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -10967,22 +10967,22 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
         <location line="+59"/>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"/>
         <source>Moderators:</source>
-        <translation>Moderadores:</translation>
+        <translation type="unfinished">Moderadores:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Created</source>
-        <translation>Creado</translation>
+        <translation type="unfinished">Creado</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create</source>
-        <translation>Crear</translation>
+        <translation type="unfinished">Crear</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -11030,17 +11030,17 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="-24"/>
         <source>Remove this search</source>
-        <translation>Quitar esta búsqueda</translation>
+        <translation type="unfinished">Quitar esta búsqueda</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove all searches</source>
-        <translation>Quitar todas las búsquedas</translation>
+        <translation type="unfinished">Quitar todas las búsquedas</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Request data</source>
-        <translation>Solicitar datos</translation>
+        <translation type="unfinished">Solicitar datos</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -11065,12 +11065,12 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+13"/>
         <source>Share publish permissions...</source>
-        <translation>Compartir permisos de publicación...</translation>
+        <translation type="unfinished">Compartir permisos de publicación...</translation>
     </message>
     <message>
         <location line="+725"/>
         <source>Search for</source>
-        <translation>Buscar</translation>
+        <translation type="unfinished">Buscar</translation>
     </message>
     <message>
         <location line="-720"/>
@@ -11081,55 +11081,55 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
         <location line="-29"/>
         <location line="+12"/>
         <source>5 days</source>
-        <translation>5 días</translation>
+        <translation type="unfinished">5 días</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>2 weeks</source>
-        <translation>2 semanas</translation>
+        <translation type="unfinished">2 semanas</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 month</source>
-        <translation>1 mes</translation>
+        <translation type="unfinished">1 mes</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 months</source>
-        <translation>3 meses</translation>
+        <translation type="unfinished">3 meses</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>6 months</source>
-        <translation>6 meses</translation>
+        <translation type="unfinished">6 meses</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 year</source>
-        <translation>1 año</translation>
+        <translation type="unfinished">1 año</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 years</source>
-        <translation>3 años</translation>
+        <translation type="unfinished">3 años</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>5 years</source>
-        <translation>5 años</translation>
+        <translation type="unfinished">5 años</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>Indefinitly</source>
-        <translation>Indefinidamente</translation>
+        <translation type="unfinished">Indefinidamente</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11182,17 +11182,17 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="-130"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>[None]</source>
-        <translation>[Ninguno]</translation>
+        <translation type="unfinished">[Ninguno]</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>[Nobody]</source>
-        <translation>[Nadie]</translation>
+        <translation type="unfinished">[Nadie]</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -11207,7 +11207,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+5"/>
         <source>Node</source>
-        <translation>Nodo</translation>
+        <translation type="unfinished">Nodo</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11220,7 +11220,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdLabel.cpp" line="+64"/>
         <source>[Nobody]</source>
-        <translation>[Nadie]</translation>
+        <translation type="unfinished">[Nadie]</translation>
     </message>
 </context>
 <context>
@@ -11228,7 +11228,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Estadísticas del router</translation>
+        <translation type="unfinished">Estadísticas del router</translation>
     </message>
 </context>
 <context>
@@ -11236,47 +11236,47 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation>Total de identidades: </translation>
+        <translation type="unfinished">Total de identidades: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Usage types</source>
-        <translation>Tipos de uso</translation>
+        <translation type="unfinished">Tipos de uso</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Usage per service</source>
-        <translation>Uso por servicio</translation>
+        <translation type="unfinished">Uso por servicio</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Identity age (in weeks):</source>
-        <translation>Antigüedad de la identidad (en semanas):</translation>
+        <translation type="unfinished">Antigüedad de la identidad (en semanas):</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation>Último uso (hace horas): </translation>
+        <translation type="unfinished">Último uso (hace horas): </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>Managed keys</source>
-        <translation>Claves administradas</translation>
+        <translation type="unfinished">Claves administradas</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation> : ID del servicio =</translation>
+        <translation type="unfinished"> : ID del servicio =</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Routing matrix  (</source>
-        <translation>Matriz de enrutado (</translation>
+        <translation type="unfinished">Matriz de enrutado (</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>[Unknown identity]</source>
-        <translation>[Identidad desconocida]</translation>
+        <translation type="unfinished">[Identidad desconocida]</translation>
     </message>
 </context>
 <context>
@@ -11284,7 +11284,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.cpp" line="+218"/>
         <source>[Unknown]</source>
-        <translation>[Desconocido]</translation>
+        <translation type="unfinished">[Desconocido]</translation>
     </message>
 </context>
 <context>
@@ -11292,7 +11292,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/gxs/GxsMessageFramePostWidget.cpp" line="+54"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11305,52 +11305,52 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+337"/>
         <source>Random Bias: %1</source>
-        <translation>Sesgo aleatorio: %1</translation>
+        <translation type="unfinished">Sesgo aleatorio: %1</translation>
     </message>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation> (No hay información del vecino disponible)</translation>
+        <translation type="unfinished"> (No hay información del vecino disponible)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Estadísticas del enrutador</translation>
+        <translation type="unfinished">Estadísticas del enrutador</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>GXS Groups</source>
-        <translation>Grupos GXS</translation>
+        <translation type="unfinished">Grupos GXS</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Service</source>
-        <translation>Servicio</translation>
+        <translation type="unfinished">Servicio</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Group ID / Master Key</source>
-        <translation>ID de grupo / clave maestra</translation>
+        <translation type="unfinished">ID de grupo / clave maestra</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Policy</source>
-        <translation>Política</translation>
+        <translation type="unfinished">Política</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last contact</source>
-        <translation>Último contacto</translation>
+        <translation type="unfinished">Último contacto</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
 </context>
 <context>
@@ -11363,12 +11363,12 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+21"/>
         <source>Refresh the transport statistics</source>
-        <translation>Actualizar las estadísticas de transporte</translation>
+        <translation type="unfinished">Actualizar las estadísticas de transporte</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Refresh</source>
-        <translation>Refrescar</translation>
+        <translation type="unfinished">Refrescar</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11403,7 +11403,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Hora de envío</translation>
+        <translation type="unfinished">Hora de envío</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11413,12 +11413,12 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+41"/>
         <source>Publish TS</source>
-        <translation>TS de publicación</translation>
+        <translation type="unfinished">TS de publicación</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation>Número de mensajes </translation>
+        <translation type="unfinished">Número de mensajes </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11428,7 +11428,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location line="+10"/>
         <source>Destination ID</source>
-        <translation>ID de destino</translation>
+        <translation type="unfinished">ID de destino</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -11459,7 +11459,7 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+162"/>
         <location line="+13"/>
         <source>View details</source>
-        <translation>Ver detalles</translation>
+        <translation type="unfinished">Ver detalles</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -11511,12 +11511,12 @@ Este mensaje falta. Debería recibirlo más tarde.</translation>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="+137"/>
         <source>Hashing file</source>
-        <translation>Calculando hash del archivo</translation>
+        <translation type="unfinished">Calculando hash del archivo</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Saving file index...</source>
-        <translation>Guardando índice de archivos...</translation>
+        <translation type="unfinished">Guardando índice de archivos...</translation>
     </message>
 </context>
 <context>
@@ -11712,7 +11712,7 @@ p, li { white-space: pre-wrap; }
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11760,7 +11760,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;German: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Polish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11845,7 +11845,7 @@ p, li { white-space: pre-wrap; }
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation>Plataforma de comunicación descentralizada, privada y segura, 
+        <translation type="unfinished">Plataforma de comunicación descentralizada, privada y segura, 
 de código abierto y multiplataforma.
 </translation>
     </message>
@@ -11886,7 +11886,7 @@ de código abierto y multiplataforma.
         <translation>Ayuda de Open Web</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+205"/>
+        <location filename="../gui/HomePage.cpp" line="+179"/>
         <source>Copy your Cert to Clipboard</source>
         <translation>Copiar su certificado al portapapeles</translation>
     </message>
@@ -11901,7 +11901,7 @@ de código abierto y multiplataforma.
         <translation>Enviar vía correo electrónico</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="-9"/>
         <source>Invite via WebMail</source>
         <translation>Invitar vía WebMail</translation>
     </message>
@@ -11913,7 +11913,7 @@ de código abierto y multiplataforma.
     <message>
         <location line="+3"/>
         <source>Save to File</source>
-        <translation>Guardar en archivo</translation>
+        <translation type="unfinished">Guardar en archivo</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -11923,61 +11923,61 @@ de código abierto y multiplataforma.
     <message>
         <location line="+22"/>
         <source>Include current local IP</source>
-        <translation>Incluir IP local actual</translation>
+        <translation type="unfinished">Incluir IP local actual</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include current external IP</source>
-        <translation>Incluir IP externa actual</translation>
+        <translation type="unfinished">Incluir IP externa actual</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include my DNS</source>
-        <translation>Incluir mi DNS</translation>
+        <translation type="unfinished">Incluir mi DNS</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include all IPs history</source>
-        <translation>Incluir todo el historial de IP</translation>
+        <translation type="unfinished">Incluir todo el historial de IP</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you&apos;ll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends&apos; Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for &quot;Retroshare chat servers&quot; (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;¡Bienvenido a Retroshare!&lt;/h1&gt;&lt;p&gt;¡Necesita &lt;b&gt;hacer amigos&lt;/b&gt;! Después de crear una red de amigos o unirse a una red existente,   podrá intercambiar archivos, chatear, hablar en foros, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Para ello, copie su ID de Retroshare de esta página y envíelo a sus amigos, y añada el ID de Retroshare de sus amigos.&lt;/p&gt;&lt;p&gt;Otra opción es buscar en internet &quot;servidores de chat de Retroshare&quot; (administrados de forma independiente). Estos servidores le permiten intercambiar   el ID de Retroshare con un nodo de Retroshare dedicado, a través del cual   podrá conocer a otras personas de forma anónima.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;¡Bienvenido a Retroshare!&lt;/h1&gt;&lt;p&gt;¡Necesita &lt;b&gt;hacer amigos&lt;/b&gt;! Después de crear una red de amigos o unirse a una red existente,   podrá intercambiar archivos, chatear, hablar en foros, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Para ello, copie su ID de Retroshare de esta página y envíelo a sus amigos, y añada el ID de Retroshare de sus amigos.&lt;/p&gt;&lt;p&gt;Otra opción es buscar en internet &quot;servidores de chat de Retroshare&quot; (administrados de forma independiente). Estos servidores le permiten intercambiar   el ID de Retroshare con un nodo de Retroshare dedicado, a través del cual   podrá conocer a otras personas de forma anónima.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Include all your known IPs</source>
-        <translation>Incluir todas sus IP conocidas</translation>
+        <translation type="unfinished">Incluir todas sus IP conocidas</translation>
     </message>
     <message>
         <location line="-111"/>
         <source>Use old certificate format</source>
-        <translation>Usar el formato de certificado antiguo</translation>
+        <translation type="unfinished">Usar el formato de certificado antiguo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Displays the certificate format used up to version 0.6.5
 Old Retroshare nodes will not understand the
 new short format</source>
-        <translation>Muestra el formato de certificado usado hasta la versión 0.6.5
+        <translation type="unfinished">Muestra el formato de certificado usado hasta la versión 0.6.5
 Los nodos antiguos de Retroshare no entenderán el
 nuevo formato corto</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Use new (short) certificate format</source>
-        <translation>Usar el nuevo formato de certificado (corto)</translation>
+        <translation type="unfinished">Usar el nuevo formato de certificado (corto)</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>Your Retroshare certificate is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>Su certificado de Retroshare se ha copiado al portapapeles; péguelo y envíelo a su amigo por correo electrónico u otro medio</translation>
+        <translation type="unfinished">Su certificado de Retroshare se ha copiado al portapapeles; péguelo y envíelo a su amigo por correo electrónico u otro medio</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your Retroshare ID is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>Su ID de Retroshare se ha copiado al portapapeles; péguelo y envíelo a su amigo por correo electrónico u otro medio</translation>
+        <translation type="unfinished">Su ID de Retroshare se ha copiado al portapapeles; péguelo y envíelo a su amigo por correo electrónico u otro medio</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11995,7 +11995,7 @@ nuevo formato corto</translation>
         <translation>Certificado de RetroShare (*.rsc );;Todos los ficheros (*)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+47"/>
+        <location filename="../gui/HomePage.h" line="+46"/>
         <source>Home</source>
         <translation>Casa</translation>
     </message>
@@ -12107,7 +12107,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Created :</source>
-        <translation>Creado :</translation>
+        <translation type="unfinished">Creado :</translation>
     </message>
     <message>
         <location line="-24"/>
@@ -12333,7 +12333,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend&apos;s positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Su propia opinión sobre una identidad determina la visibilidad de esa identidad para usted y sus nodos amigos. Su opinión se comparte con sus amigos y se usa para calcular una puntuación de reputación: si su opinión sobre una identidad es neutral, la puntuación de reputación es la diferencia entre las opiniones positivas y negativas de sus amigos. Si no, la puntuación la da su propia opinión.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;La puntuación global se usa en las salas de chat, foros y canales para decidir qué acciones tomar con cada identidad. Cuando la puntuación global es inferior a -1, la identidad queda bloqueada, lo que impide que se reenvíen, en ambos sentidos, todos los mensajes y foros/canales creados por esa identidad. Algunos foros tienen además indicadores antispam especiales que requieren un nivel de reputación no negativo, lo que los hace más sensibles a las malas opiniones. Las identidades bloqueadas pierden su actividad gradualmente y acaban desapareciendo (tras 5 días).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Puede cambiar los umbrales y el tiempo de inactividad para eliminar identidades en Preferencias -&amp;gt; Personas. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Su propia opinión sobre una identidad determina la visibilidad de esa identidad para usted y sus nodos amigos. Su opinión se comparte con sus amigos y se usa para calcular una puntuación de reputación: si su opinión sobre una identidad es neutral, la puntuación de reputación es la diferencia entre las opiniones positivas y negativas de sus amigos. Si no, la puntuación la da su propia opinión.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;La puntuación global se usa en las salas de chat, foros y canales para decidir qué acciones tomar con cada identidad. Cuando la puntuación global es inferior a -1, la identidad queda bloqueada, lo que impide que se reenvíen, en ambos sentidos, todos los mensajes y foros/canales creados por esa identidad. Algunos foros tienen además indicadores antispam especiales que requieren un nivel de reputación no negativo, lo que los hace más sensibles a las malas opiniones. Las identidades bloqueadas pierden su actividad gradualmente y acaban desapareciendo (tras 5 días).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Puede cambiar los umbrales y el tiempo de inactividad para eliminar identidades en Preferencias -&amp;gt; Personas. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-291"/>
@@ -12343,7 +12343,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-153"/>
         <source>Search...</source>
-        <translation>Buscar...</translation>
+        <translation type="unfinished">Buscar...</translation>
     </message>
     <message>
         <location line="+721"/>
@@ -12505,7 +12505,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identidades&lt;/h1&gt;&lt;p&gt;En esta pestaña puede crear/editar &lt;b&gt;identidades seudoanónimas&lt;/b&gt; y &lt;b&gt;círculos&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Las &lt;b&gt;identidades&lt;/b&gt; se usan para identificar sus datos de forma segura: firmar mensajes en salas de chat, publicaciones de foros y canales,   recibir comentarios mediante el sistema de correo integrado de Retroshare, publicar comentarios   en publicaciones de canales, chatear mediante túneles seguros, etc.&lt;/p&gt;&lt;p&gt;Las identidades pueden estar opcionalmente &lt;b&gt;firmadas&lt;/b&gt; por el certificado de su nodo de Retroshare.   Es más fácil confiar en las identidades firmadas, pero se vinculan fácilmente a la dirección IP de su nodo.&lt;/p&gt;&lt;p&gt;Las &lt;b&gt;identidades anónimas&lt;/b&gt; le permiten interactuar anónimamente con otros usuarios. No pueden ser   suplantadas, pero nadie puede demostrar quién es realmente el propietario de una identidad.&lt;/p&gt;&lt;p&gt;Los &lt;b&gt;círculos&lt;/b&gt; son grupos de identidades (anónimas o firmadas) que se comparten a distancia a través de la red. Pueden   usarse para restringir la visibilidad de foros, canales, etc. &lt;/p&gt;&lt;p&gt;Un &lt;b&gt;círculo&lt;/b&gt; puede restringirse a otro círculo, limitando así su visibilidad a los miembros de ese círculo,   o incluso ser autorrestringido, lo que significa que solo es visible para los miembros invitados.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identidades&lt;/h1&gt;&lt;p&gt;En esta pestaña puede crear/editar &lt;b&gt;identidades seudoanónimas&lt;/b&gt; y &lt;b&gt;círculos&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;Las &lt;b&gt;identidades&lt;/b&gt; se usan para identificar sus datos de forma segura: firmar mensajes en salas de chat, publicaciones de foros y canales,   recibir comentarios mediante el sistema de correo integrado de Retroshare, publicar comentarios   en publicaciones de canales, chatear mediante túneles seguros, etc.&lt;/p&gt;&lt;p&gt;Las identidades pueden estar opcionalmente &lt;b&gt;firmadas&lt;/b&gt; por el certificado de su nodo de Retroshare.   Es más fácil confiar en las identidades firmadas, pero se vinculan fácilmente a la dirección IP de su nodo.&lt;/p&gt;&lt;p&gt;Las &lt;b&gt;identidades anónimas&lt;/b&gt; le permiten interactuar anónimamente con otros usuarios. No pueden ser   suplantadas, pero nadie puede demostrar quién es realmente el propietario de una identidad.&lt;/p&gt;&lt;p&gt;Los &lt;b&gt;círculos&lt;/b&gt; son grupos de identidades (anónimas o firmadas) que se comparten a distancia a través de la red. Pueden   usarse para restringir la visibilidad de foros, canales, etc. &lt;/p&gt;&lt;p&gt;Un &lt;b&gt;círculo&lt;/b&gt; puede restringirse a otro círculo, limitando así su visibilidad a los miembros de ese círculo,   o incluso ser autorrestringido, lo que significa que solo es visible para los miembros invitados.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+298"/>
@@ -12570,7 +12570,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>unsubscribed (Only receive invite list). Last seen: %1 days ago.</source>
-        <translation>no suscrito (solo recibe la lista de invitaciones). Visto por última vez: hace %1 días.</translation>
+        <translation type="unfinished">no suscrito (solo recibe la lista de invitaciones). Visto por última vez: hace %1 días.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12650,7 +12650,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Copy retroshare link</source>
-        <translation>Copiar enlace de retroshare</translation>
+        <translation type="unfinished">Copiar enlace de retroshare</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -12747,48 +12747,48 @@ Estas identidades pronto dejarán de estar soportadas.</translation>
     <message>
         <location line="+117"/>
         <source>Boards</source>
-        <translation>Tablones</translation>
+        <translation type="unfinished">Tablones</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation>Autor de GxsMail </translation>
+        <translation type="unfinished">Autor de GxsMail </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>GxsCircles</source>
-        <translation>GxsCircles</translation>
+        <translation type="unfinished">GxsCircles</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unknown (service=</source>
-        <translation>Desconocido (servicio=</translation>
+        <translation type="unfinished">Desconocido (servicio=</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Message signature creation in group %1 of service %2</source>
-        <translation>Creación de firma de mensaje en el grupo %1 del servicio %2</translation>
+        <translation type="unfinished">Creación de firma de mensaje en el grupo %1 del servicio %2</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Group author for group %1 in service %2</source>
-        <translation>Autor del grupo %1 en el servicio %2</translation>
+        <translation type="unfinished">Autor del grupo %1 en el servicio %2</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Vote/comment</source>
-        <translation>Voto/comentario</translation>
+        <translation type="unfinished">Voto/comentario</translation>
     </message>
     <message>
         <location line="-12"/>
         <location line="+12"/>
         <source>Message</source>
-        <translation>Mensaje</translation>
+        <translation type="unfinished">Mensaje</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -12798,22 +12798,22 @@ Estas identidades pronto dejarán de estar soportadas.</translation>
     <message>
         <location line="+20"/>
         <source>Received from GXS sync.</source>
-        <translation>Recibido desde la sincronización GXS.</translation>
+        <translation type="unfinished">Recibido desde la sincronización GXS.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend node identity received through discovery.</source>
-        <translation>Identidad de nodo amigo recibida a través del descubrimiento.</translation>
+        <translation type="unfinished">Identidad de nodo amigo recibida a través del descubrimiento.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Generic signature creation (e.g. chat room message, global router,...).</source>
-        <translation>Creación de firma genérica (p. ej. mensaje de sala de chat, router global,...).</translation>
+        <translation type="unfinished">Creación de firma genérica (p. ej. mensaje de sala de chat, router global,...).</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Membership verification in circle (ID=%1).</source>
-        <translation>Verificación de membresía en el círculo (ID=%1).</translation>
+        <translation type="unfinished">Verificación de membresía en el círculo (ID=%1).</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -12911,7 +12911,7 @@ Estas identidades pronto dejarán de estar soportadas.</translation>
     <message>
         <location line="+39"/>
         <source>%2 in %3 service %1</source>
-        <translation>%2 en %3, servicio %1</translation>
+        <translation type="unfinished">%2 en %3, servicio %1</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12951,29 +12951,29 @@ Estas identidades pronto dejarán de estar soportadas.</translation>
     <message>
         <location line="+22"/>
         <source>Membership verification in circle %1.</source>
-        <translation>Verificación de pertenencia al círculo %1.</translation>
+        <translation type="unfinished">Verificación de pertenencia al círculo %1.</translation>
     </message>
     <message>
         <location line="+259"/>
         <source>Do you really want to delete this identity?
 This cannot be undone.</source>
-        <translation>¿Realmente quiere eliminar esta identidad?
+        <translation type="unfinished">¿Realmente quiere eliminar esta identidad?
 Esto no se puede deshacer.</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Id</source>
-        <translation>ID del propietario</translation>
+        <translation type="unfinished">ID del propietario</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Name</source>
-        <translation>Nombre del propietario</translation>
+        <translation type="unfinished">Nombre del propietario</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -13003,7 +13003,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+83"/>
         <source>This circle link was copied to your clipboard.</source>
-        <translation>El enlace de este círculo se ha copiado al portapapeles.</translation>
+        <translation type="unfinished">El enlace de este círculo se ha copiado al portapapeles.</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -13018,12 +13018,12 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+11"/>
         <source>Too many identities</source>
-        <translation>Demasiadas identidades</translation>
+        <translation type="unfinished">Demasiadas identidades</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;No se recomienda enviar un mensaje a más de 20 personas a la vez. La difusión de datos a gran escala (incluidas las invitaciones de amistad) se gestiona de forma mucho más eficiente mediante los foros. Haga clic en Aceptar para continuar de todos modos.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;No se recomienda enviar un mensaje a más de 20 personas a la vez. La difusión de datos a gran escala (incluidas las invitaciones de amistad) se gestiona de forma mucho más eficiente mediante los foros. Haga clic en Aceptar para continuar de todos modos.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13155,24 +13155,24 @@ Esto no se puede deshacer.</translation>
     <message>
         <location filename="../gui/Identity/IdEditDialog.cpp" line="+132"/>
         <source>Import image</source>
-        <translation>Importar imagen</translation>
+        <translation type="unfinished">Importar imagen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Archivos de imagen (*.jpg *.png);;Todos los archivos (*)</translation>
+        <translation type="unfinished">Archivos de imagen (*.jpg *.png);;Todos los archivos (*)</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+141"/>
         <source>No Avatar chosen. A default image will be automatically displayed from your new identity.</source>
-        <translation>No se ha elegido avatar. Se mostrará automáticamente una imagen predeterminada para su nueva identidad.</translation>
+        <translation type="unfinished">No se ha elegido avatar. Se mostrará automáticamente una imagen predeterminada para su nueva identidad.</translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+95"/>
         <source>Use the mouse to zoom and adjust the image for your avatar. Hit Del to remove it.</source>
-        <translation>Use el ratón para hacer zoom y ajustar la imagen de su avatar. Pulse Supr para quitarla.</translation>
+        <translation type="unfinished">Use el ratón para hacer zoom y ajustar la imagen de su avatar. Pulse Supr para quitarla.</translation>
     </message>
     <message>
         <location line="-84"/>
@@ -13201,7 +13201,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="-119"/>
         <source>No avatar chosen</source>
-        <translation>No se ha elegido avatar</translation>
+        <translation type="unfinished">No se ha elegido avatar</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13212,13 +13212,13 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Actualizar</translation>
+        <translation type="unfinished">Actualizar</translation>
     </message>
     <message>
         <location line="+353"/>
         <location line="+74"/>
         <source>Profile password needed.</source>
-        <translation>Se necesita la contraseña del perfil.</translation>
+        <translation type="unfinished">Se necesita la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -13226,43 +13226,43 @@ Esto no se puede deshacer.</translation>
         <location line="+3"/>
         <location line="+55"/>
         <source>Identity creation failed</source>
-        <translation>Error al crear la identidad</translation>
+        <translation type="unfinished">Error al crear la identidad</translation>
     </message>
     <message>
         <location line="-74"/>
         <location line="+74"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
+        <translation type="unfinished">No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Identity creation success</source>
-        <translation>Identidad creada correctamente</translation>
+        <translation type="unfinished">Identidad creada correctamente</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your new identity was successfuly created, its ID is %1.</source>
-        <translation>Su nueva identidad se ha creado correctamente; su ID es %1.</translation>
+        <translation type="unfinished">Su nueva identidad se ha creado correctamente; su ID es %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Cannot create identity. Something went wrong.</source>
-        <translation>No se puede crear la identidad. Algo salió mal.</translation>
+        <translation type="unfinished">No se puede crear la identidad. Algo salió mal.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cannot create identity. Something went wrong. Check your profile password.</source>
-        <translation>No se puede crear la identidad. Algo salió mal. Compruebe la contraseña de su perfil.</translation>
+        <translation type="unfinished">No se puede crear la identidad. Algo salió mal. Compruebe la contraseña de su perfil.</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Identity update failed</source>
-        <translation>Error al actualizar la identidad</translation>
+        <translation type="unfinished">Error al actualizar la identidad</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot update identity. Something went wrong. Check your profile password.</source>
-        <translation>No se puede actualizar la identidad. Algo salió mal. Compruebe la contraseña de su perfil.</translation>
+        <translation type="unfinished">No se puede actualizar la identidad. Algo salió mal. Compruebe la contraseña de su perfil.</translation>
     </message>
     <message>
         <location line="-410"/>
@@ -13292,12 +13292,12 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+182"/>
         <source>Choose image...</source>
-        <translation>Elegir imagen...</translation>
+        <translation type="unfinished">Elegir imagen...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13326,12 +13326,12 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+61"/>
         <source>Create</source>
-        <translation>Crear</translation>
+        <translation type="unfinished">Crear</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location line="-210"/>
@@ -13380,18 +13380,18 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+75"/>
         <source>Positive votes</source>
-        <translation>Votos positivos</translation>
+        <translation type="unfinished">Votos positivos</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Negative votes</source>
-        <translation>Votos negativos</translation>
+        <translation type="unfinished">Votos negativos</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -13436,7 +13436,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-305"/>
         <source>%1 &apos;s Message History</source>
-        <translation>Historial de mensajes de %1</translation>
+        <translation type="unfinished">Historial de mensajes de %1</translation>
     </message>
     <message>
         <location line="+304"/>
@@ -13456,7 +13456,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+4"/>
         <source>Quote</source>
-        <translation>Citar</translation>
+        <translation type="unfinished">Citar</translation>
     </message>
 </context>
 <context>
@@ -13470,12 +13470,12 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="-7"/>
         <source>Save Picture File</source>
-        <translation>Guardar archivo de imagen</translation>
+        <translation type="unfinished">Guardar archivo de imagen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pictures (*.png *.xpm *.jpg)</source>
-        <translation>Imágenes (*.png *.xpm *.jpg)</translation>
+        <translation type="unfinished">Imágenes (*.png *.xpm *.jpg)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -13485,7 +13485,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+33"/>
         <source>Copy image</source>
-        <translation>Copiar imagen</translation>
+        <translation type="unfinished">Copiar imagen</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -13499,82 +13499,82 @@ Esto no se puede deshacer.</translation>
     <message>
         <location filename="../gui/settings/JsonApiPage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>JSON API Server</source>
-        <translation>Servidor de la API JSON</translation>
+        <translation type="unfinished">Servidor de la API JSON</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable RetroShare JSON API Server</source>
-        <translation>Activar el servidor de la API JSON de RetroShare</translation>
+        <translation type="unfinished">Activar el servidor de la API JSON de RetroShare</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Port:</source>
-        <translation>Puerto:</translation>
+        <translation type="unfinished">Puerto:</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Listen Address:</source>
-        <translation>Dirección de escucha:</translation>
+        <translation type="unfinished">Dirección de escucha:</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Status:</source>
-        <translation>Estado:</translation>
+        <translation type="unfinished">Estado:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Token:</source>
-        <translation>Token:</translation>
+        <translation type="unfinished">Token:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Los tokens deben escribirse como &amp;quot;usuario:contraseña&amp;quot;, donde tanto el usuario como la contraseña son cadenas alfanuméricas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Los tokens deben escribirse como &amp;quot;usuario:contraseña&amp;quot;, donde tanto el usuario como la contraseña son cadenas alfanuméricas.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add</source>
-        <translation>Añadir</translation>
+        <translation type="unfinished">Añadir</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Authenticated Tokens:</source>
-        <translation>Tokens autenticados:</translation>
+        <translation type="unfinished">Tokens autenticados:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Registered services:</source>
-        <translation>Servicios registrados:</translation>
+        <translation type="unfinished">Servicios registrados:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply settings</source>
-        <translation>Aplicar ajustes</translation>
+        <translation type="unfinished">Aplicar ajustes</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"/>
         <source>JSON API</source>
-        <translation>API JSON</translation>
+        <translation type="unfinished">API JSON</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you&apos;re doing, you shouldn&apos;t need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Interfaz web&lt;/h1&gt;       &lt;p&gt;Retroshare ofrece una API JSON que permite a otros programas comunicarse con su núcleo mediante peticiones HTTP controladas por tokens a http://localhost:[puerto].         Consulte la documentación de Retroshare para saber cómo usar esta función. &lt;/p&gt;        &lt;p&gt;A menos que sepa lo que está haciendo, no debería necesitar cambiar nada en esta página.        La interfaz web, por ejemplo, registrará automáticamente su propio token en la API JSON, que será visible         en la lista de tokens autenticados después de activarla.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Interfaz web&lt;/h1&gt;       &lt;p&gt;Retroshare ofrece una API JSON que permite a otros programas comunicarse con su núcleo mediante peticiones HTTP controladas por tokens a http://localhost:[puerto].         Consulte la documentación de Retroshare para saber cómo usar esta función. &lt;/p&gt;        &lt;p&gt;A menos que sepa lo que está haciendo, no debería necesitar cambiar nada en esta página.        La interfaz web, por ejemplo, registrará automáticamente su propio token en la API JSON, que será visible         en la lista de tokens autenticados después de activarla.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -13603,7 +13603,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+724"/>
         <source>Retroshare Collection</source>
-        <translation>Colección de RetroShare</translation>
+        <translation type="unfinished">Colección de RetroShare</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -13755,7 +13755,7 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+32"/>
         <source>Close window</source>
-        <translation>Cerrar ventana</translation>
+        <translation type="unfinished">Cerrar ventana</translation>
     </message>
     <message>
         <location line="+184"/>
@@ -13816,17 +13816,17 @@ Esto no se puede deshacer.</translation>
     <message>
         <location line="+1"/>
         <source>Never ask me again</source>
-        <translation>No volver a preguntar</translation>
+        <translation type="unfinished">No volver a preguntar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved only for this session.</source>
-        <translation>Esto solo se guardará para esta sesión.</translation>
+        <translation type="unfinished">Esto solo se guardará para esta sesión.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved permanently. You&apos;ll need to clean RetroShare.conf to revert.</source>
-        <translation>Esto se guardará de forma permanente. Tendrá que limpiar RetroShare.conf para revertirlo.</translation>
+        <translation type="unfinished">Esto se guardará de forma permanente. Tendrá que limpiar RetroShare.conf para revertirlo.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -14146,12 +14146,12 @@ Do you want to save message to draft box?</source>
     <message>
         <location line="+492"/>
         <source>Will not reply</source>
-        <translation>No se responderá</translation>
+        <translation type="unfinished">No se responderá</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no point in replying to a notification message!</source>
-        <translation>¡No tiene sentido responder a un mensaje de notificación!</translation>
+        <translation type="unfinished">¡No tiene sentido responder a un mensaje de notificación!</translation>
     </message>
     <message>
         <location line="+887"/>
@@ -14416,22 +14416,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+8"/>
         <source>Invite message</source>
-        <translation>Mensaje de invitación</translation>
+        <translation type="unfinished">Mensaje de invitación</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Message Size: %1</source>
-        <translation>Tamaño del mensaje: %1</translation>
+        <translation type="unfinished">Tamaño del mensaje: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>Quedan %1 caracteres tras la conversión a HTML.</translation>
+        <translation type="unfinished">Quedan %1 caracteres tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
+        <translation type="unfinished">Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -14561,7 +14561,7 @@ Do you want to save message ?</source>
     <message>
         <location line="-9"/>
         <source>Load Emoticons</source>
-        <translation>Cargar emoticonos</translation>
+        <translation type="unfinished">Cargar emoticonos</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -14596,17 +14596,17 @@ Do you want to save message ?</source>
     <message>
         <location line="+51"/>
         <source>Fonts</source>
-        <translation>Fuentes</translation>
+        <translation type="unfinished">Fuentes</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation>Tamaño mínimo de fuente </translation>
+        <translation type="unfinished">Tamaño mínimo de fuente </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Font size</source>
-        <translation>Tamaño de fuente</translation>
+        <translation type="unfinished">Tamaño de fuente</translation>
     </message>
     <message>
         <location filename="../gui/settings/MessagePage.cpp" line="+55"/>
@@ -14657,22 +14657,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+27"/>
         <source>You have %1 new mails</source>
-        <translation>Tiene %1 correos nuevos</translation>
+        <translation type="unfinished">Tiene %1 correos nuevos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new mail</source>
-        <translation>Tiene %1 correo nuevo</translation>
+        <translation type="unfinished">Tiene %1 correo nuevo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new mails</source>
-        <translation>%1 correos nuevos</translation>
+        <translation type="unfinished">%1 correos nuevos</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 new mail</source>
-        <translation>%1 correo nuevo</translation>
+        <translation type="unfinished">%1 correo nuevo</translation>
     </message>
 </context>
 <context>
@@ -14720,42 +14720,42 @@ Do you want to save message ?</source>
     <message>
         <location line="-126"/>
         <source>Reply</source>
-        <translation>Responder</translation>
+        <translation type="unfinished">Responder</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Responder a todos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Responder a todos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reply all</source>
-        <translation>Responder a todos</translation>
+        <translation type="unfinished">Responder a todos</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reenviar el mensaje seleccionado&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reenviar el mensaje seleccionado&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward</source>
-        <translation>Reenviar</translation>
+        <translation type="unfinished">Reenviar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Más acciones&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Más acciones&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>More</source>
-        <translation>Más</translation>
+        <translation type="unfinished">Más</translation>
     </message>
     <message>
         <location line="+410"/>
@@ -14765,7 +14765,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+115"/>
         <source>Message Size:</source>
-        <translation>Tamaño del mensaje:</translation>
+        <translation type="unfinished">Tamaño del mensaje:</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -14796,18 +14796,18 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Save as</source>
-        <translation>Guardar como</translation>
+        <translation type="unfinished">Guardar como</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Buttons Text Beside Icon</source>
-        <translation>Botones con texto al lado del icono</translation>
+        <translation type="unfinished">Botones con texto al lado del icono</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Buttons Icon only</source>
-        <translation>Botones solo con icono</translation>
+        <translation type="unfinished">Botones solo con icono</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.cpp" line="+80"/>
@@ -14822,7 +14822,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+78"/>
         <source>View source</source>
-        <translation>Ver código fuente</translation>
+        <translation type="unfinished">Ver código fuente</translation>
     </message>
     <message>
         <location line="+193"/>
@@ -14837,37 +14837,37 @@ Do you want to save message ?</source>
     <message>
         <location line="+222"/>
         <source>You got an invite to make friend! You may accept this request.</source>
-        <translation>¡Ha recibido una invitación de amistad! Puede aceptar esta solicitud.</translation>
+        <translation type="unfinished">¡Ha recibido una invitación de amistad! Puede aceptar esta solicitud.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>You got an invite to make friend! You may accept this request and send your own Certificate back</source>
-        <translation>¡Ha recibido una invitación de amistad! Puede aceptar esta solicitud y enviar su propio certificado de vuelta</translation>
+        <translation type="unfinished">¡Ha recibido una invitación de amistad! Puede aceptar esta solicitud y enviar su propio certificado de vuelta</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>more</source>
-        <translation>más</translation>
+        <translation type="unfinished">más</translation>
     </message>
     <message>
         <location line="+295"/>
         <source>Document source</source>
-        <translation>Código fuente del documento</translation>
+        <translation type="unfinished">Código fuente del documento</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation>%1 (%2) </translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show less</source>
-        <translation>Mostrar menos</translation>
+        <translation type="unfinished">Mostrar menos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show more</source>
-        <translation>Mostrar más</translation>
+        <translation type="unfinished">Mostrar más</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.ui" line="-67"/>
@@ -15118,7 +15118,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Search To</source>
-        <translation>Buscar en Para</translation>
+        <translation type="unfinished">Buscar en Para</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15148,12 +15148,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+65"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people&apos;s Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel&apos;s owner.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Mensajes&lt;/h1&gt;&lt;p&gt;Retroshare tiene su propio sistema interno de correo. Puede enviar y recibir correos de nodos amigos conectados.&lt;/p&gt;&lt;p&gt;También es posible enviar mensajes a las identidades de otras personas usando el sistema de enrutamiento global. Estos mensajes   siempre van cifrados y firmados, y son retransmitidos por nodos intermedios hasta llegar a su destino final. &lt;/p&gt;&lt;p&gt;Los mensajes a distancia permanecen en su Bandeja de salida hasta que se recibe un acuse de recibo.&lt;/p&gt;&lt;p&gt;En general, puede usar los mensajes para recomendar archivos a sus amigos pegando enlaces de archivos,   o recomendar nodos amigos a otros nodos amigos para reforzar su red, o enviar comentarios   al propietario de un canal.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Mensajes&lt;/h1&gt;&lt;p&gt;Retroshare tiene su propio sistema interno de correo. Puede enviar y recibir correos de nodos amigos conectados.&lt;/p&gt;&lt;p&gt;También es posible enviar mensajes a las identidades de otras personas usando el sistema de enrutamiento global. Estos mensajes   siempre van cifrados y firmados, y son retransmitidos por nodos intermedios hasta llegar a su destino final. &lt;/p&gt;&lt;p&gt;Los mensajes a distancia permanecen en su Bandeja de salida hasta que se recibe un acuse de recibo.&lt;/p&gt;&lt;p&gt;En general, puede usar los mensajes para recomendar archivos a sus amigos pegando enlaces de archivos,   o recomendar nodos amigos a otros nodos amigos para reforzar su red, o enviar comentarios   al propietario de un canal.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+268"/>
         <source>Starred</source>
-        <translation>Destacados</translation>
+        <translation type="unfinished">Destacados</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15163,12 +15163,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+10"/>
         <source>Spam</source>
-        <translation>Spam</translation>
+        <translation type="unfinished">Spam</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Attachment</source>
-        <translation>Adjunto</translation>
+        <translation type="unfinished">Adjunto</translation>
     </message>
     <message>
         <location line="+136"/>
@@ -15198,7 +15198,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Mark as Junk</source>
-        <translation>Marcar como basura</translation>
+        <translation type="unfinished">Marcar como basura</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -15228,7 +15228,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+20"/>
         <source>Show in People</source>
-        <translation>Mostrar en Personas</translation>
+        <translation type="unfinished">Mostrar en Personas</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -15238,32 +15238,32 @@ Do you want to save message ?</source>
     <message>
         <location line="+94"/>
         <source>No message available in your %1.</source>
-        <translation>No hay mensajes disponibles en su %1.</translation>
+        <translation type="unfinished">No hay mensajes disponibles en su %1.</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation>No hay mensajes con la etiqueta %1.</translation>
+        <translation type="unfinished">No hay mensajes con la etiqueta %1.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No %1 message available.</source>
-        <translation>No hay mensajes %1.</translation>
+        <translation type="unfinished">No hay mensajes %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No starred message available. Stars let you give messages a special status to make them easier to find. To star a message, click on the light gray star beside any message.</source>
-        <translation>No hay mensajes destacados. Las estrellas le permiten dar a los mensajes un estado especial para encontrarlos más fácilmente. Para destacar un mensaje, haga clic en la estrella gris claro junto a cualquier mensaje.</translation>
+        <translation type="unfinished">No hay mensajes destacados. Las estrellas le permiten dar a los mensajes un estado especial para encontrarlos más fácilmente. Para destacar un mensaje, haga clic en la estrella gris claro junto a cualquier mensaje.</translation>
     </message>
     <message>
         <location line="+206"/>
         <source>Deletion is not recommended</source>
-        <translation>No se recomienda eliminar</translation>
+        <translation type="unfinished">No se recomienda eliminar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Messages in this box are automatically deleted when received. Manually deleting a message does not guaranty that the message will not be delivered. Messages that cannot be delivered will however stay here indefinitly. Do you want to proceed and delete?</source>
-        <translation>Los mensajes de esta bandeja se eliminan automáticamente al ser recibidos. Eliminar manualmente un mensaje no garantiza que no se entregue. Sin embargo, los mensajes que no puedan entregarse permanecerán aquí indefinidamente. ¿Desea continuar y eliminarlo?</translation>
+        <translation type="unfinished">Los mensajes de esta bandeja se eliminan automáticamente al ser recibidos. Eliminar manualmente un mensaje no garantiza que no se entregue. Sin embargo, los mensajes que no puedan entregarse permanecerán aquí indefinidamente. ¿Desea continuar y eliminarlo?</translation>
     </message>
     <message>
         <location line="+239"/>
@@ -15274,7 +15274,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+223"/>
         <source>No Box selected.</source>
-        <translation>No hay ninguna bandeja seleccionada.</translation>
+        <translation type="unfinished">No hay ninguna bandeja seleccionada.</translation>
     </message>
     <message>
         <location line="-1484"/>
@@ -15319,12 +15319,12 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/common/MimeTextEdit.cpp" line="+253"/>
         <source>Save image</source>
-        <translation>Guardar imagen</translation>
+        <translation type="unfinished">Guardar imagen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Copiar imagen</translation>
+        <translation type="unfinished">Copiar imagen</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15403,7 +15403,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+9"/>
         <source>This message invites you to make friend! You may accept this request.</source>
-        <translation>¡Este mensaje le invita a hacer amistad! Puede aceptar esta solicitud.</translation>
+        <translation type="unfinished">¡Este mensaje le invita a hacer amistad! Puede aceptar esta solicitud.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15489,7 +15489,7 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-310"/>
         <source>N/A</source>
-        <translation>N/D</translation>
+        <translation type="unfinished">N/D</translation>
     </message>
 </context>
 <context>
@@ -15572,7 +15572,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Remove this key</source>
-        <translation>Eliminar esta clave</translation>
+        <translation type="unfinished">Eliminar esta clave</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -15595,7 +15595,7 @@ La eliminación puede fallar cuando se ejecutan varias instancias de Retroshare 
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation>Ha seleccionado %1 pares aceptados entre otros,
+        <translation type="unfinished">Ha seleccionado %1 pares aceptados entre otros,
  ¿Seguro que quiere dejar de ser amigo de ellos?</translation>
     </message>
     <message>
@@ -15683,237 +15683,237 @@ Se informo del error:</translation>
     <message>
         <location filename="../gui/common/NewFriendList.ui" line="+78"/>
         <source>Offline Friends</source>
-        <translation>Amigos desconectados</translation>
+        <translation type="unfinished">Amigos desconectados</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Offline Friends</source>
-        <translation>Mostrar amigos desconectados</translation>
+        <translation type="unfinished">Mostrar amigos desconectados</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status</source>
-        <translation>Mostrar estado</translation>
+        <translation type="unfinished">Mostrar estado</translation>
     </message>
     <message>
         <location line="+8"/>
         <location filename="../gui/common/NewFriendList.cpp" line="+722"/>
         <source>Groups</source>
-        <translation>Grupos</translation>
+        <translation type="unfinished">Grupos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show groups</source>
-        <translation>Mostrar grupos</translation>
+        <translation type="unfinished">Mostrar grupos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>export friendlist</source>
-        <translation>exportar lista de amigos</translation>
+        <translation type="unfinished">exportar lista de amigos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>export your friendlist including groups</source>
-        <translation>exportar su lista de amigos incluyendo grupos</translation>
+        <translation type="unfinished">exportar su lista de amigos incluyendo grupos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>import friendlist</source>
-        <translation>importar lista de amigos</translation>
+        <translation type="unfinished">importar lista de amigos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>import your friendlist including groups</source>
-        <translation>importar su lista de amigos incluyendo grupos</translation>
+        <translation type="unfinished">importar su lista de amigos incluyendo grupos</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status icons</source>
-        <translation>Iconos de estado</translation>
+        <translation type="unfinished">Iconos de estado</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status icons</source>
-        <translation>Mostrar iconos de estado</translation>
+        <translation type="unfinished">Mostrar iconos de estado</translation>
     </message>
     <message>
         <location filename="../gui/common/NewFriendList.cpp" line="-500"/>
         <source>Search</source>
-        <translation>Buscar</translation>
+        <translation type="unfinished">Buscar</translation>
     </message>
     <message>
         <location line="+173"/>
         <source>ID</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="-145"/>
         <source>Online friends on top</source>
-        <translation>Amigos conectados arriba</translation>
+        <translation type="unfinished">Amigos conectados arriba</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>Show Items</source>
-        <translation>Mostrar elementos</translation>
+        <translation type="unfinished">Mostrar elementos</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Last contact</source>
-        <translation>Último contacto</translation>
+        <translation type="unfinished">Último contacto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+255"/>
         <source>Group</source>
-        <translation>Grupo</translation>
+        <translation type="unfinished">Grupo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend</source>
-        <translation>Amigo</translation>
+        <translation type="unfinished">Amigo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node</source>
-        <translation>Nodo</translation>
+        <translation type="unfinished">Nodo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>UNKNOWN TYPE</source>
-        <translation>TIPO DESCONOCIDO</translation>
+        <translation type="unfinished">TIPO DESCONOCIDO</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Edit Group</source>
-        <translation>Editar grupo</translation>
+        <translation type="unfinished">Editar grupo</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Group</source>
-        <translation>Quitar grupo</translation>
+        <translation type="unfinished">Quitar grupo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile details</source>
-        <translation>Detalles del perfil</translation>
+        <translation type="unfinished">Detalles del perfil</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Deny connections</source>
-        <translation>Denegar conexiones</translation>
+        <translation type="unfinished">Denegar conexiones</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add to group</source>
-        <translation>Añadir a grupo</translation>
+        <translation type="unfinished">Añadir a grupo</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Move to group</source>
-        <translation>Mover a grupo</translation>
+        <translation type="unfinished">Mover a grupo</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Create new group</source>
-        <translation>Crear nuevo grupo</translation>
+        <translation type="unfinished">Crear nuevo grupo</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation>Quitar del grupo </translation>
+        <translation type="unfinished">Quitar del grupo </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove from all groups</source>
-        <translation>Quitar de todos los grupos</translation>
+        <translation type="unfinished">Quitar de todos los grupos</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chat</source>
-        <translation>Chat</translation>
+        <translation type="unfinished">Chat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send message to this node</source>
-        <translation>Enviar mensaje a este nodo</translation>
+        <translation type="unfinished">Enviar mensaje a este nodo</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node details</source>
-        <translation>Detalles del nodo</translation>
+        <translation type="unfinished">Detalles del nodo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Recommend this node to...</source>
-        <translation>Recomendar este nodo a...</translation>
+        <translation type="unfinished">Recomendar este nodo a...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Attempt to connect</source>
-        <translation>Intentar conectar</translation>
+        <translation type="unfinished">Intentar conectar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy certificate link</source>
-        <translation>Copiar enlace de certificado</translation>
+        <translation type="unfinished">Copiar enlace de certificado</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove Friend Node</source>
-        <translation>Eliminar nodo amigo</translation>
+        <translation type="unfinished">Eliminar nodo amigo</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Paste certificate link</source>
-        <translation>Pegar enlace de certificado</translation>
+        <translation type="unfinished">Pegar enlace de certificado</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Expand all</source>
-        <translation>Expandir todo</translation>
+        <translation type="unfinished">Expandir todo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collapse all</source>
-        <translation>Contraer todo</translation>
+        <translation type="unfinished">Contraer todo</translation>
     </message>
     <message>
         <location line="+236"/>
         <source>Do you want to remove this node?</source>
-        <translation>¿Quiere eliminar este nodo?</translation>
+        <translation type="unfinished">¿Quiere eliminar este nodo?</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Do you want to remove this Friend?</source>
-        <translation>¿Quiere eliminar este amigo?</translation>
+        <translation type="unfinished">¿Quiere eliminar este amigo?</translation>
     </message>
     <message>
         <location line="+229"/>
         <location line="+18"/>
         <source>Done!</source>
-        <translation>¡Hecho!</translation>
+        <translation type="unfinished">¡Hecho!</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation>Su lista de amigos se ha guardado en:
+        <translation type="unfinished">Su lista de amigos se ha guardado en:
 </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation>
+        <translation type="unfinished">
 (¡recuerde que el fichero no está cifrado!)</translation>
     </message>
     <message>
@@ -15921,62 +15921,62 @@ Se informo del error:</translation>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation>Su lista de amigos se importó de:
+        <translation type="unfinished">Su lista de amigos se importó de:
 </translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Done - but errors happened!</source>
-        <translation>Hecho - ¡pero hubo errores!</translation>
+        <translation type="unfinished">Hecho - ¡pero hubo errores!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation>
+        <translation type="unfinished">
 al menos un par no se ha añadido</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation>
+        <translation type="unfinished">
 al menos un par no se ha añadido a un grupo</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Select file for importing your friendlist from</source>
-        <translation>Seleccione el archivo desde el que importar su lista de amigos</translation>
+        <translation type="unfinished">Seleccione el archivo desde el que importar su lista de amigos</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+7"/>
         <source>XML File (*.xml);;All Files (*)</source>
-        <translation>Archivo XML (*.xml);;Todos los archivos (*)</translation>
+        <translation type="unfinished">Archivo XML (*.xml);;Todos los archivos (*)</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Select a file for exporting your friendlist to</source>
-        <translation>Seleccione un archivo al que exportar su lista de amigos</translation>
+        <translation type="unfinished">Seleccione un archivo al que exportar su lista de amigos</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+120"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation type="unfinished">Error</translation>
     </message>
     <message>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation>¡No se puede escribir en el archivo!
+        <translation type="unfinished">¡No se puede escribir en el archivo!
 </translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation>¡No se puede leer el archivo!
+        <translation type="unfinished">¡No se puede leer el archivo!
 </translation>
     </message>
 </context>
@@ -16013,7 +16013,7 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location filename="../gui/NewsFeed.ui" line="+79"/>
         <source>Activity Stream</source>
-        <translation>Flujo de actividad</translation>
+        <translation type="unfinished">Flujo de actividad</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16038,12 +16038,12 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location line="+11"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Actividad&lt;/h1&gt;&lt;p&gt;La sección de actividad muestra los últimos eventos de su red, ordenados por el momento en que los recibió.   Así obtiene un resumen de la actividad de sus amigos.   Puede configurar qué eventos mostrar pulsando en &lt;b&gt;Opciones&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Los eventos que se muestran son:   &lt;ul&gt;    &lt;li&gt;Intentos de conexión (útil para hacer amistad con gente nueva y controlar quién intenta contactarle)&lt;/li&gt;    &lt;li&gt;Publicaciones en canales, foros y tablones&lt;/li&gt;    &lt;li&gt;Solicitudes de pertenencia e invitaciones a círculos&lt;/li&gt;    &lt;li&gt;Nuevos canales, foros y tablones a los que puede suscribirse&lt;/li&gt;    &lt;li&gt;Comentarios en canales y tablones&lt;/li&gt;    &lt;li&gt;Nuevos mensajes de correo&lt;/li&gt;    &lt;li&gt;Mensajes privados de sus amigos&lt;/li&gt;    &lt;li&gt;Nuevos pulsos y menciones de Wire&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Actividad&lt;/h1&gt;&lt;p&gt;La sección de actividad muestra los últimos eventos de su red, ordenados por el momento en que los recibió.   Así obtiene un resumen de la actividad de sus amigos.   Puede configurar qué eventos mostrar pulsando en &lt;b&gt;Opciones&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Los eventos que se muestran son:   &lt;ul&gt;    &lt;li&gt;Intentos de conexión (útil para hacer amistad con gente nueva y controlar quién intenta contactarle)&lt;/li&gt;    &lt;li&gt;Publicaciones en canales, foros y tablones&lt;/li&gt;    &lt;li&gt;Solicitudes de pertenencia e invitaciones a círculos&lt;/li&gt;    &lt;li&gt;Nuevos canales, foros y tablones a los que puede suscribirse&lt;/li&gt;    &lt;li&gt;Comentarios en canales y tablones&lt;/li&gt;    &lt;li&gt;Nuevos mensajes de correo&lt;/li&gt;    &lt;li&gt;Mensajes privados de sus amigos&lt;/li&gt;    &lt;li&gt;Nuevos pulsos y menciones de Wire&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"/>
         <source>Activity</source>
-        <translation>Actividad</translation>
+        <translation type="unfinished">Actividad</translation>
     </message>
 </context>
 <context>
@@ -16051,22 +16051,22 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location filename="../gui/feeds/NewsFeedUserNotify.cpp" line="+52"/>
         <source>You have %1 logged events</source>
-        <translation>Tiene %1 eventos registrados</translation>
+        <translation type="unfinished">Tiene %1 eventos registrados</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 logged event</source>
-        <translation>Tiene %1 evento registrado</translation>
+        <translation type="unfinished">Tiene %1 evento registrado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 logged events</source>
-        <translation>%1 eventos registrados</translation>
+        <translation type="unfinished">%1 eventos registrados</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 logged event</source>
-        <translation>%1 evento registrado</translation>
+        <translation type="unfinished">%1 evento registrado</translation>
     </message>
 </context>
 <context>
@@ -16089,7 +16089,7 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location line="+7"/>
         <source>Boards</source>
-        <translation>Tablones</translation>
+        <translation type="unfinished">Tablones</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16146,12 +16146,12 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location line="-36"/>
         <source>Activity</source>
-        <translation>Actividad</translation>
+        <translation type="unfinished">Actividad</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16168,12 +16168,12 @@ al menos un par no se ha añadido a un grupo</translation>
         <location line="+59"/>
         <location line="+101"/>
         <source>Friend Requests</source>
-        <translation>Solicitudes de amistad</translation>
+        <translation type="unfinished">Solicitudes de amistad</translation>
     </message>
     <message>
         <location line="-146"/>
         <source>Non-Retroshare connections</source>
-        <translation>Conexiones no de Retroshare</translation>
+        <translation type="unfinished">Conexiones no de Retroshare</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -16198,7 +16198,7 @@ al menos un par no se ha añadido a un grupo</translation>
     <message>
         <location line="+45"/>
         <source>Toaster position</source>
-        <translation>Posición de las notificaciones emergentes</translation>
+        <translation type="unfinished">Posición de las notificaciones emergentes</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -16344,17 +16344,17 @@ Sin Anonimato D/S: desactiva el reenvío de archivos
     <message>
         <location filename="../gui/statistics/OutQueueStatistics.cpp" line="+89"/>
         <source>Outqueue statistics</source>
-        <translation>Estadísticas de la cola de salida</translation>
+        <translation type="unfinished">Estadísticas de la cola de salida</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By priority:</source>
-        <translation>Por prioridad:</translation>
+        <translation type="unfinished">Por prioridad:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By service :</source>
-        <translation>Por servicio :</translation>
+        <translation type="unfinished">Por servicio :</translation>
     </message>
 </context>
 <context>
@@ -16455,7 +16455,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Friend options</source>
-        <translation>Opciones de amigo</translation>
+        <translation type="unfinished">Opciones de amigo</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16465,7 +16465,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-223"/>
         <source>Keysigning:</source>
-        <translation>Firma de claves:</translation>
+        <translation type="unfinished">Firma de claves:</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -16515,7 +16515,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta opción le permite descargar automáticamente un archivo recomendado en un mensaje procedente de este perfil (p. ej. cuando el autor del mensaje es una identidad firmada que pertenece a este perfil). Puede usarse, por ejemplo, para enviar archivos entre sus propios nodos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Esta opción le permite descargar automáticamente un archivo recomendado en un mensaje procedente de este perfil (p. ej. cuando el autor del mensaje es una identidad firmada que pertenece a este perfil). Puede usarse, por ejemplo, para enviar archivos entre sus propios nodos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16631,17 +16631,17 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+67"/>
         <source>Profile password needed.</source>
-        <translation>Se necesita la contraseña del perfil.</translation>
+        <translation type="unfinished">Se necesita la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Error al crear la identidad</translation>
+        <translation type="unfinished">Error al crear la identidad</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
+        <translation type="unfinished">No se puede crear una identidad vinculada a su perfil sin la contraseña del perfil.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16651,7 +16651,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+0"/>
         <source>Check the password!</source>
-        <translation>¡Compruebe la contraseña!</translation>
+        <translation type="unfinished">¡Compruebe la contraseña!</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -16769,7 +16769,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+3"/>
         <source>Connection refused by peer</source>
-        <translation>Conexión rechazada por el par</translation>
+        <translation type="unfinished">Conexión rechazada por el par</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16790,7 +16790,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation>Par desconocido</translation>
+        <translation type="unfinished">Par desconocido</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16802,7 +16802,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
         <location line="+1"/>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation>Desconocido</translation>
+        <translation type="unfinished">Desconocido</translation>
     </message>
     <message>
         <location line="+90"/>
@@ -16865,22 +16865,22 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="-28"/>
         <source>Invite to Circle</source>
-        <translation>Invitar al círculo</translation>
+        <translation type="unfinished">Invitar al círculo</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Send message</source>
-        <translation>Enviar mensaje</translation>
+        <translation type="unfinished">Enviar mensaje</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Send invite</source>
-        <translation>Enviar invitación</translation>
+        <translation type="unfinished">Enviar invitación</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Add to Contacts</source>
-        <translation>Añadir a contactos</translation>
+        <translation type="unfinished">Añadir a contactos</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16923,12 +16923,12 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+3"/>
         <source>use &quot;positive&quot; as the default opinion for contacts (instead of neutral)</source>
-        <translation>usar &quot;positiva&quot; como opinión predeterminada para los contactos (en lugar de neutral)</translation>
+        <translation type="unfinished">usar &quot;positiva&quot; como opinión predeterminada para los contactos (en lugar de neutral)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Automatically add identities owned by friend nodes to my contacts</source>
-        <translation>Añadir automáticamente a mis contactos las identidades de los nodos amigos</translation>
+        <translation type="unfinished">Añadir automáticamente a mis contactos las identidades de los nodos amigos</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -16953,7 +16953,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="+13"/>
         <source>Delete banned identities after (0 means never):</source>
-        <translation>Eliminar identidades bloqueadas tras (0 significa nunca):</translation>
+        <translation type="unfinished">Eliminar identidades bloqueadas tras (0 significa nunca):</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16992,37 +16992,37 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location line="-52"/>
         <source>Album / Photo Name</source>
-        <translation>Nombre del álbum / foto</translation>
+        <translation type="unfinished">Nombre del álbum / foto</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Details</source>
-        <translation>Detalles</translation>
+        <translation type="unfinished">Detalles</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>50 %</source>
-        <translation>50 %</translation>
+        <translation type="unfinished">50 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>75 %</source>
-        <translation>75 %</translation>
+        <translation type="unfinished">75 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>100 %</source>
-        <translation>100 %</translation>
+        <translation type="unfinished">100 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>200 %</source>
-        <translation>200 %</translation>
+        <translation type="unfinished">200 %</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -17052,7 +17052,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"/>
         <source>Album</source>
-        <translation>Álbum</translation>
+        <translation type="unfinished">Álbum</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"/>
@@ -17060,7 +17060,7 @@ Advertencia: En su opción de Transferencia-de-fichero, establezca permitir desc
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Vista de foto&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -17068,136 +17068,136 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>Peer</source>
-        <translation>Vecino</translation>
+        <translation type="unfinished">Vecino</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Slideshow</source>
-        <translation>Presentación</translation>
+        <translation type="unfinished">Presentación</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Photo</source>
-        <translation>Foto</translation>
+        <translation type="unfinished">Foto</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Thumb Image</source>
-        <translation>Miniatura</translation>
+        <translation type="unfinished">Miniatura</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image Name</source>
-        <translation>Nombre de imagen</translation>
+        <translation type="unfinished">Nombre de imagen</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+138"/>
         <source>Comment</source>
-        <translation>Comentario</translation>
+        <translation type="unfinished">Comentario</translation>
     </message>
     <message>
         <location line="-133"/>
         <location line="+103"/>
         <source>Date</source>
-        <translation>Fecha</translation>
+        <translation type="unfinished">Fecha</translation>
     </message>
     <message>
         <location line="-98"/>
         <location line="+108"/>
         <source>Location</source>
-        <translation>Ubicación</translation>
+        <translation type="unfinished">Ubicación</translation>
     </message>
     <message>
         <location line="-103"/>
         <source>Size</source>
-        <translation>Tamaño</translation>
+        <translation type="unfinished">Tamaño</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PeerId</source>
-        <translation>ID de vecino</translation>
+        <translation type="unfinished">ID de vecino</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PhotoId</source>
-        <translation>ID de foto</translation>
+        <translation type="unfinished">ID de foto</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+3"/>
         <source>Add Photo(s)</source>
-        <translation>Añadir foto(s)</translation>
+        <translation type="unfinished">Añadir foto(s)</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add Photo SlideShow</source>
-        <translation>Añadir presentación de fotos</translation>
+        <translation type="unfinished">Añadir presentación de fotos</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Update Details</source>
-        <translation>Actualizar detalles</translation>
+        <translation type="unfinished">Actualizar detalles</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation>Foto </translation>
+        <translation type="unfinished">Foto </translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Description</source>
-        <translation>Descripción</translation>
+        <translation type="unfinished">Descripción</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.cpp" line="+137"/>
         <source>Insert Show Lists</source>
-        <translation>Insertar listas de presentación</translation>
+        <translation type="unfinished">Insertar listas de presentación</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Open</source>
-        <translation>Abrir</translation>
+        <translation type="unfinished">Abrir</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Remove</source>
-        <translation>Quitar</translation>
+        <translation type="unfinished">Quitar</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Excellent</source>
-        <translation>Excelente</translation>
+        <translation type="unfinished">Excelente</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Good</source>
-        <translation>Buena</translation>
+        <translation type="unfinished">Buena</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Average</source>
-        <translation>Media</translation>
+        <translation type="unfinished">Media</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Below avarage</source>
-        <translation>Por debajo de la media</translation>
+        <translation type="unfinished">Por debajo de la media</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Bad</source>
-        <translation>Mala</translation>
+        <translation type="unfinished">Mala</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unrated</source>
-        <translation>Sin valorar</translation>
+        <translation type="unfinished">Sin valorar</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Rating</source>
-        <translation>Valoración</translation>
+        <translation type="unfinished">Valoración</translation>
     </message>
 </context>
 <context>
@@ -17267,12 +17267,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Edit Album Details</source>
-        <translation>Editar detalles del álbum</translation>
+        <translation type="unfinished">Editar detalles del álbum</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Edit Album Photos</source>
-        <translation>Editar fotos del álbum</translation>
+        <translation type="unfinished">Editar fotos del álbum</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17319,7 +17319,7 @@ solicitar editarlo!</translation>
     <message>
         <location filename="../gui/PhotoShare/PhotoShare.h" line="+56"/>
         <source>Photo Albums</source>
-        <translation>Álbumes de fotos</translation>
+        <translation type="unfinished">Álbumes de fotos</translation>
     </message>
 </context>
 <context>
@@ -17327,117 +17327,117 @@ solicitar editarlo!</translation>
     <message>
         <location filename="../gui/unfinished/PhotoShow.ui" line="+14"/>
         <source>Photo Show</source>
-        <translation>Mostrar fotos</translation>
+        <translation type="unfinished">Mostrar fotos</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Date:</source>
-        <translation>Fecha:</translation>
+        <translation type="unfinished">Fecha:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Location:</source>
-        <translation>Ubicación:</translation>
+        <translation type="unfinished">Ubicación:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Comment:</source>
-        <translation>Comentario:</translation>
+        <translation type="unfinished">Comentario:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Display Size:</source>
-        <translation>Tamaño de visualización:</translation>
+        <translation type="unfinished">Tamaño de visualización:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>320 x 320</source>
-        <translation>320 x 320</translation>
+        <translation type="unfinished">320 x 320</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>640 x 640</source>
-        <translation>640 x 640</translation>
+        <translation type="unfinished">640 x 640</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full Size</source>
-        <translation>Tamaño completo</translation>
+        <translation type="unfinished">Tamaño completo</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Play Rate:</source>
-        <translation>Velocidad de reproducción:</translation>
+        <translation type="unfinished">Velocidad de reproducción:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>1 Sec</source>
-        <translation>1 s</translation>
+        <translation type="unfinished">1 s</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>2 Sec</source>
-        <translation>2 s</translation>
+        <translation type="unfinished">2 s</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>5 Sec</source>
-        <translation>5 s</translation>
+        <translation type="unfinished">5 s</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>10 Sec</source>
-        <translation>10 s</translation>
+        <translation type="unfinished">10 s</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>20 Sec</source>
-        <translation>20 s</translation>
+        <translation type="unfinished">20 s</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1 Min</source>
-        <translation>1 min</translation>
+        <translation type="unfinished">1 min</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Edit Photo Details</source>
-        <translation>Editar detalles de la foto</translation>
+        <translation type="unfinished">Editar detalles de la foto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Save Photo</source>
-        <translation>Guardar foto</translation>
+        <translation type="unfinished">Guardar foto</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No Photo Selected</source>
-        <translation>Ninguna foto seleccionada</translation>
+        <translation type="unfinished">Ninguna foto seleccionada</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Back</source>
-        <translation>Atrás</translation>
+        <translation type="unfinished">Atrás</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Start</source>
-        <translation>Iniciar</translation>
+        <translation type="unfinished">Iniciar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation>Reproducir </translation>
+        <translation type="unfinished">Reproducir </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Pause</source>
-        <translation>Pausar</translation>
+        <translation type="unfinished">Pausar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forward</source>
-        <translation>Adelante</translation>
+        <translation type="unfinished">Adelante</translation>
     </message>
 </context>
 <context>
@@ -17499,59 +17499,59 @@ solicitar editarlo!</translation>
     <message>
         <location filename="../gui/Posted/PhotoView.ui" line="+14"/>
         <source>Photo View</source>
-        <translation>Vista de foto</translation>
+        <translation type="unfinished">Vista de foto</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+121"/>
         <location line="+12"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anterior&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anterior&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Posted by</source>
-        <translation>Publicado por</translation>
+        <translation type="unfinished">Publicado por</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>ago</source>
-        <translation>atrás</translation>
+        <translation type="unfinished">atrás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy RetroShare link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Share</source>
-        <translation>Compartir</translation>
+        <translation type="unfinished">Compartir</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siguiente&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Siguiente&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
         <source>information</source>
-        <translation>información</translation>
+        <translation type="unfinished">información</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>El enlace de Retroshare se ha copiado al portapapeles.</translation>
+        <translation type="unfinished">El enlace de Retroshare se ha copiado al portapapeles.</translation>
     </message>
 </context>
 <context>
@@ -17787,28 +17787,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/chat/PopupChatWindow.cpp" line="+107"/>
         <source>Ban this person (Sets negative opinion)</source>
-        <translation>Bloquear a esta persona (establece una opinión negativa)</translation>
+        <translation type="unfinished">Bloquear a esta persona (establece una opinión negativa)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give neutral opinion</source>
-        <translation>Dar una opinión neutral</translation>
+        <translation type="unfinished">Dar una opinión neutral</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give positive opinion</source>
-        <translation>Dar una opinión positiva</translation>
+        <translation type="unfinished">Dar una opinión positiva</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Choose window color...</source>
-        <translation>Elegir color de la ventana...</translation>
+        <translation type="unfinished">Elegir color de la ventana...</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+2"/>
         <source>Dock window</source>
-        <translation>Acoplar ventana</translation>
+        <translation type="unfinished">Acoplar ventana</translation>
     </message>
 </context>
 <context>
@@ -17829,52 +17829,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-74"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Conversación cifrada de extremo a extremo establecida</translation>
+        <translation type="unfinished">Conversación cifrada de extremo a extremo establecida</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Tunnel is being established. Please wait...</source>
-        <translation>Se está estableciendo el túnel. Por favor, espere...</translation>
+        <translation type="unfinished">Se está estableciendo el túnel. Por favor, espere...</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Connexion refused.</source>
-        <translation>Conexión rechazada.</translation>
+        <translation type="unfinished">Conexión rechazada.</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+2"/>
         <source>The distant peer refuses distant chat.</source>
-        <translation>El vecino remoto rechaza el chat a distancia.</translation>
+        <translation type="unfinished">El vecino remoto rechaza el chat a distancia.</translation>
     </message>
     <message>
         <location line="-1"/>
         <location line="+24"/>
         <location line="+30"/>
         <source>Chat status</source>
-        <translation>Estado del chat</translation>
+        <translation type="unfinished">Estado del chat</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+1"/>
         <location line="+3"/>
         <source>Your partner closed the conversation.</source>
-        <translation>Su interlocutor ha cerrado la conversación.</translation>
+        <translation type="unfinished">Su interlocutor ha cerrado la conversación.</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tunnel is secured. You can talk!</source>
-        <translation>El túnel es seguro. ¡Ya puede hablar!</translation>
+        <translation type="unfinished">El túnel es seguro. ¡Ya puede hablar!</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Closing this window will end the conversation. Unsent messages will be dropped.</source>
-        <translation>Cerrar esta ventana terminará la conversación. Los mensajes no enviados se descartarán.</translation>
+        <translation type="unfinished">Cerrar esta ventana terminará la conversación. Los mensajes no enviados se descartarán.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Close conversation?</source>
-        <translation>¿Cerrar la conversación?</translation>
+        <translation type="unfinished">¿Cerrar la conversación?</translation>
     </message>
 </context>
 <context>
@@ -17882,94 +17882,94 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCardView.ui" line="+146"/>
         <source>Posted by</source>
-        <translation>Publicado por</translation>
+        <translation type="unfinished">Publicado por</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Vote up</source>
-        <translation>Votar positivo</translation>
+        <translation type="unfinished">Votar positivo</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Votar negativo</translation>
+        <translation type="unfinished">Votar negativo</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/Posted/PostedCardView.cpp" line="+323"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share</source>
-        <translation>Compartir</translation>
+        <translation type="unfinished">Compartir</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Set as read and remove item</source>
-        <translation>Marcar como leído y quitar elemento</translation>
+        <translation type="unfinished">Marcar como leído y quitar elemento</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCardView.cpp" line="-261"/>
         <location line="+266"/>
         <source>Comment</source>
-        <translation>Comentario</translation>
+        <translation type="unfinished">Comentario</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation>Comentarios </translation>
+        <translation type="unfinished">Comentarios </translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Loading</source>
-        <translation>Cargando</translation>
+        <translation type="unfinished">Cargando</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Mostrar autor en la pestaña Personas</translation>
+        <translation type="unfinished">Mostrar autor en la pestaña Personas</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -17977,7 +17977,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+73"/>
         <source>Create a new Post</source>
-        <translation>Crear una nueva publicación</translation>
+        <translation type="unfinished">Crear una nueva publicación</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -17992,92 +17992,92 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"/>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation>El mensaje es demasiado grande.&lt;br /&gt;tamaño actual: %1 bytes, tamaño máximo: %2 bytes.</translation>
+        <translation type="unfinished">El mensaje es demasiado grande.&lt;br /&gt;tamaño actual: %1 bytes, tamaño máximo: %2 bytes.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Error while creating post</source>
-        <translation>Error al crear la publicación</translation>
+        <translation type="unfinished">Error al crear la publicación</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>An error occurred while creating the post.</source>
-        <translation>Se produjo un error al crear la publicación.</translation>
+        <translation type="unfinished">Se produjo un error al crear la publicación.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Load Picture File</source>
-        <translation>Cargar archivo de imagen</translation>
+        <translation type="unfinished">Cargar archivo de imagen</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Image Too Large</source>
-        <translation>Imagen demasiado grande</translation>
+        <translation type="unfinished">Imagen demasiado grande</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Animated images must be under 194KB. This image is %1KB.
 
 Please use a smaller animated image or a static image instead.</source>
-        <translation>Las imágenes animadas deben ocupar menos de 194KB. Esta imagen ocupa %1KB.
+        <translation type="unfinished">Las imágenes animadas deben ocupar menos de 194KB. Esta imagen ocupa %1KB.
 
 Use una imagen animada más pequeña o una imagen estática.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invalid Image</source>
-        <translation>Imagen no válida</translation>
+        <translation type="unfinished">Imagen no válida</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The selected animated image is corrupted or invalid.</source>
-        <translation>La imagen animada seleccionada está dañada o no es válida.</translation>
+        <translation type="unfinished">La imagen animada seleccionada está dañada o no es válida.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation type="unfinished">Error</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not read animated image file.</source>
-        <translation>No se pudo leer el archivo de imagen animada.</translation>
+        <translation type="unfinished">No se pudo leer el archivo de imagen animada.</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+3"/>
         <source>Post image</source>
-        <translation>Imagen de la publicación</translation>
+        <translation type="unfinished">Imagen de la publicación</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation>¿Quiere compartir y enlazar la imagen original?</translation>
+        <translation type="unfinished">¿Quiere compartir y enlazar la imagen original?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation>Ya ha añadido un enlace.&lt;br /&gt;¿Quiere reemplazarlo?</translation>
+        <translation type="unfinished">Ya ha añadido un enlace.&lt;br /&gt;¿Quiere reemplazarlo?</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>No clipboard image found.</source>
-        <translation>No se ha encontrado ninguna imagen en el portapapeles.</translation>
+        <translation type="unfinished">No se ha encontrado ninguna imagen en el portapapeles.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no image data in the clipboard to paste</source>
-        <translation>No hay datos de imagen en el portapapeles para pegar</translation>
+        <translation type="unfinished">No hay datos de imagen en el portapapeles para pegar</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Close this window?</source>
-        <translation>¿Cerrar esta ventana?</translation>
+        <translation type="unfinished">¿Cerrar esta ventana?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>¿Realmente quiere descartar su publicación?</translation>
+        <translation type="unfinished">¿Realmente quiere descartar su publicación?</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -18087,63 +18087,63 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.ui" line="+14"/>
         <source>Create a Post</source>
-        <translation>Crear una publicación</translation>
+        <translation type="unfinished">Crear una publicación</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Preview</source>
-        <translation>Vista previa</translation>
+        <translation type="unfinished">Vista previa</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Add Picture</source>
-        <translation>Añadir imagen</translation>
+        <translation type="unfinished">Añadir imagen</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Post size is limited to 32 KB, pictures will be downscaled.</source>
-        <translation>El tamaño de la publicación está limitado a 32 KB; las imágenes se reducirán.</translation>
+        <translation type="unfinished">El tamaño de la publicación está limitado a 32 KB; las imágenes se reducirán.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste image from clipboard</source>
-        <translation>Pegar imagen desde el portapapeles</translation>
+        <translation type="unfinished">Pegar imagen desde el portapapeles</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste Picture</source>
-        <translation>Pegar imagen</translation>
+        <translation type="unfinished">Pegar imagen</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Remove image</source>
-        <translation>Quitar imagen</translation>
+        <translation type="unfinished">Quitar imagen</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Url</source>
-        <translation>URL</translation>
+        <translation type="unfinished">URL</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Post as</source>
-        <translation>Publicar como</translation>
+        <translation type="unfinished">Publicar como</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+28"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Image</source>
-        <translation>Imagen</translation>
+        <translation type="unfinished">Imagen</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>You are submitting a post. The key to a successful submission is interesting content and a descriptive title.</source>
-        <translation>Está enviando una publicación. La clave para una buena publicación es un contenido interesante y un título descriptivo.</translation>
+        <translation type="unfinished">Está enviando una publicación. La clave para una buena publicación es un contenido interesante y un título descriptivo.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -18161,38 +18161,38 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Tablones&lt;/h1&gt;&lt;p&gt;El servicio de tablones le permite compartir imágenes, entradas de blog y enlaces de internet, que se difunden entre los nodos de Retroshare como los foros y   los canales&lt;/p&gt;&lt;p&gt;Los usuarios suscritos pueden comentar las publicaciones. Un sistema de promoción también permite   destacar los enlaces importantes.&lt;/p&gt;&lt;p&gt;No hay restricciones sobre qué enlaces se comparten. Tenga cuidado al hacer clic en ellos.&lt;/p&gt;&lt;p&gt;Los tablones se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que cambie esto.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Tablones&lt;/h1&gt;&lt;p&gt;El servicio de tablones le permite compartir imágenes, entradas de blog y enlaces de internet, que se difunden entre los nodos de Retroshare como los foros y   los canales&lt;/p&gt;&lt;p&gt;Los usuarios suscritos pueden comentar las publicaciones. Un sistema de promoción también permite   destacar los enlaces importantes.&lt;/p&gt;&lt;p&gt;No hay restricciones sobre qué enlaces se comparten. Tenga cuidado al hacer clic en ellos.&lt;/p&gt;&lt;p&gt;Los tablones se conservan durante %2 días y se sincronizan durante los últimos %3 días, a menos que cambie esto.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"/>
         <source>Boards</source>
-        <translation>Tablones</translation>
+        <translation type="unfinished">Tablones</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Create Board</source>
-        <translation>Crear tablón</translation>
+        <translation type="unfinished">Crear tablón</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Boards</source>
-        <translation>Mis tablones</translation>
+        <translation type="unfinished">Mis tablones</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribed Boards</source>
-        <translation>Tablones suscritos</translation>
+        <translation type="unfinished">Tablones suscritos</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Popular Boards</source>
-        <translation>Tablones populares</translation>
+        <translation type="unfinished">Tablones populares</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other Boards</source>
-        <translation>Otros tablones</translation>
+        <translation type="unfinished">Otros tablones</translation>
     </message>
 </context>
 <context>
@@ -18200,7 +18200,7 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+75"/>
         <source>Create New Board</source>
-        <translation>Crear nuevo tablón</translation>
+        <translation type="unfinished">Crear nuevo tablón</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18210,27 +18210,27 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+3"/>
         <source>Board</source>
-        <translation>Tablón</translation>
+        <translation type="unfinished">Tablón</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Board</source>
-        <translation>Editar tablón</translation>
+        <translation type="unfinished">Editar tablón</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Board</source>
-        <translation>Actualizar tablón</translation>
+        <translation type="unfinished">Actualizar tablón</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Board Admins</source>
-        <translation>Añadir administradores del tablón</translation>
+        <translation type="unfinished">Añadir administradores del tablón</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Board Admins</source>
-        <translation>Seleccionar administradores del tablón</translation>
+        <translation type="unfinished">Seleccionar administradores del tablón</translation>
     </message>
 </context>
 <context>
@@ -18238,12 +18238,12 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/feeds/PostedGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Última actividad</translation>
+        <translation type="unfinished">Última actividad</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -18253,16 +18253,16 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Suscribirse</translation>
+        <translation type="unfinished">Suscribirse</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+243"/>
         <source>Expand</source>
         <translation>Expandir</translation>
     </message>
@@ -18274,22 +18274,22 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+71"/>
         <source>Board Description</source>
-        <translation>Descripción del tablón</translation>
+        <translation type="unfinished">Descripción del tablón</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>New Board</source>
-        <translation>Nuevo tablón</translation>
+        <translation type="unfinished">Nuevo tablón</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -18306,19 +18306,19 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     </message>
     <message>
         <location line="+370"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+638"/>
         <source>Comments</source>
         <translation>Comentarios</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-213"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Mostrar autor en la pestaña Personas</translation>
+        <translation type="unfinished">Mostrar autor en la pestaña Personas</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -18329,22 +18329,22 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation>Comentarios </translation>
+        <translation type="unfinished">Comentarios </translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;El autor de este mensaje (con ID %1) está bloqueado.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Click to view Picture</source>
-        <translation>Haga clic para ver la imagen</translation>
+        <translation type="unfinished">Haga clic para ver la imagen</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="-395"/>
@@ -18379,18 +18379,18 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+38"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Posted by</source>
-        <translation>Publicado por</translation>
+        <translation type="unfinished">Publicado por</translation>
     </message>
     <message>
         <location line="+87"/>
         <location filename="../gui/Posted/PostedItem.cpp" line="+6"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -18400,12 +18400,12 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+56"/>
         <source>Share</source>
-        <translation>Compartir</translation>
+        <translation type="unfinished">Compartir</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Notes</source>
-        <translation>Notas</translation>
+        <translation type="unfinished">Notas</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -18415,7 +18415,7 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location line="+49"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-340"/>
@@ -18428,159 +18428,159 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedListWidget.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Create Post</source>
-        <translation>Crear publicación</translation>
+        <translation type="unfinished">Crear publicación</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Seleccionar orden&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Seleccionar orden&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Hot</source>
-        <translation>Populares</translation>
+        <translation type="unfinished">Populares</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>Mejores</translation>
+        <translation type="unfinished">Mejores</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Classic view</source>
-        <translation>Vista clásica</translation>
+        <translation type="unfinished">Vista clásica</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Card View</source>
-        <translation>Vista de tarjetas</translation>
+        <translation type="unfinished">Vista de tarjetas</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Anterior</translation>
+        <translation type="unfinished">Anterior</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Siguiente</translation>
+        <translation type="unfinished">Siguiente</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identidad predeterminada usada al votar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identidad predeterminada usada al votar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Board Details</source>
-        <translation>Detalles del tablón</translation>
+        <translation type="unfinished">Detalles del tablón</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Popularity</source>
-        <translation>Popularidad</translation>
+        <translation type="unfinished">Popularidad</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Posts</source>
-        <translation>Publicaciones</translation>
+        <translation type="unfinished">Publicaciones</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Created</source>
-        <translation>Creado</translation>
+        <translation type="unfinished">Creado</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+20"/>
         <location line="+23"/>
         <source>unknown</source>
-        <translation>desconocido</translation>
+        <translation type="unfinished">desconocido</translation>
     </message>
     <message>
         <location line="-30"/>
         <source>Administrator:</source>
-        <translation>Administrador:</translation>
+        <translation type="unfinished">Administrador:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Distribution:</source>
-        <translation>Distribución:</translation>
+        <translation type="unfinished">Distribución:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Last Post:</source>
-        <translation>Última publicación:</translation>
+        <translation type="unfinished">Última publicación:</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"/>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Al suscribirse a los enlaces se recopilarán las 	                                        publicaciones disponibles de sus amigos suscritos y los 	                                        enlaces serán visibles para todos los demás amigos.&lt;/p&gt;&lt;p&gt;Después puede cancelar la suscripción desde el menú contextual de la lista de enlaces a la izquierda.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Al suscribirse a los enlaces se recopilarán las 	                                        publicaciones disponibles de sus amigos suscritos y los 	                                        enlaces serán visibles para todos los demás amigos.&lt;/p&gt;&lt;p&gt;Después puede cancelar la suscripción desde el menú contextual de la lista de enlaces a la izquierda.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please create or choose a default identity to use for voting</source>
-        <translation>Cree o elija una identidad predeterminada para votar</translation>
+        <translation type="unfinished">Cree o elija una identidad predeterminada para votar</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Public</source>
-        <translation>Público</translation>
+        <translation type="unfinished">Público</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Restringido a los miembros del círculo &quot;</translation>
+        <translation type="unfinished">Restringido a los miembros del círculo &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Restringido a los miembros del círculo </translation>
+        <translation type="unfinished">Restringido a los miembros del círculo </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Solo para usted</translation>
+        <translation type="unfinished">Solo para usted</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Usted y sus nodos amigos</translation>
+        <translation type="unfinished">Usted y sus nodos amigos</translation>
     </message>
 </context>
 <context>
@@ -18588,37 +18588,37 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Details</source>
-        <translation>Detalles</translation>
+        <translation type="unfinished">Detalles</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Board Details</source>
-        <translation>Detalles del tablón</translation>
+        <translation type="unfinished">Detalles del tablón</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Número máximo de elementos de datos (incluidas publicaciones, comentarios y votos) entre los nodos amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Número máximo de elementos de datos (incluidas publicaciones, comentarios y votos) entre los nodos amigos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Items (at friends):</source>
-        <translation>Elementos (en amigos):</translation>
+        <translation type="unfinished">Elementos (en amigos):</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Administrador:</translation>
+        <translation type="unfinished">Administrador:</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -18626,276 +18626,276 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
         <location line="+88"/>
         <location line="+46"/>
         <source>unknown</source>
-        <translation>desconocido</translation>
+        <translation type="unfinished">desconocido</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Distribution:</source>
-        <translation>Distribución:</translation>
+        <translation type="unfinished">Distribución:</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>Last activity:</source>
-        <translation>Última actividad:</translation>
+        <translation type="unfinished">Última actividad:</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Created</source>
-        <translation>Creado</translation>
+        <translation type="unfinished">Creado</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Popularity:</source>
-        <translation>Popularidad:</translation>
+        <translation type="unfinished">Popularidad:</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>Sync period:</source>
-        <translation>Periodo de sincronización:</translation>
+        <translation type="unfinished">Periodo de sincronización:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Number of subscribed friend nodes</source>
-        <translation>Número de nodos amigos suscritos</translation>
+        <translation type="unfinished">Número de nodos amigos suscritos</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>Posts</source>
-        <translation>Publicaciones</translation>
+        <translation type="unfinished">Publicaciones</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Create Post</source>
-        <translation>Crear publicación</translation>
+        <translation type="unfinished">Crear publicación</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Seleccionar orden&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Seleccionar orden&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>Mejores</translation>
+        <translation type="unfinished">Mejores</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Hot</source>
-        <translation>Populares</translation>
+        <translation type="unfinished">Populares</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Search</source>
-        <translation>Buscar</translation>
+        <translation type="unfinished">Buscar</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Classic view</source>
-        <translation>Vista clásica</translation>
+        <translation type="unfinished">Vista clásica</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Anterior</translation>
+        <translation type="unfinished">Anterior</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Siguiente</translation>
+        <translation type="unfinished">Siguiente</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identidad predeterminada usada al votar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identidad predeterminada usada al votar&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"/>
         <source>No files in this post, or no post selected</source>
-        <translation>No hay archivos en esta publicación o no hay ninguna publicación seleccionada</translation>
+        <translation type="unfinished">No hay archivos en esta publicación o no hay ninguna publicación seleccionada</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>No posts available in this board</source>
-        <translation>No hay publicaciones disponibles en este tablón</translation>
+        <translation type="unfinished">No hay publicaciones disponibles en este tablón</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Click to switch to card view</source>
-        <translation>Haga clic para cambiar a la vista de tarjetas</translation>
+        <translation type="unfinished">Haga clic para cambiar a la vista de tarjetas</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Click to switch to compact view</source>
-        <translation>Haga clic para cambiar a la vista compacta</translation>
+        <translation type="unfinished">Haga clic para cambiar a la vista compacta</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Empty</source>
-        <translation>Vacío</translation>
+        <translation type="unfinished">Vacío</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Copy http Link</source>
-        <translation>Copiar enlace http</translation>
+        <translation type="unfinished">Copiar enlace http</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show author in People tab</source>
-        <translation>Mostrar autor en la pestaña Personas</translation>
+        <translation type="unfinished">Mostrar autor en la pestaña Personas</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Edit</source>
-        <translation>Editar</translation>
+        <translation type="unfinished">Editar</translation>
     </message>
     <message>
         <location line="+127"/>
         <location line="+32"/>
         <source>information</source>
-        <translation>información</translation>
+        <translation type="unfinished">información</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>El enlace de Retroshare se ha copiado al portapapeles.</translation>
+        <translation type="unfinished">El enlace de Retroshare se ha copiado al portapapeles.</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+32"/>
         <source>Link creation error</source>
-        <translation>Error al crear el enlace</translation>
+        <translation type="unfinished">Error al crear el enlace</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation>No se pudo crear el enlace: </translation>
+        <translation type="unfinished">No se pudo crear el enlace: </translation>
     </message>
     <message>
         <location line="+318"/>
         <source>[No name]</source>
-        <translation>[Sin nombre]</translation>
+        <translation type="unfinished">[Sin nombre]</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Subscribed</source>
-        <translation>Suscrito</translation>
+        <translation type="unfinished">Suscrito</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribe</source>
-        <translation>Suscribirse</translation>
+        <translation type="unfinished">Suscribirse</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 días</translation>
+        <translation type="unfinished">5 días</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 semanas</translation>
+        <translation type="unfinished">2 semanas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 mes</translation>
+        <translation type="unfinished">1 mes</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 meses</translation>
+        <translation type="unfinished">3 meses</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 meses</translation>
+        <translation type="unfinished">6 meses</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 año</translation>
+        <translation type="unfinished">1 año</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 años</translation>
+        <translation type="unfinished">3 años</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 años</translation>
+        <translation type="unfinished">5 años</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>indefinidamente</translation>
+        <translation type="unfinished">indefinidamente</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Desconocido</translation>
+        <translation type="unfinished">Desconocido</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Public</source>
-        <translation>Público</translation>
+        <translation type="unfinished">Público</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Restringido a los miembros del círculo &quot;</translation>
+        <translation type="unfinished">Restringido a los miembros del círculo &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Restringido a los miembros del círculo </translation>
+        <translation type="unfinished">Restringido a los miembros del círculo </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Solo para usted</translation>
+        <translation type="unfinished">Solo para usted</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Usted y sus nodos amigos</translation>
+        <translation type="unfinished">Usted y sus nodos amigos</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Could not vote</source>
-        <translation>No se pudo votar</translation>
+        <translation type="unfinished">No se pudo votar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation>Se produjo un error al votar: </translation>
+        <translation type="unfinished">Se produjo un error al votar: </translation>
     </message>
 </context>
 <context>
@@ -18908,12 +18908,12 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/settings/PostedPage.cpp" line="+33"/>
         <source>Open each board in a new tab</source>
-        <translation>Abrir cada tablón en una nueva pestaña</translation>
+        <translation type="unfinished">Abrir cada tablón en una nueva pestaña</translation>
     </message>
     <message>
         <location filename="../gui/settings/PostedPage.h" line="+43"/>
         <source>Boards</source>
-        <translation>Tablones</translation>
+        <translation type="unfinished">Tablones</translation>
     </message>
 </context>
 <context>
@@ -18921,22 +18921,22 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"/>
         <source>Board Post</source>
-        <translation>Publicación del tablón</translation>
+        <translation type="unfinished">Publicación del tablón</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>You have %1 new board posts</source>
-        <translation>Tiene %1 publicaciones nuevas en tablones</translation>
+        <translation type="unfinished">Tiene %1 publicaciones nuevas en tablones</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new board post</source>
-        <translation>Tiene %1 publicación nueva en tablones</translation>
+        <translation type="unfinished">Tiene %1 publicación nueva en tablones</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new board post</source>
-        <translation>%1 publicación nueva en tablones</translation>
+        <translation type="unfinished">%1 publicación nueva en tablones</translation>
     </message>
 </context>
 <context>
@@ -18982,98 +18982,98 @@ Use una imagen animada más pequeña o una imagen estática.</translation>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.ui" line="+14"/>
         <source>Profile Edit</source>
-        <translation>Edición de perfil</translation>
+        <translation type="unfinished">Edición de perfil</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Profile</source>
-        <translation>Perfil</translation>
+        <translation type="unfinished">Perfil</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Category</source>
-        <translation>Categoría</translation>
+        <translation type="unfinished">Categoría</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Pensamientos</translation>
+        <translation type="unfinished">Pensamientos</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Edit Profile Category</source>
-        <translation>Editar categoría del perfil</translation>
+        <translation type="unfinished">Editar categoría del perfil</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Birthday</source>
-        <translation>Cumpleaños</translation>
+        <translation type="unfinished">Cumpleaños</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>School</source>
-        <translation>Escuela</translation>
+        <translation type="unfinished">Escuela</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>University</source>
-        <translation>Universidad</translation>
+        <translation type="unfinished">Universidad</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Phone Number</source>
-        <translation>Número de teléfono</translation>
+        <translation type="unfinished">Número de teléfono</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Books</source>
-        <translation>Libros favoritos</translation>
+        <translation type="unfinished">Libros favoritos</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Music</source>
-        <translation>Música favorita</translation>
+        <translation type="unfinished">Música favorita</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Films</source>
-        <translation>Películas favoritas</translation>
+        <translation type="unfinished">Películas favoritas</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>or Custom Entry</source>
-        <translation>o entrada personalizada</translation>
+        <translation type="unfinished">o entrada personalizada</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Add Entry</source>
-        <translation>Añadir entrada</translation>
+        <translation type="unfinished">Añadir entrada</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+11"/>
         <source>Move</source>
-        <translation>Mover</translation>
+        <translation type="unfinished">Mover</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Close Editor</source>
-        <translation>Cerrar editor</translation>
+        <translation type="unfinished">Cerrar editor</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.cpp" line="+49"/>
         <source>Remove Profile Entry</source>
-        <translation>Quitar entrada del perfil</translation>
+        <translation type="unfinished">Quitar entrada del perfil</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Up</source>
-        <translation>Subir entrada del perfil</translation>
+        <translation type="unfinished">Subir entrada del perfil</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Down</source>
-        <translation>Bajar entrada del perfil</translation>
+        <translation type="unfinished">Bajar entrada del perfil</translation>
     </message>
 </context>
 <context>
@@ -19095,7 +19095,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -19216,23 +19216,23 @@ y utilizar el botón Importar para cargarla</translation>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.ui" line="+14"/>
         <source>Profile View</source>
-        <translation>Vista de perfil</translation>
+        <translation type="unfinished">Vista de perfil</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+183"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="-165"/>
         <source>Peer ID</source>
-        <translation>ID del vecino</translation>
+        <translation type="unfinished">ID del vecino</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Last Post:</source>
-        <translation>Última publicación:</translation>
+        <translation type="unfinished">Última publicación:</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -19241,7 +19241,7 @@ y utilizar el botón Importar para cargarla</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
@@ -19251,77 +19251,77 @@ p, li { white-space: pre-wrap; }
         <location line="+24"/>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"/>
         <source>Edit Profile</source>
-        <translation>Editar perfil</translation>
+        <translation type="unfinished">Editar perfil</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Category</source>
-        <translation>Categoría</translation>
+        <translation type="unfinished">Categoría</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Pensamientos</translation>
+        <translation type="unfinished">Pensamientos</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Favourite Files</source>
-        <translation>Archivos favoritos</translation>
+        <translation type="unfinished">Archivos favoritos</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Size</source>
-        <translation>Tamaño</translation>
+        <translation type="unfinished">Tamaño</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Close Profile</source>
-        <translation>Cerrar perfil</translation>
+        <translation type="unfinished">Cerrar perfil</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="-22"/>
         <source>Clear Photo</source>
-        <translation>Borrar foto</translation>
+        <translation type="unfinished">Borrar foto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Change Photo</source>
-        <translation>Cambiar foto</translation>
+        <translation type="unfinished">Cambiar foto</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Remove Favourite</source>
-        <translation>Quitar de favoritos</translation>
+        <translation type="unfinished">Quitar de favoritos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Clear Favourites</source>
-        <translation>Vaciar favoritos</translation>
+        <translation type="unfinished">Vaciar favoritos</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download File</source>
-        <translation>Descargar archivo</translation>
+        <translation type="unfinished">Descargar archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download All</source>
-        <translation>Descargar todo</translation>
+        <translation type="unfinished">Descargar todo</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error : cannot get peer details.</source>
-        <translation>Error: No se pueden obtener los detalles del vecino.</translation>
+        <translation type="unfinished">Error: No se pueden obtener los detalles del vecino.</translation>
     </message>
 </context>
 <context>
@@ -19444,58 +19444,58 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-308"/>
         <source>GroupLabel</source>
-        <translation>GroupLabel</translation>
+        <translation type="unfinished">GroupLabel</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>IDLabel</source>
-        <translation>IDLabel</translation>
+        <translation type="unfinished">IDLabel</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>From:</source>
-        <translation>De:</translation>
+        <translation type="unfinished">De:</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Head</source>
-        <translation>Cabecera</translation>
+        <translation type="unfinished">Cabecera</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Head Shot</source>
-        <translation>Foto de cabecera</translation>
+        <translation type="unfinished">Foto de cabecera</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation>Sentimiento de la respuesta: </translation>
+        <translation type="unfinished">Sentimiento de la respuesta: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No Sentiment</source>
-        <translation>Sin sentimiento</translation>
+        <translation type="unfinished">Sin sentimiento</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation>Positivo</translation>
+        <translation type="unfinished">Positivo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Neutral</source>
-        <translation>Neutral</translation>
+        <translation type="unfinished">Neutral</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation>Negativo</translation>
+        <translation type="unfinished">Negativo</translation>
     </message>
     <message>
         <location line="+35"/>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+178"/>
         <source>Whats happening?</source>
-        <translation>¿Qué está pasando?</translation>
+        <translation type="unfinished">¿Qué está pasando?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -19507,27 +19507,27 @@ p, li { white-space: pre-wrap; }
         <location line="+4"/>
         <location line="+4"/>
         <source>Drag and Drop Image</source>
-        <translation>Arrastre y suelte una imagen</translation>
+        <translation type="unfinished">Arrastre y suelte una imagen</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove all images</source>
-        <translation>Quitar todas las imágenes</translation>
+        <translation type="unfinished">Quitar todas las imágenes</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Clear Display As</source>
-        <translation>Borrar &quot;Mostrar como&quot;</translation>
+        <translation type="unfinished">Borrar &quot;Mostrar como&quot;</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Add Picture</source>
-        <translation>Añadir imagen</translation>
+        <translation type="unfinished">Añadir imagen</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation>Publicar </translation>
+        <translation type="unfinished">Publicar </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19537,47 +19537,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation>Publicar</translation>
+        <translation type="unfinished">Publicar</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Reply to Pulse</source>
-        <translation>Responder al Pulse</translation>
+        <translation type="unfinished">Responder al Pulse</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pulse your reply</source>
-        <translation>Envíe su respuesta</translation>
+        <translation type="unfinished">Envíe su respuesta</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Republish Pulse</source>
-        <translation>Republicar Pulse</translation>
+        <translation type="unfinished">Republicar Pulse</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Like Pulse</source>
-        <translation>Me gusta este Pulse</translation>
+        <translation type="unfinished">Me gusta este Pulse</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+371"/>
         <source>Hide Pictures</source>
-        <translation>Ocultar imágenes</translation>
+        <translation type="unfinished">Ocultar imágenes</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Pictures</source>
-        <translation>Añadir imágenes</translation>
+        <translation type="unfinished">Añadir imágenes</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Load Picture File</source>
-        <translation>Cargar archivo de imagen</translation>
+        <translation type="unfinished">Cargar archivo de imagen</translation>
     </message>
 </context>
 <context>
@@ -19585,7 +19585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseMessage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -19593,7 +19593,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Click to view picture</source>
-        <translation>Haga clic para ver la imagen</translation>
+        <translation type="unfinished">Haga clic para ver la imagen</translation>
     </message>
     <message>
         <location line="-54"/>
@@ -19601,7 +19601,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Image</source>
-        <translation>Imagen</translation>
+        <translation type="unfinished">Imagen</translation>
     </message>
 </context>
 <context>
@@ -19609,84 +19609,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"/>
         <source>icn</source>
-        <translation>icn</translation>
+        <translation type="unfinished">icn</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>retweeted</source>
-        <translation>republicado</translation>
+        <translation type="unfinished">republicado</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>REPLY</source>
-        <translation>RESPONDER</translation>
+        <translation type="unfinished">RESPONDER</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>REPUBLICAR</translation>
+        <translation type="unfinished">REPUBLICAR</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>ME GUSTA</translation>
+        <translation type="unfinished">ME GUSTA</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>MOSTRAR</translation>
+        <translation type="unfinished">MOSTRAR</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>SEGUIR</translation>
+        <translation type="unfinished">SEGUIR</translation>
     </message>
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation> para estadísticas de respuestas </translation>
+        <translation type="unfinished"> para estadísticas de respuestas </translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Foto de&lt;/p&gt;&lt;p&gt;cabecera&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Foto de&lt;/p&gt;&lt;p&gt;cabecera&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Respondiendo a @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Respondiendo a @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -19694,130 +19694,130 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseTopLevel.ui" line="+123"/>
         <source>retweeted</source>
-        <translation>republicado</translation>
+        <translation type="unfinished">republicado</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>open Parent Pulse</source>
-        <translation>abrir Pulse padre</translation>
+        <translation type="unfinished">abrir Pulse padre</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW PARENT</source>
-        <translation>MOSTRAR PADRE</translation>
+        <translation type="unfinished">MOSTRAR PADRE</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>follow Parent Group</source>
-        <translation>seguir grupo padre</translation>
+        <translation type="unfinished">seguir grupo padre</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+96"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Foto de&lt;/p&gt;&lt;p&gt;cabecera&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Foto de&lt;/p&gt;&lt;p&gt;cabecera&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-106"/>
         <source>open Group</source>
-        <translation>abrir grupo</translation>
+        <translation type="unfinished">abrir grupo</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW GROUP</source>
-        <translation>MOSTRAR GRUPO</translation>
+        <translation type="unfinished">MOSTRAR GRUPO</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Respuestas&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Respuestas&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republicaciones&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republicaciones&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Me gusta&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Me gusta&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>REPLY</source>
-        <translation>RESPONDER</translation>
+        <translation type="unfinished">RESPONDER</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>REPUBLICAR</translation>
+        <translation type="unfinished">REPUBLICAR</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>ME GUSTA</translation>
+        <translation type="unfinished">ME GUSTA</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>MOSTRAR</translation>
+        <translation type="unfinished">MOSTRAR</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>COPY LINK</source>
-        <translation>COPIAR ENLACE</translation>
+        <translation type="unfinished">COPIAR ENLACE</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>SEGUIR</translation>
+        <translation type="unfinished">SEGUIR</translation>
     </message>
 </context>
 <context>
@@ -19825,95 +19825,95 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseViewGroup.ui" line="+116"/>
         <source>headshot</source>
-        <translation>foto de perfil</translation>
+        <translation type="unfinished">foto de perfil</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation>Ubicación</translation>
+        <translation type="unfinished">Ubicación</translation>
     </message>
     <message>
         <location line="-64"/>
         <source>Edit profile</source>
-        <translation>Editar perfil</translation>
+        <translation type="unfinished">Editar perfil</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>COPY LINK</source>
-        <translation>COPIAR ENLACE</translation>
+        <translation type="unfinished">COPIAR ENLACE</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Tag Line</source>
-        <translation>Lema</translation>
+        <translation type="unfinished">Lema</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+34"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Respuestas&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Respuestas&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republicaciones&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republicaciones&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Me gusta&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Me gusta&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Siguiendo&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Siguiendo&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Seguidores&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Seguidores&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>FOLLOW</source>
-        <translation>SEGUIR</translation>
+        <translation type="unfinished">SEGUIR</translation>
     </message>
 </context>
 <context>
@@ -20081,22 +20081,22 @@ y abra el Asistente para añadir amigos.
     <message>
         <location line="+7"/>
         <source>Wire not found</source>
-        <translation>Wire no encontrado</translation>
+        <translation type="unfinished">Wire no encontrado</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wires not found</source>
-        <translation>Wires no encontrados</translation>
+        <translation type="unfinished">Wires no encontrados</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire message not found</source>
-        <translation>Mensaje de Wire no encontrado</translation>
+        <translation type="unfinished">Mensaje de Wire no encontrado</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wire messages not found</source>
-        <translation>Mensajes de Wire no encontrados</translation>
+        <translation type="unfinished">Mensajes de Wire no encontrados</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -20203,12 +20203,12 @@ Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replace
     <message>
         <location filename="../main.cpp" line="+137"/>
         <source>Retroshare commandline arguments</source>
-        <translation>Argumentos de línea de comandos de Retroshare</translation>
+        <translation type="unfinished">Argumentos de línea de comandos de Retroshare</translation>
     </message>
     <message>
         <location line="+258"/>
         <source>Display this help</source>
-        <translation>Mostrar esta ayuda</translation>
+        <translation type="unfinished">Mostrar esta ayuda</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -20306,22 +20306,22 @@ archivo bloqueado:
     <message>
         <location line="+5"/>
         <source>Old certificate</source>
-        <translation>Certificado antiguo</translation>
+        <translation type="unfinished">Certificado antiguo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This node uses old certificate settings that are considered too weak by your current OpenSSL library version. You need to create a new node possibly using the same profile.</source>
-        <translation>Este nodo usa ajustes de certificado antiguos que la versión actual de su biblioteca OpenSSL considera demasiado débiles. Necesita crear un nuevo nodo, posiblemente usando el mismo perfil.</translation>
+        <translation type="unfinished">Este nodo usa ajustes de certificado antiguos que la versión actual de su biblioteca OpenSSL considera demasiado débiles. Necesita crear un nuevo nodo, posiblemente usando el mismo perfil.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor error</source>
-        <translation>Error de Tor</translation>
+        <translation type="unfinished">Error de Tor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot run/configure Tor. Make sure it is installed on your system.</source>
-        <translation>No se puede ejecutar/configurar Tor. Asegúrese de que está instalado en su sistema.</translation>
+        <translation type="unfinished">No se puede ejecutar/configurar Tor. Asegúrese de que está instalado en su sistema.</translation>
     </message>
     <message>
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
@@ -20331,17 +20331,17 @@ archivo bloqueado:
     <message>
         <location line="+13"/>
         <source>Tunnel is pending</source>
-        <translation>El túnel está pendiente</translation>
+        <translation type="unfinished">El túnel está pendiente</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>(some undelivered messages)</source>
-        <translation>(algunos mensajes sin entregar)</translation>
+        <translation type="unfinished">(algunos mensajes sin entregar)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Conversación cifrada de extremo a extremo establecida</translation>
+        <translation type="unfinished">Conversación cifrada de extremo a extremo establecida</translation>
     </message>
     <message>
         <location filename="../gui/RetroShareLink.cpp" line="-1078"/>
@@ -20563,12 +20563,12 @@ Seguridad: No hay identificaciones anónimas</translation>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 años</translation>
+        <translation type="unfinished">3 años</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 años</translation>
+        <translation type="unfinished">5 años</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -20638,169 +20638,169 @@ Seguridad: No hay identificaciones anónimas</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="-418"/>
         <source>Discovery</source>
-        <translation>Descubrimiento</translation>
+        <translation type="unfinished">Descubrimiento</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat</source>
-        <translation>Chat</translation>
+        <translation type="unfinished">Chat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages</source>
-        <translation>Mensajes</translation>
+        <translation type="unfinished">Mensajes</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Turtle</source>
-        <translation>Turtle</translation>
+        <translation type="unfinished">Turtle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heartbeat</source>
-        <translation>Latido</translation>
+        <translation type="unfinished">Latido</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer</source>
-        <translation>Transferencia de archivos</translation>
+        <translation type="unfinished">Transferencia de archivos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router</source>
-        <translation>Router global</translation>
+        <translation type="unfinished">Router global</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File database</source>
-        <translation>Base de datos de archivos</translation>
+        <translation type="unfinished">Base de datos de archivos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service info</source>
-        <translation>Información del servicio</translation>
+        <translation type="unfinished">Información del servicio</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bandwidth control</source>
-        <translation>Control de ancho de banda</translation>
+        <translation type="unfinished">Control de ancho de banda</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Mail</source>
-        <translation>Correo</translation>
+        <translation type="unfinished">Correo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant mail</source>
-        <translation>Correo a distancia</translation>
+        <translation type="unfinished">Correo a distancia</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service control</source>
-        <translation>Control de servicios</translation>
+        <translation type="unfinished">Control de servicios</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant chat</source>
-        <translation>Chat a distancia</translation>
+        <translation type="unfinished">Chat a distancia</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Tunnel</source>
-        <translation>Túnel GXS</translation>
+        <translation type="unfinished">Túnel GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ban list</source>
-        <translation>Lista de bloqueos</translation>
+        <translation type="unfinished">Lista de bloqueos</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+17"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node</source>
-        <translation>Nodo</translation>
+        <translation type="unfinished">Nodo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Address</source>
-        <translation>Dirección</translation>
+        <translation type="unfinished">Dirección</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>NXS</source>
-        <translation>NXS</translation>
+        <translation type="unfinished">NXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identities</source>
-        <translation>Identidades</translation>
+        <translation type="unfinished">Identidades</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Photo</source>
-        <translation>Fotos GXS</translation>
+        <translation type="unfinished">Fotos GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Wiki</source>
-        <translation>Wiki GXS</translation>
+        <translation type="unfinished">Wiki GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS TheWire</source>
-        <translation>GXS TheWire</translation>
+        <translation type="unfinished">GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forums</source>
-        <translation>Foros</translation>
+        <translation type="unfinished">Foros</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Boards</source>
-        <translation>Tablones</translation>
+        <translation type="unfinished">Tablones</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Channels</source>
-        <translation>Canales</translation>
+        <translation type="unfinished">Canales</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circles</source>
-        <translation>Círculos</translation>
+        <translation type="unfinished">Círculos</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reputation</source>
-        <translation>Reputación</translation>
+        <translation type="unfinished">Reputación</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Recogn</source>
-        <translation>Recogn</translation>
+        <translation type="unfinished">Recogn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Transport</source>
-        <translation>Transporte GXS</translation>
+        <translation type="unfinished">Transporte GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>JSon API</source>
-        <translation>API JSON</translation>
+        <translation type="unfinished">API JSON</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -20814,107 +20814,107 @@ Seguridad: No hay identificaciones anónimas</translation>
     <message>
         <location line="+1"/>
         <source>Group admin signature creation</source>
-        <translation>Creación de firma de administrador de grupo</translation>
+        <translation type="unfinished">Creación de firma de administrador de grupo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature validation</source>
-        <translation>Validación de firma de administrador de grupo</translation>
+        <translation type="unfinished">Validación de firma de administrador de grupo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature creation</source>
-        <translation>Creación de firma de autor de grupo</translation>
+        <translation type="unfinished">Creación de firma de autor de grupo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature validation</source>
-        <translation>Validación de firma de autor de grupo</translation>
+        <translation type="unfinished">Validación de firma de autor de grupo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature creation</source>
-        <translation>Creación de firma de autor de mensaje</translation>
+        <translation type="unfinished">Creación de firma de autor de mensaje</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature validation</source>
-        <translation>Validación de firma de autor de mensaje</translation>
+        <translation type="unfinished">Validación de firma de autor de mensaje</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine group author signature check.</source>
-        <translation>Comprobación rutinaria de firma de autor de grupo.</translation>
+        <translation type="unfinished">Comprobación rutinaria de firma de autor de grupo.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine message author signature check</source>
-        <translation>Comprobación rutinaria de firma de autor de mensaje</translation>
+        <translation type="unfinished">Comprobación rutinaria de firma de autor de mensaje</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat room signature validation</source>
-        <translation>Validación de firma de sala de chat</translation>
+        <translation type="unfinished">Validación de firma de sala de chat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message validation</source>
-        <translation>Validación de mensaje del router global</translation>
+        <translation type="unfinished">Validación de mensaje del router global</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message creation</source>
-        <translation>Creación de mensaje del router global</translation>
+        <translation type="unfinished">Creación de mensaje del router global</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange validation for GXS tunnel</source>
-        <translation>Validación del intercambio de claves DH para el túnel GXS</translation>
+        <translation type="unfinished">Validación del intercambio de claves DH para el túnel GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange creation for GXS tunnel</source>
-        <translation>Creación del intercambio de claves DH para el túnel GXS</translation>
+        <translation type="unfinished">Creación del intercambio de claves DH para el túnel GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity from GXS sync</source>
-        <translation>Nueva identidad desde la sincronización GXS</translation>
+        <translation type="unfinished">Nueva identidad desde la sincronización GXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New friend identity from discovery</source>
-        <translation>Nueva identidad de amigo desde el descubrimiento</translation>
+        <translation type="unfinished">Nueva identidad de amigo desde el descubrimiento</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity requested from friend node</source>
-        <translation>Nueva identidad solicitada a un nodo amigo</translation>
+        <translation type="unfinished">Nueva identidad solicitada a un nodo amigo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature validation</source>
-        <translation>Validación de firma genérica</translation>
+        <translation type="unfinished">Validación de firma genérica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature creation</source>
-        <translation>Creación de firma genérica</translation>
+        <translation type="unfinished">Creación de firma genérica</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data decryption</source>
-        <translation>Descifrado de datos genérico</translation>
+        <translation type="unfinished">Descifrado de datos genérico</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data encryption</source>
-        <translation>Cifrado de datos genérico</translation>
+        <translation type="unfinished">Cifrado de datos genérico</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circle membership checking</source>
-        <translation>Comprobación de membresía en círculo</translation>
+        <translation type="unfinished">Comprobación de membresía en círculo</translation>
     </message>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="-14"/>
@@ -20934,103 +20934,103 @@ Seguridad: No hay identificaciones anónimas</translation>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"/>
         <source>Idle</source>
-        <translation>Inactivo</translation>
+        <translation type="unfinished">Inactivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Virtual peers available</source>
-        <translation>Pares virtuales disponibles</translation>
+        <translation type="unfinished">Pares virtuales disponibles</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Passive</source>
-        <translation>Pasivo</translation>
+        <translation type="unfinished">Pasivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active</source>
-        <translation>Activo</translation>
+        <translation type="unfinished">Activo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation>Solicitando pares</translation>
+        <translation type="unfinished">Solicitando pares</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tunnel OK</source>
-        <translation>Túnel OK</translation>
+        <translation type="unfinished">Túnel OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel active</source>
-        <translation>Túnel activo</translation>
+        <translation type="unfinished">Túnel activo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Client</source>
-        <translation>Cliente</translation>
+        <translation type="unfinished">Cliente</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Server</source>
-        <translation>Servidor</translation>
+        <translation type="unfinished">Servidor</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-69"/>
         <source>Missing channel post</source>
-        <translation>Falta la publicación del canal</translation>
+        <translation type="unfinished">Falta la publicación del canal</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"/>
         <location line="+17"/>
         <source>[System]</source>
-        <translation>[Sistema]</translation>
+        <translation type="unfinished">[Sistema]</translation>
     </message>
     <message>
         <location filename="../gui/common/RsCollection.cpp" line="+166"/>
         <source>Unknown error</source>
-        <translation>Error desconocido</translation>
+        <translation type="unfinished">Error desconocido</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No error</source>
-        <translation>Sin error</translation>
+        <translation type="unfinished">Sin error</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error while openning file</source>
-        <translation>Error al abrir el archivo</translation>
+        <translation type="unfinished">Error al abrir el archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collection file contains potentially harmful code</source>
-        <translation>El archivo de colección contiene código potencialmente dañino</translation>
+        <translation type="unfinished">El archivo de colección contiene código potencialmente dañino</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invalid root node. RsCollection node was expected.</source>
-        <translation>Nodo raíz no válido. Se esperaba un nodo RsCollection.</translation>
+        <translation type="unfinished">Nodo raíz no válido. Se esperaba un nodo RsCollection.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>XML parsing error in collection file</source>
-        <translation>Error de análisis XML en el archivo de colección</translation>
+        <translation type="unfinished">Error de análisis XML en el archivo de colección</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleItem.cpp" line="+154"/>
         <source>Group details</source>
-        <translation>Detalles del grupo</translation>
+        <translation type="unfinished">Detalles del grupo</translation>
     </message>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation>Chatear con este vecino</translation>
+        <translation type="unfinished">Chatear con este vecino</translation>
     </message>
 </context>
 <context>
@@ -21393,7 +21393,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21451,7 +21451,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21481,12 +21481,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Add Friend</source>
-        <translation>Añadir amigo</translation>
+        <translation type="unfinished">Añadir amigo</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Launch Invite Email</source>
-        <translation>Enviar invitación por correo</translation>
+        <translation type="unfinished">Enviar invitación por correo</translation>
     </message>
     <message>
         <location line="+113"/>
@@ -21504,7 +21504,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anonymously shared&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21550,7 +21550,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21657,122 +21657,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"/>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation>Intercambio de información de ubicación entre amigos. Ayuda a encontrar la dirección real en caso de IP dinámicas&lt;br&gt;Sin él tendrá que depender solo de la DHT para obtener direcciones actualizadas</translation>
+        <translation type="unfinished">Intercambio de información de ubicación entre amigos. Ayuda a encontrar la dirección real en caso de IP dinámicas&lt;br&gt;Sin él tendrá que depender solo de la DHT para obtener direcciones actualizadas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
-        <translation>Usado por el chat F2F directo, el chat a distancia y las salas de chat</translation>
+        <translation type="unfinished">Usado por el chat F2F directo, el chat a distancia y las salas de chat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mailing service. Also required for direct f2f chat</source>
-        <translation>Servicio de correo. También necesario para el chat f2f directo</translation>
+        <translation type="unfinished">Servicio de correo. También necesario para el chat f2f directo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation>Enrutamiento anónimo. Usado por las transferencias y búsquedas de archivos,&lt;br&gt; el chat a distancia, el correo a distancia y la sincronización de canales a distancia, etc.</translation>
+        <translation type="unfinished">Enrutamiento anónimo. Usado por las transferencias y búsquedas de archivos,&lt;br&gt; el chat a distancia, el correo a distancia y la sincronización de canales a distancia, etc.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation>Comprueba si los pares están activos</translation>
+        <translation type="unfinished">Comprueba si los pares están activos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer. If you kill it - you won&apos;t be able to dl files from friend shares. Anonymous access unnaffected</source>
-        <translation>Transferencia de archivos. Si lo desactiva, no podrá descargar archivos compartidos por amigos. El acceso anónimo no se ve afectado</translation>
+        <translation type="unfinished">Transferencia de archivos. Si lo desactiva, no podrá descargar archivos compartidos por amigos. El acceso anónimo no se ve afectado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for immediate delivery using anonymous tunnels (turtle router)</source>
-        <translation>Usado por el correo a distancia para la entrega inmediata mediante túneles anónimos (router turtle)</translation>
+        <translation type="unfinished">Usado por el correo a distancia para la entrega inmediata mediante túneles anónimos (router turtle)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Exchange shared directories info, aka browsable(visible) files</source>
-        <translation>Intercambio de información de carpetas compartidas, es decir, archivos navegables (visibles)</translation>
+        <translation type="unfinished">Intercambio de información de carpetas compartidas, es decir, archivos navegables (visibles)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows your node to tell to your friends which service are ON on your side, and vice-versa</source>
-        <translation>Permite a su nodo indicar a sus amigos qué servicios tiene activados, y viceversa</translation>
+        <translation type="unfinished">Permite a su nodo indicar a sus amigos qué servicios tiene activados, y viceversa</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed management</source>
-        <translation>Gestión de velocidad</translation>
+        <translation type="unfinished">Gestión de velocidad</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant chat, distant mail, and distant channels sync for transfer data using anonymous tunnels</source>
-        <translation>Usado por el chat a distancia, el correo a distancia y la sincronización de canales a distancia para transferir datos mediante túneles anónimos</translation>
+        <translation type="unfinished">Usado por el chat a distancia, el correo a distancia y la sincronización de canales a distancia para transferir datos mediante túneles anónimos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP filter lists exchange</source>
-        <translation>Intercambio de listas de filtros IP</translation>
+        <translation type="unfinished">Intercambio de listas de filtros IP</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share user status like online, away, busy with friends</source>
-        <translation>Comparte con los amigos el estado del usuario, como conectado, ausente u ocupado</translation>
+        <translation type="unfinished">Comparte con los amigos el estado del usuario, como conectado, ausente u ocupado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identity data exchange. Required by all identities-related functions like chats, forums, mail, etc</source>
-        <translation>Intercambio de datos de identidad. Necesario para todas las funciones relacionadas con identidades, como chats, foros, correo, etc.</translation>
+        <translation type="unfinished">Intercambio de datos de identidad. Necesario para todas las funciones relacionadas con identidades, como chats, foros, correo, etc.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Forums</source>
-        <translation>Transferir foros</translation>
+        <translation type="unfinished">Transferir foros</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Posted</source>
-        <translation>Transferir tablones</translation>
+        <translation type="unfinished">Transferir tablones</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Channels</source>
-        <translation>Transferir canales</translation>
+        <translation type="unfinished">Transferir canales</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Circles</source>
-        <translation>Transferir círculos</translation>
+        <translation type="unfinished">Transferir círculos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Votes exchange - bans/upvotes for Identities</source>
-        <translation>Intercambio de votos: bloqueos/votos positivos para identidades</translation>
+        <translation type="unfinished">Intercambio de votos: bloqueos/votos positivos para identidades</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for deferred delivery - stored at friends when target offline</source>
-        <translation>Usado por el correo a distancia para la entrega diferida: se almacena en los amigos cuando el destinatario está desconectado</translation>
+        <translation type="unfinished">Usado por el correo a distancia para la entrega diferida: se almacena en los amigos cuando el destinatario está desconectado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measures the Round Trip Time between you and your friends</source>
-        <translation>Mide el tiempo de ida y vuelta entre usted y sus amigos</translation>
+        <translation type="unfinished">Mide el tiempo de ida y vuelta entre usted y sus amigos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>unknown</source>
-        <translation>desconocido</translation>
+        <translation type="unfinished">desconocido</translation>
     </message>
     <message>
         <location line="-222"/>
@@ -21795,22 +21795,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RSTextBrowser.cpp" line="+294"/>
         <source>View &amp;Source</source>
-        <translation>Ver &amp;código fuente</translation>
+        <translation type="unfinished">Ver &amp;código fuente</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Save image</source>
-        <translation>Guardar imagen</translation>
+        <translation type="unfinished">Guardar imagen</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Copiar imagen</translation>
+        <translation type="unfinished">Copiar imagen</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Document source</source>
-        <translation>Código fuente del documento</translation>
+        <translation type="unfinished">Código fuente del documento</translation>
     </message>
 </context>
 <context>
@@ -21823,33 +21823,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Show Header</source>
-        <translation>Mostrar cabecera</translation>
+        <translation type="unfinished">Mostrar cabecera</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Sort by column …</source>
-        <translation>Ordenar por columna …</translation>
+        <translation type="unfinished">Ordenar por columna …</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sort Descending Order</source>
-        <translation>Orden descendente</translation>
+        <translation type="unfinished">Orden descendente</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sort Ascending Order</source>
-        <translation>Orden ascendente</translation>
+        <translation type="unfinished">Orden ascendente</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation> [sin título]</translation>
+        <translation type="unfinished"> [sin título]</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Show column …</source>
-        <translation>Mostrar columna …</translation>
+        <translation type="unfinished">Mostrar columna …</translation>
     </message>
 </context>
 <context>
@@ -21921,234 +21921,234 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/RichTextEdit.ui" line="+56"/>
         <source>Paragraph formatting</source>
-        <translation>Formato de párrafo</translation>
+        <translation type="unfinished">Formato de párrafo</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Font size</source>
-        <translation>Tamaño de fuente</translation>
+        <translation type="unfinished">Tamaño de fuente</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Text foreground color</source>
-        <translation>Color del texto</translation>
+        <translation type="unfinished">Color del texto</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+19"/>
         <source>.</source>
-        <translation>.</translation>
+        <translation type="unfinished">.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Text background color</source>
-        <translation>Color de fondo del texto</translation>
+        <translation type="unfinished">Color de fondo del texto</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Undo (CTRL+Z)</source>
-        <translation>Deshacer (CTRL+Z)</translation>
+        <translation type="unfinished">Deshacer (CTRL+Z)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>Deshacer</translation>
+        <translation type="unfinished">Deshacer</translation>
     </message>
     <message>
         <location line="+23"/>
         <location line="+3"/>
         <source>Redo</source>
-        <translation>Rehacer</translation>
+        <translation type="unfinished">Rehacer</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Cut (CTRL+X)</source>
-        <translation>Cortar (CTRL+X)</translation>
+        <translation type="unfinished">Cortar (CTRL+X)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cut</source>
-        <translation>Cortar</translation>
+        <translation type="unfinished">Cortar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy (CTRL+C)</source>
-        <translation>Copiar (CTRL+C)</translation>
+        <translation type="unfinished">Copiar (CTRL+C)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy</source>
-        <translation>Copiar</translation>
+        <translation type="unfinished">Copiar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste (CTRL+V)</source>
-        <translation>Pegar (CTRL+V)</translation>
+        <translation type="unfinished">Pegar (CTRL+V)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Pegar</translation>
+        <translation type="unfinished">Pegar</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Link (CTRL+L)</source>
-        <translation>Enlace (CTRL+L)</translation>
+        <translation type="unfinished">Enlace (CTRL+L)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Link</source>
-        <translation>Enlace</translation>
+        <translation type="unfinished">Enlace</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Bold</source>
-        <translation>Negrita</translation>
+        <translation type="unfinished">Negrita</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Italic (CTRL+I)</source>
-        <translation>Cursiva (CTRL+I)</translation>
+        <translation type="unfinished">Cursiva (CTRL+I)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Italic</source>
-        <translation>Cursiva</translation>
+        <translation type="unfinished">Cursiva</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Underline (CTRL+U)</source>
-        <translation>Subrayado (CTRL+U)</translation>
+        <translation type="unfinished">Subrayado (CTRL+U)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Underline</source>
-        <translation>Subrayado</translation>
+        <translation type="unfinished">Subrayado</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Bullet list (CTRL+-)</source>
-        <translation>Lista con viñetas (CTRL+-)</translation>
+        <translation type="unfinished">Lista con viñetas (CTRL+-)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Bullet list</source>
-        <translation>Lista con viñetas</translation>
+        <translation type="unfinished">Lista con viñetas</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Ordered list (CTRL+=)</source>
-        <translation>Lista numerada (CTRL+=)</translation>
+        <translation type="unfinished">Lista numerada (CTRL+=)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ordered list</source>
-        <translation>Lista numerada</translation>
+        <translation type="unfinished">Lista numerada</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Decrease indentation (CTRL+,)</source>
-        <translation>Reducir sangría (CTRL+,)</translation>
+        <translation type="unfinished">Reducir sangría (CTRL+,)</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Increase indentation (CTRL+.)</source>
-        <translation>Aumentar sangría (CTRL+.)</translation>
+        <translation type="unfinished">Aumentar sangría (CTRL+.)</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Attach a Picture</source>
-        <translation>Adjuntar una imagen</translation>
+        <translation type="unfinished">Adjuntar una imagen</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Text</source>
-        <translation>Texto</translation>
+        <translation type="unfinished">Texto</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../util/RichTextEdit.cpp" line="+69"/>
         <source>Standard</source>
-        <translation>Estándar</translation>
+        <translation type="unfinished">Estándar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 1</source>
-        <translation>Encabezado 1</translation>
+        <translation type="unfinished">Encabezado 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 2</source>
-        <translation>Encabezado 2</translation>
+        <translation type="unfinished">Encabezado 2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 3</source>
-        <translation>Encabezado 3</translation>
+        <translation type="unfinished">Encabezado 3</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 4</source>
-        <translation>Encabezado 4</translation>
+        <translation type="unfinished">Encabezado 4</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Monospace</source>
-        <translation>Monoespaciado</translation>
+        <translation type="unfinished">Monoespaciado</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Remove character formatting</source>
-        <translation>Quitar formato de caracteres</translation>
+        <translation type="unfinished">Quitar formato de caracteres</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove all formatting</source>
-        <translation>Quitar todo el formato</translation>
+        <translation type="unfinished">Quitar todo el formato</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit document source</source>
-        <translation>Editar código fuente del documento</translation>
+        <translation type="unfinished">Editar código fuente del documento</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Document source</source>
-        <translation>Código fuente del documento</translation>
+        <translation type="unfinished">Código fuente del documento</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Create a link</source>
-        <translation>Crear un enlace</translation>
+        <translation type="unfinished">Crear un enlace</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Link URL:</source>
-        <translation>URL del enlace:</translation>
+        <translation type="unfinished">URL del enlace:</translation>
     </message>
     <message>
         <location line="+287"/>
         <source>Load Picture File</source>
-        <translation>Cargar archivo de imagen</translation>
+        <translation type="unfinished">Cargar archivo de imagen</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>Quedan %1 caracteres tras la conversión a HTML.</translation>
+        <translation type="unfinished">Quedan %1 caracteres tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
+        <translation type="unfinished">Advertencia: este mensaje excede en %1 caracteres el tamaño permitido tras la conversión a HTML.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Text (optional)</source>
-        <translation>Texto (opcional)</translation>
+        <translation type="unfinished">Texto (opcional)</translation>
     </message>
 </context>
 <context>
@@ -22156,7 +22156,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../rshare.cpp" line="-143"/>
         <source>built-in</source>
-        <translation>integrado</translation>
+        <translation type="unfinished">integrado</translation>
     </message>
 </context>
 <context>
@@ -22314,7 +22314,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-156"/>
         <source>Could not load collection file</source>
-        <translation>No se pudo cargar el archivo de colección</translation>
+        <translation type="unfinished">No se pudo cargar el archivo de colección</translation>
     </message>
     <message>
         <location line="+335"/>
@@ -22343,68 +22343,68 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Please wait for all files to be properly processed before saving.</source>
-        <translation>Espere a que todos los archivos se procesen correctamente antes de guardar.</translation>
+        <translation type="unfinished">Espere a que todos los archivos se procesen correctamente antes de guardar.</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Too many places selected</source>
-        <translation>Demasiados lugares seleccionados</translation>
+        <translation type="unfinished">Demasiados lugares seleccionados</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+13"/>
         <source>Please select at most one directory where to create the new folder</source>
-        <translation>Seleccione como máximo una carpeta donde crear la nueva carpeta</translation>
+        <translation type="unfinished">Seleccione como máximo una carpeta donde crear la nueva carpeta</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selected place cannot be a file</source>
-        <translation>El lugar seleccionado no puede ser un archivo</translation>
+        <translation type="unfinished">El lugar seleccionado no puede ser un archivo</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Unable to make path</source>
-        <translation>No se puede crear la ruta</translation>
+        <translation type="unfinished">No se puede crear la ruta</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Unable to make path:</source>
-        <translation>No se puede crear la ruta:</translation>
+        <translation type="unfinished">No se puede crear la ruta:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Incompatible filename.</source>
-        <translation>Nombre de archivo incompatible.</translation>
+        <translation type="unfinished">Nombre de archivo incompatible.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This filename is not usable on your system.</source>
-        <translation>Este nombre de archivo no se puede usar en su sistema.</translation>
+        <translation type="unfinished">Este nombre de archivo no se puede usar en su sistema.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Retroshare can replace every problematic chars by &apos;_&apos;.</source>
-        <translation>Retroshare puede sustituir cada carácter problemático por &apos;_&apos;.</translation>
+        <translation type="unfinished">Retroshare puede sustituir cada carácter problemático por &apos;_&apos;.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Correct filename</source>
-        <translation>Corregir nombre de archivo</translation>
+        <translation type="unfinished">Corregir nombre de archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Correct all</source>
-        <translation>Corregir todos</translation>
+        <translation type="unfinished">Corregir todos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip this file</source>
-        <translation>Omitir este archivo</translation>
+        <translation type="unfinished">Omitir este archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip all</source>
-        <translation>Omitir todos</translation>
+        <translation type="unfinished">Omitir todos</translation>
     </message>
     <message>
         <location line="-114"/>
@@ -22463,27 +22463,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionModel.cpp" line="+118"/>
         <source>File</source>
-        <translation>Archivo</translation>
+        <translation type="unfinished">Archivo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
-        <translation>Tamaño</translation>
+        <translation type="unfinished">Tamaño</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Count</source>
-        <translation>Recuento</translation>
+        <translation type="unfinished">Recuento</translation>
     </message>
     <message>
         <location line="+297"/>
         <source>[File is being hashed]</source>
-        <translation>[Se está calculando el hash del archivo]</translation>
+        <translation type="unfinished">[Se está calculando el hash del archivo]</translation>
     </message>
 </context>
 <context>
@@ -22612,32 +22612,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendListModel.cpp" line="+377"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last contact</source>
-        <translation>Último contacto</translation>
+        <translation type="unfinished">Último contacto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation>ID de perfil </translation>
+        <translation type="unfinished">ID de perfil </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation> (Aún no validado)</translation>
+        <translation type="unfinished"> (Aún no validado)</translation>
     </message>
 </context>
 <context>
@@ -22645,87 +22645,87 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/RsGUIEventManager.cpp" line="+128"/>
         <source>Passphrase required</source>
-        <translation>Se requiere frase-contraseña</translation>
+        <translation type="unfinished">Se requiere frase-contraseña</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your node&apos;s certificate.</source>
-        <translation>Tiene que firmar el certificado de su nodo.</translation>
+        <translation type="unfinished">Tiene que firmar el certificado de su nodo.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your forum/chatrooms identity.</source>
-        <translation>Tiene que firmar su identidad de foros/salas de chat.</translation>
+        <translation type="unfinished">Tiene que firmar su identidad de foros/salas de chat.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Wrong password !</source>
-        <translation>¡Contraseña errónea!</translation>
+        <translation type="unfinished">¡Contraseña errónea!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation>Por favor, introduzca su frase-contraseña de RetroShare</translation>
+        <translation type="unfinished">Por favor, introduzca su frase-contraseña de RetroShare</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Unregistered plugin/executable</source>
-        <translation>Plugin/ejecutable no registrado</translation>
+        <translation type="unfinished">Plugin/ejecutable no registrado</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation>RetroShare ha detectado un plugin no registrado. Esto ocurre en dos casos:&lt;UL&gt;&lt;LI&gt;Su ejecutable de RetroShare ha cambiado.&lt;/LI&gt;&lt;LI&gt;O el plugin ha cambiado&lt;/LI&gt;&lt;/UL&gt;Pulse en Sí para autorizar este plugin, o No para negarlo. Puede cambiarlo de nuevo en Opciones -&gt; Plugins, después reinicie.</translation>
+        <translation type="unfinished">RetroShare ha detectado un plugin no registrado. Esto ocurre en dos casos:&lt;UL&gt;&lt;LI&gt;Su ejecutable de RetroShare ha cambiado.&lt;/LI&gt;&lt;LI&gt;O el plugin ha cambiado&lt;/LI&gt;&lt;/UL&gt;Pulse en Sí para autorizar este plugin, o No para negarlo. Puede cambiarlo de nuevo en Opciones -&gt; Plugins, después reinicie.</translation>
     </message>
     <message>
         <location line="+182"/>
         <source>System time mismatch</source>
-        <translation>Desajuste de la hora del sistema</translation>
+        <translation type="unfinished">Desajuste de la hora del sistema</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
-        <translation>Aviso de desfase horario. Asegúrese de que la hora de su equipo es correcta, porque si no, las salas de chat dejarán de funcionar.</translation>
+        <translation type="unfinished">Aviso de desfase horario. Asegúrese de que la hora de su equipo es correcta, porque si no, las salas de chat dejarán de funcionar.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Internal error</source>
-        <translation>Error interno</translation>
+        <translation type="unfinished">Error interno</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Test</source>
-        <translation>Prueba</translation>
+        <translation type="unfinished">Prueba</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a test.</source>
-        <translation>Esto es una prueba.</translation>
+        <translation type="unfinished">Esto es una prueba.</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Unknown title</source>
-        <translation>Título desconocido</translation>
+        <translation type="unfinished">Título desconocido</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Encrypted message</source>
-        <translation>Mensaje cifrado</translation>
+        <translation type="unfinished">Mensaje cifrado</translation>
     </message>
     <message>
         <location line="+313"/>
         <source>Low disk space warning</source>
-        <translation>Aviso de poco espacio en disco</translation>
+        <translation type="unfinished">Aviso de poco espacio en disco</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The disk space in your</source>
-        <translation>El espacio de disco en su</translation>
+        <translation type="unfinished">El espacio de disco en su</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>directory is running low (current limit is</source>
-        <translation>directorio se está agotando (el límite actual es</translation>
+        <translation type="unfinished">directorio se está agotando (el límite actual es</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -22734,7 +22734,7 @@ p, li { white-space: pre-wrap; }
  RetroShare will now safely suspend any disk access to this directory. 
 
  Please make some free space and click Ok.</source>
-        <translation>MB). 
+        <translation type="unfinished">MB). 
 
  RetroShare suspenderá todo el acceso a esa carpeta de forma segura. 
 
@@ -22746,33 +22746,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+341"/>
         <source>Title</source>
-        <translation>Título</translation>
+        <translation type="unfinished">Título</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>UnRead</source>
-        <translation>No leído</translation>
+        <translation type="unfinished">No leído</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Date</source>
-        <translation>Fecha</translation>
+        <translation type="unfinished">Fecha</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Author</source>
-        <translation>Autor</translation>
+        <translation type="unfinished">Autor</translation>
     </message>
     <message>
         <location line="+215"/>
         <source>Information for this identity is currently missing.</source>
-        <translation>Actualmente falta la información de esta identidad.</translation>
+        <translation type="unfinished">Actualmente falta la información de esta identidad.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You have banned this ID. The message will not be
 displayed nor forwarded to your friends.</source>
-        <translation>Ha bloqueado este ID. El mensaje no se
+        <translation type="unfinished">Ha bloqueado este ID. El mensaje no se
 mostrará ni se reenviará a sus amigos.</translation>
     </message>
     <message>
@@ -22780,29 +22780,29 @@ mostrará ni se reenviará a sus amigos.</translation>
         <source>You have not set an opinion for this person,
  and your friends do not vote positively: Spam regulation 
 prevents the message to be forwarded to your friends.</source>
-        <translation>No ha establecido una opinión sobre esta persona,
+        <translation type="unfinished">No ha establecido una opinión sobre esta persona,
  y sus amigos no la votan positivamente: el control de spam 
 impide que el mensaje se reenvíe a sus amigos.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message will be forwarded to your friends.</source>
-        <translation>El mensaje será reenviado a sus amigos.</translation>
+        <translation type="unfinished">El mensaje será reenviado a sus amigos.</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>[ ... Redacted message ... ]</source>
-        <translation>[ ... Mensaje censurado ... ]</translation>
+        <translation type="unfinished">[ ... Mensaje censurado ... ]</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>[Notification]</source>
-        <translation>[Notificación]</translation>
+        <translation type="unfinished">[Notificación]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Desconocido]</translation>
+        <translation type="unfinished">[Desconocido]</translation>
     </message>
 </context>
 <context>
@@ -22810,28 +22810,28 @@ impide que el mensaje se reenvíe a sus amigos.</translation>
     <message>
         <location filename="../gui/Identity/IdentityListModel.cpp" line="+404"/>
         <source>Name</source>
-        <translation>Nombre</translation>
+        <translation type="unfinished">Nombre</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owner Id</source>
-        <translation>ID del propietario</translation>
+        <translation type="unfinished">ID del propietario</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Propietario</translation>
+        <translation type="unfinished">Propietario</translation>
     </message>
     <message>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation>
+        <translation type="unfinished">
 Esta identidad tiene una huella digital insegura y ya no está soportada (probablemente es bastante antigua).</translation>
     </message>
     <message>
@@ -22839,7 +22839,7 @@ Esta identidad tiene una huella digital insegura y ya no está soportada (probab
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation>
+        <translation type="unfinished">
 Debería dejar de usarla y crear una nueva.
 .</translation>
     </message>
@@ -22848,44 +22848,44 @@ Debería dejar de usarla y crear una nueva.
         <source>This identity is owned by you but was created in a format
 that is now deprecated. Just select &quot;edit&quot; from the context menu
 and press &quot;update&quot; in order to fix this.</source>
-        <translation>Esta identidad es suya, pero se creó en un formato
+        <translation type="unfinished">Esta identidad es suya, pero se creó en un formato
 que ya está obsoleto. Basta con elegir &quot;editar&quot; en el menú contextual
 y pulsar &quot;actualizar&quot; para corregirlo.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>This identity is owned by you</source>
-        <translation>Esta identidad es propiedad de usted</translation>
+        <translation type="unfinished">Esta identidad es propiedad de usted</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Identity owned by profile</source>
-        <translation>Identidad propiedad del perfil</translation>
+        <translation type="unfinished">Identidad propiedad del perfil</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity possibly owned by unknown profile</source>
-        <translation>Identidad posiblemente propiedad de un perfil desconocido</translation>
+        <translation type="unfinished">Identidad posiblemente propiedad de un perfil desconocido</translation>
     </message>
     <message>
         <location line="+209"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+140"/>
         <source>My own identities</source>
-        <translation>Mis propias identidades</translation>
+        <translation type="unfinished">Mis propias identidades</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My contacts</source>
-        <translation>Mis contactos</translation>
+        <translation type="unfinished">Mis contactos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>All</source>
-        <translation>Todas</translation>
+        <translation type="unfinished">Todas</translation>
     </message>
 </context>
 <context>
@@ -22893,84 +22893,84 @@ y pulsar &quot;actualizar&quot; para corregirlo.</translation>
     <message>
         <location filename="../gui/msgs/MessageModel.cpp" line="+171"/>
         <source>Date</source>
-        <translation>Fecha</translation>
+        <translation type="unfinished">Fecha</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>From</source>
-        <translation>De</translation>
+        <translation type="unfinished">De</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To</source>
-        <translation>Para</translation>
+        <translation type="unfinished">Para</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subject</source>
-        <translation>Asunto</translation>
+        <translation type="unfinished">Asunto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation>Etiquetas</translation>
+        <translation type="unfinished">Etiquetas</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Click to sort by attachments</source>
-        <translation>Haga clic para ordenar por adjuntos</translation>
+        <translation type="unfinished">Haga clic para ordenar por adjuntos</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by subject</source>
-        <translation>Haga clic para ordenar por asunto</translation>
+        <translation type="unfinished">Haga clic para ordenar por asunto</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by read status</source>
-        <translation>Haga clic para ordenar por estado de lectura</translation>
+        <translation type="unfinished">Haga clic para ordenar por estado de lectura</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by author</source>
-        <translation>Haga clic para ordenar por autor</translation>
+        <translation type="unfinished">Haga clic para ordenar por autor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by destination</source>
-        <translation>Haga clic para ordenar por destinatario</translation>
+        <translation type="unfinished">Haga clic para ordenar por destinatario</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by date</source>
-        <translation>Haga clic para ordenar por fecha</translation>
+        <translation type="unfinished">Haga clic para ordenar por fecha</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation>Haga clic para ordenar por etiquetas</translation>
+        <translation type="unfinished">Haga clic para ordenar por etiquetas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by star</source>
-        <translation>Haga clic para ordenar por estrella</translation>
+        <translation type="unfinished">Haga clic para ordenar por estrella</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by junk status</source>
-        <translation>Haga clic para ordenar por estado de basura</translation>
+        <translation type="unfinished">Haga clic para ordenar por estado de basura</translation>
     </message>
     <message>
         <location line="+351"/>
         <location line="+14"/>
         <location line="+17"/>
         <source>[Notification]</source>
-        <translation>[Notificación]</translation>
+        <translation type="unfinished">[Notificación]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Desconocido]</translation>
+        <translation type="unfinished">[Desconocido]</translation>
     </message>
 </context>
 <context>
@@ -23000,32 +23000,55 @@ y pulsar &quot;actualizar&quot; para corregirlo.</translation>
     <message>
         <location line="+11"/>
         <source>Graph View</source>
-        <translation>Vista de gráfico</translation>
+        <translation type="unfinished">Vista de gráfico</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Table View</source>
-        <translation>Vista de tabla</translation>
+        <translation type="unfinished">Vista de tabla</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Peer Name</source>
-        <translation>Nombre del vecino</translation>
+        <translation type="unfinished">Nombre del vecino</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RTT (ms)</source>
-        <translation>RTT (ms)</translation>
+        <translation type="unfinished">RTT (ms)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>ID de nodo</translation>
+        <translation type="unfinished">ID de nodo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>IP Address</source>
-        <translation>Dirección IP</translation>
+        <translation type="unfinished">Dirección IP</translation>
+    </message>
+</context>
+<context>
+    <name>SFListDelegate</name>
+    <message>
+        <location filename="../Unused/SFListDelegate.cpp" line="+42"/>
+        <source>B</source>
+        <translation type="unfinished">B</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>KB</source>
+        <translation type="unfinished">KB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB</source>
+        <translation type="unfinished">MB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>GB</source>
+        <translation type="unfinished">GB</translation>
     </message>
 </context>
 <context>
@@ -23236,7 +23259,7 @@ en la red (siempre informar de archivos disponibles)</translation>
     <message>
         <location line="+3"/>
         <source>Mark as bad</source>
-        <translation>Marcar como malo</translation>
+        <translation type="unfinished">Marcar como malo</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -23251,7 +23274,7 @@ en la red (siempre informar de archivos disponibles)</translation>
     <message>
         <location line="+164"/>
         <source>Error open RsCollection file</source>
-        <translation>Error al abrir el archivo RsCollection</translation>
+        <translation type="unfinished">Error al abrir el archivo RsCollection</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -23289,7 +23312,7 @@ en la red (siempre informar de archivos disponibles)</translation>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation>Obtenido a través de </translation>
+        <translation type="unfinished">Obtenido a través de </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23516,13 +23539,13 @@ en la red (siempre informar de archivos disponibles)</translation>
         <location line="+16"/>
         <location line="+9"/>
         <source>Connection attempt from</source>
-        <translation>Intento de conexión desde</translation>
+        <translation type="unfinished">Intento de conexión desde</translation>
     </message>
     <message>
         <location line="-9"/>
         <location line="+9"/>
         <source>Not a Retroshare user.</source>
-        <translation>No es un usuario de Retroshare.</translation>
+        <translation type="unfinished">No es un usuario de Retroshare.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -23532,22 +23555,22 @@ en la red (siempre informar de archivos disponibles)</translation>
     <message>
         <location line="+68"/>
         <source>SSL request</source>
-        <translation>Solicitud SSL</translation>
+        <translation type="unfinished">Solicitud SSL</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation>Un par desconocido</translation>
+        <translation type="unfinished">Un par desconocido</translation>
     </message>
     <message>
         <location line="-31"/>
         <source>Unknown</source>
-        <translation>Desconocido</translation>
+        <translation type="unfinished">Desconocido</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation>ID de perfil: </translation>
+        <translation type="unfinished">ID de perfil: </translation>
     </message>
     <message>
         <location line="+129"/>
@@ -23718,17 +23741,17 @@ behind a firewall or a VPN.</source>
     <message>
         <location line="+829"/>
         <source>sec</source>
-        <translation>s</translation>
+        <translation type="unfinished">s</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>local</source>
-        <translation>local</translation>
+        <translation type="unfinished">local</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>external</source>
-        <translation>externa</translation>
+        <translation type="unfinished">externa</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -23736,7 +23759,7 @@ behind a firewall or a VPN.</source>
 
 List of found external IP:
 </source>
-        <translation>
+        <translation type="unfinished">
 
 Lista de IP externas encontradas:
 </translation>
@@ -23792,23 +23815,23 @@ Lista de IP externas encontradas:
     <message>
         <location line="+8"/>
         <source>SAMv3 is running and accessible</source>
-        <translation>SAMv3 está en ejecución y accesible</translation>
+        <translation type="unfinished">SAMv3 está en ejecución y accesible</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>SAMv3 is not accessible! Is i2p running and SAM enabled?</source>
-        <translation>¡SAMv3 no está accesible! ¿Está i2p en ejecución y SAM activado?</translation>
+        <translation type="unfinished">¡SAMv3 no está accesible! ¿Está i2p en ejecución y SAM activado?</translation>
     </message>
     <message>
         <location line="+311"/>
         <source>Your key uses the following algorithms: %1 and %2</source>
-        <translation>Su clave usa los siguientes algoritmos: %1 y %2</translation>
+        <translation type="unfinished">Su clave usa los siguientes algoritmos: %1 y %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+118"/>
         <source>unkown key type</source>
-        <translation>tipo de clave desconocido</translation>
+        <translation type="unfinished">tipo de clave desconocido</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -23818,7 +23841,7 @@ Lista de IP externas encontradas:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation>RetroShare usa SAMv3 para establecer un túnel %1 en %2:%3
+        <translation type="unfinished">RetroShare usa SAMv3 para establecer un túnel %1 en %2:%3
 (id: %4)
 
 Al cambiar opciones, use los botones de abajo para reiniciar SAMv3.
@@ -23829,49 +23852,49 @@ Al cambiar opciones, use los botones de abajo para reiniciar SAMv3.
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation>Desconectado, aún no se ha establecido ninguna sesión SAM.
+        <translation type="unfinished">Desconectado, aún no se ha establecido ninguna sesión SAM.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation>SAM está intentando establecer una sesión... esto puede tardar un poco.
+        <translation type="unfinished">SAM está intentando establecer una sesión... esto puede tardar un poco.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation>¡Sesión SAM establecida! Configurando ahora una sesión de reenvío...
+        <translation type="unfinished">¡Sesión SAM establecida! Configurando ahora una sesión de reenvío...
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation>En línea, SAM funciona como se esperaba
+        <translation type="unfinished">En línea, SAM funciona como se esperaba
 </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation>Su clave usa %1 para firmar y %2 para cifrar</translation>
+        <translation type="unfinished">Su clave usa %1 para firmar y %2 para cifrar</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>stop SAM tunnel first to generate a new key</source>
-        <translation>detenga primero el túnel SAM para generar una nueva clave</translation>
+        <translation type="unfinished">detenga primero el túnel SAM para generar una nueva clave</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to load a key</source>
-        <translation>detenga primero el túnel SAM para cargar una clave</translation>
+        <translation type="unfinished">detenga primero el túnel SAM para cargar una clave</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to disable SAM</source>
-        <translation>detenga primero el túnel SAM para desactivar SAM</translation>
+        <translation type="unfinished">detenga primero el túnel SAM para desactivar SAM</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -23957,7 +23980,7 @@ Estos valores no tienen en cuenta los Relays.</translation>
     <message>
         <location line="+127"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure aquí su proxy SOCKS de Tor e I2P. Le permitirá también conectarse &lt;/p&gt;&lt;p&gt;a nodos ocultos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure aquí su proxy SOCKS de Tor e I2P. Le permitirá también conectarse &lt;/p&gt;&lt;p&gt;a nodos ocultos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -24101,27 +24124,27 @@ Si tienes problemas conectando a través de Tor, comprueba sus logs.</translatio
     <message>
         <location line="+32"/>
         <source>Automatic I2P</source>
-        <translation>I2P automático</translation>
+        <translation type="unfinished">I2P automático</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable I2P SAMv3 - changing this requires a restart to fully take effect</source>
-        <translation>Activar I2P SAMv3 - el cambio requiere reiniciar para que tenga efecto completo</translation>
+        <translation type="unfinished">Activar I2P SAMv3 - el cambio requiere reiniciar para que tenga efecto completo</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>I2P Simple Anonymous Messaging</source>
-        <translation>I2P Simple Anonymous Messaging</translation>
+        <translation type="unfinished">I2P Simple Anonymous Messaging</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>SAM accessible</source>
-        <translation>SAM accesible</translation>
+        <translation type="unfinished">SAM accesible</translation>
     </message>
     <message>
         <location line="+350"/>
         <source>SAM status</source>
-        <translation>Estado de SAM</translation>
+        <translation type="unfinished">Estado de SAM</translation>
     </message>
     <message>
         <location line="+301"/>
@@ -24308,13 +24331,13 @@ Si tienes problemas conectando a través de Tor, comprueba sus logs.</translatio
     <message>
         <location line="-43"/>
         <source>Allow RetroShare to ask my ip to these DNS servers:</source>
-        <translation>Permitir a RetroShare preguntar mi IP a estos servidores DNS:</translation>
+        <translation type="unfinished">Permitir a RetroShare preguntar mi IP a estos servidores DNS:</translation>
     </message>
     <message>
         <location line="+16"/>
         <location filename="../gui/settings/ServerPage.cpp" line="+819"/>
         <source>List of OpenDns servers used.</source>
-        <translation>Lista de servidores OpenDns usados.</translation>
+        <translation type="unfinished">Lista de servidores OpenDns usados.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -24548,7 +24571,7 @@ Si tienes problemas conectando a través de Tor, comprueba sus logs.</translatio
     <message>
         <location filename="../gui/settings/settings.ui" line="+14"/>
         <source>Options</source>
-        <translation>Opciones</translation>
+        <translation type="unfinished">Opciones</translation>
     </message>
 </context>
 <context>
@@ -24768,12 +24791,12 @@ Seleccione los amigos con los que quiere compartir su canal.</translation>
     <message>
         <location line="+8"/>
         <source>Show only files and folders that have been successfully uploaded to other peers</source>
-        <translation>Mostrar solo los archivos y carpetas que se han subido correctamente a otros vecinos</translation>
+        <translation type="unfinished">Mostrar solo los archivos y carpetas que se han subido correctamente a otros vecinos</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popular files</source>
-        <translation>Archivos populares</translation>
+        <translation type="unfinished">Archivos populares</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -24798,7 +24821,7 @@ Seleccione los amigos con los que quiere compartir su canal.</translation>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fuerza la nueva comprobación de todas las carpetas compartidas. Mientras que la comprobación automática de archivos solo tiene en cuenta los archivos nuevos/eliminados por motivos de eficiencia, este botón fuerza un nuevo análisis de todos los archivos, recalculando posiblemente el hash de archivos existentes que hayan cambiado. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fuerza la nueva comprobación de todas las carpetas compartidas. Mientras que la comprobación automática de archivos solo tiene en cuenta los archivos nuevos/eliminados por motivos de eficiencia, este botón fuerza un nuevo análisis de todos los archivos, recalculando posiblemente el hash de archivos existentes que hayan cambiado. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24854,7 +24877,7 @@ Seleccione los amigos con los que quiere compartir su canal.</translation>
     <message>
         <location line="-3"/>
         <source>Stop sharing this file</source>
-        <translation>Dejar de compartir este archivo</translation>
+        <translation type="unfinished">Dejar de compartir este archivo</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -24879,7 +24902,7 @@ Seleccione los amigos con los que quiere compartir su canal.</translation>
     <message>
         <location line="+516"/>
         <source>More than %1 results...</source>
-        <translation>Más de %1 resultados...</translation>
+        <translation type="unfinished">Más de %1 resultados...</translation>
     </message>
     <message>
         <location line="+265"/>
@@ -24894,17 +24917,17 @@ Seleccione los amigos con los que quiere compartir su canal.</translation>
     <message>
         <location line="+74"/>
         <source>Warning: You reach max (%1) files in flat list. No more will be added.</source>
-        <translation>Advertencia: ha alcanzado el máximo de archivos (%1) en la lista plana. No se añadirán más.</translation>
+        <translation type="unfinished">Advertencia: ha alcanzado el máximo de archivos (%1) en la lista plana. No se añadirán más.</translation>
     </message>
     <message>
         <location line="-384"/>
         <source>No result.</source>
-        <translation>Sin resultados.</translation>
+        <translation type="unfinished">Sin resultados.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>Se encontraron %1 resultados.</translation>
+        <translation type="unfinished">Se encontraron %1 resultados.</translation>
     </message>
 </context>
 <context>
@@ -25064,7 +25087,7 @@ Las identidades/lugares actuales no se modificarán.</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -25099,7 +25122,7 @@ p, li { white-space: pre-wrap; }
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>La contraseña de su certificado SSL (su nodo) se guardará cifrada en el llavero de su escritorio. 
+        <translation type="unfinished">La contraseña de su certificado SSL (su nodo) se guardará cifrada en el llavero de su escritorio. 
 
  Su contraseña PGP no se guardará.
 
@@ -25137,84 +25160,84 @@ Esta elección puede revertirse en la configuración.</translation>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.ui" line="+521"/>
         <source>Statistics</source>
-        <translation>Estadísticas</translation>
+        <translation type="unfinished">Estadísticas</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Now</source>
-        <translation>Ahora</translation>
+        <translation type="unfinished">Ahora</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Transfer</source>
-        <translation>Transferencia</translation>
+        <translation type="unfinished">Transferencia</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session UL:DL Ratio:</source>
-        <translation>Proporción subida:bajada de la sesión:</translation>
+        <translation type="unfinished">Proporción subida:bajada de la sesión:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Cumulative UL:DL Ratio</source>
-        <translation>Proporción subida:bajada acumulada</translation>
+        <translation type="unfinished">Proporción subida:bajada acumulada</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download</source>
-        <translation>Descargar</translation>
+        <translation type="unfinished">Descargar</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session:</source>
-        <translation>Sesión:</translation>
+        <translation type="unfinished">Sesión:</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+28"/>
         <source>Downloaded:</source>
-        <translation>Descargado:</translation>
+        <translation type="unfinished">Descargado:</translation>
     </message>
     <message>
         <location line="-20"/>
         <location line="+28"/>
         <source>Count of Downloads:</source>
-        <translation>Número de descargas:</translation>
+        <translation type="unfinished">Número de descargas:</translation>
     </message>
     <message>
         <location line="-19"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Overall</source>
-        <translation>Total</translation>
+        <translation type="unfinished">Total</translation>
     </message>
     <message>
         <location line="-107"/>
         <source>Upload</source>
-        <translation>Subida</translation>
+        <translation type="unfinished">Subida</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Session</source>
-        <translation>Sesión</translation>
+        <translation type="unfinished">Sesión</translation>
     </message>
     <message>
         <location line="-125"/>
         <source>Uploaded:</source>
-        <translation>Subido:</translation>
+        <translation type="unfinished">Subido:</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+28"/>
         <source>Count of Uploads:</source>
-        <translation>Número de subidas:</translation>
+        <translation type="unfinished">Número de subidas:</translation>
     </message>
     <message>
         <location line="-8"/>
         <source>Uploaded</source>
-        <translation>Subido</translation>
+        <translation type="unfinished">Subido</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -25222,116 +25245,116 @@ Esta elección puede revertirse en la configuración.</translation>
         <location line="+28"/>
         <location line="+105"/>
         <source>Connections:</source>
-        <translation>Conexiones:</translation>
+        <translation type="unfinished">Conexiones:</translation>
     </message>
     <message>
         <location line="-125"/>
         <location line="+28"/>
         <location line="+105"/>
         <source>Peers:</source>
-        <translation>Vecinos:</translation>
+        <translation type="unfinished">Vecinos:</translation>
     </message>
     <message>
         <location line="-95"/>
         <source>Time Statistics</source>
-        <translation>Estadísticas de tiempo</translation>
+        <translation type="unfinished">Estadísticas de tiempo</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+28"/>
         <source>Uptime</source>
-        <translation>Tiempo activo</translation>
+        <translation type="unfinished">Tiempo activo</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Since:</source>
-        <translation>Desde:</translation>
+        <translation type="unfinished">Desde:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cumulative</source>
-        <translation>Acumulado</translation>
+        <translation type="unfinished">Acumulado</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Records</source>
-        <translation>Récords</translation>
+        <translation type="unfinished">Récords</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Uploadspeed:</source>
-        <translation>Velocidad de subida:</translation>
+        <translation type="unfinished">Velocidad de subida:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Downloadspeed:</source>
-        <translation>Velocidad de descarga:</translation>
+        <translation type="unfinished">Velocidad de descarga:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Uptime:</source>
-        <translation>Tiempo activo:</translation>
+        <translation type="unfinished">Tiempo activo:</translation>
     </message>
     <message>
         <location line="+70"/>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="+252"/>
         <source>Show Settings</source>
-        <translation>Mostrar ajustes</translation>
+        <translation type="unfinished">Mostrar ajustes</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Reset</source>
-        <translation>Restablecer</translation>
+        <translation type="unfinished">Restablecer</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Receive Rate</source>
-        <translation>Velocidad de recepción</translation>
+        <translation type="unfinished">Velocidad de recepción</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Send Rate</source>
-        <translation>Velocidad de envío</translation>
+        <translation type="unfinished">Velocidad de envío</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Always On Top</source>
-        <translation>Siempre visible</translation>
+        <translation type="unfinished">Siempre visible</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>100</source>
-        <translation>100</translation>
+        <translation type="unfinished">100</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>% Opaque</source>
-        <translation>% opaco</translation>
+        <translation type="unfinished">% opaco</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Changes the transparency of the Bandwidth Graph</source>
-        <translation>Cambia la transparencia de la gráfica de tráfico de red</translation>
+        <translation type="unfinished">Cambia la transparencia de la gráfica de tráfico de red</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Save</source>
-        <translation>Guardar</translation>
+        <translation type="unfinished">Guardar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Cancelar</translation>
+        <translation type="unfinished">Cancelar</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="-135"/>
         <source>%1 days</source>
-        <translation>%1 días</translation>
+        <translation type="unfinished">%1 días</translation>
     </message>
     <message>
         <location line="+131"/>
         <source>Hide Settings</source>
-        <translation>Ocultar ajustes</translation>
+        <translation type="unfinished">Ocultar ajustes</translation>
     </message>
 </context>
 <context>
@@ -25410,7 +25433,7 @@ Esta elección puede revertirse en la configuración.</translation>
     <message>
         <location line="+3"/>
         <source>Identities</source>
-        <translation>Identidades</translation>
+        <translation type="unfinished">Identidades</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25822,53 +25845,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/TLSItem.ui" line="+136"/>
         <source>Incoming IP:</source>
-        <translation>IP entrante:</translation>
+        <translation type="unfinished">IP entrante:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>iplabel</source>
-        <translation>iplabel</translation>
+        <translation type="unfinished">iplabel</translation>
     </message>
     <message>
         <location line="+45"/>
         <location filename="../gui/feeds/TLSItem.cpp" line="+119"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Este elemento registra los intentos de conexión que no proceden de instancias de Retroshare. La mayoría se deben a bots que rastrean internet en busca de puertos TLS abiertos. Retroshare los rechaza enseguida porque no presentan certificados válidos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Este elemento registra los intentos de conexión que no proceden de instancias de Retroshare. La mayoría se deben a bots que rastrean internet en busca de puertos TLS abiertos. Retroshare los rechaza enseguida porque no presentan certificados válidos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Non-Retroshare connection attempt (TLS)</source>
-        <translation>Intento de conexión no de Retroshare (TLS)</translation>
+        <translation type="unfinished">Intento de conexión no de Retroshare (TLS)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Origin IP Address</source>
-        <translation>Dirección IP de origen</translation>
+        <translation type="unfinished">Dirección IP de origen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Time</source>
-        <translation>Hora</translation>
+        <translation type="unfinished">Hora</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Write Message</source>
-        <translation>Escribir mensaje</translation>
+        <translation type="unfinished">Escribir mensaje</translation>
     </message>
     <message>
         <location filename="../gui/feeds/TLSItem.cpp" line="-6"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
 </context>
 <context>
@@ -25963,17 +25986,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Hidden service address:</source>
-        <translation>Dirección del servicio oculto:</translation>
+        <translation type="unfinished">Dirección del servicio oculto:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tor bootstrap status:</source>
-        <translation>Estado de arranque de Tor:</translation>
+        <translation type="unfinished">Estado de arranque de Tor:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.ui" line="+13"/>
         <source>Hidden address:</source>
-        <translation>Dirección oculta:</translation>
+        <translation type="unfinished">Dirección oculta:</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+10"/>
@@ -25992,47 +26015,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../TorControl/TorControlWindow.cpp" line="-13"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation type="unfinished">Error</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not connected</source>
-        <translation>No conectado</translation>
+        <translation type="unfinished">No conectado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Connecting</source>
-        <translation>Conectando</translation>
+        <translation type="unfinished">Conectando</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Socket connected</source>
-        <translation>Socket conectado</translation>
+        <translation type="unfinished">Socket conectado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticating</source>
-        <translation>Autenticando</translation>
+        <translation type="unfinished">Autenticando</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticated</source>
-        <translation>Autenticado</translation>
+        <translation type="unfinished">Autenticado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hidden service ready</source>
-        <translation>Servicio oculto listo</translation>
+        <translation type="unfinished">Servicio oculto listo</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation>Tor desconectado</translation>
+        <translation type="unfinished">Tor desconectado</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tor ready</source>
-        <translation>Tor listo</translation>
+        <translation type="unfinished">Tor listo</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
@@ -26057,7 +26080,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Esta versión de Retroshare usa Tor para conectarse a sus nodos de confianza.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Esta versión de Retroshare usa Tor para conectarse a sus nodos de confianza.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -26078,27 +26101,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-28"/>
         <source>Tor proxy is OK</source>
-        <translation>El proxy Tor funciona</translation>
+        <translation type="unfinished">El proxy Tor funciona</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor proxy is not available</source>
-        <translation>El proxy Tor no está disponible</translation>
+        <translation type="unfinished">El proxy Tor no está disponible</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished">I2P</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>i2p proxy is OK</source>
-        <translation>El proxy i2p funciona</translation>
+        <translation type="unfinished">El proxy i2p funciona</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>i2p proxy is not available</source>
-        <translation>El proxy i2p no está disponible</translation>
+        <translation type="unfinished">El proxy i2p no está disponible</translation>
     </message>
 </context>
 <context>
@@ -26127,12 +26150,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-35"/>
         <source>Directories</source>
-        <translation>Carpetas</translation>
+        <translation type="unfinished">Carpetas</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Configure shared directories</source>
-        <translation>Configurar carpetas compartidas</translation>
+        <translation type="unfinished">Configurar carpetas compartidas</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -26142,7 +26165,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare analizará rápidamente las carpetas compartidas en busca de archivos nuevos/eliminados. Por motivos de eficiencia, no detectará cambios en los archivos existentes. Sin embargo, es posible forzar un nuevo análisis completo de toda la jerarquía, incluidos los archivos posiblemente modificados, usando el botón &amp;quot;comprobar archivos&amp;quot; de la pestaña de archivos compartidos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare analizará rápidamente las carpetas compartidas en busca de archivos nuevos/eliminados. Por motivos de eficiencia, no detectará cambios en los archivos existentes. Sin embargo, es posible forzar un nuevo análisis completo de toda la jerarquía, incluidos los archivos posiblemente modificados, usando el botón &amp;quot;comprobar archivos&amp;quot; de la pestaña de archivos compartidos.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26213,12 +26236,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;ADVERTENCIA&lt;/span&gt;: algunas colecciones pueden contener muchos archivos.&lt;/p&gt;&lt;p&gt;Con esta opción no puede comprobar el contenido de la colección antes de descargarla.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;ADVERTENCIA&lt;/span&gt;: algunas colecciones pueden contener muchos archivos.&lt;/p&gt;&lt;p&gt;Con esta opción no puede comprobar el contenido de la colección antes de descargarla.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
-        <translation>Descargar automáticamente el contenido de los archivos RsCollection (no recomendado)</translation>
+        <translation type="unfinished">Descargar automáticamente el contenido de los archivos RsCollection (no recomendado)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26228,27 +26251,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>Upload Statistics</source>
-        <translation>Estadísticas de subida</translation>
+        <translation type="unfinished">Estadísticas de subida</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Keep upload statistics for:</source>
-        <translation>Conservar estadísticas de subida durante:</translation>
+        <translation type="unfinished">Conservar estadísticas de subida durante:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation> días (0 = siempre)</translation>
+        <translation type="unfinished"> días (0 = siempre)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Las estadísticas de subida más antiguas que este número de días se eliminarán. Ponga 0 para conservarlas siempre.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Las estadísticas de subida más antiguas que este número de días se eliminarán. Ponga 0 para conservarlas siempre.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Clear upload statistics</source>
-        <translation>Borrar estadísticas de subida</translation>
+        <translation type="unfinished">Borrar estadísticas de subida</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -26261,7 +26284,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -26274,7 +26297,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Minimum font size for Shared Files</source>
-        <translation>Tamaño mínimo de fuente para archivos compartidos</translation>
+        <translation type="unfinished">Tamaño mínimo de fuente para archivos compartidos</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -26299,7 +26322,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=&quot; font-weight:600;&quot;&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;hace que la transferencia solicite bloques de 1 MB en orden creciente, facilitando la vista previa durante la descarga. &lt;span style=&quot; font-weight:600;&quot;&gt;Aleatorio&lt;/span&gt; es puramente aleatorio y favorece el comportamiento de enjambre (aunque no se recomienda en sistemas Windows). &lt;span style=&quot; font-weight:600;&quot;&gt;Progresivo&lt;/span&gt; es un buen compromiso: selecciona el siguiente bloque al azar a menos de 50 MB del final del archivo parcial. Esto permite cierta aleatoriedad evitando largos tiempos de inicialización de archivos vacíos grandes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;hace que la transferencia solicite bloques de 1 MB en orden creciente, facilitando la vista previa durante la descarga. &lt;span style=&quot; font-weight:600;&quot;&gt;Aleatorio&lt;/span&gt; es puramente aleatorio y favorece el comportamiento de enjambre (aunque no se recomienda en sistemas Windows). &lt;span style=&quot; font-weight:600;&quot;&gt;Progresivo&lt;/span&gt; es un buen compromiso: selecciona el siguiente bloque al azar a menos de 50 MB del final del archivo parcial. Esto permite cierta aleatoriedad evitando largos tiempos de inicialización de archivos vacíos grandes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26344,7 +26367,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation>Confiar en los nodos amigos para los archivos bloqueados</translation>
+        <translation type="unfinished">Confiar en los nodos amigos para los archivos bloqueados</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -26364,12 +26387,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"/>
         <source>Warning</source>
-        <translation>Advertencia</translation>
+        <translation type="unfinished">Advertencia</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation>En sistemas Windows, escribir aleatoriamente en medio de archivos vacíos grandes puede bloquear el programa durante varios segundos. ¿Quiere usar esta opción de todos modos (si no, use &quot;progresivo&quot;)?</translation>
+        <translation type="unfinished">En sistemas Windows, escribir aleatoriamente en medio de archivos vacíos grandes puede bloquear el programa durante varios segundos. ¿Quiere usar esta opción de todos modos (si no, use &quot;progresivo&quot;)?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26379,7 +26402,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. Have you got the right to write on it?</source>
-        <translation>Entrada no válida. ¿Tiene permiso para escribir en ella?</translation>
+        <translation type="unfinished">Entrada no válida. ¿Tiene permiso para escribir en ella?</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -26389,7 +26412,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. It can&apos;t be an already shared directory.</source>
-        <translation>Entrada no válida. No puede ser una carpeta ya compartida.</translation>
+        <translation type="unfinished">Entrada no válida. No puede ser una carpeta ya compartida.</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.h" line="+42"/>
@@ -26407,22 +26430,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>You have %1 completed transfers</source>
-        <translation>Tiene %1 transferencias completadas</translation>
+        <translation type="unfinished">Tiene %1 transferencias completadas</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 completed transfer</source>
-        <translation>Tiene %1 transferencia completada</translation>
+        <translation type="unfinished">Tiene %1 transferencia completada</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 completed transfers</source>
-        <translation>%1 transferencias completadas</translation>
+        <translation type="unfinished">%1 transferencias completadas</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 completed transfer</source>
-        <translation>%1 transferencia completada</translation>
+        <translation type="unfinished">%1 transferencia completada</translation>
     </message>
 </context>
 <context>
@@ -26728,12 +26751,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+28"/>
         <source>Warning</source>
-        <translation>Advertencia</translation>
+        <translation type="unfinished">Advertencia</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway?</source>
-        <translation>En sistemas Windows, escribir en medio de archivos vacíos grandes puede bloquear el programa durante varios segundos. ¿Quiere usar esta opción de todos modos?</translation>
+        <translation type="unfinished">En sistemas Windows, escribir en medio de archivos vacíos grandes puede bloquear el programa durante varios segundos. ¿Quiere usar esta opción de todos modos?</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -26753,7 +26776,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+237"/>
         <source>Error openning collection file</source>
-        <translation>Error al abrir el archivo de colección</translation>
+        <translation type="unfinished">Error al abrir el archivo de colección</translation>
     </message>
     <message>
         <location line="-1574"/>
@@ -26859,18 +26882,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Peer</source>
-        <translation>Par</translation>
+        <translation type="unfinished">Par</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>Show Peer Column</source>
-        <translation>Mostrar columna Par</translation>
+        <translation type="unfinished">Mostrar columna Par</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Transferred Column</source>
-        <translation>Mostrar columna Transferido</translation>
+        <translation type="unfinished">Mostrar columna Transferido</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -26880,7 +26903,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Show Progress Column</source>
-        <translation>Mostrar columna Progreso</translation>
+        <translation type="unfinished">Mostrar columna Progreso</translation>
     </message>
     <message>
         <location line="+378"/>
@@ -26931,7 +26954,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Transferencia de archivos&lt;/h1&gt;&lt;p&gt;Retroshare ofrece dos formas de transferir archivos: transferencias    directas desde sus amigos y transferencias anónimas a distancia    mediante túneles. Además, la transferencia de archivos es multifuente y    permite el enjambre (puede ser fuente mientras descarga)&lt;/p&gt;&lt;p&gt;Puede compartir archivos usando el    icono &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   de la barra lateral izquierda. Estos archivos aparecerán en    la pestaña Mis archivos. Puede decidir para cada grupo de amigos si   pueden o no ver estos archivos en su pestaña Archivos de amigos&lt;/p&gt;&lt;p&gt;La pestaña de búsqueda muestra archivos de las listas de archivos de sus amigos   y archivos a distancia accesibles de forma anónima mediante el    sistema de túneles de múltiples saltos.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Transferencia de archivos&lt;/h1&gt;&lt;p&gt;Retroshare ofrece dos formas de transferir archivos: transferencias    directas desde sus amigos y transferencias anónimas a distancia    mediante túneles. Además, la transferencia de archivos es multifuente y    permite el enjambre (puede ser fuente mientras descarga)&lt;/p&gt;&lt;p&gt;Puede compartir archivos usando el    icono &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   de la barra lateral izquierda. Estos archivos aparecerán en    la pestaña Mis archivos. Puede decidir para cada grupo de amigos si   pueden o no ver estos archivos en su pestaña Archivos de amigos&lt;/p&gt;&lt;p&gt;La pestaña de búsqueda muestra archivos de las listas de archivos de sus amigos   y archivos a distancia accesibles de forma anónima mediante el    sistema de túneles de múltiples saltos.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -26977,12 +27000,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1635"/>
         <source>Show Empty</source>
-        <translation>Mostrar vacías</translation>
+        <translation type="unfinished">Mostrar vacías</translation>
     </message>
     <message>
         <location line="+1523"/>
         <source>Temporary shared files</source>
-        <translation>Archivos compartidos temporalmente</translation>
+        <translation type="unfinished">Archivos compartidos temporalmente</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -27055,7 +27078,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Subido</translation>
+        <translation type="unfinished">Subido</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27078,84 +27101,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TrustView.ui" line="+33"/>
         <source>Zoom :</source>
-        <translation>Zoom :</translation>
+        <translation type="unfinished">Zoom :</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Update</source>
-        <translation>Actualizar</translation>
+        <translation type="unfinished">Actualizar</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../gui/TrustView.cpp" line="+243"/>
         <source>Showing: whole network</source>
-        <translation>Mostrando: toda la red</translation>
+        <translation type="unfinished">Mostrando: toda la red</translation>
     </message>
     <message>
         <location filename="../gui/TrustView.cpp" line="-212"/>
         <source>This table normally auto-updates every 10 seconds.</source>
-        <translation>Esta tabla normalmente se actualiza sola cada 10 segundos.</translation>
+        <translation type="unfinished">Esta tabla normalmente se actualiza sola cada 10 segundos.</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>Self</source>
-        <translation>Yo</translation>
+        <translation type="unfinished">Yo</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Trust</source>
-        <translation>Confianza</translation>
+        <translation type="unfinished">Confianza</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>is authenticated (one way) by</source>
-        <translation>está autenticado (en un sentido) por</translation>
+        <translation type="unfinished">está autenticado (en un sentido) por</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Half</source>
-        <translation>Media</translation>
+        <translation type="unfinished">Media</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>authenticated himself</source>
-        <translation>se autenticó a sí mismo</translation>
+        <translation type="unfinished">se autenticó a sí mismo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>and</source>
-        <translation>y</translation>
+        <translation type="unfinished">y</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated each other</source>
-        <translation>se autenticaron mutuamente</translation>
+        <translation type="unfinished">se autenticaron mutuamente</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full</source>
-        <translation>Completa</translation>
+        <translation type="unfinished">Completa</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>is authenticated by</source>
-        <translation>está autenticado por</translation>
+        <translation type="unfinished">está autenticado por</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+3"/>
         <source>peers, including him(her)self.</source>
-        <translation>vecinos, incluido él/ella mismo/a.</translation>
+        <translation type="unfinished">vecinos, incluido él/ella mismo/a.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated</source>
-        <translation>autenticado</translation>
+        <translation type="unfinished">autenticado</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Showing: peers connected to</source>
-        <translation>Mostrando: vecinos conectados a</translation>
+        <translation type="unfinished">Mostrando: vecinos conectados a</translation>
     </message>
 </context>
 <context>
@@ -27164,42 +27187,42 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/statistics/TunnelStatisticsDialog.cpp" line="+119"/>
         <location line="+19"/>
         <source>Unknown Peer</source>
-        <translation>Par desconocido</translation>
+        <translation type="unfinished">Par desconocido</translation>
     </message>
     <message>
         <location filename="../gui/statistics/TunnelStatisticsDialog.ui" line="+14"/>
         <source>Tunnel Statistics</source>
-        <translation>Estadísticas de túneles</translation>
+        <translation type="unfinished">Estadísticas de túneles</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Tunnel ID</source>
-        <translation>ID del túnel</translation>
+        <translation type="unfinished">ID del túnel</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>From</source>
-        <translation>De</translation>
+        <translation type="unfinished">De</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>To</source>
-        <translation>A</translation>
+        <translation type="unfinished">A</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Estado</translation>
+        <translation type="unfinished">Estado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total sent</source>
-        <translation>Total enviado</translation>
+        <translation type="unfinished">Total enviado</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total received</source>
-        <translation>Total recibido</translation>
+        <translation type="unfinished">Total recibido</translation>
     </message>
 </context>
 <context>
@@ -27230,7 +27253,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-50"/>
         <source>last 50 received TRs out of %1</source>
-        <translation>últimas 50 TR recibidas de %1</translation>
+        <translation type="unfinished">últimas 50 TR recibidas de %1</translation>
     </message>
 </context>
 <context>
@@ -27243,53 +27266,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Requests</source>
-        <translation>Peticiones</translation>
+        <translation type="unfinished">Peticiones</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Request ID</source>
-        <translation>ID de petición</translation>
+        <translation type="unfinished">ID de petición</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+56"/>
         <source>From</source>
-        <translation>De</translation>
+        <translation type="unfinished">De</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Time</source>
-        <translation>Hora</translation>
+        <translation type="unfinished">Hora</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>String</source>
-        <translation>Cadena</translation>
+        <translation type="unfinished">Cadena</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Tunnels</source>
-        <translation>Túneles</translation>
+        <translation type="unfinished">Túneles</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Hashes \ Tunnel ID</source>
-        <translation>Hashes \ ID del túnel</translation>
+        <translation type="unfinished">Hashes \ ID del túnel</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Speed</source>
-        <translation>Velocidad</translation>
+        <translation type="unfinished">Velocidad</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Transfer</source>
-        <translation>Última transferencia</translation>
+        <translation type="unfinished">Última transferencia</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>To</source>
-        <translation>A</translation>
+        <translation type="unfinished">A</translation>
     </message>
 </context>
 <context>
@@ -27317,7 +27340,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>File transfer tunnels</source>
-        <translation>Túneles de transferencia de archivos</translation>
+        <translation type="unfinished">Túneles de transferencia de archivos</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27327,7 +27350,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1"/>
         <source>GXS sync tunnels</source>
-        <translation>Túneles de sincronización GXS</translation>
+        <translation type="unfinished">Túneles de sincronización GXS</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -27519,7 +27542,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Status:</source>
-        <translation>Estado:</translation>
+        <translation type="unfinished">Estado:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -27529,32 +27552,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation>Contraseña:</translation>
+        <translation type="unfinished">Contraseña:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Web interface directory:</source>
-        <translation>Carpeta de la interfaz web:</translation>
+        <translation type="unfinished">Carpeta de la interfaz web:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seleccione la carpeta de los archivos de la interfaz web (avanzado)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seleccione la carpeta de los archivos de la interfaz web (avanzado)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Apply settings</source>
-        <translation>Aplicar ajustes</translation>
+        <translation type="unfinished">Aplicar ajustes</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Start web browser</source>
-        <translation>Iniciar navegador web</translation>
+        <translation type="unfinished">Iniciar navegador web</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nota: estos ajustes no afectan a retroshare-service, que tiene una opción de línea de comandos para activar la interfaz web y seleccionar el puerto de escucha.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Nota: estos ajustes no afectan a retroshare-service, que tiene una opción de línea de comandos para activar la interfaz web y seleccionar el puerto de escucha.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-28"/>
@@ -27564,17 +27587,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/WebuiPage.cpp" line="+76"/>
         <source>Please select the directory were to find retroshare webinterface files</source>
-        <translation>Seleccione la carpeta donde se encuentran los archivos de la interfaz web de retroshare</translation>
+        <translation type="unfinished">Seleccione la carpeta donde se encuentran los archivos de la interfaz web de retroshare</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Missing passphrase</source>
-        <translation>Falta la frase de contraseña</translation>
+        <translation type="unfinished">Falta la frase de contraseña</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation>Establezca una frase de contraseña para proteger el acceso a la interfaz WEB.</translation>
+        <translation type="unfinished">Establezca una frase de contraseña para proteger el acceso a la interfaz WEB.</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -27773,12 +27796,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+84"/>
         <source>Page</source>
-        <translation>Página</translation>
+        <translation type="unfinished">Página</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Comments</source>
-        <translation>Comentarios</translation>
+        <translation type="unfinished">Comentarios</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -27808,27 +27831,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Create Group</source>
-        <translation>Crear grupo</translation>
+        <translation type="unfinished">Crear grupo</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>Mark as read</source>
-        <translation>Marcar como leído</translation>
+        <translation type="unfinished">Marcar como leído</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mark as unread</source>
-        <translation>Marcar como no leído</translation>
+        <translation type="unfinished">Marcar como no leído</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Show Page Id</source>
-        <translation>Mostrar ID de página</translation>
+        <translation type="unfinished">Mostrar ID de página</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Show Orig Id</source>
-        <translation>Mostrar ID original</translation>
+        <translation type="unfinished">Mostrar ID original</translation>
     </message>
     <message>
         <location line="+431"/>
@@ -27853,7 +27876,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -27876,7 +27899,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Merge for Republish</source>
-        <translation>Fusionar para volver a publicar</translation>
+        <translation type="unfinished">Fusionar para volver a publicar</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -27926,7 +27949,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+37"/>
         <source>History</source>
-        <translation>Historial</translation>
+        <translation type="unfinished">Historial</translation>
     </message>
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+437"/>
@@ -27964,24 +27987,24 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-978"/>
         <source>Merge Error</source>
-        <translation>Error de fusión</translation>
+        <translation type="unfinished">Error de fusión</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please select at least one edit to merge.</source>
-        <translation>Seleccione al menos una edición para fusionar.</translation>
+        <translation type="unfinished">Seleccione al menos una edición para fusionar.</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+923"/>
         <source>Merge Failed</source>
-        <translation>La fusión ha fallado</translation>
+        <translation type="unfinished">La fusión ha fallado</translation>
     </message>
     <message>
         <location line="-922"/>
         <location line="+923"/>
         <source>Could not fetch content from selected edits.</source>
-        <translation>No se pudo obtener el contenido de las ediciones seleccionadas.</translation>
+        <translation type="unfinished">No se pudo obtener el contenido de las ediciones seleccionadas.</translation>
     </message>
     <message>
         <location line="-642"/>
@@ -28013,47 +28036,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Error loading wiki group</source>
-        <translation>Error al cargar el grupo wiki</translation>
+        <translation type="unfinished">Error al cargar el grupo wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki group data could not be loaded.
 Please try again later.</source>
-        <translation>No se pudieron cargar los datos del grupo wiki.
+        <translation type="unfinished">No se pudieron cargar los datos del grupo wiki.
 Inténtelo de nuevo más tarde.</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Error loading wiki page</source>
-        <translation>Error al cargar la página wiki</translation>
+        <translation type="unfinished">Error al cargar la página wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki page data could not be loaded.
 Please try again later.</source>
-        <translation>No se pudieron cargar los datos de la página wiki.
+        <translation type="unfinished">No se pudieron cargar los datos de la página wiki.
 Inténtelo de nuevo más tarde.</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>History loading failed</source>
-        <translation>Fallo al cargar el historial</translation>
+        <translation type="unfinished">Fallo al cargar el historial</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unable to load the wiki page history. Please check your connection and try again.</source>
-        <translation>No se puede cargar el historial de la página wiki. Compruebe su conexión e inténtelo de nuevo.</translation>
+        <translation type="unfinished">No se puede cargar el historial de la página wiki. Compruebe su conexión e inténtelo de nuevo.</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>Error loading wiki history</source>
-        <translation>Error al cargar el historial de la wiki</translation>
+        <translation type="unfinished">Error al cargar el historial de la wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki edit history could not be loaded.
 Please try again later.</source>
-        <translation>No se pudo cargar el historial de ediciones de la wiki.
+        <translation type="unfinished">No se pudo cargar el historial de ediciones de la wiki.
 Inténtelo de nuevo más tarde.</translation>
     </message>
     <message>
@@ -28061,37 +28084,37 @@ Inténtelo de nuevo más tarde.</translation>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation>&lt;!-- CONTENIDO FUSIONADO DE VARIAS EDICIONES --&gt;
+        <translation type="unfinished">&lt;!-- CONTENIDO FUSIONADO DE VARIAS EDICIONES --&gt;
 
 </translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Unknown date</source>
-        <translation>Fecha desconocida</translation>
+        <translation type="unfinished">Fecha desconocida</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation>&lt;!-- Edición de %1 el %2 --&gt;
+        <translation type="unfinished">&lt;!-- Edición de %1 el %2 --&gt;
 </translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Merge Complete</source>
-        <translation>Fusión completada</translation>
+        <translation type="unfinished">Fusión completada</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Content from %1 edit(s) has been merged. Review and submit.</source>
-        <translation>Se ha fusionado el contenido de %1 edición(es). Revise y envíe.</translation>
+        <translation type="unfinished">Se ha fusionado el contenido de %1 edición(es). Revise y envíe.</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+14"/>
         <source>Unknown author</source>
-        <translation>Autor desconocido</translation>
+        <translation type="unfinished">Autor desconocido</translation>
     </message>
 </context>
 <context>
@@ -28124,27 +28147,27 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location line="+9"/>
         <source>Moderators</source>
-        <translation>Moderadores</translation>
+        <translation type="unfinished">Moderadores</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>List of users who can moderate this wiki</source>
-        <translation>Lista de usuarios que pueden moderar esta wiki</translation>
+        <translation type="unfinished">Lista de usuarios que pueden moderar esta wiki</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Moderator</source>
-        <translation>Moderador</translation>
+        <translation type="unfinished">Moderador</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Moderator</source>
-        <translation>Añadir moderador</translation>
+        <translation type="unfinished">Añadir moderador</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -28152,109 +28175,109 @@ Inténtelo de nuevo más tarde.</translation>
         <location line="+8"/>
         <location line="+6"/>
         <source>Remove Moderator</source>
-        <translation>Quitar moderador</translation>
+        <translation type="unfinished">Quitar moderador</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>[Unknown]</source>
-        <translation>[Desconocido]</translation>
+        <translation type="unfinished">[Desconocido]</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>[None]</source>
-        <translation>[Ninguno]</translation>
+        <translation type="unfinished">[Ninguno]</translation>
     </message>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation> (Inactivo)</translation>
+        <translation type="unfinished"> (Inactivo)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Moderators can be managed after the group is created.</source>
-        <translation>Los moderadores se pueden gestionar después de crear el grupo.</translation>
+        <translation type="unfinished">Los moderadores se pueden gestionar después de crear el grupo.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Only group administrators can manage moderators</source>
-        <translation>Solo los administradores del grupo pueden gestionar moderadores</translation>
+        <translation type="unfinished">Solo los administradores del grupo pueden gestionar moderadores</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Moderator management is not available</source>
-        <translation>La gestión de moderadores no está disponible</translation>
+        <translation type="unfinished">La gestión de moderadores no está disponible</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Select Moderators</source>
-        <translation>Seleccionar moderadores</translation>
+        <translation type="unfinished">Seleccionar moderadores</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show:</source>
-        <translation>Mostrar:</translation>
+        <translation type="unfinished">Mostrar:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>All People</source>
-        <translation>Todas las personas</translation>
+        <translation type="unfinished">Todas las personas</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Mis contactos</translation>
+        <translation type="unfinished">Mis contactos</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Moderators:</source>
-        <translation>Moderadores:</translation>
+        <translation type="unfinished">Moderadores:</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Add Moderators</source>
-        <translation>Añadir moderadores</translation>
+        <translation type="unfinished">Añadir moderadores</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No new moderators selected.</source>
-        <translation>No se han seleccionado moderadores nuevos.</translation>
+        <translation type="unfinished">No se han seleccionado moderadores nuevos.</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+58"/>
         <source>Error</source>
-        <translation>Error</translation>
+        <translation type="unfinished">Error</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>Failed to submit moderator add requests.</source>
-        <translation>No se pudieron enviar las peticiones para añadir moderadores.</translation>
+        <translation type="unfinished">No se pudieron enviar las peticiones para añadir moderadores.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning</source>
-        <translation>Aviso</translation>
+        <translation type="unfinished">Aviso</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Some moderator requests could not be submitted.</source>
-        <translation>Algunas peticiones de moderadores no se pudieron enviar.</translation>
+        <translation type="unfinished">Algunas peticiones de moderadores no se pudieron enviar.</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+8"/>
         <source>Please select a moderator to remove.</source>
-        <translation>Seleccione un moderador para quitar.</translation>
+        <translation type="unfinished">Seleccione un moderador para quitar.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Are you sure you want to remove this moderator?</source>
-        <translation>¿Seguro que quiere quitar a este moderador?</translation>
+        <translation type="unfinished">¿Seguro que quiere quitar a este moderador?</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Failed to submit moderator remove request.</source>
-        <translation>No se pudo enviar la petición para quitar al moderador.</translation>
+        <translation type="unfinished">No se pudo enviar la petición para quitar al moderador.</translation>
     </message>
     <message>
         <location line="-476"/>
@@ -28272,7 +28295,7 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -28280,22 +28303,22 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.ui" line="+65"/>
         <source>Create Account</source>
-        <translation>Crear cuenta</translation>
+        <translation type="unfinished">Crear cuenta</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Post Pulse</source>
-        <translation>Publicar Pulse</translation>
+        <translation type="unfinished">Publicar Pulse</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Home</source>
-        <translation>Inicio</translation>
+        <translation type="unfinished">Inicio</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation>Ajustes</translation>
+        <translation type="unfinished">Ajustes</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -28305,62 +28328,62 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location line="+15"/>
         <source>Others</source>
-        <translation>Otros</translation>
+        <translation type="unfinished">Otros</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Search...</source>
-        <translation>Buscar...</translation>
+        <translation type="unfinished">Buscar...</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Who to Follow</source>
-        <translation>A quién seguir</translation>
+        <translation type="unfinished">A quién seguir</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>HomePage</source>
-        <translation>Inicio</translation>
+        <translation type="unfinished">Inicio</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="unfinished">&lt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Most Recent</source>
-        <translation>Más recientes</translation>
+        <translation type="unfinished">Más recientes</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation>Mostrar publicaciones de </translation>
+        <translation type="unfinished">Mostrar publicaciones de </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation> Todo el tiempo</translation>
+        <translation type="unfinished"> Todo el tiempo</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 24 hours</source>
-        <translation>Últimas 24 horas</translation>
+        <translation type="unfinished">Últimas 24 horas</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 7 days</source>
-        <translation>Últimos 7 días</translation>
+        <translation type="unfinished">Últimos 7 días</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 30 days</source>
-        <translation>Últimos 30 días</translation>
+        <translation type="unfinished">Últimos 30 días</translation>
     </message>
     <message>
         <location line="-227"/>
@@ -28375,59 +28398,59 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.cpp" line="+98"/>
         <source>Sort by Ascending</source>
-        <translation>Orden ascendente</translation>
+        <translation type="unfinished">Orden ascendente</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sort by Name</source>
-        <translation>Ordenar por nombre</translation>
+        <translation type="unfinished">Ordenar por nombre</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Sort by Activity</source>
-        <translation>Ordenar por actividad</translation>
+        <translation type="unfinished">Ordenar por actividad</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide inactive (&gt;30d)</source>
-        <translation>Ocultar inactivos (&gt;30 d)</translation>
+        <translation type="unfinished">Ocultar inactivos (&gt;30 d)</translation>
     </message>
     <message>
         <location line="+312"/>
         <location line="+94"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="-94"/>
         <location line="+94"/>
         <source>Please create or choose Wire Groupd first</source>
-        <translation>Primero cree o elija un grupo de Wire</translation>
+        <translation type="unfinished">Primero cree o elija un grupo de Wire</translation>
     </message>
     <message>
         <location line="+908"/>
         <source>All (%1)</source>
-        <translation>Todos (%1)</translation>
+        <translation type="unfinished">Todos (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Yourself (%1)</source>
-        <translation>Usted (%1)</translation>
+        <translation type="unfinished">Usted (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Following (%1)</source>
-        <translation>Siguiendo (%1)</translation>
+        <translation type="unfinished">Siguiendo (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Others (%1)</source>
-        <translation>Otros (%1)</translation>
+        <translation type="unfinished">Otros (%1)</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireDialog.h" line="+84"/>
         <source>The Wire</source>
-        <translation>The Wire</translation>
+        <translation type="unfinished">The Wire</translation>
     </message>
 </context>
 <context>
@@ -28435,37 +28458,37 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupDialog.cpp" line="+78"/>
         <source>Create New Wire</source>
-        <translation>Crear nuevo Wire</translation>
+        <translation type="unfinished">Crear nuevo Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Crear</translation>
+        <translation type="unfinished">Crear</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Wire</source>
-        <translation>Editar Wire</translation>
+        <translation type="unfinished">Editar Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Wire</source>
-        <translation>Actualizar Wire</translation>
+        <translation type="unfinished">Actualizar Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Wire Admins</source>
-        <translation>Añadir administradores de Wire</translation>
+        <translation type="unfinished">Añadir administradores de Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Wire Admins</source>
-        <translation>Seleccionar administradores de Wire</translation>
+        <translation type="unfinished">Seleccionar administradores de Wire</translation>
     </message>
 </context>
 <context>
@@ -28473,44 +28496,44 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+36"/>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+71"/>
         <location line="+7"/>
         <source>MastHead background Image</source>
-        <translation>Imagen de fondo de la cabecera</translation>
+        <translation type="unfinished">Imagen de fondo de la cabecera</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Select Image</source>
-        <translation>Seleccionar imagen</translation>
+        <translation type="unfinished">Seleccionar imagen</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Tagline:</source>
-        <translation>Lema:</translation>
+        <translation type="unfinished">Lema:</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Remove</source>
-        <translation>Eliminar</translation>
+        <translation type="unfinished">Eliminar</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Location:</source>
-        <translation>Ubicación:</translation>
+        <translation type="unfinished">Ubicación:</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="-34"/>
         <source>Load Masthead</source>
-        <translation>Cargar cabecera</translation>
+        <translation type="unfinished">Cargar cabecera</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Use the mouse to zoom and adjust the image for your background.</source>
-        <translation>Use el ratón para hacer zoom y ajustar la imagen de fondo.</translation>
+        <translation type="unfinished">Use el ratón para hacer zoom y ajustar la imagen de fondo.</translation>
     </message>
 </context>
 <context>
@@ -28518,83 +28541,83 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.ui" line="+14"/>
         <source>Form</source>
-        <translation>Formulario</translation>
+        <translation type="unfinished">Formulario</translation>
     </message>
     <message>
         <location line="+53"/>
         <location line="+65"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>WireGroupName</source>
-        <translation>WireGroupName</translation>
+        <translation type="unfinished">WireGroupName</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Type</source>
-        <translation>Tipo</translation>
+        <translation type="unfinished">Tipo</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation> GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mark all as read all</source>
-        <translation>Marcar todo como leído</translation>
+        <translation type="unfinished">Marcar todo como leído</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sub/Un</source>
-        <translation>Sus./Anular</translation>
+        <translation type="unfinished">Sus./Anular</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Edit Profile</source>
-        <translation>Editar perfil</translation>
+        <translation type="unfinished">Editar perfil</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation>Propio</translation>
+        <translation type="unfinished">Propio</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>N/A</source>
-        <translation>N/D</translation>
+        <translation type="unfinished">N/D</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Following</source>
-        <translation>Siguiendo</translation>
+        <translation type="unfinished">Siguiendo</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unfollow</source>
-        <translation>Dejar de seguir</translation>
+        <translation type="unfinished">Dejar de seguir</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Other</source>
-        <translation>Otro</translation>
+        <translation type="unfinished">Otro</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Follow</source>
-        <translation>Seguir</translation>
+        <translation type="unfinished">Seguir</translation>
     </message>
 </context>
 <context>
@@ -28602,73 +28625,73 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/feeds/WireNotifyGroupItem.ui" line="+225"/>
         <source>Last activity</source>
-        <translation>Última actividad</translation>
+        <translation type="unfinished">Última actividad</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seguir al usuario&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seguir al usuario&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Follow</source>
-        <translation>Seguir</translation>
+        <translation type="unfinished">Seguir</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+258"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Wire Description</source>
-        <translation>Descripción de Wire</translation>
+        <translation type="unfinished">Descripción de Wire</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-167"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Never</source>
-        <translation>Nunca</translation>
+        <translation type="unfinished">Nunca</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Now Following</source>
-        <translation>Ahora sigue</translation>
+        <translation type="unfinished">Ahora sigue</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire Updated</source>
-        <translation>Wire actualizado</translation>
+        <translation type="unfinished">Wire actualizado</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>New Wire</source>
-        <translation>Nuevo Wire</translation>
+        <translation type="unfinished">Nuevo Wire</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
 </context>
 <context>
@@ -28678,103 +28701,103 @@ Inténtelo de nuevo más tarde.</translation>
         <location line="+37"/>
         <location line="+74"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>New</source>
-        <translation>Nuevo</translation>
+        <translation type="unfinished">Nuevo</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Toggle Message Read Status</source>
-        <translation>Cambiar estado de lectura del mensaje</translation>
+        <translation type="unfinished">Cambiar estado de lectura del mensaje</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Unsubscribe From Wire</source>
-        <translation>Cancelar suscripción a Wire</translation>
+        <translation type="unfinished">Cancelar suscripción a Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Cancelar suscripción</translation>
+        <translation type="unfinished">Cancelar suscripción</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>Copiar enlace de RetroShare</translation>
+        <translation type="unfinished">Copiar enlace de RetroShare</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+338"/>
         <source>Expand</source>
-        <translation>Expandir</translation>
+        <translation type="unfinished">Expandir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Set as read and remove item</source>
-        <translation>Marcar como leído y quitar elemento</translation>
+        <translation type="unfinished">Marcar como leído y quitar elemento</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Quitar elemento</translation>
+        <translation type="unfinished">Quitar elemento</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-207"/>
         <source>Loading...</source>
-        <translation>Cargando...</translation>
+        <translation type="unfinished">Cargando...</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>New Pulse</source>
-        <translation>Nuevo pulso</translation>
+        <translation type="unfinished">Nuevo pulso</translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+130"/>
         <source>Hide</source>
-        <translation>Ocultar</translation>
+        <translation type="unfinished">Ocultar</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Like</source>
-        <translation>Me gusta</translation>
+        <translation type="unfinished">Me gusta</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Republish</source>
-        <translation>Republicar</translation>
+        <translation type="unfinished">Republicar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reply</source>
-        <translation>Responder</translation>
+        <translation type="unfinished">Responder</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pulse</source>
-        <translation>Pulso</translation>
+        <translation type="unfinished">Pulso</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>New Like</source>
-        <translation>Nuevo me gusta</translation>
+        <translation type="unfinished">Nuevo me gusta</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Republish</source>
-        <translation>Nueva republicación</translation>
+        <translation type="unfinished">Nueva republicación</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Reply</source>
-        <translation>Nueva respuesta</translation>
+        <translation type="unfinished">Nueva respuesta</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire Feed</source>
-        <translation>Fuente de Wire</translation>
+        <translation type="unfinished">Fuente de Wire</translation>
     </message>
 </context>
 <context>
@@ -28782,7 +28805,7 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"/>
         <source>Wire Post</source>
-        <translation>Publicación de Wire</translation>
+        <translation type="unfinished">Publicación de Wire</translation>
     </message>
 </context>
 <context>
@@ -28828,7 +28851,7 @@ Inténtelo de nuevo más tarde.</translation>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation> PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28897,7 +28920,7 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location line="+23"/>
         <source>Pictures (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</source>
-        <translation>Imágenes (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
+        <translation type="unfinished">Imágenes (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
     </message>
 </context>
 <context>
@@ -28915,7 +28938,7 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation>Esta columna indica el nivel de confianza que indicó y si firmó la clave PGP del perfil</translation>
+        <translation type="unfinished">Esta columna indica el nivel de confianza que indicó y si firmó la clave PGP del perfil</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -29020,7 +29043,7 @@ Inténtelo de nuevo más tarde.</translation>
     <message>
         <location line="+2"/>
         <source>Denied</source>
-        <translation>Denegado</translation>
+        <translation type="unfinished">Denegado</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -29040,17 +29063,17 @@ Clic derecho y seleccione &quot;hacer amigo&quot; para conectar.</translation>
     <message>
         <location filename="../gui/settings/PluginsPage.cpp" line="+62"/>
         <source>Plugin disabled. Click the enable button and restart Retroshare</source>
-        <translation>Complemento desactivado. Haga clic en el botón Activar y reinicie Retroshare</translation>
+        <translation type="unfinished">Complemento desactivado. Haga clic en el botón Activar y reinicie Retroshare</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>[disabled]</source>
-        <translation>[desactivado]</translation>
+        <translation type="unfinished">[desactivado]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No API number supplied. Please read plugin development manual.</source>
-        <translation>No se ha proporcionado número de API. Lea el manual de desarrollo de complementos.</translation>
+        <translation type="unfinished">No se ha proporcionado número de API. Lea el manual de desarrollo de complementos.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -29059,37 +29082,37 @@ Clic derecho y seleccione &quot;hacer amigo&quot; para conectar.</translation>
         <location line="+4"/>
         <location line="+4"/>
         <source>[loading problem]</source>
-        <translation>[problema al cargar]</translation>
+        <translation type="unfinished">[problema al cargar]</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>No SVN number supplied. Please read plugin development manual.</source>
-        <translation>No se ha proporcionado número de SVN. Lea el manual de desarrollo de complementos.</translation>
+        <translation type="unfinished">No se ha proporcionado número de SVN. Lea el manual de desarrollo de complementos.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Loading error.</source>
-        <translation>Error de carga.</translation>
+        <translation type="unfinished">Error de carga.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Missing symbol. Wrong version?</source>
-        <translation>Falta un símbolo. ¿Versión incorrecta?</translation>
+        <translation type="unfinished">Falta un símbolo. ¿Versión incorrecta?</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No plugin object</source>
-        <translation>No hay objeto de complemento</translation>
+        <translation type="unfinished">No hay objeto de complemento</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Plugins is loaded.</source>
-        <translation>El complemento está cargado.</translation>
+        <translation type="unfinished">El complemento está cargado.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unknown status.</source>
-        <translation>Estado desconocido.</translation>
+        <translation type="unfinished">Estado desconocido.</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -29097,7 +29120,7 @@ Clic derecho y seleccione &quot;hacer amigo&quot; para conectar.</translation>
 be checked for the hash. However, in normal
 times, checking the hash protects you from
 malicious behavior of crafted plugins.</source>
-        <translation>Marque esto para desarrollar complementos. No se
+        <translation type="unfinished">Marque esto para desarrollar complementos. No se
 comprobará su hash. Sin embargo, en condiciones
 normales, comprobar el hash le protege del
 comportamiento malicioso de complementos manipulados.</translation>
@@ -29105,12 +29128,12 @@ comportamiento malicioso de complementos manipulados.</translation>
     <message>
         <location line="+7"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               &quot;Enable&quot; button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Complementos&lt;/h1&gt;                   &lt;p&gt;Los complementos (plugins) se cargan desde los directorios que aparecen en la lista del fondo.&lt;/p&gt;                       &lt;p&gt;Por razones de seguridad, los complementos aceptados se cargan automáticamente hasta que                              el ejecutable principal de RetroShare o la librería del complemento cambian. En                                tal caso, el usuario necesita confirmarlos de nuevo.                                              Después de que se inicie el programa, puede habilitar un complemento manualmente haciendo clic en el botón               &quot;Habilitar&quot;, y luego reiniciar RetroShare.&lt;/p&gt;                                              &lt;p&gt;Si quiere desarrollar sus propios complementos, contacte con el equipo de desarrolladores                        ¡ellos estarán contentos de auxiliarle!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Complementos&lt;/h1&gt;                   &lt;p&gt;Los complementos (plugins) se cargan desde los directorios que aparecen en la lista del fondo.&lt;/p&gt;                       &lt;p&gt;Por razones de seguridad, los complementos aceptados se cargan automáticamente hasta que                              el ejecutable principal de RetroShare o la librería del complemento cambian. En                                tal caso, el usuario necesita confirmarlos de nuevo.                                              Después de que se inicie el programa, puede habilitar un complemento manualmente haciendo clic en el botón               &quot;Habilitar&quot;, y luego reiniciar RetroShare.&lt;/p&gt;                                              &lt;p&gt;Si quiere desarrollar sus propios complementos, contacte con el equipo de desarrolladores                        ¡ellos estarán contentos de auxiliarle!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"/>
         <source>Plugins</source>
-        <translation>Complementos</translation>
+        <translation type="unfinished">Complementos</translation>
     </message>
 </context>
 </TS>

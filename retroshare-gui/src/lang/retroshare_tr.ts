@@ -7,12 +7,12 @@
         <location filename="../gui/AboutWidget.cpp" line="+231"/>
         <location line="+2"/>
         <source>RetroShare version</source>
-        <translation>RetroShare sürümü</translation>
+        <translation type="unfinished">RetroShare sürümü</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>libretroshare version</source>
-        <translation>libretroshare sürümü</translation>
+        <translation type="unfinished">libretroshare sürümü</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -224,57 +224,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Quality:</source>
-        <translation>Kalite:</translation>
+        <translation type="unfinished">Kalite:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation>Yalnızca gömülü (&lt;50Kb)</translation>
+        <translation type="unfinished">Yalnızca gömülü (&lt;50Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Share Original Images</source>
-        <translation>Özgün görselleri paylaş</translation>
+        <translation type="unfinished">Özgün görselleri paylaş</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Copy Original Images (extra disk space)</source>
-        <translation>Özgün görselleri kopyala (ek disk alanı)</translation>
+        <translation type="unfinished">Özgün görselleri kopyala (ek disk alanı)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation>Görselleri yeniden boyutlandır (&lt; 200Kb)</translation>
+        <translation type="unfinished">Görselleri yeniden boyutlandır (&lt; 200Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation>Görselleri Yeniden Boyutlandır (&lt; 1Mb)</translation>
+        <translation type="unfinished">Görselleri Yeniden Boyutlandır (&lt; 1Mb)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Caption:</source>
-        <translation>Başlık:</translation>
+        <translation type="unfinished">Başlık:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Photographer:</source>
-        <translation>Fotoğrafçı:</translation>
+        <translation type="unfinished">Fotoğrafçı:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Where:</source>
-        <translation>Nerede:</translation>
+        <translation type="unfinished">Nerede:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>When:</source>
-        <translation>Ne zaman:</translation>
+        <translation type="unfinished">Ne zaman:</translation>
     </message>
 </context>
 <context>
@@ -282,37 +282,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumGroupDialog.cpp" line="+81"/>
         <source>Create New Album</source>
-        <translation>Yeni albüm oluştur</translation>
+        <translation type="unfinished">Yeni albüm oluştur</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Oluştur</translation>
+        <translation type="unfinished">Oluştur</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Album</source>
-        <translation>Albüm</translation>
+        <translation type="unfinished">Albüm</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit ALbum</source>
-        <translation>Albümü düzenle</translation>
+        <translation type="unfinished">Albümü düzenle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Album</source>
-        <translation>Albümü güncelle</translation>
+        <translation type="unfinished">Albümü güncelle</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Album Admins</source>
-        <translation>Albüm yöneticileri ekle</translation>
+        <translation type="unfinished">Albüm yöneticileri ekle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Album Admins</source>
-        <translation>Albüm yöneticilerini seç</translation>
+        <translation type="unfinished">Albüm yöneticilerini seç</translation>
     </message>
 </context>
 <context>
@@ -376,12 +376,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Date Format</source>
-        <translation>Tarih biçimi</translation>
+        <translation type="unfinished">Tarih biçimi</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose the date display format</source>
-        <translation>Tarih görüntüleme biçimini seçin</translation>
+        <translation type="unfinished">Tarih görüntüleme biçimini seçin</translation>
     </message>
     <message>
         <location line="+385"/>
@@ -461,12 +461,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Fonts</source>
-        <translation>Yazı tipleri</translation>
+        <translation type="unfinished">Yazı tipleri</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation>En küçük yazı tipi boyutu </translation>
+        <translation type="unfinished">En küçük yazı tipi boyutu </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -566,17 +566,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/AppearancePage.cpp" line="+100"/>
         <source>System Default</source>
-        <translation>Sistem varsayılanı</translation>
+        <translation type="unfinished">Sistem varsayılanı</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ISO 8601</source>
-        <translation>ISO 8601</translation>
+        <translation type="unfinished">ISO 8601</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Text</source>
-        <translation>Metin</translation>
+        <translation type="unfinished">Metin</translation>
     </message>
 </context>
 <context>
@@ -620,12 +620,12 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../util/AspectRatioPixmapLabel.cpp" line="+78"/>
         <source>Save image</source>
-        <translation>Görseli kaydet</translation>
+        <translation type="unfinished">Görseli kaydet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy image</source>
-        <translation>Görseli kopyala</translation>
+        <translation type="unfinished">Görseli kopyala</translation>
     </message>
 </context>
 <context>
@@ -656,7 +656,7 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+52"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -666,7 +666,7 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+10"/>
         <source>Browse...</source>
-        <translation>Gözat...</translation>
+        <translation type="unfinished">Gözat...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -681,17 +681,17 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+25"/>
         <source>Import image</source>
-        <translation>Görsel içe aktar</translation>
+        <translation type="unfinished">Görsel içe aktar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Görsel dosyaları (*.jpg *.png);;Tüm dosyalar (*)</translation>
+        <translation type="unfinished">Görsel dosyaları (*.jpg *.png);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use the mouse to zoom and adjust the image for your avatar.</source>
-        <translation>Görseli avatarınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın.</translation>
+        <translation type="unfinished">Görseli avatarınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın.</translation>
     </message>
 </context>
 <context>
@@ -728,22 +728,22 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+47"/>
         <source>PushButton</source>
-        <translation>PushButton</translation>
+        <translation type="unfinished">PushButton</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Up</source>
-        <translation>Yukarı</translation>
+        <translation type="unfinished">Yukarı</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Down</source>
-        <translation>Aşağı</translation>
+        <translation type="unfinished">Aşağı</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Clears the graph</source>
-        <translation>Grafiği temizler</translation>
+        <translation type="unfinished">Grafiği temizler</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -753,7 +753,7 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+23"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -826,32 +826,32 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Ortak dosya denetimi&lt;/span&gt;: aşağıdaki liste &lt;span style=&quot; font-weight:600;&quot;&gt;yerel&lt;/span&gt; ağınızdan yasaklamayı seçtiğiniz dosyaları içerir: bu dosyalara ait arama sonuçlarını ya da verileri arkadaşlarınıza iletmezsiniz. Arkadaşlarınız &amp;quot;İstenmeyen içeriği yasaklarken arkadaşlarıma güven&amp;quot; seçeneğini kaldırmadıkça bu liste onlarla güvenli bir şekilde paylaşılır. Aynı ağdaki kullanıcıların önemli bir kısmı bir dosyayı yasaklamaya karar vermedikçe bu özellik o dosyayı genel olarak gizleyemez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Ortak dosya denetimi&lt;/span&gt;: aşağıdaki liste &lt;span style=&quot; font-weight:600;&quot;&gt;yerel&lt;/span&gt; ağınızdan yasaklamayı seçtiğiniz dosyaları içerir: bu dosyalara ait arama sonuçlarını ya da verileri arkadaşlarınıza iletmezsiniz. Arkadaşlarınız &amp;quot;İstenmeyen içeriği yasaklarken arkadaşlarıma güven&amp;quot; seçeneğini kaldırmadıkça bu liste onlarla güvenli bir şekilde paylaşılır. Aynı ağdaki kullanıcıların önemli bir kısmı bir dosyayı yasaklamaya karar vermedikçe bu özellik o dosyayı genel olarak gizleyemez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filename</source>
-        <translation>Dosya Adı</translation>
+        <translation type="unfinished">Dosya Adı</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Karma</translation>
+        <translation type="unfinished">Karma</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Size</source>
-        <translation>Boyut</translation>
+        <translation type="unfinished">Boyut</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Banned since...</source>
-        <translation>Yasaklanma tarihi...</translation>
+        <translation type="unfinished">Yasaklanma tarihi...</translation>
     </message>
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+65"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
 </context>
 <context>
@@ -859,42 +859,42 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+69"/>
         <source>Comment</source>
-        <translation>Yorum</translation>
+        <translation type="unfinished">Yorum</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>1 comment</source>
-        <translation>1 yorum</translation>
+        <translation type="unfinished">1 yorum</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 comments</source>
-        <translation>%1 yorum</translation>
+        <translation type="unfinished">%1 yorum</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No comments yet. Click to add one.</source>
-        <translation>Henüz yorum yok. Eklemek için tıklayın.</translation>
+        <translation type="unfinished">Henüz yorum yok. Eklemek için tıklayın.</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Loading</source>
-        <translation>Yükleniyor</translation>
+        <translation type="unfinished">Yükleniyor</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>ago</source>
-        <translation>önce</translation>
+        <translation type="unfinished">önce</translation>
     </message>
 </context>
 <context>
@@ -902,57 +902,57 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_card.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Posted by</source>
-        <translation>Gönderen</translation>
+        <translation type="unfinished">Gönderen</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Paylaş</translation>
+        <translation type="unfinished">Paylaş</translation>
     </message>
 </context>
 <context>
@@ -960,67 +960,67 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_compact.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Click to view picture</source>
-        <translation>Görseli görmek için tıklayın</translation>
+        <translation type="unfinished">Görseli görmek için tıklayın</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PictureLabel_compact</source>
-        <translation>PictureLabel_compact</translation>
+        <translation type="unfinished">PictureLabel_compact</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Posted by</source>
-        <translation>Gönderen</translation>
+        <translation type="unfinished">Gönderen</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Paylaş</translation>
+        <translation type="unfinished">Paylaş</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
 </context>
 <context>
@@ -1028,78 +1028,78 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.ui" line="+67"/>
         <source>I like this</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Yeni yorum</translation>
+        <translation type="unfinished">Yeni yorum</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+575"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Okundu olarak işaretle ve ögeyi kaldır</translation>
+        <translation type="unfinished">Okundu olarak işaretle ve ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+198"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Comm value</source>
-        <translation>Comm value</translation>
+        <translation type="unfinished">Comm value</translation>
     </message>
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="-116"/>
         <source>Comment</source>
-        <translation>Yorum</translation>
+        <translation type="unfinished">Yorum</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation>Yorumlar </translation>
+        <translation type="unfinished">Yorumlar </translation>
     </message>
     <message>
         <location line="+106"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
 </context>
 <context>
@@ -1107,48 +1107,48 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/feeds/BoardsPostItem.ui" line="+122"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+533"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Okundu olarak işaretle ve ögeyi kaldır</translation>
+        <translation type="unfinished">Okundu olarak işaretle ve ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-390"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+199"/>
         <source>Board</source>
-        <translation>Pano</translation>
+        <translation type="unfinished">Pano</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
 </context>
 <context>
@@ -1166,122 +1166,122 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+5"/>
         <source>In (kB/s)</source>
-        <translation>Gelen (kB/s)</translation>
+        <translation type="unfinished">Gelen (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total In</source>
-        <translation>Toplam gelen</translation>
+        <translation type="unfinished">Toplam gelen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InMax (kB/s)</source>
-        <translation>En fazla gelen (kB/s)</translation>
+        <translation type="unfinished">En fazla gelen (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InQueue items</source>
-        <translation>Gelen kuyruk ögeleri</translation>
+        <translation type="unfinished">Gelen kuyruk ögeleri</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Out (kB/s)</source>
-        <translation>Giden (kB/s)</translation>
+        <translation type="unfinished">Giden (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total Out</source>
-        <translation>Toplam giden</translation>
+        <translation type="unfinished">Toplam giden</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutMax (kB/s)</source>
-        <translation>En fazla giden (kB/s)</translation>
+        <translation type="unfinished">En fazla giden (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutAllowed (kB/s)</source>
-        <translation>İzin verilen giden (kB/s)</translation>
+        <translation type="unfinished">İzin verilen giden (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue items</source>
-        <translation>Giden kuyruk ögeleri</translation>
+        <translation type="unfinished">Giden kuyruk ögeleri</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue bytes</source>
-        <translation>Giden kuyruk baytları</translation>
+        <translation type="unfinished">Giden kuyruk baytları</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Drain (s)</source>
-        <translation>Boşalma (s)</translation>
+        <translation type="unfinished">Boşalma (s)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
         <source>The name of this peer.</source>
-        <translation>Bu eşin adı.</translation>
+        <translation type="unfinished">Bu eşin adı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The unique RetroShare Peer ID for this peer.</source>
-        <translation>Bu eşin benzersiz RetroShare eş kimliği.</translation>
+        <translation type="unfinished">Bu eşin benzersiz RetroShare eş kimliği.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time download speed from this peer.</source>
-        <translation>Bu eşten gerçek zamanlı güncel indirme hızı.</translation>
+        <translation type="unfinished">Bu eşten gerçek zamanlı güncel indirme hızı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum download speed currently allocated to this peer. This value is passed to the peer.</source>
-        <translation>Şu anda bu eşe ayrılan en yüksek indirme hızı. Bu değer eşe iletilir.</translation>
+        <translation type="unfinished">Şu anda bu eşe ayrılan en yüksek indirme hızı. Bu değer eşe iletilir.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of incoming data packets waiting to be processed.</source>
-        <translation>İşlenmeyi bekleyen gelen veri paketlerinin sayısı.</translation>
+        <translation type="unfinished">İşlenmeyi bekleyen gelen veri paketlerinin sayısı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time upload speed to this peer.</source>
-        <translation>Bu eşe gerçek zamanlı güncel yükleme hızı.</translation>
+        <translation type="unfinished">Bu eşe gerçek zamanlı güncel yükleme hızı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum upload speed currently allocated to this peer.</source>
-        <translation>Şu anda bu eşe ayrılan en yüksek yükleme hızı.</translation>
+        <translation type="unfinished">Şu anda bu eşe ayrılan en yüksek yükleme hızı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Upload limit requested by the remote peer (their own InMax).</source>
-        <translation>Uzak eşin istediği yükleme sınırı (kendi en fazla gelen değeri).</translation>
+        <translation type="unfinished">Uzak eşin istediği yükleme sınırı (kendi en fazla gelen değeri).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of data packets waiting to be sent to this peer.</source>
-        <translation>Bu eşe gönderilmeyi bekleyen veri paketlerinin sayısı.</translation>
+        <translation type="unfinished">Bu eşe gönderilmeyi bekleyen veri paketlerinin sayısı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total size of data currently buffered in the output queue.</source>
-        <translation>Giden kuyrukta şu anda arabelleğe alınmış verilerin toplam boyutu.</translation>
+        <translation type="unfinished">Giden kuyrukta şu anda arabelleğe alınmış verilerin toplam boyutu.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Estimated time to empty the current output queue at the current speed.</source>
-        <translation>Güncel giden kuyruğun mevcut hızla boşalması için tahmini süre.</translation>
+        <translation type="unfinished">Güncel giden kuyruğun mevcut hızla boşalması için tahmini süre.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data received during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Bu oturumda alınan toplam veri. Toplamlar satırında bağlantısı kesilen eşlerin trafiğini de içerir.</translation>
+        <translation type="unfinished">Bu oturumda alınan toplam veri. Toplamlar satırında bağlantısı kesilen eşlerin trafiğini de içerir.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data sent during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Bu oturumda gönderilen toplam veri. Toplamlar satırında bağlantısı kesilen eşlerin trafiğini de içerir.</translation>
+        <translation type="unfinished">Bu oturumda gönderilen toplam veri. Toplamlar satırında bağlantısı kesilen eşlerin trafiğini de içerir.</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -1291,7 +1291,7 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+1"/>
         <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
-        <translation>Etkin eşler için toplanmış veriler. Not: Toplam gelen/giden, önceki eşlerin trafiğini de içerir.</translation>
+        <translation type="unfinished">Etkin eşler için toplanmış veriler. Not: Toplam gelen/giden, önceki eşlerin trafiğini de içerir.</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
@@ -1359,12 +1359,12 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation>Varsayılan</translation>
+        <translation type="unfinished">Varsayılan</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Dark</source>
-        <translation>Koyu</translation>
+        <translation type="unfinished">Koyu</translation>
     </message>
 </context>
 <context>
@@ -1372,77 +1372,77 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/unfinished/CalDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Local Calendars</source>
-        <translation>Yerel takvimler</translation>
+        <translation type="unfinished">Yerel takvimler</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Shared Calendar List</source>
-        <translation>Paylaşılan takvim listesi</translation>
+        <translation type="unfinished">Paylaşılan takvim listesi</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Share Details</source>
-        <translation>Paylaşım ayrıntıları</translation>
+        <translation type="unfinished">Paylaşım ayrıntıları</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Name:</source>
-        <translation>Ad:</translation>
+        <translation type="unfinished">Ad:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Location:</source>
-        <translation>Konum:</translation>
+        <translation type="unfinished">Konum:</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Status:</source>
-        <translation>Durum:</translation>
+        <translation type="unfinished">Durum:</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Private</source>
-        <translation>Özel</translation>
+        <translation type="unfinished">Özel</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Public</source>
-        <translation>Herkese Açık</translation>
+        <translation type="unfinished">Herkese Açık</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Allow List:</source>
-        <translation>İzin listesi:</translation>
+        <translation type="unfinished">İzin listesi:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&lt;Disabled&gt;</source>
-        <translation>&lt;Devre dışı&gt;</translation>
+        <translation type="unfinished">&lt;Devre dışı&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Add</source>
-        <translation>Ekle</translation>
+        <translation type="unfinished">Ekle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Peer Calendars</source>
-        <translation>Eş takvimleri</translation>
+        <translation type="unfinished">Eş takvimleri</translation>
     </message>
 </context>
 <context>
@@ -1465,17 +1465,17 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location line="+6"/>
         <source>Load Emoticons</source>
-        <translation>İfadeleri yükle</translation>
+        <translation type="unfinished">İfadeleri yükle</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Downloads</source>
-        <translation>İndirmeler</translation>
+        <translation type="unfinished">İndirmeler</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Maximum Auto Download Size (in GBs)</source>
-        <translation>En büyük otomatik indirme boyutu (GB)</translation>
+        <translation type="unfinished">En büyük otomatik indirme boyutu (GB)</translation>
     </message>
     <message>
         <location filename="../gui/settings/ChannelPage.cpp" line="+33"/>
@@ -1488,12 +1488,12 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+282"/>
         <source>files</source>
-        <translation>dosya</translation>
+        <translation type="unfinished">dosya</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>file</source>
-        <translation>dosya</translation>
+        <translation type="unfinished">dosya</translation>
     </message>
 </context>
 <context>
@@ -1503,7 +1503,7 @@ Unutmayın: Buradaki herhangi bir bilgi, iletişim kurallarını güncellediğim
         <source>Use mouse to center and zoom
 into the image, so as to
  crop it for your post.</source>
-        <translation>Gönderiniz için kırpmak üzere
+        <translation type="unfinished">Gönderiniz için kırpmak üzere
 görseli ortalamak ve yakınlaştırmak
  için fareyi kullanın.</translation>
     </message>
@@ -1513,73 +1513,73 @@ görseli ortalamak ve yakınlaştırmak
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+204"/>
         <source>I like this</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Yeni yorum</translation>
+        <translation type="unfinished">Yeni yorum</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+428"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Okundu olarak işaretle ve ögeyi kaldır</translation>
+        <translation type="unfinished">Okundu olarak işaretle ve ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation>Yeni yorum: </translation>
+        <translation type="unfinished">Yeni yorum: </translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Comm value</source>
-        <translation>Comm value</translation>
+        <translation type="unfinished">Comm value</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-8"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
 </context>
 <context>
@@ -1765,12 +1765,12 @@ görseli ortalamak ve yakınlaştırmak
     <message>
         <location line="+75"/>
         <source>Redock to Main window</source>
-        <translation>Ana pencereye geri yerleştir</translation>
+        <translation type="unfinished">Ana pencereye geri yerleştir</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Undock to a new window</source>
-        <translation>Yeni pencereye ayır</translation>
+        <translation type="unfinished">Yeni pencereye ayır</translation>
     </message>
 </context>
 <context>
@@ -1791,22 +1791,22 @@ görseli ortalamak ve yakınlaştırmak
     <message>
         <location line="+97"/>
         <source>You have %1 mentions</source>
-        <translation>%1 kez anıldınız</translation>
+        <translation type="unfinished">%1 kez anıldınız</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>%1 kez anıldınız</translation>
+        <translation type="unfinished">%1 kez anıldınız</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 anılma</translation>
+        <translation type="unfinished">%1 anılma</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 anılma</translation>
+        <translation type="unfinished">%1 anılma</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1882,7 +1882,7 @@ görseli ortalamak ve yakınlaştırmak
     <message>
         <location line="+46"/>
         <source>You&apos;re subscribed to this chat room; Double click to show window and chat.</source>
-        <translation>Bu sohbet odasına abonesiniz; pencereyi görüp sohbet etmek için çift tıklayın.</translation>
+        <translation type="unfinished">Bu sohbet odasına abonesiniz; pencereyi görüp sohbet etmek için çift tıklayın.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1945,7 +1945,7 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="-708"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can&apos;t see it, unless you   invite them with &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Sohbet odaları&lt;/h1&gt;&lt;p&gt;Sohbet odaları IRC gibi çalışır.   Arkadaş olmaya gerek kalmadan çok sayıda kişiyle anonim olarak konuşmanızı sağlar.&lt;/p&gt;&lt;p&gt;Bir sohbet odası herkese açık (arkadaşlarınız görür) ya da özel olabilir (arkadaşlarınızı   &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; ile davet etmedikçe göremezler).   Özel bir odaya davet edildikten sonra, arkadaşlarınız   kullanırken onu görebilirsiniz.&lt;/p&gt;&lt;p&gt;Soldaki liste   arkadaşlarınızın katıldığı sohbet odalarını gösterir. Şunları yapabilirsiniz:   &lt;ul&gt;     &lt;li&gt;Yeni bir sohbet odası oluşturmak için sağ tıklayın&lt;/li&gt;     &lt;li&gt;Bir sohbet odasına girmek, sohbet etmek ve arkadaşlarınıza göstermek için çift tıklayın&lt;/li&gt;   &lt;/ul&gt;   Not: Sohbet odalarının düzgün çalışması için bilgisayarınızın saatinin doğru olması gerekir.  Sistem saatinizi denetleyin!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Sohbet odaları&lt;/h1&gt;&lt;p&gt;Sohbet odaları IRC gibi çalışır.   Arkadaş olmaya gerek kalmadan çok sayıda kişiyle anonim olarak konuşmanızı sağlar.&lt;/p&gt;&lt;p&gt;Bir sohbet odası herkese açık (arkadaşlarınız görür) ya da özel olabilir (arkadaşlarınızı   &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; ile davet etmedikçe göremezler).   Özel bir odaya davet edildikten sonra, arkadaşlarınız   kullanırken onu görebilirsiniz.&lt;/p&gt;&lt;p&gt;Soldaki liste   arkadaşlarınızın katıldığı sohbet odalarını gösterir. Şunları yapabilirsiniz:   &lt;ul&gt;     &lt;li&gt;Yeni bir sohbet odası oluşturmak için sağ tıklayın&lt;/li&gt;     &lt;li&gt;Bir sohbet odasına girmek, sohbet etmek ve arkadaşlarınıza göstermek için çift tıklayın&lt;/li&gt;   &lt;/ul&gt;   Not: Sohbet odalarının düzgün çalışması için bilgisayarınızın saatinin doğru olması gerekir.  Sistem saatinizi denetleyin!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+709"/>
@@ -1985,12 +1985,12 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+87"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yeni sohbet odası oluştur&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Yeni sohbet odası oluştur&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chat Room info</source>
-        <translation>Sohbet odası bilgileri</translation>
+        <translation type="unfinished">Sohbet odası bilgileri</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -2051,13 +2051,13 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="-50"/>
         <source>Private Subscribed</source>
-        <translation>Abone olunan özel</translation>
+        <translation type="unfinished">Abone olunan özel</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+581"/>
         <source>Public Subscribed</source>
-        <translation>Abone olunan herkese açık</translation>
+        <translation type="unfinished">Abone olunan herkese açık</translation>
     </message>
     <message>
         <location line="-541"/>
@@ -2156,7 +2156,7 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="-294"/>
         <source>General settings</source>
-        <translation>Genel ayarlar</translation>
+        <translation type="unfinished">Genel ayarlar</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2315,124 +2315,124 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="-879"/>
         <source>Search</source>
-        <translation>Arama</translation>
+        <translation type="unfinished">Arama</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>When focus on text browser after showing chat room</source>
-        <translation>Sohbet odası gösterildikten sonra metin görüntüleyicisine odaklanıldığında</translation>
+        <translation type="unfinished">Sohbet odası gösterildikten sonra metin görüntüleyicisine odaklanıldığında</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Shrink text edit field when not needed</source>
-        <translation>Gerekmediğinde metin düzenleme alanını küçült</translation>
+        <translation type="unfinished">Gerekmediğinde metin düzenleme alanını küçült</translation>
     </message>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation>Yazı tipleri</translation>
+        <translation type="unfinished">Yazı tipleri</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Enable custom font color</source>
-        <translation>Özel yazı rengini etkinleştir</translation>
+        <translation type="unfinished">Özel yazı rengini etkinleştir</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Minimum displayed font size</source>
-        <translation>Görüntülenen en küçük yazı tipi boyutu</translation>
+        <translation type="unfinished">Görüntülenen en küçük yazı tipi boyutu</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>If your system is set up correctly, this next square should measure 1 cm.</source>
-        <translation>Sisteminiz doğru ayarlanmışsa, sonraki kare 1 cm ölçmelidir.</translation>
+        <translation type="unfinished">Sisteminiz doğru ayarlanmışsa, sonraki kare 1 cm ölçmelidir.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>This next square is scaled accordingly to your system font size.</source>
-        <translation>Sonraki kare, sistem yazı tipi boyutunuza göre ölçeklendirilir.</translation>
+        <translation type="unfinished">Sonraki kare, sistem yazı tipi boyutunuza göre ölçeklendirilir.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+485"/>
         <source>Chat rooms</source>
-        <translation>Sohbet odaları</translation>
+        <translation type="unfinished">Sohbet odaları</translation>
     </message>
     <message>
         <location line="-477"/>
         <source>Checked, if the identity and the text above occurrences must be in the same case to trigger count.</source>
-        <translation>İşaretlenirse, sayımın artması için kimlik ve yukarıdaki metin geçişlerinin büyük/küçük harf olarak aynı olması gerekir.</translation>
+        <translation type="unfinished">İşaretlenirse, sayımın artması için kimlik ve yukarıdaki metin geçişlerinin büyük/küçük harf olarak aynı olması gerekir.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Case sensitive search</source>
-        <translation>Büyük/küçük harfe duyarlı arama</translation>
+        <translation type="unfinished">Büyük/küçük harfe duyarlı arama</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Default identity for chat rooms:</source>
-        <translation>Sohbet odaları için varsayılan kimlik:</translation>
+        <translation type="unfinished">Sohbet odaları için varsayılan kimlik:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Hide join/leave messages</source>
-        <translation>Katılma/ayrılma iletilerini gizle</translation>
+        <translation type="unfinished">Katılma/ayrılma iletilerini gizle</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Count all unread messages</source>
-        <translation>Tüm okunmamış iletiler sayılsın</translation>
+        <translation type="unfinished">Tüm okunmamış iletiler sayılsın</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Count occurrences of my current identity</source>
-        <translation>Geçerli kimliğimi içerenler sayılsın</translation>
+        <translation type="unfinished">Geçerli kimliğimi içerenler sayılsın</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Count occurrences of any of the following texts (separate by newlines):</source>
-        <translation>Şu metinlerden herhangi birini içerenler sayılsın (her metni ayrı bir satıra yazın):</translation>
+        <translation type="unfinished">Şu metinlerden herhangi birini içerenler sayılsın (her metni ayrı bir satıra yazın):</translation>
     </message>
     <message>
         <location line="+66"/>
         <location line="+202"/>
         <location line="+451"/>
         <source>Author:</source>
-        <translation>Yazar:</translation>
+        <translation type="unfinished">Yazar:</translation>
     </message>
     <message>
         <location line="-629"/>
         <location line="+208"/>
         <location line="+451"/>
         <source>Description:</source>
-        <translation>Açıklama:</translation>
+        <translation type="unfinished">Açıklama:</translation>
     </message>
     <message>
         <location line="-605"/>
         <source>Accept chat from:</source>
-        <translation>Şu kişilerden sohbet kabul et:</translation>
+        <translation type="unfinished">Şu kişilerden sohbet kabul et:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Contacts only</source>
-        <translation>Yalnızca kişiler</translation>
+        <translation type="unfinished">Yalnızca kişiler</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+137"/>
         <source>Enable Emoticons</source>
-        <translation>İfadeleri etkinleştir</translation>
+        <translation type="unfinished">İfadeleri etkinleştir</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation>Yayınla</translation>
+        <translation type="unfinished">Yayınla</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Node-to-node chat</source>
-        <translation>Düğümden düğüme sohbet</translation>
+        <translation type="unfinished">Düğümden düğüme sohbet</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -2447,7 +2447,7 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+74"/>
         <source>Distant chat</source>
-        <translation>Uzak sohbet</translation>
+        <translation type="unfinished">Uzak sohbet</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -2576,22 +2576,22 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+28"/>
         <source>You have %1 mentions</source>
-        <translation>%1 kez anıldınız</translation>
+        <translation type="unfinished">%1 kez anıldınız</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>%1 kez anıldınız</translation>
+        <translation type="unfinished">%1 kez anıldınız</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 anılma</translation>
+        <translation type="unfinished">%1 anılma</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 anılma</translation>
+        <translation type="unfinished">%1 anılma</translation>
     </message>
 </context>
 <context>
@@ -2604,12 +2604,12 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+207"/>
         <source>Insert sticker</source>
-        <translation>Çıkartma ekle</translation>
+        <translation type="unfinished">Çıkartma ekle</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Set font &amp; color</source>
-        <translation>Yazı tipi ve rengi ayarla</translation>
+        <translation type="unfinished">Yazı tipi ve rengi ayarla</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -2634,7 +2634,7 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="-616"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sohbet menüsü&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sohbet menüsü&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+412"/>
@@ -2720,7 +2720,7 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+9"/>
         <source>Import sticker</source>
-        <translation>Çıkartma içe aktar</translation>
+        <translation type="unfinished">Çıkartma içe aktar</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2746,12 +2746,12 @@ Odaya katılıp sohbet etmek için çift tıklayın.</translation>
     <message>
         <location line="+12"/>
         <source>Send as CommonMark</source>
-        <translation>CommonMark olarak gönder</translation>
+        <translation type="unfinished">CommonMark olarak gönder</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Text will be formatted using CommonMark.</source>
-        <translation>Metin CommonMark kullanılarak biçimlendirilecek.</translation>
+        <translation type="unfinished">Metin CommonMark kullanılarak biçimlendirilecek.</translation>
     </message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+1263"/>
@@ -3144,38 +3144,38 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="-102"/>
         <source>Retroshare ID</source>
-        <translation>Retroshare kimliği</translation>
+        <translation type="unfinished">Retroshare kimliği</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation>&lt;p&gt;Bu Retroshare kimliği şunları içerir:</translation>
+        <translation type="unfinished">&lt;p&gt;Bu Retroshare kimliği şunları içerir:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation>&lt;li&gt; &lt;b&gt;onion adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;li&gt; &lt;b&gt;onion adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;li&gt;&lt;b&gt;IP adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;b&gt;IP adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;b&gt;IP adresi&lt;/b&gt; ve &lt;b&gt;kapı&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation>
+        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Bu Retroshare kimliğini yeni arkadaşlar edinmek için kullanabilirsiniz. E-postayla gönderin ya da elden verin.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Bu Retroshare kimliğini yeni arkadaşlar edinmek için kullanabilirsiniz. E-postayla gönderin ya da elden verin.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -3230,7 +3230,7 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="+59"/>
         <source>Connectivity</source>
-        <translation>Bağlanabilirlik</translation>
+        <translation type="unfinished">Bağlanabilirlik</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -3246,12 +3246,12 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="+18"/>
         <source>short format</source>
-        <translation>kısa biçim</translation>
+        <translation type="unfinished">kısa biçim</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include IP history</source>
-        <translation>IP geçmişini ekle</translation>
+        <translation type="unfinished">IP geçmişini ekle</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-104"/>
@@ -3411,37 +3411,37 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="-694"/>
         <source>Please paste below your friend&apos;s Retroshare ID</source>
-        <translation>Lütfen arkadaşınızın Retroshare kimliğini aşağıya yapıştırın</translation>
+        <translation type="unfinished">Lütfen arkadaşınızın Retroshare kimliğini aşağıya yapıştırın</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Paste ID of your friend from Clipboard</source>
-        <translation>Arkadaşınızın kimliğini panodan yapıştır</translation>
+        <translation type="unfinished">Arkadaşınızın kimliğini panodan yapıştır</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Yapıştır</translation>
+        <translation type="unfinished">Yapıştır</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Open</source>
-        <translation>Aç</translation>
+        <translation type="unfinished">Aç</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Please, paste your friend&apos;s Retroshare ID into the box below</source>
-        <translation>Lütfen arkadaşınızın Retroshare kimliğini aşağıdaki kutuya yapıştırın</translation>
+        <translation type="unfinished">Lütfen arkadaşınızın Retroshare kimliğini aşağıdaki kutuya yapıştırın</translation>
     </message>
     <message>
         <location line="+501"/>
         <source>Signers:</source>
-        <translation>İmzalayanlar:</translation>
+        <translation type="unfinished">İmzalayanlar:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Known IP:</source>
-        <translation>Bilinen IP:</translation>
+        <translation type="unfinished">Bilinen IP:</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3476,7 +3476,7 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="+60"/>
         <source>Profile ID:</source>
-        <translation>Profil kimliği:</translation>
+        <translation type="unfinished">Profil kimliği:</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -3491,7 +3491,7 @@ Adını yazı alanına eklemek için üstüne çift tıklayın.</translation>
     <message>
         <location line="+432"/>
         <source>To accept the Friend Request, click the Accept button.</source>
-        <translation>Arkadaşlık isteğini kabul etmek için Kabul Et düğmesine tıklayın.</translation>
+        <translation type="unfinished">Arkadaşlık isteğini kabul etmek için Kabul Et düğmesine tıklayın.</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-123"/>
@@ -3577,7 +3577,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
         <location line="+38"/>
         <location line="+16"/>
         <source>Accept</source>
-        <translation>Kabul et</translation>
+        <translation type="unfinished">Kabul et</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -3622,37 +3622,37 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+233"/>
         <source>Profile password needed.</source>
-        <translation>Profil parolası gerekli.</translation>
+        <translation type="unfinished">Profil parolası gerekli.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Kimlik oluşturulamadı</translation>
+        <translation type="unfinished">Kimlik oluşturulamadı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
+        <translation type="unfinished">Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Signature failed</source>
-        <translation>İmzalama başarısız</translation>
+        <translation type="unfinished">İmzalama başarısız</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation>İmzalama başarısız. Arkadaşların sertifikasını imzalamadan arkadaş olmak istiyorsanız anahtar imzalama kutusunun işaretini kaldırın</translation>
+        <translation type="unfinished">İmzalama başarısız. Arkadaşların sertifikasını imzalamadan arkadaş olmak istiyorsanız anahtar imzalama kutusunun işaretini kaldırın</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Valid Retroshare ID</source>
-        <translation>Geçerli Retroshare kimliği</translation>
+        <translation type="unfinished">Geçerli Retroshare kimliği</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Valid certificate</source>
-        <translation>Geçerli sertifika</translation>
+        <translation type="unfinished">Geçerli sertifika</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3738,7 +3738,7 @@ kullanılabilir.</translation>
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you&apos;re downloading the file.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend&apos;s file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare, doğrudan aktarım kurmak için arkadaş listelerinizde aktarımlarınızla eşleşen göz atılabilir dosyaları düzenli olarak denetler. Bu durumda arkadaşınız, dosyayı indirdiğinizi bilir.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Yalnızca bu arkadaş için bu davranışı engellemek istiyorsanız bu kutunun işaretini kaldırın. Açıkça isterseniz, örneğin arkadaşınızın dosya listesinden indirerek, yine de doğrudan aktarım yapabilirsiniz. Bu ayar aynı profil anahtarına sahip tüm düğümlere uygulanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare, doğrudan aktarım kurmak için arkadaş listelerinizde aktarımlarınızla eşleşen göz atılabilir dosyaları düzenli olarak denetler. Bu durumda arkadaşınız, dosyayı indirdiğinizi bilir.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Yalnızca bu arkadaş için bu davranışı engellemek istiyorsanız bu kutunun işaretini kaldırın. Açıkça isterseniz, örneğin arkadaşınızın dosya listesinden indirerek, yine de doğrudan aktarım yapabilirsiniz. Bu ayar aynı profil anahtarına sahip tüm düğümlere uygulanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -3838,7 +3838,7 @@ kullanılabilir.</translation>
     <message>
         <location line="+132"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4307,7 +4307,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Only &amp;visible to members of:</source>
-        <translation>Yalnızca şunların üyelerine &amp;görünür:</translation>
+        <translation type="unfinished">Yalnızca şunların üyelerine &amp;görünür:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -4317,12 +4317,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Signed by friend node</source>
-        <translation>Arkadaş düğümü tarafından imzalanmış</translation>
+        <translation type="unfinished">Arkadaş düğümü tarafından imzalanmış</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4332,7 +4332,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -4420,21 +4420,21 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Circle created</source>
-        <translation>Çevre oluşturuldu</translation>
+        <translation type="unfinished">Çevre oluşturuldu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your new circle has been created:
    Name: %1
    Id: %2.</source>
-        <translation>Yeni çevreniz oluşturuldu:
+        <translation type="unfinished">Yeni çevreniz oluşturuldu:
    Ad: %1
    Kimlik: %2.</translation>
     </message>
     <message>
         <location line="+247"/>
         <source>[Unknown]</source>
-        <translation>[Bilinmiyor]</translation>
+        <translation type="unfinished">[Bilinmiyor]</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+91"/>
@@ -4471,7 +4471,7 @@ p, li { white-space: pre-wrap; }
         <location line="+145"/>
         <location line="+61"/>
         <source>[Anonymous Id]</source>
-        <translation>[Anonim kimlik]</translation>
+        <translation type="unfinished">[Anonim kimlik]</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4572,12 +4572,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -4588,7 +4588,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4599,32 +4599,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In &apos;Auto&apos; mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;En boy oranı ilkesini seçin. &apos;Otomatik&apos; kipte sizin için en uygun en boy oranı seçilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;En boy oranı ilkesini seçin. &apos;Otomatik&apos; kipte sizin için en uygun en boy oranı seçilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Auto</source>
-        <translation>Otomatik</translation>
+        <translation type="unfinished">Otomatik</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1:1</source>
-        <translation>1:1</translation>
+        <translation type="unfinished">1:1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>3:4</source>
-        <translation>3:4</translation>
+        <translation type="unfinished">3:4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>16:9</source>
-        <translation>16:9</translation>
+        <translation type="unfinished">16:9</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Küçük resmi kaldır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Küçük resmi kaldır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -4651,27 +4651,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-116"/>
         <source>Title</source>
-        <translation>Başlık</translation>
+        <translation type="unfinished">Başlık</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gizle&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gizle&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dosya ekle&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dosya ekle&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare bağlantılarını panodan yapıştır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare bağlantılarını panodan yapıştır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dosyayı kaldır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Dosyayı kaldır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4712,7 +4712,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+128"/>
         <source>Attachments (%1)</source>
-        <translation>Ekler (%1)</translation>
+        <translation type="unfinished">Ekler (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4728,27 +4728,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-242"/>
         <source>This file already in this post:</source>
-        <translation>Bu dosya zaten bu gönderide:</translation>
+        <translation type="unfinished">Bu dosya zaten bu gönderide:</translation>
     </message>
     <message>
         <location line="+218"/>
         <source>Post refers to non shared files</source>
-        <translation>Gönderi paylaşılmayan dosyalara başvuruyor</translation>
+        <translation type="unfinished">Gönderi paylaşılmayan dosyalara başvuruyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This post contains files that you are currently not sharing. Do you still want to post?</source>
-        <translation>Bu gönderi şu anda paylaşmadığınız dosyalar içeriyor. Yine de göndermek istiyor musunuz?</translation>
+        <translation type="unfinished">Bu gönderi şu anda paylaşmadığınız dosyalar içeriyor. Yine de göndermek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Post refers to temporary shared files</source>
-        <translation>Gönderi geçici olarak paylaşılan dosyalara başvuruyor</translation>
+        <translation type="unfinished">Gönderi geçici olarak paylaşılan dosyalara başvuruyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files will only be shared for 30 days. Think about adding them to a shared directory.</source>
-        <translation>Aşağıdaki dosyalar yalnızca 30 gün boyunca paylaşılacak. Bunları paylaşılan bir klasöre eklemeyi düşünün.</translation>
+        <translation type="unfinished">Aşağıdaki dosyalar yalnızca 30 gün boyunca paylaşılacak. Bunları paylaşılan bir klasöre eklemeyi düşünün.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4758,7 +4758,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Cannot publish post</source>
-        <translation>Gönderi yayınlanamıyor</translation>
+        <translation type="unfinished">Gönderi yayınlanamıyor</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4768,12 +4768,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+123"/>
         <source>Show</source>
-        <translation>Görüntüle</translation>
+        <translation type="unfinished">Görüntüle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="-469"/>
@@ -4793,17 +4793,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Güncelle</translation>
+        <translation type="unfinished">Güncelle</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Close this window?</source>
-        <translation>Bu pencere kapatılsın mı?</translation>
+        <translation type="unfinished">Bu pencere kapatılsın mı?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>Gönderinizden gerçekten vazgeçmek istiyor musunuz?</translation>
+        <translation type="unfinished">Gönderinizden gerçekten vazgeçmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4831,7 +4831,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
@@ -4855,7 +4855,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+109"/>
         <source>Attach a Picture</source>
-        <translation>Görsel Ekle</translation>
+        <translation type="unfinished">Görsel Ekle</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4870,12 +4870,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="+0"/>
@@ -4890,12 +4890,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Update</source>
-        <translation>Güncelle</translation>
+        <translation type="unfinished">Güncelle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Text</source>
-        <translation>Metin</translation>
+        <translation type="unfinished">Metin</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -4910,17 +4910,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Title</source>
-        <translation>Başlık</translation>
+        <translation type="unfinished">Başlık</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
+        <translation type="unfinished">HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
+        <translation type="unfinished">Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4959,7 +4959,7 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location line="+9"/>
         <source>Load Picture File</source>
-        <translation>Görsel Dosyası Yükle</translation>
+        <translation type="unfinished">Görsel Dosyası Yükle</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -4998,17 +4998,17 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location filename="../gui/chat/CreateLobbyDialog.ui" line="+50"/>
         <source>A chat room is a decentralized and anonymous chat group. All participants receive all messages. Once the room is created you can invite other friend nodes with invite button on top right.</source>
-        <translation>Sohbet odası merkezi olmayan ve anonim bir sohbet grubudur. Tüm katılımcılar tüm iletileri alır. Oda oluşturulduktan sonra sağ üstteki davet düğmesiyle diğer arkadaş düğümlerini davet edebilirsiniz.</translation>
+        <translation type="unfinished">Sohbet odası merkezi olmayan ve anonim bir sohbet grubudur. Tüm katılımcılar tüm iletileri alır. Oda oluşturulduktan sonra sağ üstteki davet düğmesiyle diğer arkadaş düğümlerini davet edebilirsiniz.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Room name:</source>
-        <translation>Oda adı:</translation>
+        <translation type="unfinished">Oda adı:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Room topic:</source>
-        <translation>Oda konusu:</translation>
+        <translation type="unfinished">Oda konusu:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -5028,17 +5028,17 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location line="+11"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer&apos;s node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bunu işaretlerseniz, bu odaya katılmak ve konuşmak için yalnızca PGP imzalı kimlikler kullanılabilir. Bu sınırlama, odadaki en azından bazı kişilerin istenmeyen ileti gönderenin düğümünü bulabilmesini sağladığından anonim istenmeyen iletileri önler.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bunu işaretlerseniz, bu odaya katılmak ve konuşmak için yalnızca PGP imzalı kimlikler kullanılabilir. Bu sınırlama, odadaki en azından bazı kişilerin istenmeyen ileti gönderenin düğümünü bulabilmesini sağladığından anonim istenmeyen iletileri önler.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Create</source>
-        <translation>Oluştur</translation>
+        <translation type="unfinished">Oluştur</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -5117,22 +5117,22 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location line="-248"/>
         <source>Retroshare ID:</source>
-        <translation>Retroshare kimliği:</translation>
+        <translation type="unfinished">Retroshare kimliği:</translation>
     </message>
     <message>
         <location line="+210"/>
         <source>Statistics:</source>
-        <translation>İstatistikler:</translation>
+        <translation type="unfinished">İstatistikler:</translation>
     </message>
     <message>
         <location line="-96"/>
         <source>Export Profile:</source>
-        <translation>Profili dışa aktar:</translation>
+        <translation type="unfinished">Profili dışa aktar:</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Show statistics</source>
-        <translation>İstatistikleri göster</translation>
+        <translation type="unfinished">İstatistikleri göster</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -5142,17 +5142,17 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location line="+157"/>
         <source>Profile path:</source>
-        <translation>Profil yolu:</translation>
+        <translation type="unfinished">Profil yolu:</translation>
     </message>
     <message>
         <location line="-220"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+468"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu seçenek profil anahtarınızın tüm imzalarını içerir. İmzalar zorunlu değildir, yalnızca belirli bir profile duyduğunuz güveni ifade etmenin bir yoludur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu seçenek profil anahtarınızın tüm imzalarını içerir. İmzalar zorunlu değildir, yalnızca belirli bir profile duyduğunuz güveni ifade etmenin bir yoludur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5162,17 +5162,17 @@ Bu iletiyi silmek istiyor musunuz?</translation>
     <message>
         <location filename="../gui/settings/CryptoPage.cpp" line="+85"/>
         <source>Export Identity</source>
-        <translation>Kimliği Dışa Aktar</translation>
+        <translation type="unfinished">Kimliği Dışa Aktar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>RetroShare Identity files (*.asc)</source>
-        <translation>RetroShare Kimlik dosyaları (*.asc)</translation>
+        <translation type="unfinished">RetroShare Kimlik dosyaları (*.asc)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Identity saved</source>
-        <translation>Kimlik kaydedildi</translation>
+        <translation type="unfinished">Kimlik kaydedildi</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5181,7 +5181,7 @@ It is encrypted
 
 You can now copy it to another computer
 and use the import button to load it</source>
-        <translation>Kimliğiniz kaydedildi
+        <translation type="unfinished">Kimliğiniz kaydedildi
 Dosya şifrelendi
 
 Artık kimliğinizi başka bir bilgisayara kopyalayıp
@@ -5190,22 +5190,22 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location line="+2"/>
         <source>Identity not saved</source>
-        <translation>Kimlik kaydedilemedi</translation>
+        <translation type="unfinished">Kimlik kaydedilemedi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your identity was not saved. An error occurred.</source>
-        <translation>Kimliğiniz kaydedilemedi. Bir sorun çıktı.</translation>
+        <translation type="unfinished">Kimliğiniz kaydedilemedi. Bir sorun çıktı.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>RetroShare version:</source>
-        <translation>RetroShare sürümü:</translation>
+        <translation type="unfinished">RetroShare sürümü:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>libretroshare version:</source>
-        <translation>libretroshare sürümü:</translation>
+        <translation type="unfinished">libretroshare sürümü:</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -5262,47 +5262,47 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location line="+38"/>
         <source>PGP Id:</source>
-        <translation>PGP kimliği:</translation>
+        <translation type="unfinished">PGP kimliği:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Profil anahtarınızı dışa aktarmak için bu düğmeyi kullanın. Daha sonra onu başka bir bilgisayarda içe aktarıp aynı profille yeni bir düğüm oluşturabilirsiniz. Böylece yeni düğüme de eklediğiniz mevcut arkadaşlarınız bu yeni düğümü otomatik olarak arkadaş olarak tanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Profil anahtarınızı dışa aktarmak için bu düğmeyi kullanın. Daha sonra onu başka bir bilgisayarda içe aktarıp aynı profille yeni bir düğüm oluşturabilirsiniz. Böylece yeni düğüme de eklediğiniz mevcut arkadaşlarınız bu yeni düğümü otomatik olarak arkadaş olarak tanır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Export profile</source>
-        <translation>Profili dışa aktar</translation>
+        <translation type="unfinished">Profili dışa aktar</translation>
     </message>
     <message>
         <location line="+221"/>
         <source>Export Friendslist:</source>
-        <translation>Arkadaş listesini dışa aktar:</translation>
+        <translation type="unfinished">Arkadaş listesini dışa aktar:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Export friends list</source>
-        <translation>Arkadaş listesini dışa aktar</translation>
+        <translation type="unfinished">Arkadaş listesini dışa aktar</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kısa biçim yalnızca profil parmak izini içerir ve kimlik doğrulama düğüm kimliğine (SSL anahtarının kimliği) dayanır. Eski (uzun) biçimi seçerseniz, sertifika tam profil genel anahtarını içerir. İki yöntemle arkadaş olmak arasında temel bir fark yoktur, çünkü genel profil anahtarları bağlantıdan sonra değiş tokuş edilir ve parmak izine göre denetlenir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kısa biçim yalnızca profil parmak izini içerir ve kimlik doğrulama düğüm kimliğine (SSL anahtarının kimliği) dayanır. Eski (uzun) biçimi seçerseniz, sertifika tam profil genel anahtarını içerir. İki yöntemle arkadaş olmak arasında temel bir fark yoktur, çünkü genel profil anahtarları bağlantıdan sonra değiş tokuş edilir ve parmak izine göre denetlenir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Short format</source>
-        <translation>Kısa biçim</translation>
+        <translation type="unfinished">Kısa biçim</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP geçmişi, zaman içinde kullandığınız IP adreslerinin listesidir. Bunu eklemek arkadaşlarınızın size ulaşmasına yardımcı olabilir. Gizlilik nedeniyle isteğe bağlıdır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP geçmişi, zaman içinde kullandığınız IP adreslerinin listesidir. Bunu eklemek arkadaşlarınızın size ulaşmasına yardımcı olabilir. Gizlilik nedeniyle isteğe bağlıdır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Include IP history</source>
-        <translation>IP geçmişini ekle</translation>
+        <translation type="unfinished">IP geçmişini ekle</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5312,7 +5312,7 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Profil anahtar çiftinizi bir dosyaya kaydeder. Bu anahtar çiftini başka bir bilgisayarda içe aktararak aynı profil için yeni bir düğüm oluşturabilirsiniz. Sizden bağlantı kabul eden arkadaşlar, onları kendiniz ekledikten sonra bu yeni düğümden gelen bağlantıları da otomatik olarak kabul eder. Anahtarınız şifrelenmiş olarak dışa aktarılır ve yeni bir profil oluşturmak için oturum açma parolanız gerekir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Profil anahtar çiftinizi bir dosyaya kaydeder. Bu anahtar çiftini başka bir bilgisayarda içe aktararak aynı profil için yeni bir düğüm oluşturabilirsiniz. Sizden bağlantı kabul eden arkadaşlar, onları kendiniz ekledikten sonra bu yeni düğümden gelen bağlantıları da otomatik olarak kabul eder. Anahtarınız şifrelenmiş olarak dışa aktarılır ve yeni bir profil oluşturmak için oturum açma parolanız gerekir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5343,7 +5343,7 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;Retroshare uses Bittorrent&apos;s DHT as a proxy for connexions. It does not &quot;store&quot; your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Retroshare, bağlantılar için Bittorrent DHT ağını vekil olarak kullanır. IP adresinizi DHT içinde &quot;saklamaz&quot;. 				                        Bunun yerine güvendiğiniz düğümler, standart DHT isteklerini işlerken size ulaşmak için DHT kullanır. 												Retroshare güvendiğiniz düğümlerden birinden DHT yanıtı alır almaz durum işareti yeşile döner.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Retroshare, bağlantılar için Bittorrent DHT ağını vekil olarak kullanır. IP adresinizi DHT içinde &quot;saklamaz&quot;. 				                        Bunun yerine güvendiğiniz düğümler, standart DHT isteklerini işlerken size ulaşmak için DHT kullanır. 												Retroshare güvendiğiniz düğümlerden birinden DHT yanıtı alır almaz durum işareti yeşile döner.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -5649,7 +5649,7 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location line="+3"/>
         <source>Restarting</source>
-        <translation>Yeniden başlatılıyor</translation>
+        <translation type="unfinished">Yeniden başlatılıyor</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6056,7 +6056,7 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Arkadaşlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -6064,72 +6064,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>#</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person</source>
-        <translation>Kişi</translation>
+        <translation type="unfinished">Kişi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auto Connect</source>
-        <translation>Otomatik bağlan</translation>
+        <translation type="unfinished">Otomatik bağlan</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Trust Level</source>
-        <translation>Güven düzeyi</translation>
+        <translation type="unfinished">Güven düzeyi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Peer Address</source>
-        <translation>Eş Adresi</translation>
+        <translation type="unfinished">Eş Adresi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Contact</source>
-        <translation>Son İletişim</translation>
+        <translation type="unfinished">Son İletişim</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Organization</source>
-        <translation>Kuruluş</translation>
+        <translation type="unfinished">Kuruluş</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Location</source>
-        <translation>Konum</translation>
+        <translation type="unfinished">Konum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Country</source>
-        <translation>Ülke</translation>
+        <translation type="unfinished">Ülke</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person Id</source>
-        <translation>Kişi kimliği</translation>
+        <translation type="unfinished">Kişi kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auth Code</source>
-        <translation>Yetkilendirme kodu</translation>
+        <translation type="unfinished">Yetkilendirme kodu</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ExampleDialog.cpp" line="+95"/>
         <source>Vote Up</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Vote Down</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
 </context>
 <context>
@@ -6150,7 +6150,7 @@ p, li { white-space: pre-wrap; }
         <location line="+20"/>
         <location line="+70"/>
         <source>yyyy-MM-dd</source>
-        <translation>yyyy-MM-dd</translation>
+        <translation type="unfinished">yyyy-MM-dd</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -6189,7 +6189,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+71"/>
         <source>N/A</source>
-        <translation>Kullanılamıyor</translation>
+        <translation type="unfinished">Kullanılamıyor</translation>
     </message>
 </context>
 <context>
@@ -6422,12 +6422,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation>APK </translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation>DLL </translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6475,7 +6475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Yüklendi</translation>
+        <translation type="unfinished">Yüklendi</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6493,151 +6493,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/LibraryDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Manage the physical folders in your library.</source>
-        <translation>Kitaplığınızdaki fiziksel klasörleri yönetin.</translation>
+        <translation type="unfinished">Kitaplığınızdaki fiziksel klasörleri yönetin.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Share Files</source>
-        <translation>Dosyaları paylaş</translation>
+        <translation type="unfinished">Dosyaları paylaş</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Shares</source>
-        <translation>Paylaşımlar</translation>
+        <translation type="unfinished">Paylaşımlar</translation>
     </message>
     <message>
         <location line="+50"/>
         <location line="+24"/>
         <source>Organiser</source>
-        <translation>Düzenleyici</translation>
+        <translation type="unfinished">Düzenleyici</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>All Files</source>
-        <translation>Tüm dosyalar</translation>
+        <translation type="unfinished">Tüm dosyalar</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Favorites</source>
-        <translation>Sık Kullanılanlar</translation>
+        <translation type="unfinished">Sık Kullanılanlar</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Ghost Files</source>
-        <translation>Hayalet dosyalar</translation>
+        <translation type="unfinished">Hayalet dosyalar</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Applications</source>
-        <translation>Uygulamalarım</translation>
+        <translation type="unfinished">Uygulamalarım</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Applications</source>
-        <translation>Tüm uygulamalar</translation>
+        <translation type="unfinished">Tüm uygulamalar</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My eBooks</source>
-        <translation>E-kitaplarım</translation>
+        <translation type="unfinished">E-kitaplarım</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All eBooks</source>
-        <translation>Tüm e-kitaplar</translation>
+        <translation type="unfinished">Tüm e-kitaplar</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Documents</source>
-        <translation>Belgelerim</translation>
+        <translation type="unfinished">Belgelerim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Documents</source>
-        <translation>Tüm belgeler</translation>
+        <translation type="unfinished">Tüm belgeler</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Images</source>
-        <translation>Görsellerim</translation>
+        <translation type="unfinished">Görsellerim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Images</source>
-        <translation>Tüm görseller</translation>
+        <translation type="unfinished">Tüm görseller</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Music</source>
-        <translation>Müziklerim</translation>
+        <translation type="unfinished">Müziklerim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Music</source>
-        <translation>Tüm müzikler</translation>
+        <translation type="unfinished">Tüm müzikler</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Album</source>
-        <translation>Albüme göre</translation>
+        <translation type="unfinished">Albüme göre</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Artist</source>
-        <translation>Sanatçıya göre</translation>
+        <translation type="unfinished">Sanatçıya göre</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Genre</source>
-        <translation>Türe göre</translation>
+        <translation type="unfinished">Türe göre</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Video</source>
-        <translation>Videolarım</translation>
+        <translation type="unfinished">Videolarım</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Video</source>
-        <translation>Tüm videolar</translation>
+        <translation type="unfinished">Tüm videolar</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Films</source>
-        <translation>Filmler</translation>
+        <translation type="unfinished">Filmler</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Music Videos</source>
-        <translation>Müzik videoları</translation>
+        <translation type="unfinished">Müzik videoları</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>TV Shows</source>
-        <translation>TV programları</translation>
+        <translation type="unfinished">TV programları</translation>
     </message>
     <message>
         <location line="+78"/>
         <location line="+344"/>
         <source>Search</source>
-        <translation>Arama</translation>
+        <translation type="unfinished">Arama</translation>
     </message>
     <message>
         <location line="-294"/>
         <location line="+147"/>
         <source>Tile View</source>
-        <translation>Döşeme görünümü</translation>
+        <translation type="unfinished">Döşeme görünümü</translation>
     </message>
     <message>
         <location line="-124"/>
         <location line="+144"/>
         <source>Show Details</source>
-        <translation>Ayrıntıları göster</translation>
+        <translation type="unfinished">Ayrıntıları göster</translation>
     </message>
     <message>
         <location line="-118"/>
@@ -6646,7 +6646,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6659,7 +6659,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6668,12 +6668,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+105"/>
         <source>Create Album</source>
-        <translation>Albüm oluştur</translation>
+        <translation type="unfinished">Albüm oluştur</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete Album</source>
-        <translation>Albümü sil</translation>
+        <translation type="unfinished">Albümü sil</translation>
     </message>
 </context>
 <context>
@@ -6711,12 +6711,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Minimum font size</source>
-        <translation>En küçük yazı boyutu</translation>
+        <translation type="unfinished">En küçük yazı boyutu</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Minimum text contrast</source>
-        <translation>En küçük metin karşıtlığı</translation>
+        <translation type="unfinished">En küçük metin karşıtlığı</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -6739,7 +6739,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendList.ui" line="+84"/>
         <source>Friends</source>
-        <translation>Arkadaşlar</translation>
+        <translation type="unfinished">Arkadaşlar</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7140,116 +7140,116 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location filename="../gui/FriendServerControl.ui" line="+19"/>
         <source>Server onion address:</source>
-        <translation>Sunucu onion adresi:</translation>
+        <translation type="unfinished">Sunucu onion adresi:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Size verilen Arkadaş Sunucusu onion adresini buraya girin. Adres girildikten sonra otomatik olarak denetlenir ve sunucu çevrimiçiyse yeşil bir işaret görünür.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Size verilen Arkadaş Sunucusu onion adresini buraya girin. Adres girildikten sonra otomatik olarak denetlenir ve sunucu çevrimiçiyse yeşil bir işaret görünür.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Onion address of the friend server</source>
-        <translation>Arkadaş sunucusunun onion adresi</translation>
+        <translation type="unfinished">Arkadaş sunucusunun onion adresi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sunucunun iletişim kapısı. Sunucu adresi genellikle birşey.onion:kapı biçimindedir. Kapı, &amp;quot;:&amp;quot; işaretinden hemen sonraki sayıdır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sunucunun iletişim kapısı. Sunucu adresi genellikle birşey.onion:kapı biçimindedir. Kapı, &amp;quot;:&amp;quot; işaretinden hemen sonraki sayıdır&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Retroshare passphrase:</source>
-        <translation>Retroshare parolası:</translation>
+        <translation type="unfinished">Retroshare parolası:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Arkadaş sunucusuyla veri alışverişinin güvenliğini sağlamak için Retroshare oturum açma parolanız gerekir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Arkadaş sunucusuyla veri alışverişinin güvenliğini sağlamak için Retroshare oturum açma parolanız gerekir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your retroshare passphrase</source>
-        <translation>Retroshare parolanız</translation>
+        <translation type="unfinished">Retroshare parolanız</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>On/Off</source>
-        <translation>Aç/Kapat</translation>
+        <translation type="unfinished">Aç/Kapat</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation>İstenecek arkadaş sayısı: </translation>
+        <translation type="unfinished">İstenecek arkadaş sayısı: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Auto accept received certificates as friends</source>
-        <translation>Alınan sertifikaları otomatik olarak arkadaş olarak kabul et</translation>
+        <translation type="unfinished">Alınan sertifikaları otomatik olarak arkadaş olarak kabul et</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Auto-accept</source>
-        <translation>Otomatik kabul</translation>
+        <translation type="unfinished">Otomatik kabul</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>Düğüm kimliği</translation>
+        <translation type="unfinished">Düğüm kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Address</source>
-        <translation>Adres</translation>
+        <translation type="unfinished">Adres</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Arkadaş Sunucusu&lt;/h1&gt;                                                     &lt;p&gt;Bu yapılandırma paneli bir arkadaş sunucusunun onion adresini belirtmenizi                                                               sağlar. Retroshare bu sunucuyla Tor üzerinden anonim olarak konuşur                                                           ve onu belirli sayıda arkadaş edinmek için kullanır.&lt;/p&gt;                                                                               &lt;p&gt;Arkadaş sunucusu bu sayıya ulaşılana kadar yeni arkadaşlar sağlamaya devam eder.                                                  Özellikle kendi arkadaşlarınızı elle eklerseniz arkadaş sunucusu gereksiz hale gelebilir                                             ve onu devre dışı bırakarak bant genişliğinden tasarruf edersiniz. Devre dışı bıraktığınızda mevcut arkadaşlarınız korunur.&lt;/p&gt;                                                                                      &lt;p&gt;Arkadaş sunucusu yalnızca eş kimliğinizi ve profil genel anahtarınızı bilir. IP adresinizi bilmez.&lt;/p&gt;                            </translation>
+        <translation type="unfinished">                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Arkadaş Sunucusu&lt;/h1&gt;                                                     &lt;p&gt;Bu yapılandırma paneli bir arkadaş sunucusunun onion adresini belirtmenizi                                                               sağlar. Retroshare bu sunucuyla Tor üzerinden anonim olarak konuşur                                                           ve onu belirli sayıda arkadaş edinmek için kullanır.&lt;/p&gt;                                                                               &lt;p&gt;Arkadaş sunucusu bu sayıya ulaşılana kadar yeni arkadaşlar sağlamaya devam eder.                                                  Özellikle kendi arkadaşlarınızı elle eklerseniz arkadaş sunucusu gereksiz hale gelebilir                                             ve onu devre dışı bırakarak bant genişliğinden tasarruf edersiniz. Devre dışı bıraktığınızda mevcut arkadaşlarınız korunur.&lt;/p&gt;                                                                                      &lt;p&gt;Arkadaş sunucusu yalnızca eş kimliğinizi ve profil genel anahtarınızı bilir. IP adresinizi bilmez.&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Make friend</source>
-        <translation>Arkadaş ol</translation>
+        <translation type="unfinished">Arkadaş ol</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Missing profile passphrase.</source>
-        <translation>Profil parolası eksik.</translation>
+        <translation type="unfinished">Profil parolası eksik.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation>Profil parolanız eksik. Arkadaş sunucusunu etkinleştirmeden önce lütfen aşağıdaki alana girin.</translation>
+        <translation type="unfinished">Profil parolanız eksik. Arkadaş sunucusunu etkinleştirmeden önce lütfen aşağıdaki alana girin.</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Trying to contact friend server
 This may take up to 1 min.</source>
-        <translation>Arkadaş sunucusuyla iletişim kurulmaya çalışılıyor
+        <translation type="unfinished">Arkadaş sunucusuyla iletişim kurulmaya çalışılıyor
 Bu işlem 1 dakikaya kadar sürebilir.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Friend server is currently reachable.</source>
-        <translation>Arkadaş sunucusuna şu anda ulaşılabiliyor.</translation>
+        <translation type="unfinished">Arkadaş sunucusuna şu anda ulaşılabiliyor.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation>Vekil sunucu etkinleştirilmemiş ya da bozuk.
+        <translation type="unfinished">Vekil sunucu etkinleştirilmemiş ya da bozuk.
 Tüm hizmetler düzgün çalışıyor mu??
 Ayrıca kapı ayarlarınızı da denetleyin!</translation>
     </message>
@@ -7364,7 +7364,7 @@ Ayrıca kapı ayarlarınızı da denetleyin!</translation>
     <message>
         <location filename="../gui/FriendsDialog.cpp" line="+60"/>
         <source>Friend Server</source>
-        <translation>Arkadaş sunucusu</translation>
+        <translation type="unfinished">Arkadaş sunucusu</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7374,7 +7374,7 @@ Ayrıca kapı ayarlarınızı da denetleyin!</translation>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ağ&lt;/h1&gt;&lt;p&gt;Ağ sekmesi arkadaş Retroshare düğümlerinizi, yani size bağlı komşu Retroshare düğümlerini gösterir.&lt;/p&gt;&lt;p&gt;Bilgilere erişimi daha ince ayarlamak için düğümleri gruplayabilirsiniz; örneğin yalnızca   bazı düğümlerin bazı dosyalarınızı görmesine izin verebilirsiniz.&lt;/p&gt;&lt;p&gt;Sağda 3 kullanışlı sekme bulunur:   &lt;ul&gt;    &lt;li&gt;Yayın, iletileri bağlı tüm düğümlere aynı anda gönderir&lt;/li&gt;    &lt;li&gt;Yerel ağ grafiği, keşif bilgilerine dayanarak çevrenizdeki ağı gösterir&lt;/li&gt;    &lt;li&gt;Anahtarlık, topladığınız ve çoğunlukla arkadaş düğümlerinizin size ilettiği düğüm anahtarlarını içerir&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Ağ&lt;/h1&gt;&lt;p&gt;Ağ sekmesi arkadaş Retroshare düğümlerinizi, yani size bağlı komşu Retroshare düğümlerini gösterir.&lt;/p&gt;&lt;p&gt;Bilgilere erişimi daha ince ayarlamak için düğümleri gruplayabilirsiniz; örneğin yalnızca   bazı düğümlerin bazı dosyalarınızı görmesine izin verebilirsiniz.&lt;/p&gt;&lt;p&gt;Sağda 3 kullanışlı sekme bulunur:   &lt;ul&gt;    &lt;li&gt;Yayın, iletileri bağlı tüm düğümlere aynı anda gönderir&lt;/li&gt;    &lt;li&gt;Yerel ağ grafiği, keşif bilgilerine dayanarak çevrenizdeki ağı gösterir&lt;/li&gt;    &lt;li&gt;Anahtarlık, topladığınız ve çoğunlukla arkadaş düğümlerinizin size ilettiği düğüm anahtarlarını içerir&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+131"/>
@@ -7387,7 +7387,7 @@ Ayrıca kapı ayarlarınızı da denetleyin!</translation>
     <message>
         <location filename="../gui/unfinished/GamesDialog.ui" line="+13"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -7395,7 +7395,7 @@ Ayrıca kapı ayarlarınızı da denetleyin!</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Oyun başlatıcı&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -7403,151 +7403,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Game:</source>
-        <translation>Oyun:</translation>
+        <translation type="unfinished">Oyun:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>GameType: 0. Want to Add your Game here?</source>
-        <translation>Oyun türü: 0. Oyununuzu buraya eklemek ister misiniz?</translation>
+        <translation type="unfinished">Oyun türü: 0. Oyununuzu buraya eklemek ister misiniz?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 1. Get In Touch with the developers</source>
-        <translation>Oyun türü: 1. Geliştiricilerle iletişime geçin</translation>
+        <translation type="unfinished">Oyun türü: 1. Geliştiricilerle iletişime geçin</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 2.</source>
-        <translation>Oyun türü: 2.</translation>
+        <translation type="unfinished">Oyun türü: 2.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Title / Comment</source>
-        <translation>Başlık / yorum</translation>
+        <translation type="unfinished">Başlık / yorum</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Create New Game</source>
-        <translation>Yeni oyun oluştur</translation>
+        <translation type="unfinished">Yeni oyun oluştur</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invite All Friends</source>
-        <translation>Tüm arkadaşları davet et</translation>
+        <translation type="unfinished">Tüm arkadaşları davet et</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Game Type</source>
-        <translation>Oyun türü</translation>
+        <translation type="unfinished">Oyun türü</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Server</source>
-        <translation>Sunucu</translation>
+        <translation type="unfinished">Sunucu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Comment</source>
-        <translation>Yorum</translation>
+        <translation type="unfinished">Yorum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameID</source>
-        <translation>Oyun kimliği</translation>
+        <translation type="unfinished">Oyun kimliği</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Player</source>
-        <translation>Oyuncu</translation>
+        <translation type="unfinished">Oyuncu</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+42"/>
         <source>Invite</source>
-        <translation>Davet et</translation>
+        <translation type="unfinished">Davet et</translation>
     </message>
     <message>
         <location line="-37"/>
         <source>Interested</source>
-        <translation>İlgileniyor</translation>
+        <translation type="unfinished">İlgileniyor</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Accept</source>
-        <translation>Kabul et</translation>
+        <translation type="unfinished">Kabul et</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Delete</source>
-        <translation>Sil</translation>
+        <translation type="unfinished">Sil</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+16"/>
         <source>Move Player</source>
-        <translation>Oyuncuyu taşı</translation>
+        <translation type="unfinished">Oyuncuyu taşı</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Play Game</source>
-        <translation>Oyunu oyna</translation>
+        <translation type="unfinished">Oyunu oyna</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/GamesDialog.cpp" line="+329"/>
         <source>Cancel Game</source>
-        <translation>Oyunu iptal et</translation>
+        <translation type="unfinished">Oyunu iptal et</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Add to Invite List</source>
-        <translation>Davet listesine ekle</translation>
+        <translation type="unfinished">Davet listesine ekle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove from Invite List</source>
-        <translation>Davet listesinden kaldır</translation>
+        <translation type="unfinished">Davet listesinden kaldır</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+15"/>
         <source>Interested in Playing</source>
-        <translation>Oynamakla ilgileniyor</translation>
+        <translation type="unfinished">Oynamakla ilgileniyor</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Not Interested in Game</source>
-        <translation>Oyunla ilgilenmiyor</translation>
+        <translation type="unfinished">Oyunla ilgilenmiyor</translation>
     </message>
     <message>
         <location line="+15"/>
         <location line="+30"/>
         <source>Not Interested</source>
-        <translation>İlgilenmiyor</translation>
+        <translation type="unfinished">İlgilenmiyor</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Confirm Peer in Game</source>
-        <translation>Oyundaki eşi onayla</translation>
+        <translation type="unfinished">Oyundaki eşi onayla</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Peer from Game</source>
-        <translation>Eşi oyundan çıkar</translation>
+        <translation type="unfinished">Eşi oyundan çıkar</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Interested in Game</source>
-        <translation>Oyunla ilgileniyor</translation>
+        <translation type="unfinished">Oyunla ilgileniyor</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Quit Game</source>
-        <translation>Oyundan çık</translation>
+        <translation type="unfinished">Oyundan çık</translation>
     </message>
 </context>
 <context>
@@ -7565,12 +7565,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+163"/>
         <source>SAMv3 support is not available</source>
-        <translation>SAMv3 desteği kullanılamıyor</translation>
+        <translation type="unfinished">SAMv3 desteği kullanılamıyor</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>I2P instance address with SAMv3 enabled</source>
-        <translation>SAMv3 etkin I2P kopya adresi</translation>
+        <translation type="unfinished">SAMv3 etkin I2P kopya adresi</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -7642,22 +7642,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-210"/>
         <source>Node type:</source>
-        <translation>Düğüm türü:</translation>
+        <translation type="unfinished">Düğüm türü:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Hidden node (over Tor)</source>
-        <translation>Gizli düğüm (Tor üzerinden)</translation>
+        <translation type="unfinished">Gizli düğüm (Tor üzerinden)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hidden node (Tor/I2P - Manually configured)</source>
-        <translation>Gizli düğüm (Tor/I2P - elle yapılandırılmış)</translation>
+        <translation type="unfinished">Gizli düğüm (Tor/I2P - elle yapılandırılmış)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>advanced options</source>
-        <translation>gelişmiş seçenekler</translation>
+        <translation type="unfinished">gelişmiş seçenekler</translation>
     </message>
     <message>
         <location line="+221"/>
@@ -7672,7 +7672,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Use existing profile...</source>
-        <translation>Var olan profili kullan...</translation>
+        <translation type="unfinished">Var olan profili kullan...</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -7682,7 +7682,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+45"/>
         <source>Use I2P</source>
-        <translation>I2P kullan</translation>
+        <translation type="unfinished">I2P kullan</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -7797,27 +7797,27 @@ ve İçe Aktar düğmesini kullanarak yükleyebilirsiniz</translation>
     <message>
         <location line="+107"/>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;IP adresiniz yalnızca güvenilen düğümlere görünür. Bilgisayarınızda Tor çalışıyorsa gizli düğümlere de bağlanabilirsiniz. Güvendiğiniz arkadaşlarla paylaşım için en iyi seçim.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;IP adresiniz yalnızca güvenilen düğümlere görünür. Bilgisayarınızda Tor çalışıyorsa gizli düğümlere de bağlanabilirsiniz. Güvendiğiniz arkadaşlarla paylaşım için en iyi seçim.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;IP adresiniz gizlidir. Tüm trafik Tor ağı üzerinden gerçekleşir. Kendi IP adresiniz konusunda arkadaş düğümlerine güvenemiyorsanız en iyi seçim.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;IP adresiniz gizlidir. Tüm trafik Tor ağı üzerinden gerçekleşir. Kendi IP adresiniz konusunda arkadaş düğümlerine güvenemiyorsanız en iyi seçim.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Yalnızca ileri düzey kullanıcılar için gizli düğüm. I2P gibi başka vekil çözümlerin kullanılmasını sağlar.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Yalnızca ileri düzey kullanıcılar için gizli düğüm. I2P gibi başka vekil çözümlerin kullanılmasını sağlar.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Buraya güçlü bir parola girin. Bu parola Retroshare düğümünüzü başlatmak için gerekir ve tüm verilerinizi korur.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Buraya güçlü bir parola girin. Bu parola Retroshare düğümünüzü başlatmak için gerekir ve tüm verilerinizi korur.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Lütfen yukarıda seçilen profilin mevcut parolasını girin.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Lütfen yukarıda seçilen profilin mevcut parolasını girin.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -7877,12 +7877,12 @@ ve İçe Aktar düğmesini kullanarak yükleyebilirsiniz</translation>
     <message>
         <location line="+11"/>
         <source>Tor is not available</source>
-        <translation>Tor kullanılamıyor</translation>
+        <translation type="unfinished">Tor kullanılamıyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No Tor executable has been found on your system. You need to install Tor before creating a hidden identity.</source>
-        <translation>Sisteminizde Tor çalıştırılabilir dosyası bulunamadı. Gizli bir kimlik oluşturmadan önce Tor kurmanız gerekir.</translation>
+        <translation type="unfinished">Sisteminizde Tor çalıştırılabilir dosyası bulunamadı. Gizli bir kimlik oluşturmadan önce Tor kurmanız gerekir.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7963,17 +7963,17 @@ ve İçe Aktar düğmesini kullanarak yükleyebilirsiniz</translation>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;İşaretlenirse, bu retroshare kopyası Retroshare koleksiyon dosyalarını ve indirme bağlantılarını açmak için işletim sisteminizden gelen çağrıları kabul eder.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;İşaretlenirse, bu retroshare kopyası Retroshare koleksiyon dosyalarını ve indirme bağlantılarını açmak için işletim sisteminizden gelen çağrıları kabul eder.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Accept operating systems calls</source>
-        <translation>İşletim sistemi çağrılarını kabul et</translation>
+        <translation type="unfinished">İşletim sistemi çağrılarını kabul et</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="-32"/>
@@ -7998,7 +7998,7 @@ ve İçe Aktar düğmesini kullanarak yükleyebilirsiniz</translation>
     <message>
         <location line="+7"/>
         <source>Maximum time without keyboard or mouse activity before your status is set to &quot;Inactive&quot;. Set to 0 (Never) to disable this feature.</source>
-        <translation>Durumunuz &quot;Etkin değil&quot; olarak ayarlanmadan önce klavye ya da fare etkinliği olmadan geçebilecek en uzun süre. Bu özelliği devre dışı bırakmak için 0 (Hiçbir zaman) yapın.</translation>
+        <translation type="unfinished">Durumunuz &quot;Etkin değil&quot; olarak ayarlanmadan önce klavye ya da fare etkinliği olmadan geçebilecek en uzun süre. Bu özelliği devre dışı bırakmak için 0 (Hiçbir zaman) yapın.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8028,7 +8028,7 @@ ve İçe Aktar düğmesini kullanarak yükleyebilirsiniz</translation>
     <message>
         <location line="+8"/>
         <source>No Qt-compatible system tray was found on this system.</source>
-        <translation>Bu sistemde Qt uyumlu bir sistem tepsisi bulunamadı.</translation>
+        <translation type="unfinished">Bu sistemde Qt uyumlu bir sistem tepsisi bulunamadı.</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8098,7 +8098,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8118,7 +8118,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Paste your Friends&apos; &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8143,7 +8143,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8179,7 +8179,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If none of this makes sense to you, don&apos;t worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8216,7 +8216,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8364,12 +8364,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Receive time</source>
-        <translation>Alma zamanı</translation>
+        <translation type="unfinished">Alma zamanı</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Gönderme zamanı</translation>
+        <translation type="unfinished">Gönderme zamanı</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8570,7 +8570,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/People/GroupListView.cpp" line="+359"/>
         <source>Anonymous</source>
-        <translation>Anonim</translation>
+        <translation type="unfinished">Anonim</translation>
     </message>
 </context>
 <context>
@@ -8598,12 +8598,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"/>
         <source>Share board admin permissions</source>
-        <translation>Pano yönetici izinlerini paylaş</translation>
+        <translation type="unfinished">Pano yönetici izinlerini paylaş</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to edit the board. Select them in the list below. Note: it is not possible to revoke Board admin permissions.</source>
-        <translation>Arkadaşlarınızın panoyu düzenlemesine izin verebilirsiniz. Aşağıdaki listeden seçin. Not: Pano yönetici izinleri geri alınamaz.</translation>
+        <translation type="unfinished">Arkadaşlarınızın panoyu düzenlemesine izin verebilirsiniz. Aşağıdaki listeden seçin. Not: Pano yönetici izinleri geri alınamaz.</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -8644,17 +8644,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-371"/>
         <source>Number of Unread message</source>
-        <translation>Okunmamış ileti sayısı</translation>
+        <translation type="unfinished">Okunmamış ileti sayısı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Friend&apos;s Posts</source>
-        <translation>Arkadaşların gönderileri</translation>
+        <translation type="unfinished">Arkadaşların gönderileri</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Search Score</source>
-        <translation>Arama puanı</translation>
+        <translation type="unfinished">Arama puanı</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -8664,7 +8664,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Search entire network...</source>
-        <translation>Tüm ağda ara...</translation>
+        <translation type="unfinished">Tüm ağda ara...</translation>
     </message>
     <message>
         <location line="+311"/>
@@ -8679,14 +8679,14 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>This object has been created and stored 
 in a format that is no longer supported. Please &quot;edit&quot; it 
 and press &quot;Update&quot; to re-sign it in the new format.</source>
-        <translation>Bu nesne artık desteklenmeyen bir biçimde 
+        <translation type="unfinished">Bu nesne artık desteklenmeyen bir biçimde 
 oluşturulup saklanmış. Lütfen onu &quot;düzenleyin&quot; 
 ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine basın.</translation>
     </message>
@@ -8701,12 +8701,12 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <location line="-368"/>
         <location line="+7"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popularity</source>
-        <translation>Popülerlik</translation>
+        <translation type="unfinished">Popülerlik</translation>
     </message>
     <message>
         <location line="+322"/>
@@ -8717,7 +8717,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ulaşılabilir ağda tek bir anahtar sözcük arar.&lt;/p&gt;&lt;p&gt;Arkadaş düğümleri tarafından zaten sağlanmış nesneler bildirilmez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ulaşılabilir ağda tek bir anahtar sözcük arar.&lt;/p&gt;&lt;p&gt;Arkadaş düğümleri tarafından zaten sağlanmış nesneler bildirilmez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"/>
@@ -8849,7 +8849,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="-61"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel&apos;s creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable &quot;Allow Comments&quot; if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kanallar&lt;/h1&gt;&lt;p&gt;Kanallar, ağda yayılacak veriler (ör. filmler, müzik) göndermenizi sağlar&lt;/p&gt;&lt;p&gt;Arkadaşlarınızın abone olduğu kanalları görebilirsiniz ve abone olduğunuz kanallar otomatik olarak   arkadaşlarınıza iletilir. Bu, ağdaki iyi kanalları öne çıkarır.&lt;/p&gt;&lt;p&gt;Kanala yalnızca kanalın oluşturucusu gönderi yapabilir. Ağdaki diğer eşler   kanal özel değilse yalnızca okuyabilir. Ancak gönderme ya da okuma haklarını   arkadaş Retroshare düğümleriyle paylaşabilirsiniz.&lt;/p&gt;&lt;p&gt;Kanallar anonim yapılabilir ya da okuyucuların gerektiğinde sizinle iletişim kurabilmesi için bir Retroshare kimliğine bağlanabilir.   Kullanıcıların gönderilerinize yorum yapmasını istiyorsanız &quot;Yorumlara izin ver&quot; seçeneğini etkinleştirin.&lt;/p&gt;&lt;p&gt;Siz değiştirmedikçe kanal gönderileri %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;&lt;p&gt;Arayüz ipucu: Küçük resim görünümünde görsel boyutunu Control + fare tekerleği ile ayarlayabilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kanallar&lt;/h1&gt;&lt;p&gt;Kanallar, ağda yayılacak veriler (ör. filmler, müzik) göndermenizi sağlar&lt;/p&gt;&lt;p&gt;Arkadaşlarınızın abone olduğu kanalları görebilirsiniz ve abone olduğunuz kanallar otomatik olarak   arkadaşlarınıza iletilir. Bu, ağdaki iyi kanalları öne çıkarır.&lt;/p&gt;&lt;p&gt;Kanala yalnızca kanalın oluşturucusu gönderi yapabilir. Ağdaki diğer eşler   kanal özel değilse yalnızca okuyabilir. Ancak gönderme ya da okuma haklarını   arkadaş Retroshare düğümleriyle paylaşabilirsiniz.&lt;/p&gt;&lt;p&gt;Kanallar anonim yapılabilir ya da okuyucuların gerektiğinde sizinle iletişim kurabilmesi için bir Retroshare kimliğine bağlanabilir.   Kullanıcıların gönderilerinize yorum yapmasını istiyorsanız &quot;Yorumlara izin ver&quot; seçeneğini etkinleştirin.&lt;/p&gt;&lt;p&gt;Siz değiştirmedikçe kanal gönderileri %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;&lt;p&gt;Arayüz ipucu: Küçük resim görünümünde görsel boyutunu Control + fare tekerleği ile ayarlayabilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8914,7 +8914,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <location line="+49"/>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="+102"/>
         <source>Play</source>
-        <translation>Oynat</translation>
+        <translation type="unfinished">Oynat</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="-47"/>
@@ -8924,7 +8924,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+45"/>
         <source>Open file</source>
-        <translation>Dosyayı aç</translation>
+        <translation type="unfinished">Dosyayı aç</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -8959,12 +8959,12 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+49"/>
         <source>Play File</source>
-        <translation>Dosyayı Oynat</translation>
+        <translation type="unfinished">Dosyayı Oynat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File %1 does not exist at location.</source>
-        <translation>%1 dosyası konumda bulunamadı.</translation>
+        <translation type="unfinished">%1 dosyası konumda bulunamadı.</translation>
     </message>
 </context>
 <context>
@@ -9010,31 +9010,31 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Son etkinlik</translation>
+        <translation type="unfinished">Son etkinlik</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe this Channel</source>
-        <translation>Bu kanala abone ol</translation>
+        <translation type="unfinished">Bu kanala abone ol</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Abone Ol</translation>
+        <translation type="unfinished">Abone Ol</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+260"/>
         <source>Expand</source>
         <translation>Genişlet</translation>
     </message>
@@ -9049,24 +9049,24 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <translation>Kanal Açıklaması</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-138"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-141"/>
         <source>Loading</source>
         <translation>Yükleniyor</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation>Şu kanal için yayınlama izni alındı: </translation>
+        <translation type="unfinished">Şu kanal için yayınlama izni alındı: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation>Yeni kanal: </translation>
+        <translation type="unfinished">Yeni kanal: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9098,7 +9098,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+470"/>
         <source>Play</source>
         <translation>Oynat</translation>
     </message>
@@ -9125,7 +9125,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Abonelikten Ayrıl</translation>
+        <translation type="unfinished">Abonelikten Ayrıl</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -9179,19 +9179,19 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <translation>Beğenmedim</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-464"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location line="+202"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>File</source>
-        <translation>Dosya</translation>
+        <translation type="unfinished">Dosya</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9214,34 +9214,34 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.ui" line="+97"/>
         <source>Post to Channel</source>
-        <translation>Kanala Gönder</translation>
+        <translation type="unfinished">Kanala Gönder</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+251"/>
         <source>Add new post</source>
-        <translation>Yeni gönderi ekle</translation>
+        <translation type="unfinished">Yeni gönderi ekle</translation>
     </message>
     <message>
         <location line="+39"/>
         <location line="+10"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Search channels</source>
-        <translation>Kanallarda ara</translation>
+        <translation type="unfinished">Kanallarda ara</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Channel details</source>
-        <translation>Kanal ayrıntıları</translation>
+        <translation type="unfinished">Kanal ayrıntıları</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Channel title</source>
-        <translation>Kanal başlığı</translation>
+        <translation type="unfinished">Kanal başlığı</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9249,18 +9249,18 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <location line="+16"/>
         <location line="+42"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Distribution:</source>
-        <translation>Dağıtım:</translation>
+        <translation type="unfinished">Dağıtım:</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tüm gönderileri, yorumları ve oyları içerir. Bu sayı yeni arkadaşlar bağlandıkça kademeli olarak güncellenir. Yerel ve arkadaşlardaki sayı arasındaki fark, eşitleme süresini artırarak daha eski gönderileri alabileceğinizi gösterebilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tüm gönderileri, yorumları ve oyları içerir. Bu sayı yeni arkadaşlar bağlandıkça kademeli olarak güncellenir. Yerel ve arkadaşlardaki sayı arasındaki fark, eşitleme süresini artırarak daha eski gönderileri alabileceğinizi gösterebilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-74"/>
@@ -9268,317 +9268,317 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <location line="+64"/>
         <location line="+33"/>
         <source>unknown</source>
-        <translation>bilinmiyor</translation>
+        <translation type="unfinished">bilinmiyor</translation>
     </message>
     <message>
         <location line="-107"/>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Buna gönderiler, gönderilere yapılan yorumlar ve yorumlara verilen oylar dahildir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Buna gönderiler, gönderilere yapılan yorumlar ve yorumlara verilen oylar dahildir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last activity:</source>
-        <translation>Son etkinlik:</translation>
+        <translation type="unfinished">Son etkinlik:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Yönetici:</translation>
+        <translation type="unfinished">Yönetici:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Items (locally / at friends):</source>
-        <translation>Ögeler (yerel / arkadaşlarda):</translation>
+        <translation type="unfinished">Ögeler (yerel / arkadaşlarda):</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Created:</source>
-        <translation>Oluşturulma:</translation>
+        <translation type="unfinished">Oluşturulma:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Sync period:</source>
-        <translation>Eşitleme süresi:</translation>
+        <translation type="unfinished">Eşitleme süresi:</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Posts</source>
-        <translation>Gönderiler</translation>
+        <translation type="unfinished">Gönderiler</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gönderiyi görmek için tıklayın. &lt;/p&gt;&lt;p&gt;Yakınlaştırmak/uzaklaştırmak için &lt;/p&gt;&lt;p&gt;Ctrl+fare tekerleğini kullanın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gönderiyi görmek için tıklayın. &lt;/p&gt;&lt;p&gt;Yakınlaştırmak/uzaklaştırmak için &lt;/p&gt;&lt;p&gt;Ctrl+fare tekerleğini kullanın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Details</source>
-        <translation>Ayrıntılar</translation>
+        <translation type="unfinished">Ayrıntılar</translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+87"/>
         <source>Files</source>
-        <translation>Dosyalar</translation>
+        <translation type="unfinished">Dosyalar</translation>
     </message>
     <message>
         <location line="-61"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+559"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All files</source>
-        <translation>Tüm dosyalar</translation>
+        <translation type="unfinished">Tüm dosyalar</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Feeds</source>
-        <translation>Akış</translation>
+        <translation type="unfinished">Akış</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-631"/>
         <location line="+280"/>
         <source>Click to switch to list view</source>
-        <translation>Liste görünümüne geçmek için tıklayın</translation>
+        <translation type="unfinished">Liste görünümüne geçmek için tıklayın</translation>
     </message>
     <message>
         <location line="-275"/>
         <source>Show unread posts only</source>
-        <translation>Yalnızca okunmamış gönderileri göster</translation>
+        <translation type="unfinished">Yalnızca okunmamış gönderileri göster</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>No files in this post, or no post selected</source>
-        <translation>Bu gönderide dosya yok ya da gönderi seçilmedi</translation>
+        <translation type="unfinished">Bu gönderide dosya yok ya da gönderi seçilmedi</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No files in the channel, or no channel selected</source>
-        <translation>Kanalda dosya yok ya da kanal seçilmedi</translation>
+        <translation type="unfinished">Kanalda dosya yok ya da kanal seçilmedi</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>No text to display</source>
-        <translation>Görüntülenecek metin yok</translation>
+        <translation type="unfinished">Görüntülenecek metin yok</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search...</source>
-        <translation>Ara...</translation>
+        <translation type="unfinished">Ara...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No posts available in this channel</source>
-        <translation>Bu kanalda kullanılabilir gönderi yok</translation>
+        <translation type="unfinished">Bu kanalda kullanılabilir gönderi yok</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Switch to list view</source>
-        <translation>Liste görünümüne geç</translation>
+        <translation type="unfinished">Liste görünümüne geç</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Switch to grid view</source>
-        <translation>Izgara görünümüne geç</translation>
+        <translation type="unfinished">Izgara görünümüne geç</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Download files</source>
-        <translation>Dosyaları indir</translation>
+        <translation type="unfinished">Dosyaları indir</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as unread</source>
-        <translation>Okunmadı olarak işaretle</translation>
+        <translation type="unfinished">Okunmadı olarak işaretle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit</source>
-        <translation>Düzenle</translation>
+        <translation type="unfinished">Düzenle</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Click to switch to grid view</source>
-        <translation>Izgara görünümüne geçmek için tıklayın</translation>
+        <translation type="unfinished">Izgara görünümüne geçmek için tıklayın</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Link creation error</source>
-        <translation>Bağlantı oluşturma hatası</translation>
+        <translation type="unfinished">Bağlantı oluşturma hatası</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation>Bağlantı oluşturulamadı: </translation>
+        <translation type="unfinished">Bağlantı oluşturulamadı: </translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Download this file:</source>
-        <translation>Bu dosyayı indir:</translation>
+        <translation type="unfinished">Bu dosyayı indir:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Download All these %1 files:</source>
-        <translation>Bu %1 dosyanın tümünü indir:</translation>
+        <translation type="unfinished">Bu %1 dosyanın tümünü indir:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Totaling: %1</source>
-        <translation>Toplam: %1</translation>
+        <translation type="unfinished">Toplam: %1</translation>
     </message>
     <message>
         <location line="+249"/>
         <source>Comments (%1)</source>
-        <translation>Yorumlar (%1)</translation>
+        <translation type="unfinished">Yorumlar (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>No posts available in this channel.</source>
-        <translation>Bu kanalda kullanılabilir gönderi yok.</translation>
+        <translation type="unfinished">Bu kanalda kullanılabilir gönderi yok.</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>[No name]</source>
-        <translation>[Adsız]</translation>
+        <translation type="unfinished">[Adsız]</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 gün</translation>
+        <translation type="unfinished">5 gün</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 hafta</translation>
+        <translation type="unfinished">2 hafta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 ay</translation>
+        <translation type="unfinished">1 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 ay</translation>
+        <translation type="unfinished">3 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 ay</translation>
+        <translation type="unfinished">6 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 yıl</translation>
+        <translation type="unfinished">1 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 yıl</translation>
+        <translation type="unfinished">3 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 yıl</translation>
+        <translation type="unfinished">5 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>süresiz</translation>
+        <translation type="unfinished">süresiz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Bilinmiyor</translation>
+        <translation type="unfinished">Bilinmiyor</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Public</source>
-        <translation>Herkese Açık</translation>
+        <translation type="unfinished">Herkese Açık</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Şu çevrenin üyeleriyle sınırlı &quot;</translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Şu çevrenin üyeleriyle sınırlı </translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Yalnızca siz</translation>
+        <translation type="unfinished">Yalnızca siz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Siz ve arkadaş düğümleriniz</translation>
+        <translation type="unfinished">Siz ve arkadaş düğümleriniz</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+11"/>
         <source>Copy Retroshare link</source>
-        <translation>Retroshare bağlantısını kopyala</translation>
+        <translation type="unfinished">Retroshare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Subscribed</source>
-        <translation>Abone</translation>
+        <translation type="unfinished">Abone</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Subscribe</source>
-        <translation>Abone Ol</translation>
+        <translation type="unfinished">Abone Ol</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Channel info missing</source>
-        <translation>Kanal bilgisi eksik</translation>
+        <translation type="unfinished">Kanal bilgisi eksik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To subscribe, first request the channel information by right-clicking Request Data in the search results.</source>
-        <translation>Abone olmak için önce arama sonuçlarında sağ tıklayıp Veri İste ile kanal bilgisini isteyin.</translation>
+        <translation type="unfinished">Abone olmak için önce arama sonuçlarında sağ tıklayıp Veri İste ile kanal bilgisini isteyin.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Channel info requested...</source>
-        <translation>Kanal bilgisi istendi...</translation>
+        <translation type="unfinished">Kanal bilgisi istendi...</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No Channel Selected</source>
-        <translation>Bir Kanal Seçilmemiş</translation>
+        <translation type="unfinished">Bir Kanal Seçilmemiş</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Disable Auto-Download</source>
-        <translation>Otomatik İndirmeyi Devre Dışı Bırak</translation>
+        <translation type="unfinished">Otomatik İndirmeyi Devre Dışı Bırak</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Enable Auto-Download</source>
-        <translation>Otomatik İndirme Kullanılsın</translation>
+        <translation type="unfinished">Otomatik İndirme Kullanılsın</translation>
     </message>
 </context>
 <context>
@@ -9594,23 +9594,23 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location filename="../gui/feeds/GxsCircleItem.ui" line="+173"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Circle name:</source>
-        <translation>Çevre adı:</translation>
+        <translation type="unfinished">Çevre adı:</translation>
     </message>
     <message>
         <location line="+51"/>
         <location filename="../gui/feeds/GxsCircleItem.cpp" line="+113"/>
         <source>Accept</source>
-        <translation>Kabul et</translation>
+        <translation type="unfinished">Kabul et</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Revoke</source>
-        <translation>Geri al</translation>
+        <translation type="unfinished">Geri al</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -9631,27 +9631,27 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
         <location line="+1"/>
         <location line="+54"/>
         <source>Revoke membership</source>
-        <translation>Üyeliği geri al</translation>
+        <translation type="unfinished">Üyeliği geri al</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>You received a membership request a circle you&apos;re administrating:</source>
-        <translation>Yönettiğiniz bir çevre için üyelik isteği aldınız:</translation>
+        <translation type="unfinished">Yönettiğiniz bir çevre için üyelik isteği aldınız:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Grant membership</source>
-        <translation>Üyeliği onayla</translation>
+        <translation type="unfinished">Üyeliği onayla</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Grant membership to this circle, for this identity</source>
-        <translation>Bu kimliğe bu çevre için üyelik ver</translation>
+        <translation type="unfinished">Bu kimliğe bu çevre için üyelik ver</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You received an invitation to join this circle:</source>
-        <translation>Bu çevreye katılma daveti aldınız:</translation>
+        <translation type="unfinished">Bu çevreye katılma daveti aldınız:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9661,52 +9661,52 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation> bu çevreden ayrıldı.</translation>
+        <translation type="unfinished"> bu çevreden ayrıldı.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation> (davet ettiğiniz) yönettiğiniz bu çevreye katıldı.</translation>
+        <translation type="unfinished"> (davet ettiğiniz) yönettiğiniz bu çevreye katıldı.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Revoke membership for that identity</source>
-        <translation>Bu kimliğin üyeliğini geri al</translation>
+        <translation type="unfinished">Bu kimliğin üyeliğini geri al</translation>
     </message>
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation> bu çevreye katıldı.</translation>
+        <translation type="unfinished"> bu çevreye katıldı.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Your identity %1 has been revoked from this circle.</source>
-        <translation>%1 kimliğinizin bu çevredeki üyeliği geri alındı.</translation>
+        <translation type="unfinished">%1 kimliğinizin bu çevredeki üyeliği geri alındı.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership request</source>
-        <translation>Üyelik isteğini iptal et</translation>
+        <translation type="unfinished">Üyelik isteğini iptal et</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership request from that circle</source>
-        <translation>Bu çevreye yaptığınız üyelik isteğini iptal edin</translation>
+        <translation type="unfinished">Bu çevreye yaptığınız üyelik isteğini iptal edin</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your identity %1 as been accepted in this circle.</source>
-        <translation>%1 kimliğiniz bu çevreye kabul edildi.</translation>
+        <translation type="unfinished">%1 kimliğiniz bu çevreye kabul edildi.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership</source>
-        <translation>Üyeliği iptal et</translation>
+        <translation type="unfinished">Üyeliği iptal et</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership from that circle</source>
-        <translation>Bu çevredeki üyeliğinizi iptal edin</translation>
+        <translation type="unfinished">Bu çevredeki üyeliğinizi iptal edin</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9732,7 +9732,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sırala&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sırala&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9826,17 +9826,17 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
     <message>
         <location line="+5"/>
         <source>Show Author</source>
-        <translation>Yazarı göster</translation>
+        <translation type="unfinished">Yazarı göster</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Cannot vote</source>
-        <translation>Oy verilemiyor</translation>
+        <translation type="unfinished">Oy verilemiyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation>Oy verilirken hata: </translation>
+        <translation type="unfinished">Oy verilirken hata: </translation>
     </message>
 </context>
 <context>
@@ -9853,7 +9853,7 @@ ve yeni biçimde yeniden imzalamak için &quot;Güncelle&quot; düğmesine bası
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -9862,42 +9862,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+80"/>
         <source>Type in your comment</source>
-        <translation>Yorumunuzu yazın</translation>
+        <translation type="unfinished">Yorumunuzu yazın</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Post as:</source>
-        <translation>Gönderen kimlik:</translation>
+        <translation type="unfinished">Gönderen kimlik:</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
         <source>Reply to Comment</source>
-        <translation>Yorumu Yanıtla</translation>
+        <translation type="unfinished">Yorumu Yanıtla</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Replying to</source>
-        <translation>Yanıtlanan</translation>
+        <translation type="unfinished">Yanıtlanan</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Type your reply</source>
-        <translation>Yanıtınızı yazın</translation>
+        <translation type="unfinished">Yanıtınızı yazın</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -9914,12 +9914,12 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+19"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
+        <translation type="unfinished">HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
+        <translation type="unfinished">Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
     </message>
 </context>
 <context>
@@ -9927,7 +9927,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"/>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Başkalarının geri bildirim gönderebilmesi ve forumda moderatör haklarına sahip olmanız için kimliklerinizden birini buraya koyun. Bu alanı boş bırakıp forumu anonim olarak da yönetebilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Başkalarının geri bildirim gönderebilmesi ve forumda moderatör haklarına sahip olmanız için kimliklerinizden birini buraya koyun. Bu alanı boş bırakıp forumu anonim olarak da yönetebilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9952,7 +9952,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+4"/>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation>Forum moderatörleri başkalarının gönderilerini düzenleyebilir/silebilir/sabitleyebilir</translation>
+        <translation type="unfinished">Forum moderatörleri başkalarının gönderilerini düzenleyebilir/silebilir/sabitleyebilir</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -9970,16 +9970,16 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Abone Ol</translation>
+        <translation type="unfinished">Abone Ol</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+314"/>
         <source>Expand</source>
         <translation>Genişlet</translation>
     </message>
@@ -9996,27 +9996,27 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+36"/>
         <source>Moderator list</source>
-        <translation>Moderatör listesi</translation>
+        <translation type="unfinished">Moderatör listesi</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>Moderator list changed</source>
-        <translation>Moderatör listesi değişti</translation>
+        <translation type="unfinished">Moderatör listesi değişti</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Forum updated</source>
-        <translation>Forum güncellendi</translation>
+        <translation type="unfinished">Forum güncellendi</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10045,11 +10045,11 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Abonelikten Ayrıl</translation>
+        <translation type="unfinished">Abonelikten Ayrıl</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+375"/>
         <source>Expand</source>
         <translation>Genişlet</translation>
     </message>
@@ -10069,12 +10069,12 @@ bir kimlik oluşturmalısınız</translation>
         <translation>Şuna Yanıt Olarak:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+180"/>
         <source>Forum Feed</source>
         <translation>Forum Akışı</translation>
     </message>
@@ -10099,24 +10099,24 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+97"/>
         <source>Threaded</source>
-        <translation>Konu ağacı</translation>
+        <translation type="unfinished">Konu ağacı</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+20"/>
         <location line="+20"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Flat</source>
-        <translation>Düz</translation>
+        <translation type="unfinished">Düz</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Latest post in thread</source>
-        <translation>Konudaki son gönderi</translation>
+        <translation type="unfinished">Konudaki son gönderi</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10153,12 +10153,12 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="-29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seçili konuyu temizlemek ve bu forum hakkında daha fazla bilgi görüntülemek için buraya tıklayın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seçili konuyu temizlemek ve bu forum hakkında daha fazla bilgi görüntülemek için buraya tıklayın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forum Name</source>
-        <translation>Forum adı</translation>
+        <translation type="unfinished">Forum adı</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -10178,7 +10178,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+23"/>
         <source>Next unread message</source>
-        <translation>Sonraki okunmamış ileti</translation>
+        <translation type="unfinished">Sonraki okunmamış ileti</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10214,12 +10214,12 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="-286"/>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Foruma abone olmak, abone olduğunuz arkadaşlarınızdan                                             mevcut gönderileri toplar ve                                             forumu diğer tüm arkadaşlarınıza görünür kılar.&lt;/p&gt;&lt;p&gt;Daha sonra soldaki forum listesinin bağlam menüsünden abonelikten ayrılabilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Foruma abone olmak, abone olduğunuz arkadaşlarınızdan                                             mevcut gönderileri toplar ve                                             forumu diğer tüm arkadaşlarınıza görünür kılar.&lt;/p&gt;&lt;p&gt;Daha sonra soldaki forum listesinin bağlam menüsünden abonelikten ayrılabilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+153"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -10303,7 +10303,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Sahip</translation>
+        <translation type="unfinished">Sahip</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10333,17 +10333,17 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+10"/>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
-        <translation>Bu iletinin yazarı (%1 kimlikli) engellendi. Adı: ( %2 )</translation>
+        <translation type="unfinished">Bu iletinin yazarı (%1 kimlikli) engellendi. Adı: ( %2 )</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages from this author are not forwarded.</source>
-        <translation>Bu yazarın iletileri iletilmez.</translation>
+        <translation type="unfinished">Bu yazarın iletileri iletilmez.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People&apos;s tab.</source>
-        <translation>Kişiler sekmesinde bu kimlik için farklı bir görüş ayarlayarak iletilerin görünmesini ve iletilmesini zorlayabilirsiniz.</translation>
+        <translation type="unfinished">Kişiler sekmesinde bu kimlik için farklı bir görüş ayarlayarak iletilerin görünmesini ve iletilmesini zorlayabilirsiniz.</translation>
     </message>
     <message>
         <location line="+288"/>
@@ -10389,12 +10389,12 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+4"/>
         <source>Un-pin this post</source>
-        <translation>Bu gönderinin sabitlemesini kaldır</translation>
+        <translation type="unfinished">Bu gönderinin sabitlemesini kaldır</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pin this post up</source>
-        <translation>Bu gönderiyi sabitle</translation>
+        <translation type="unfinished">Bu gönderiyi sabitle</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10430,7 +10430,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+13"/>
         <source>Expand subtree</source>
-        <translation>Alt ağacı genişlet</translation>
+        <translation type="unfinished">Alt ağacı genişlet</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -10445,22 +10445,22 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+21"/>
         <source>Show column</source>
-        <translation>Sütunu göster</translation>
+        <translation type="unfinished">Sütunu göster</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Read</source>
-        <translation>Okundu</translation>
+        <translation type="unfinished">Okundu</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show text from banned persons</source>
-        <translation>Engellenen kişilerin metnini göster</translation>
+        <translation type="unfinished">Engellenen kişilerin metnini göster</translation>
     </message>
     <message>
         <location line="+158"/>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation>&lt;b&gt;Yükleniyor...&lt;b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Yükleniyor...&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -10475,7 +10475,7 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+3"/>
         <source>[None]&lt;br/&gt;</source>
-        <translation>[Yok]&lt;br/&gt;</translation>
+        <translation type="unfinished">[Yok]&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -10501,44 +10501,44 @@ bir kimlik oluşturmalısınız</translation>
     <message>
         <location line="+5"/>
         <source>Last seen at friends:</source>
-        <translation>Arkadaşlarda son görülme:</translation>
+        <translation type="unfinished">Arkadaşlarda son görülme:</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Moderators</source>
-        <translation>Moderatörler</translation>
+        <translation type="unfinished">Moderatörler</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Missing Message:
 This message is missing. You should receive it later.</source>
-        <translation>Eksik ileti:
+        <translation type="unfinished">Eksik ileti:
 Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     </message>
     <message>
         <location line="+632"/>
         <source>No result.</source>
-        <translation>Sonuç yok.</translation>
+        <translation type="unfinished">Sonuç yok.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>%1 sonuç bulundu.</translation>
+        <translation type="unfinished">%1 sonuç bulundu.</translation>
     </message>
     <message>
         <location line="+180"/>
         <source>Failed to retrieve this message. Is the database currently overloaded?</source>
-        <translation>Bu ileti alınamadı. Veritabanı şu anda aşırı yüklü mü?</translation>
+        <translation type="unfinished">Bu ileti alınamadı. Veritabanı şu anda aşırı yüklü mü?</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No data for this message. Is the database corrupted?</source>
-        <translation>Bu ileti için veri yok. Veritabanı bozuk mu?</translation>
+        <translation type="unfinished">Bu ileti için veri yok. Veritabanı bozuk mu?</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>More than one entry for this message. Is the database corrupted?</source>
-        <translation>Bu ileti için birden fazla kayıt var. Veritabanı bozuk mu?</translation>
+        <translation type="unfinished">Bu ileti için birden fazla kayıt var. Veritabanı bozuk mu?</translation>
     </message>
     <message>
         <location line="-855"/>
@@ -10609,7 +10609,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forumlar&lt;/h1&gt;&lt;p&gt;Retroshare forumları internet forumlarına benzer, ancak merkezi olmayan bir şekilde çalışır&lt;/p&gt;&lt;p&gt;Arkadaşlarınızın abone olduğu forumları görürsünüz ve abone olduğunuz forumları   arkadaşlarınıza iletirsiniz. Bu, ağdaki ilginç forumları otomatik olarak öne çıkarır.&lt;/p&gt;&lt;p&gt;Siz farklı yapılandırmadıkça forum iletileri %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forumlar&lt;/h1&gt;&lt;p&gt;Retroshare forumları internet forumlarına benzer, ancak merkezi olmayan bir şekilde çalışır&lt;/p&gt;&lt;p&gt;Arkadaşlarınızın abone olduğu forumları görürsünüz ve abone olduğunuz forumları   arkadaşlarınıza iletirsiniz. Bu, ağdaki ilginç forumları otomatik olarak öne çıkarır.&lt;/p&gt;&lt;p&gt;Siz farklı yapılandırmadıkça forum iletileri %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -10761,12 +10761,12 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"/>
         <source>All People</source>
-        <translation>Tüm kişiler</translation>
+        <translation type="unfinished">Tüm kişiler</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Kişilerim</translation>
+        <translation type="unfinished">Kişilerim</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10821,7 +10821,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation>Grup üst verileri hazırlanamadı: </translation>
+        <translation type="unfinished">Grup üst verileri hazırlanamadı: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10837,7 +10837,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
         <location line="+4"/>
         <location line="+169"/>
         <source>[None]</source>
-        <translation>[Yok]</translation>
+        <translation type="unfinished">[Yok]</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -10907,27 +10907,27 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="-272"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Logo eklemek için tıklayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Logo eklemek için tıklayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Buradaki kimlik geri bildirim göndermek için kullanılabilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Buradaki kimlik geri bildirim göndermek için kullanılabilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Add moderators</source>
-        <translation>Moderatör ekle</translation>
+        <translation type="unfinished">Moderatör ekle</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation>&amp;Gerekli</translation>
+        <translation type="unfinished">&amp;Gerekli</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Encrypted &amp;Msgs</source>
-        <translation>Şifreli &amp;iletiler</translation>
+        <translation type="unfinished">Şifreli &amp;iletiler</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -10952,7 +10952,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+201"/>
         <source>Author:</source>
-        <translation>Yazar:</translation>
+        <translation type="unfinished">Yazar:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -10968,22 +10968,22 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
         <location line="+59"/>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"/>
         <source>Moderators:</source>
-        <translation>Moderatörler:</translation>
+        <translation type="unfinished">Moderatörler:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Created</source>
-        <translation>Oluşturuldu</translation>
+        <translation type="unfinished">Oluşturuldu</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create</source>
-        <translation>Oluştur</translation>
+        <translation type="unfinished">Oluştur</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -11031,17 +11031,17 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="-24"/>
         <source>Remove this search</source>
-        <translation>Bu aramayı kaldır</translation>
+        <translation type="unfinished">Bu aramayı kaldır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove all searches</source>
-        <translation>Tüm aramaları kaldır</translation>
+        <translation type="unfinished">Tüm aramaları kaldır</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Request data</source>
-        <translation>Veri iste</translation>
+        <translation type="unfinished">Veri iste</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -11066,12 +11066,12 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+13"/>
         <source>Share publish permissions...</source>
-        <translation>Yayınlama izinlerini paylaş...</translation>
+        <translation type="unfinished">Yayınlama izinlerini paylaş...</translation>
     </message>
     <message>
         <location line="+725"/>
         <source>Search for</source>
-        <translation>Ara</translation>
+        <translation type="unfinished">Ara</translation>
     </message>
     <message>
         <location line="-720"/>
@@ -11082,55 +11082,55 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
         <location line="-29"/>
         <location line="+12"/>
         <source>5 days</source>
-        <translation>5 gün</translation>
+        <translation type="unfinished">5 gün</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>2 weeks</source>
-        <translation>2 hafta</translation>
+        <translation type="unfinished">2 hafta</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 month</source>
-        <translation>1 ay</translation>
+        <translation type="unfinished">1 ay</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 months</source>
-        <translation>3 ay</translation>
+        <translation type="unfinished">3 ay</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>6 months</source>
-        <translation>6 ay</translation>
+        <translation type="unfinished">6 ay</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 year</source>
-        <translation>1 yıl</translation>
+        <translation type="unfinished">1 yıl</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 years</source>
-        <translation>3 yıl</translation>
+        <translation type="unfinished">3 yıl</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>5 years</source>
-        <translation>5 yıl</translation>
+        <translation type="unfinished">5 yıl</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>Indefinitly</source>
-        <translation>Süresiz</translation>
+        <translation type="unfinished">Süresiz</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11183,17 +11183,17 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="-130"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>[None]</source>
-        <translation>[Yok]</translation>
+        <translation type="unfinished">[Yok]</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>[Nobody]</source>
-        <translation>[Hiç kimse]</translation>
+        <translation type="unfinished">[Hiç kimse]</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -11208,7 +11208,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+5"/>
         <source>Node</source>
-        <translation>Düğüm</translation>
+        <translation type="unfinished">Düğüm</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11221,7 +11221,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdLabel.cpp" line="+64"/>
         <source>[Nobody]</source>
-        <translation>[Hiç kimse]</translation>
+        <translation type="unfinished">[Hiç kimse]</translation>
     </message>
 </context>
 <context>
@@ -11229,7 +11229,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Yönlendirici istatistikleri</translation>
+        <translation type="unfinished">Yönlendirici istatistikleri</translation>
     </message>
 </context>
 <context>
@@ -11237,47 +11237,47 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation>Toplam kimlik: </translation>
+        <translation type="unfinished">Toplam kimlik: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Usage types</source>
-        <translation>Kullanım türleri</translation>
+        <translation type="unfinished">Kullanım türleri</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Usage per service</source>
-        <translation>Hizmet başına kullanım</translation>
+        <translation type="unfinished">Hizmet başına kullanım</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Identity age (in weeks):</source>
-        <translation>Kimlik yaşı (hafta):</translation>
+        <translation type="unfinished">Kimlik yaşı (hafta):</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation>Son kullanım (saat önce): </translation>
+        <translation type="unfinished">Son kullanım (saat önce): </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>Managed keys</source>
-        <translation>Yönetilen Anahtarlar</translation>
+        <translation type="unfinished">Yönetilen Anahtarlar</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation> : Hizmet Kodu =</translation>
+        <translation type="unfinished"> : Hizmet Kodu =</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Routing matrix  (</source>
-        <translation>Yöneltme matrisi (</translation>
+        <translation type="unfinished">Yöneltme matrisi (</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>[Unknown identity]</source>
-        <translation>[Kimlik Bilinmiyor]</translation>
+        <translation type="unfinished">[Kimlik Bilinmiyor]</translation>
     </message>
 </context>
 <context>
@@ -11285,7 +11285,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.cpp" line="+218"/>
         <source>[Unknown]</source>
-        <translation>[Bilinmiyor]</translation>
+        <translation type="unfinished">[Bilinmiyor]</translation>
     </message>
 </context>
 <context>
@@ -11293,7 +11293,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/gxs/GxsMessageFramePostWidget.cpp" line="+54"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11306,52 +11306,52 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+337"/>
         <source>Random Bias: %1</source>
-        <translation>Rastgele sapma: %1</translation>
+        <translation type="unfinished">Rastgele sapma: %1</translation>
     </message>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation> (Eş bilgisi yok)</translation>
+        <translation type="unfinished"> (Eş bilgisi yok)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Yönlendirici istatistikleri</translation>
+        <translation type="unfinished">Yönlendirici istatistikleri</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>GXS Groups</source>
-        <translation>GXS grupları</translation>
+        <translation type="unfinished">GXS grupları</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Service</source>
-        <translation>Hizmet</translation>
+        <translation type="unfinished">Hizmet</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Group ID / Master Key</source>
-        <translation>Grup kimliği / ana anahtar</translation>
+        <translation type="unfinished">Grup kimliği / ana anahtar</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Policy</source>
-        <translation>İlke</translation>
+        <translation type="unfinished">İlke</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last contact</source>
-        <translation>Son iletişim</translation>
+        <translation type="unfinished">Son iletişim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
 </context>
 <context>
@@ -11364,12 +11364,12 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+21"/>
         <source>Refresh the transport statistics</source>
-        <translation>Aktarım istatistiklerini yenile</translation>
+        <translation type="unfinished">Aktarım istatistiklerini yenile</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Refresh</source>
-        <translation>Yenile</translation>
+        <translation type="unfinished">Yenile</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11404,7 +11404,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Gönderme zamanı</translation>
+        <translation type="unfinished">Gönderme zamanı</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11414,12 +11414,12 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+41"/>
         <source>Publish TS</source>
-        <translation>Yayın zaman damgası</translation>
+        <translation type="unfinished">Yayın zaman damgası</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation>İleti sayısı </translation>
+        <translation type="unfinished">İleti sayısı </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11429,7 +11429,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location line="+10"/>
         <source>Destination ID</source>
-        <translation>Hedef kimliği</translation>
+        <translation type="unfinished">Hedef kimliği</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -11460,7 +11460,7 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+162"/>
         <location line="+13"/>
         <source>View details</source>
-        <translation>Ayrıntıları görüntüle</translation>
+        <translation type="unfinished">Ayrıntıları görüntüle</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -11512,12 +11512,12 @@ Bu ileti eksik. Daha sonra almanız gerekir.</translation>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="+137"/>
         <source>Hashing file</source>
-        <translation>Dosya karması hesaplanıyor</translation>
+        <translation type="unfinished">Dosya karması hesaplanıyor</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Saving file index...</source>
-        <translation>Dosya dizini kaydediliyor...</translation>
+        <translation type="unfinished">Dosya dizini kaydediliyor...</translation>
     </message>
 </context>
 <context>
@@ -11713,7 +11713,7 @@ p, li { white-space: pre-wrap; }
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11761,7 +11761,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;German: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Polish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11843,41 +11843,41 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+121"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare kimliğinizi panoya kopyalayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare kimliğinizi panoya kopyalayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation>Açık kaynaklı, platformlar arası, 
+        <translation type="unfinished">Açık kaynaklı, platformlar arası, 
 özel ve güvenli, merkezi olmayan iletişim platformu.
 </translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Add friend</source>
-        <translation>Arkadaş ekle</translation>
+        <translation type="unfinished">Arkadaş ekle</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Did you receive a Retroshare ID from a friend?</source>
-        <translation>Bir arkadaşınızdan Retroshare kimliği mi aldınız?</translation>
+        <translation type="unfinished">Bir arkadaşınızdan Retroshare kimliği mi aldınız?</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Do you need help with Retroshare?</source>
-        <translation>Retroshare ile ilgili yardıma mı ihtiyacınız var?</translation>
+        <translation type="unfinished">Retroshare ile ilgili yardıma mı ihtiyacınız var?</translation>
     </message>
     <message>
         <location line="-239"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare kimliğinizi paylaşın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare kimliğinizi paylaşın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
-        <translation>Bu sizin Retroshare kimliğiniz. Kopyalayıp arkadaşlarınızla paylaşın!</translation>
+        <translation type="unfinished">Bu sizin Retroshare kimliğiniz. Kopyalayıp arkadaşlarınızla paylaşın!</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11891,7 +11891,7 @@ private and secure decentralized communication platform.
         <translation>Web Yardımını Aç</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+205"/>
+        <location filename="../gui/HomePage.cpp" line="+179"/>
         <source>Copy your Cert to Clipboard</source>
         <translation>Sertifikanızı Panoya Kopyalayın</translation>
     </message>
@@ -11906,7 +11906,7 @@ private and secure decentralized communication platform.
         <translation>E-posta ile Gönder</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="-9"/>
         <source>Invite via WebMail</source>
         <translation>WebMail ile Çağır</translation>
     </message>
@@ -11918,71 +11918,71 @@ private and secure decentralized communication platform.
     <message>
         <location line="+3"/>
         <source>Save to File</source>
-        <translation>Dosyaya kaydet</translation>
+        <translation type="unfinished">Dosyaya kaydet</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy your Retroshare ID to Clipboard</source>
-        <translation>Retroshare kimliğinizi panoya kopyalayın</translation>
+        <translation type="unfinished">Retroshare kimliğinizi panoya kopyalayın</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Include current local IP</source>
-        <translation>Güncel yerel IP adresini ekle</translation>
+        <translation type="unfinished">Güncel yerel IP adresini ekle</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include current external IP</source>
-        <translation>Güncel dış IP adresini ekle</translation>
+        <translation type="unfinished">Güncel dış IP adresini ekle</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include my DNS</source>
-        <translation>DNS adımı ekle</translation>
+        <translation type="unfinished">DNS adımı ekle</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include all IPs history</source>
-        <translation>Tüm IP geçmişini ekle</translation>
+        <translation type="unfinished">Tüm IP geçmişini ekle</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you&apos;ll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends&apos; Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for &quot;Retroshare chat servers&quot; (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Retroshare&apos;e hoş geldiniz!&lt;/h1&gt;&lt;p&gt;&lt;b&gt;Arkadaş edinmeniz&lt;/b&gt; gerekiyor! Bir arkadaş ağı oluşturduktan ya da mevcut bir ağa katıldıktan sonra   dosya alışverişi yapabilir, sohbet edebilir, forumlarda konuşabilirsiniz. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Bunun için bu sayfadaki Retroshare kimliğinizi kopyalayıp arkadaşlarınıza gönderin ve arkadaşlarınızın Retroshare kimliğini ekleyin.&lt;/p&gt;&lt;p&gt;Bir başka seçenek de internette &quot;Retroshare chat servers&quot; (bağımsız olarak yönetilen) aramaktır. Bu sunucular, özel bir Retroshare düğümüyle   Retroshare kimliği alışverişi yapmanızı sağlar; bu düğüm üzerinden   başka kişilerle anonim olarak tanışabilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Retroshare&apos;e hoş geldiniz!&lt;/h1&gt;&lt;p&gt;&lt;b&gt;Arkadaş edinmeniz&lt;/b&gt; gerekiyor! Bir arkadaş ağı oluşturduktan ya da mevcut bir ağa katıldıktan sonra   dosya alışverişi yapabilir, sohbet edebilir, forumlarda konuşabilirsiniz. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Bunun için bu sayfadaki Retroshare kimliğinizi kopyalayıp arkadaşlarınıza gönderin ve arkadaşlarınızın Retroshare kimliğini ekleyin.&lt;/p&gt;&lt;p&gt;Bir başka seçenek de internette &quot;Retroshare chat servers&quot; (bağımsız olarak yönetilen) aramaktır. Bu sunucular, özel bir Retroshare düğümüyle   Retroshare kimliği alışverişi yapmanızı sağlar; bu düğüm üzerinden   başka kişilerle anonim olarak tanışabilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Include all your known IPs</source>
-        <translation>Bilinen tüm IP adreslerinizi ekle</translation>
+        <translation type="unfinished">Bilinen tüm IP adreslerinizi ekle</translation>
     </message>
     <message>
         <location line="-111"/>
         <source>Use old certificate format</source>
-        <translation>Eski sertifika biçimini kullan</translation>
+        <translation type="unfinished">Eski sertifika biçimini kullan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Displays the certificate format used up to version 0.6.5
 Old Retroshare nodes will not understand the
 new short format</source>
-        <translation>0.6.5 sürümüne kadar kullanılan sertifika biçimini görüntüler
+        <translation type="unfinished">0.6.5 sürümüne kadar kullanılan sertifika biçimini görüntüler
 Eski Retroshare düğümleri
 yeni kısa biçimi anlamaz</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Use new (short) certificate format</source>
-        <translation>Yeni (kısa) sertifika biçimini kullan</translation>
+        <translation type="unfinished">Yeni (kısa) sertifika biçimini kullan</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>Your Retroshare certificate is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>Retroshare sertifikanız panoya kopyalandı; yapıştırıp e-postayla ya da başka bir yolla arkadaşınıza gönderin</translation>
+        <translation type="unfinished">Retroshare sertifikanız panoya kopyalandı; yapıştırıp e-postayla ya da başka bir yolla arkadaşınıza gönderin</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your Retroshare ID is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>Retroshare kimliğiniz panoya kopyalandı; yapıştırıp e-postayla ya da başka bir yolla arkadaşınıza gönderin</translation>
+        <translation type="unfinished">Retroshare kimliğiniz panoya kopyalandı; yapıştırıp e-postayla ya da başka bir yolla arkadaşınıza gönderin</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -12000,7 +12000,7 @@ yeni kısa biçimi anlamaz</translation>
         <translation>RetroShare Sertifikası (* rsc.);; Tüm Dosyalar (*)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+47"/>
+        <location filename="../gui/HomePage.h" line="+46"/>
         <source>Home</source>
         <translation>Ana Sayfa</translation>
     </message>
@@ -12112,7 +12112,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Created :</source>
-        <translation>Oluşturulma :</translation>
+        <translation type="unfinished">Oluşturulma :</translation>
     </message>
     <message>
         <location line="-24"/>
@@ -12328,27 +12328,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Created on :</source>
-        <translation>Oluşturulma tarihi :</translation>
+        <translation type="unfinished">Oluşturulma tarihi :</translation>
     </message>
     <message>
         <location line="-66"/>
         <source>Auto-Ban profile</source>
-        <translation>Profili otomatik engelle</translation>
+        <translation type="unfinished">Profili otomatik engelle</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend&apos;s positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Bir kimlik hakkındaki kendi görüşünüz, o kimliğin sizin ve arkadaş düğümleriniz için görünürlüğünü belirler. Kendi görüşünüz arkadaşlar arasında paylaşılır ve bir itibar puanı hesaplamak için kullanılır: Bir kimlik hakkındaki görüşünüz tarafsızsa, itibar puanı arkadaşların olumlu ve olumsuz görüşleri arasındaki farktır. Değilse, puanı kendi görüşünüz belirler.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Genel puan, sohbet odalarında, forumlarda ve kanallarda her bir kimlik için yapılacak işlemlere karar vermek için kullanılır. Genel puan -1&apos;in altına düştüğünde kimlik engellenir; bu da bu kimliğin yazdığı tüm iletilerin ve forumların/kanalların her iki yönde iletilmesini önler. Bazı forumlarda olumsuz olmayan bir itibar düzeyi gerektiren özel istenmeyen ileti önleme bayrakları da vardır; bu da onları kötü görüşlere karşı daha hassas yapar. Engellenen kimlikler etkinliklerini giderek kaybeder ve sonunda (5 gün sonra) kaybolur.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Eşikleri ve kimliklerin silinmesi için etkin olmama süresini tercihler -&amp;gt; kişiler bölümünden değiştirebilirsiniz. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Bir kimlik hakkındaki kendi görüşünüz, o kimliğin sizin ve arkadaş düğümleriniz için görünürlüğünü belirler. Kendi görüşünüz arkadaşlar arasında paylaşılır ve bir itibar puanı hesaplamak için kullanılır: Bir kimlik hakkındaki görüşünüz tarafsızsa, itibar puanı arkadaşların olumlu ve olumsuz görüşleri arasındaki farktır. Değilse, puanı kendi görüşünüz belirler.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Genel puan, sohbet odalarında, forumlarda ve kanallarda her bir kimlik için yapılacak işlemlere karar vermek için kullanılır. Genel puan -1&apos;in altına düştüğünde kimlik engellenir; bu da bu kimliğin yazdığı tüm iletilerin ve forumların/kanalların her iki yönde iletilmesini önler. Bazı forumlarda olumsuz olmayan bir itibar düzeyi gerektiren özel istenmeyen ileti önleme bayrakları da vardır; bu da onları kötü görüşlere karşı daha hassas yapar. Engellenen kimlikler etkinliklerini giderek kaybeder ve sonunda (5 gün sonra) kaybolur.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Eşikleri ve kimliklerin silinmesi için etkin olmama süresini tercihler -&amp;gt; kişiler bölümünden değiştirebilirsiniz. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-291"/>
         <source>Edit Identity</source>
-        <translation>Kimliği düzenle</translation>
+        <translation type="unfinished">Kimliği düzenle</translation>
     </message>
     <message>
         <location line="-153"/>
         <source>Search...</source>
-        <translation>Ara...</translation>
+        <translation type="unfinished">Ara...</translation>
     </message>
     <message>
         <location line="+721"/>
@@ -12510,7 +12510,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kimlikler&lt;/h1&gt;&lt;p&gt;Bu sekmede &lt;b&gt;takma adlı anonim kimlikler&lt;/b&gt; ve &lt;b&gt;çevreler&lt;/b&gt; oluşturabilir/düzenleyebilirsiniz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Kimlikler&lt;/b&gt; verilerinizi güvenli bir şekilde tanımlamak için kullanılır: sohbet odalarında, forum ve kanal gönderilerinde iletileri imzalamak,   Retroshare&apos;in yerleşik e-posta sistemiyle geri bildirim almak, kanal gönderilerine   yorum yapmak, güvenli tüneller üzerinden sohbet etmek vb.&lt;/p&gt;&lt;p&gt;Kimlikler isteğe bağlı olarak Retroshare düğümünüzün sertifikasıyla &lt;b&gt;imzalanabilir&lt;/b&gt;.   İmzalı kimliklere güvenmek daha kolaydır, ancak düğümünüzün IP adresiyle kolayca ilişkilendirilebilir.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonim kimlikler&lt;/b&gt; diğer kullanıcılarla anonim olarak etkileşim kurmanızı sağlar. Taklit edilemezler,   ancak belirli bir kimliğin gerçekte kime ait olduğunu kimse kanıtlayamaz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Çevreler&lt;/b&gt;, ağ üzerinden uzaktan paylaşılan kimlik (anonim ya da imzalı) gruplarıdır. Forumların, kanalların vb.   görünürlüğünü kısıtlamak için kullanılabilirler. &lt;/p&gt;&lt;p&gt;Bir &lt;b&gt;çevre&lt;/b&gt; başka bir çevreyle kısıtlanabilir; böylece görünürlüğü o çevrenin üyeleriyle sınırlanır   ya da kendi kendine kısıtlanabilir, yani yalnızca davet edilen üyelere görünür.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Kimlikler&lt;/h1&gt;&lt;p&gt;Bu sekmede &lt;b&gt;takma adlı anonim kimlikler&lt;/b&gt; ve &lt;b&gt;çevreler&lt;/b&gt; oluşturabilir/düzenleyebilirsiniz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Kimlikler&lt;/b&gt; verilerinizi güvenli bir şekilde tanımlamak için kullanılır: sohbet odalarında, forum ve kanal gönderilerinde iletileri imzalamak,   Retroshare&apos;in yerleşik e-posta sistemiyle geri bildirim almak, kanal gönderilerine   yorum yapmak, güvenli tüneller üzerinden sohbet etmek vb.&lt;/p&gt;&lt;p&gt;Kimlikler isteğe bağlı olarak Retroshare düğümünüzün sertifikasıyla &lt;b&gt;imzalanabilir&lt;/b&gt;.   İmzalı kimliklere güvenmek daha kolaydır, ancak düğümünüzün IP adresiyle kolayca ilişkilendirilebilir.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonim kimlikler&lt;/b&gt; diğer kullanıcılarla anonim olarak etkileşim kurmanızı sağlar. Taklit edilemezler,   ancak belirli bir kimliğin gerçekte kime ait olduğunu kimse kanıtlayamaz.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Çevreler&lt;/b&gt;, ağ üzerinden uzaktan paylaşılan kimlik (anonim ya da imzalı) gruplarıdır. Forumların, kanalların vb.   görünürlüğünü kısıtlamak için kullanılabilirler. &lt;/p&gt;&lt;p&gt;Bir &lt;b&gt;çevre&lt;/b&gt; başka bir çevreyle kısıtlanabilir; böylece görünürlüğü o çevrenin üyeleriyle sınırlanır   ya da kendi kendine kısıtlanabilir, yani yalnızca davet edilen üyelere görünür.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+298"/>
@@ -12575,7 +12575,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>unsubscribed (Only receive invite list). Last seen: %1 days ago.</source>
-        <translation>abone değil (yalnızca davet listesini alır). Son görülme: %1 gün önce.</translation>
+        <translation type="unfinished">abone değil (yalnızca davet listesini alır). Son görülme: %1 gün önce.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12655,7 +12655,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Copy retroshare link</source>
-        <translation>Retroshare bağlantısını kopyala</translation>
+        <translation type="unfinished">Retroshare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -12752,48 +12752,48 @@ Bu kimliklere yakın zamanda destek verilmeyecek.</translation>
     <message>
         <location line="+117"/>
         <source>Boards</source>
-        <translation>Panolar</translation>
+        <translation type="unfinished">Panolar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation>GxsMail yazarı </translation>
+        <translation type="unfinished">GxsMail yazarı </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>GxsCircles</source>
-        <translation>GxsCircles</translation>
+        <translation type="unfinished">GxsCircles</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unknown (service=</source>
-        <translation>Bilinmiyor (hizmet=</translation>
+        <translation type="unfinished">Bilinmiyor (hizmet=</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Message signature creation in group %1 of service %2</source>
-        <translation>%2 hizmetinin %1 grubunda ileti imzası oluşturma</translation>
+        <translation type="unfinished">%2 hizmetinin %1 grubunda ileti imzası oluşturma</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Group author for group %1 in service %2</source>
-        <translation>%2 hizmetindeki %1 grubunun grup yazarı</translation>
+        <translation type="unfinished">%2 hizmetindeki %1 grubunun grup yazarı</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Vote/comment</source>
-        <translation>Oy/yorum</translation>
+        <translation type="unfinished">Oy/yorum</translation>
     </message>
     <message>
         <location line="-12"/>
         <location line="+12"/>
         <source>Message</source>
-        <translation>İleti</translation>
+        <translation type="unfinished">İleti</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -12803,22 +12803,22 @@ Bu kimliklere yakın zamanda destek verilmeyecek.</translation>
     <message>
         <location line="+20"/>
         <source>Received from GXS sync.</source>
-        <translation>GXS eşitlemesinden alındı.</translation>
+        <translation type="unfinished">GXS eşitlemesinden alındı.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend node identity received through discovery.</source>
-        <translation>Keşif yoluyla alınan arkadaş düğümü kimliği.</translation>
+        <translation type="unfinished">Keşif yoluyla alınan arkadaş düğümü kimliği.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Generic signature creation (e.g. chat room message, global router,...).</source>
-        <translation>Genel imza oluşturma (ör. sohbet odası iletisi, genel yönlendirici,...).</translation>
+        <translation type="unfinished">Genel imza oluşturma (ör. sohbet odası iletisi, genel yönlendirici,...).</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Membership verification in circle (ID=%1).</source>
-        <translation>Çevre üyeliği doğrulama (Kimlik=%1).</translation>
+        <translation type="unfinished">Çevre üyeliği doğrulama (Kimlik=%1).</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -12916,7 +12916,7 @@ Bu kimliklere yakın zamanda destek verilmeyecek.</translation>
     <message>
         <location line="+39"/>
         <source>%2 in %3 service %1</source>
-        <translation>%1 hizmetinde %3 içinde %2</translation>
+        <translation type="unfinished">%1 hizmetinde %3 içinde %2</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12956,29 +12956,29 @@ Bu kimliklere yakın zamanda destek verilmeyecek.</translation>
     <message>
         <location line="+22"/>
         <source>Membership verification in circle %1.</source>
-        <translation>%1 çevresinde üyelik doğrulama.</translation>
+        <translation type="unfinished">%1 çevresinde üyelik doğrulama.</translation>
     </message>
     <message>
         <location line="+259"/>
         <source>Do you really want to delete this identity?
 This cannot be undone.</source>
-        <translation>Bu kimliği gerçekten silmek istiyor musunuz?
+        <translation type="unfinished">Bu kimliği gerçekten silmek istiyor musunuz?
 Bu işlem geri alınamaz.</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Id</source>
-        <translation>Sahip kimliği</translation>
+        <translation type="unfinished">Sahip kimliği</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Name</source>
-        <translation>Sahip adı</translation>
+        <translation type="unfinished">Sahip adı</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -13008,7 +13008,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+83"/>
         <source>This circle link was copied to your clipboard.</source>
-        <translation>Bu çevre bağlantısı panonuza kopyalandı.</translation>
+        <translation type="unfinished">Bu çevre bağlantısı panonuza kopyalandı.</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -13023,12 +13023,12 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+11"/>
         <source>Too many identities</source>
-        <translation>Çok fazla kimlik</translation>
+        <translation type="unfinished">Çok fazla kimlik</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Aynı anda 20&apos;den fazla kişiye ileti gönderilmesi önerilmez. Verilerin (arkadaş davetleri dahil) geniş ölçekte yayılması forumlar aracılığıyla çok daha verimli yapılır. Yine de devam etmek için Tamam&apos;a tıklayın.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Aynı anda 20&apos;den fazla kişiye ileti gönderilmesi önerilmez. Verilerin (arkadaş davetleri dahil) geniş ölçekte yayılması forumlar aracılığıyla çok daha verimli yapılır. Yine de devam etmek için Tamam&apos;a tıklayın.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13160,24 +13160,24 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location filename="../gui/Identity/IdEditDialog.cpp" line="+132"/>
         <source>Import image</source>
-        <translation>Görsel içe aktar</translation>
+        <translation type="unfinished">Görsel içe aktar</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Görsel dosyaları (*.jpg *.png);;Tüm dosyalar (*)</translation>
+        <translation type="unfinished">Görsel dosyaları (*.jpg *.png);;Tüm dosyalar (*)</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+141"/>
         <source>No Avatar chosen. A default image will be automatically displayed from your new identity.</source>
-        <translation>Avatar seçilmedi. Yeni kimliğinizde otomatik olarak varsayılan bir görsel görüntülenecek.</translation>
+        <translation type="unfinished">Avatar seçilmedi. Yeni kimliğinizde otomatik olarak varsayılan bir görsel görüntülenecek.</translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+95"/>
         <source>Use the mouse to zoom and adjust the image for your avatar. Hit Del to remove it.</source>
-        <translation>Görseli avatarınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın. Kaldırmak için Del tuşuna basın.</translation>
+        <translation type="unfinished">Görseli avatarınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın. Kaldırmak için Del tuşuna basın.</translation>
     </message>
     <message>
         <location line="-84"/>
@@ -13206,7 +13206,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="-119"/>
         <source>No avatar chosen</source>
-        <translation>Avatar seçilmedi</translation>
+        <translation type="unfinished">Avatar seçilmedi</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13217,13 +13217,13 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Güncelle</translation>
+        <translation type="unfinished">Güncelle</translation>
     </message>
     <message>
         <location line="+353"/>
         <location line="+74"/>
         <source>Profile password needed.</source>
-        <translation>Profil parolası gerekli.</translation>
+        <translation type="unfinished">Profil parolası gerekli.</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -13231,43 +13231,43 @@ Bu işlem geri alınamaz.</translation>
         <location line="+3"/>
         <location line="+55"/>
         <source>Identity creation failed</source>
-        <translation>Kimlik oluşturulamadı</translation>
+        <translation type="unfinished">Kimlik oluşturulamadı</translation>
     </message>
     <message>
         <location line="-74"/>
         <location line="+74"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
+        <translation type="unfinished">Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Identity creation success</source>
-        <translation>Kimlik oluşturuldu</translation>
+        <translation type="unfinished">Kimlik oluşturuldu</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your new identity was successfuly created, its ID is %1.</source>
-        <translation>Yeni kimliğiniz oluşturuldu, kimlik numarası %1.</translation>
+        <translation type="unfinished">Yeni kimliğiniz oluşturuldu, kimlik numarası %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Cannot create identity. Something went wrong.</source>
-        <translation>Kimlik oluşturulamıyor. Bir sorun oluştu.</translation>
+        <translation type="unfinished">Kimlik oluşturulamıyor. Bir sorun oluştu.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cannot create identity. Something went wrong. Check your profile password.</source>
-        <translation>Kimlik oluşturulamıyor. Bir sorun oluştu. Profil parolanızı denetleyin.</translation>
+        <translation type="unfinished">Kimlik oluşturulamıyor. Bir sorun oluştu. Profil parolanızı denetleyin.</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Identity update failed</source>
-        <translation>Kimlik güncellenemedi</translation>
+        <translation type="unfinished">Kimlik güncellenemedi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot update identity. Something went wrong. Check your profile password.</source>
-        <translation>Kimlik güncellenemiyor. Bir sorun oluştu. Profil parolanızı denetleyin.</translation>
+        <translation type="unfinished">Kimlik güncellenemiyor. Bir sorun oluştu. Profil parolanızı denetleyin.</translation>
     </message>
     <message>
         <location line="-410"/>
@@ -13297,12 +13297,12 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+182"/>
         <source>Choose image...</source>
-        <translation>Görsel seç...</translation>
+        <translation type="unfinished">Görsel seç...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13331,12 +13331,12 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+61"/>
         <source>Create</source>
-        <translation>Oluştur</translation>
+        <translation type="unfinished">Oluştur</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location line="-210"/>
@@ -13385,18 +13385,18 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+75"/>
         <source>Positive votes</source>
-        <translation>Olumlu oylar</translation>
+        <translation type="unfinished">Olumlu oylar</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Negative votes</source>
-        <translation>Olumsuz oylar</translation>
+        <translation type="unfinished">Olumsuz oylar</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -13441,7 +13441,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-305"/>
         <source>%1 &apos;s Message History</source>
-        <translation>%1 ileti geçmişi</translation>
+        <translation type="unfinished">%1 ileti geçmişi</translation>
     </message>
     <message>
         <location line="+304"/>
@@ -13461,7 +13461,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+4"/>
         <source>Quote</source>
-        <translation>Alıntı</translation>
+        <translation type="unfinished">Alıntı</translation>
     </message>
 </context>
 <context>
@@ -13475,12 +13475,12 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="-7"/>
         <source>Save Picture File</source>
-        <translation>Görsel dosyasını kaydet</translation>
+        <translation type="unfinished">Görsel dosyasını kaydet</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pictures (*.png *.xpm *.jpg)</source>
-        <translation>Görseller (*.png *.xpm *.jpg)</translation>
+        <translation type="unfinished">Görseller (*.png *.xpm *.jpg)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -13490,7 +13490,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+33"/>
         <source>Copy image</source>
-        <translation>Görseli kopyala</translation>
+        <translation type="unfinished">Görseli kopyala</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -13504,82 +13504,82 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location filename="../gui/settings/JsonApiPage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>JSON API Server</source>
-        <translation>JSON API sunucusu</translation>
+        <translation type="unfinished">JSON API sunucusu</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable RetroShare JSON API Server</source>
-        <translation>RetroShare JSON API sunucusunu etkinleştir</translation>
+        <translation type="unfinished">RetroShare JSON API sunucusunu etkinleştir</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Port:</source>
-        <translation>Kapı:</translation>
+        <translation type="unfinished">Kapı:</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Listen Address:</source>
-        <translation>Dinleme adresi:</translation>
+        <translation type="unfinished">Dinleme adresi:</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Status:</source>
-        <translation>Durum:</translation>
+        <translation type="unfinished">Durum:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Token:</source>
-        <translation>Belirteç:</translation>
+        <translation type="unfinished">Belirteç:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Belirteçler &amp;quot;kullanici:parola&amp;quot; biçiminde olmalı; kullanıcı ve parola alfasayısal dizeler olmalıdır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Belirteçler &amp;quot;kullanici:parola&amp;quot; biçiminde olmalı; kullanıcı ve parola alfasayısal dizeler olmalıdır.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add</source>
-        <translation>Ekle</translation>
+        <translation type="unfinished">Ekle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Authenticated Tokens:</source>
-        <translation>Doğrulanmış belirteçler:</translation>
+        <translation type="unfinished">Doğrulanmış belirteçler:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Registered services:</source>
-        <translation>Kayıtlı hizmetler:</translation>
+        <translation type="unfinished">Kayıtlı hizmetler:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply settings</source>
-        <translation>Ayarları uygula</translation>
+        <translation type="unfinished">Ayarları uygula</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"/>
         <source>JSON API</source>
-        <translation>JSON API</translation>
+        <translation type="unfinished">JSON API</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you&apos;re doing, you shouldn&apos;t need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Web arayüzü&lt;/h1&gt;       &lt;p&gt;Retroshare, diğer yazılımların http://localhost:[kapı] adresine belirteçle denetlenen HTTP istekleri göndererek çekirdeğiyle iletişim kurmasını sağlayan bir JSON API sunar.         Bu özelliğin nasıl kullanılacağı için lütfen Retroshare belgelerine bakın. &lt;/p&gt;        &lt;p&gt;Ne yaptığınızı bilmiyorsanız, bu sayfada hiçbir şeyi değiştirmeniz gerekmez.        Örneğin web arayüzü, etkinleştirdikten sonra doğrulanmış belirteçler listesinde görünecek kendi belirtecini         JSON API&apos;ye otomatik olarak kaydeder.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Web arayüzü&lt;/h1&gt;       &lt;p&gt;Retroshare, diğer yazılımların http://localhost:[kapı] adresine belirteçle denetlenen HTTP istekleri göndererek çekirdeğiyle iletişim kurmasını sağlayan bir JSON API sunar.         Bu özelliğin nasıl kullanılacağı için lütfen Retroshare belgelerine bakın. &lt;/p&gt;        &lt;p&gt;Ne yaptığınızı bilmiyorsanız, bu sayfada hiçbir şeyi değiştirmeniz gerekmez.        Örneğin web arayüzü, etkinleştirdikten sonra doğrulanmış belirteçler listesinde görünecek kendi belirtecini         JSON API&apos;ye otomatik olarak kaydeder.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -13608,7 +13608,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+724"/>
         <source>Retroshare Collection</source>
-        <translation>Retroshare koleksiyonu</translation>
+        <translation type="unfinished">Retroshare koleksiyonu</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -13760,7 +13760,7 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+32"/>
         <source>Close window</source>
-        <translation>Pencereyi kapat</translation>
+        <translation type="unfinished">Pencereyi kapat</translation>
     </message>
     <message>
         <location line="+184"/>
@@ -13821,17 +13821,17 @@ Bu işlem geri alınamaz.</translation>
     <message>
         <location line="+1"/>
         <source>Never ask me again</source>
-        <translation>Bir daha sorma</translation>
+        <translation type="unfinished">Bir daha sorma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved only for this session.</source>
-        <translation>Bu yalnızca bu oturum için kaydedilecek.</translation>
+        <translation type="unfinished">Bu yalnızca bu oturum için kaydedilecek.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved permanently. You&apos;ll need to clean RetroShare.conf to revert.</source>
-        <translation>Bu kalıcı olarak kaydedilecek. Geri almak için RetroShare.conf dosyasını temizlemeniz gerekir.</translation>
+        <translation type="unfinished">Bu kalıcı olarak kaydedilecek. Geri almak için RetroShare.conf dosyasını temizlemeniz gerekir.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -14151,12 +14151,12 @@ Do you want to save message to draft box?</source>
     <message>
         <location line="+492"/>
         <source>Will not reply</source>
-        <translation>Yanıtlanmayacak</translation>
+        <translation type="unfinished">Yanıtlanmayacak</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no point in replying to a notification message!</source>
-        <translation>Bir bildirim iletisini yanıtlamanın anlamı yok!</translation>
+        <translation type="unfinished">Bir bildirim iletisini yanıtlamanın anlamı yok!</translation>
     </message>
     <message>
         <location line="+887"/>
@@ -14421,22 +14421,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+8"/>
         <source>Invite message</source>
-        <translation>Davet iletisi</translation>
+        <translation type="unfinished">Davet iletisi</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Message Size: %1</source>
-        <translation>İleti boyutu: %1</translation>
+        <translation type="unfinished">İleti boyutu: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
+        <translation type="unfinished">HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
+        <translation type="unfinished">Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -14566,7 +14566,7 @@ Do you want to save message ?</source>
     <message>
         <location line="-9"/>
         <source>Load Emoticons</source>
-        <translation>İfadeleri yükle</translation>
+        <translation type="unfinished">İfadeleri yükle</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -14601,17 +14601,17 @@ Do you want to save message ?</source>
     <message>
         <location line="+51"/>
         <source>Fonts</source>
-        <translation>Yazı tipleri</translation>
+        <translation type="unfinished">Yazı tipleri</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation>En küçük yazı tipi boyutu </translation>
+        <translation type="unfinished">En küçük yazı tipi boyutu </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Font size</source>
-        <translation>Yazı Boyutu</translation>
+        <translation type="unfinished">Yazı Boyutu</translation>
     </message>
     <message>
         <location filename="../gui/settings/MessagePage.cpp" line="+55"/>
@@ -14662,22 +14662,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+27"/>
         <source>You have %1 new mails</source>
-        <translation>%1 yeni postanız var</translation>
+        <translation type="unfinished">%1 yeni postanız var</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new mail</source>
-        <translation>%1 yeni postanız var</translation>
+        <translation type="unfinished">%1 yeni postanız var</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new mails</source>
-        <translation>%1 yeni posta</translation>
+        <translation type="unfinished">%1 yeni posta</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 new mail</source>
-        <translation>%1 yeni posta</translation>
+        <translation type="unfinished">%1 yeni posta</translation>
     </message>
 </context>
 <context>
@@ -14725,42 +14725,42 @@ Do you want to save message ?</source>
     <message>
         <location line="-126"/>
         <source>Reply</source>
-        <translation>Yanıtla</translation>
+        <translation type="unfinished">Yanıtla</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tümünü yanıtla&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tümünü yanıtla&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reply all</source>
-        <translation>Tümünü yanıtla</translation>
+        <translation type="unfinished">Tümünü yanıtla</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seçili iletiyi ilet&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Seçili iletiyi ilet&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward</source>
-        <translation>İlet</translation>
+        <translation type="unfinished">İlet</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete</source>
-        <translation>Sil</translation>
+        <translation type="unfinished">Sil</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Diğer işlemler&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Diğer işlemler&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>More</source>
-        <translation>Diğer</translation>
+        <translation type="unfinished">Diğer</translation>
     </message>
     <message>
         <location line="+410"/>
@@ -14770,7 +14770,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+115"/>
         <source>Message Size:</source>
-        <translation>İleti boyutu:</translation>
+        <translation type="unfinished">İleti boyutu:</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -14801,18 +14801,18 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Save as</source>
-        <translation>Farklı kaydet</translation>
+        <translation type="unfinished">Farklı kaydet</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Buttons Text Beside Icon</source>
-        <translation>Düğme Simgelerinin Yanında Metin</translation>
+        <translation type="unfinished">Düğme Simgelerinin Yanında Metin</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Buttons Icon only</source>
-        <translation>Yalnızca düğme simgeleri</translation>
+        <translation type="unfinished">Yalnızca düğme simgeleri</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.cpp" line="+80"/>
@@ -14827,7 +14827,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+78"/>
         <source>View source</source>
-        <translation>Kaynağı görüntüle</translation>
+        <translation type="unfinished">Kaynağı görüntüle</translation>
     </message>
     <message>
         <location line="+193"/>
@@ -14842,37 +14842,37 @@ Do you want to save message ?</source>
     <message>
         <location line="+222"/>
         <source>You got an invite to make friend! You may accept this request.</source>
-        <translation>Arkadaşlık daveti aldınız! Bu isteği kabul edebilirsiniz.</translation>
+        <translation type="unfinished">Arkadaşlık daveti aldınız! Bu isteği kabul edebilirsiniz.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>You got an invite to make friend! You may accept this request and send your own Certificate back</source>
-        <translation>Arkadaşlık daveti aldınız! Bu isteği kabul edip kendi sertifikanızı geri gönderebilirsiniz</translation>
+        <translation type="unfinished">Arkadaşlık daveti aldınız! Bu isteği kabul edip kendi sertifikanızı geri gönderebilirsiniz</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>more</source>
-        <translation>daha fazla</translation>
+        <translation type="unfinished">daha fazla</translation>
     </message>
     <message>
         <location line="+295"/>
         <source>Document source</source>
-        <translation>Belge kaynağı</translation>
+        <translation type="unfinished">Belge kaynağı</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation>%1 (%2) </translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show less</source>
-        <translation>Daha az göster</translation>
+        <translation type="unfinished">Daha az göster</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show more</source>
-        <translation>Daha fazla göster</translation>
+        <translation type="unfinished">Daha fazla göster</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.ui" line="-67"/>
@@ -15123,7 +15123,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Search To</source>
-        <translation>Alıcıda ara</translation>
+        <translation type="unfinished">Alıcıda ara</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15153,12 +15153,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+65"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people&apos;s Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel&apos;s owner.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;İletiler&lt;/h1&gt;&lt;p&gt;Retroshare&apos;in kendi iç e-posta sistemi vardır. Bağlı arkadaş düğümlerine e-posta gönderebilir ve onlardan alabilirsiniz.&lt;/p&gt;&lt;p&gt;Genel yönlendirme sistemini kullanarak diğer kişilerin kimliklerine de ileti göndermek mümkündür. Bu iletiler   her zaman şifrelenir ve imzalanır; son hedeflerine ulaşana kadar ara düğümler tarafından aktarılır. &lt;/p&gt;&lt;p&gt;Uzak iletiler, alındı onayı gelene kadar Giden kutunuzda kalır.&lt;/p&gt;&lt;p&gt;Genel olarak iletileri, dosya bağlantıları yapıştırarak arkadaşlarınıza dosya önermek,   ağınızı güçlendirmek için arkadaş düğümlerini diğer arkadaş düğümlerine önermek ya da   bir kanalın sahibine geri bildirim göndermek için kullanabilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;İletiler&lt;/h1&gt;&lt;p&gt;Retroshare&apos;in kendi iç e-posta sistemi vardır. Bağlı arkadaş düğümlerine e-posta gönderebilir ve onlardan alabilirsiniz.&lt;/p&gt;&lt;p&gt;Genel yönlendirme sistemini kullanarak diğer kişilerin kimliklerine de ileti göndermek mümkündür. Bu iletiler   her zaman şifrelenir ve imzalanır; son hedeflerine ulaşana kadar ara düğümler tarafından aktarılır. &lt;/p&gt;&lt;p&gt;Uzak iletiler, alındı onayı gelene kadar Giden kutunuzda kalır.&lt;/p&gt;&lt;p&gt;Genel olarak iletileri, dosya bağlantıları yapıştırarak arkadaşlarınıza dosya önermek,   ağınızı güçlendirmek için arkadaş düğümlerini diğer arkadaş düğümlerine önermek ya da   bir kanalın sahibine geri bildirim göndermek için kullanabilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+268"/>
         <source>Starred</source>
-        <translation>Yıldızlı</translation>
+        <translation type="unfinished">Yıldızlı</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15168,12 +15168,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+10"/>
         <source>Spam</source>
-        <translation>İstenmeyen</translation>
+        <translation type="unfinished">İstenmeyen</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Attachment</source>
-        <translation>Ek</translation>
+        <translation type="unfinished">Ek</translation>
     </message>
     <message>
         <location line="+136"/>
@@ -15203,7 +15203,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Mark as Junk</source>
-        <translation>İstenmeyen olarak işaretle</translation>
+        <translation type="unfinished">İstenmeyen olarak işaretle</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -15233,7 +15233,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+20"/>
         <source>Show in People</source>
-        <translation>Kişiler içinde göster</translation>
+        <translation type="unfinished">Kişiler içinde göster</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -15243,32 +15243,32 @@ Do you want to save message ?</source>
     <message>
         <location line="+94"/>
         <source>No message available in your %1.</source>
-        <translation>%1 içinde kullanılabilir ileti yok.</translation>
+        <translation type="unfinished">%1 içinde kullanılabilir ileti yok.</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation>%1 etiketli kullanılabilir ileti yok.</translation>
+        <translation type="unfinished">%1 etiketli kullanılabilir ileti yok.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No %1 message available.</source>
-        <translation>Kullanılabilir %1 ileti yok.</translation>
+        <translation type="unfinished">Kullanılabilir %1 ileti yok.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No starred message available. Stars let you give messages a special status to make them easier to find. To star a message, click on the light gray star beside any message.</source>
-        <translation>Kullanılabilir yıldızlı ileti yok. Yıldızlar, iletileri daha kolay bulunabilmeleri için özel bir duruma getirmenizi sağlar. Bir iletiyi yıldızlamak için yanındaki açık gri yıldıza tıklayın.</translation>
+        <translation type="unfinished">Kullanılabilir yıldızlı ileti yok. Yıldızlar, iletileri daha kolay bulunabilmeleri için özel bir duruma getirmenizi sağlar. Bir iletiyi yıldızlamak için yanındaki açık gri yıldıza tıklayın.</translation>
     </message>
     <message>
         <location line="+206"/>
         <source>Deletion is not recommended</source>
-        <translation>Silmek önerilmez</translation>
+        <translation type="unfinished">Silmek önerilmez</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Messages in this box are automatically deleted when received. Manually deleting a message does not guaranty that the message will not be delivered. Messages that cannot be delivered will however stay here indefinitly. Do you want to proceed and delete?</source>
-        <translation>Bu kutudaki iletiler alındığında otomatik olarak silinir. Bir iletiyi elle silmek, iletinin teslim edilmeyeceğini garanti etmez. Ancak teslim edilemeyen iletiler burada süresiz olarak kalır. Devam edip silmek istiyor musunuz?</translation>
+        <translation type="unfinished">Bu kutudaki iletiler alındığında otomatik olarak silinir. Bir iletiyi elle silmek, iletinin teslim edilmeyeceğini garanti etmez. Ancak teslim edilemeyen iletiler burada süresiz olarak kalır. Devam edip silmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+239"/>
@@ -15279,7 +15279,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+223"/>
         <source>No Box selected.</source>
-        <translation>Kutu seçilmedi.</translation>
+        <translation type="unfinished">Kutu seçilmedi.</translation>
     </message>
     <message>
         <location line="-1484"/>
@@ -15324,12 +15324,12 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/common/MimeTextEdit.cpp" line="+253"/>
         <source>Save image</source>
-        <translation>Görseli kaydet</translation>
+        <translation type="unfinished">Görseli kaydet</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Görseli kopyala</translation>
+        <translation type="unfinished">Görseli kopyala</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15408,7 +15408,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+9"/>
         <source>This message invites you to make friend! You may accept this request.</source>
-        <translation>Bu ileti sizi arkadaş olmaya davet ediyor! Bu isteği kabul edebilirsiniz.</translation>
+        <translation type="unfinished">Bu ileti sizi arkadaş olmaya davet ediyor! Bu isteği kabul edebilirsiniz.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15494,7 +15494,7 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-310"/>
         <source>N/A</source>
-        <translation>Kullanılamıyor</translation>
+        <translation type="unfinished">Kullanılamıyor</translation>
     </message>
 </context>
 <context>
@@ -15577,7 +15577,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Remove this key</source>
-        <translation>Bu anahtarı kaldır</translation>
+        <translation type="unfinished">Bu anahtarı kaldır</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -15602,7 +15602,7 @@ Aynı bilgisayarda birden çok RetroShare kopyası çalışıyorsa silme işlemi
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation>Diğerlerinin yanı sıra %1 kabul edilmiş eş seçtiniz,
+        <translation type="unfinished">Diğerlerinin yanı sıra %1 kabul edilmiş eş seçtiniz,
  Onları arkadaşlıktan çıkarmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
@@ -15690,237 +15690,237 @@ Bildirilen hata:</translation>
     <message>
         <location filename="../gui/common/NewFriendList.ui" line="+78"/>
         <source>Offline Friends</source>
-        <translation>Çevrimdışı arkadaşlar</translation>
+        <translation type="unfinished">Çevrimdışı arkadaşlar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Offline Friends</source>
-        <translation>Çevrimdışı arkadaşları göster</translation>
+        <translation type="unfinished">Çevrimdışı arkadaşları göster</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status</source>
-        <translation>Durumu göster</translation>
+        <translation type="unfinished">Durumu göster</translation>
     </message>
     <message>
         <location line="+8"/>
         <location filename="../gui/common/NewFriendList.cpp" line="+722"/>
         <source>Groups</source>
-        <translation>Gruplar</translation>
+        <translation type="unfinished">Gruplar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show groups</source>
-        <translation>Grupları göster</translation>
+        <translation type="unfinished">Grupları göster</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>export friendlist</source>
-        <translation>arkadaş listesini dışa aktar</translation>
+        <translation type="unfinished">arkadaş listesini dışa aktar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>export your friendlist including groups</source>
-        <translation>arkadaş listenizi gruplarla birlikte dışa aktarın</translation>
+        <translation type="unfinished">arkadaş listenizi gruplarla birlikte dışa aktarın</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>import friendlist</source>
-        <translation>arkadaş listesini içe aktar</translation>
+        <translation type="unfinished">arkadaş listesini içe aktar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>import your friendlist including groups</source>
-        <translation>arkadaş listenizi gruplarla birlikte içe aktarın</translation>
+        <translation type="unfinished">arkadaş listenizi gruplarla birlikte içe aktarın</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status icons</source>
-        <translation>Durum simgeleri</translation>
+        <translation type="unfinished">Durum simgeleri</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status icons</source>
-        <translation>Durum simgelerini göster</translation>
+        <translation type="unfinished">Durum simgelerini göster</translation>
     </message>
     <message>
         <location filename="../gui/common/NewFriendList.cpp" line="-500"/>
         <source>Search</source>
-        <translation>Arama</translation>
+        <translation type="unfinished">Arama</translation>
     </message>
     <message>
         <location line="+173"/>
         <source>ID</source>
-        <translation>Kod</translation>
+        <translation type="unfinished">Kod</translation>
     </message>
     <message>
         <location line="-145"/>
         <source>Online friends on top</source>
-        <translation>Çevrimiçi arkadaşlar üstte</translation>
+        <translation type="unfinished">Çevrimiçi arkadaşlar üstte</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>Show Items</source>
-        <translation>Ögeleri Görüntüle</translation>
+        <translation type="unfinished">Ögeleri Görüntüle</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Last contact</source>
-        <translation>Son iletişim</translation>
+        <translation type="unfinished">Son iletişim</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+255"/>
         <source>Group</source>
-        <translation>Grup</translation>
+        <translation type="unfinished">Grup</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend</source>
-        <translation>Arkadaş</translation>
+        <translation type="unfinished">Arkadaş</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node</source>
-        <translation>Düğüm</translation>
+        <translation type="unfinished">Düğüm</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>UNKNOWN TYPE</source>
-        <translation>BİLİNMEYEN TÜR</translation>
+        <translation type="unfinished">BİLİNMEYEN TÜR</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Edit Group</source>
-        <translation>Grubu Düzenle</translation>
+        <translation type="unfinished">Grubu Düzenle</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Group</source>
-        <translation>Grubu Sil</translation>
+        <translation type="unfinished">Grubu Sil</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile details</source>
-        <translation>Profil bilgileri</translation>
+        <translation type="unfinished">Profil bilgileri</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Deny connections</source>
-        <translation>Bağlantıları reddet</translation>
+        <translation type="unfinished">Bağlantıları reddet</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add to group</source>
-        <translation>Gruba ekle</translation>
+        <translation type="unfinished">Gruba ekle</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Move to group</source>
-        <translation>Gruba taşı</translation>
+        <translation type="unfinished">Gruba taşı</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Create new group</source>
-        <translation>Yeni grup oluştur</translation>
+        <translation type="unfinished">Yeni grup oluştur</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation>Gruptan çıkar </translation>
+        <translation type="unfinished">Gruptan çıkar </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove from all groups</source>
-        <translation>Tüm gruplardan çıkart</translation>
+        <translation type="unfinished">Tüm gruplardan çıkart</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chat</source>
-        <translation>Sohbet</translation>
+        <translation type="unfinished">Sohbet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send message to this node</source>
-        <translation>Bu düğüme ileti gönder</translation>
+        <translation type="unfinished">Bu düğüme ileti gönder</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node details</source>
-        <translation>Düğüm bilgileri</translation>
+        <translation type="unfinished">Düğüm bilgileri</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Recommend this node to...</source>
-        <translation>Bu düğümü şu kişiye önerin...</translation>
+        <translation type="unfinished">Bu düğümü şu kişiye önerin...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Attempt to connect</source>
-        <translation>Bağlanmayı dene</translation>
+        <translation type="unfinished">Bağlanmayı dene</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy certificate link</source>
-        <translation>Sertifika bağlantısını kopyala</translation>
+        <translation type="unfinished">Sertifika bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove Friend Node</source>
-        <translation>Arkadaş Düğümünü Sil</translation>
+        <translation type="unfinished">Arkadaş Düğümünü Sil</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Paste certificate link</source>
-        <translation>Sertifika bağlantısını yapıştır</translation>
+        <translation type="unfinished">Sertifika bağlantısını yapıştır</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Expand all</source>
-        <translation>Tümünü genişlet</translation>
+        <translation type="unfinished">Tümünü genişlet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collapse all</source>
-        <translation>Tümünü daralt</translation>
+        <translation type="unfinished">Tümünü daralt</translation>
     </message>
     <message>
         <location line="+236"/>
         <source>Do you want to remove this node?</source>
-        <translation>Bu düğümü silmek istiyor musunuz?</translation>
+        <translation type="unfinished">Bu düğümü silmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Do you want to remove this Friend?</source>
-        <translation>Bu Arkadaşı silmek istiyor musunuz?</translation>
+        <translation type="unfinished">Bu Arkadaşı silmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+229"/>
         <location line="+18"/>
         <source>Done!</source>
-        <translation>Tamam!</translation>
+        <translation type="unfinished">Tamam!</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation>Arkadaş listenizin kaydedildiği yer:
+        <translation type="unfinished">Arkadaş listenizin kaydedildiği yer:
 </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation>
+        <translation type="unfinished">
 (dosyanın şifrelenmemiş olduğunu unutmayın!)</translation>
     </message>
     <message>
@@ -15928,62 +15928,62 @@ Bildirilen hata:</translation>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation>Arkadaş listeniz şuradan içe aktarıldı:
+        <translation type="unfinished">Arkadaş listeniz şuradan içe aktarıldı:
 </translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Done - but errors happened!</source>
-        <translation>Tamam - ancak bazı sorunlar çıktı!</translation>
+        <translation type="unfinished">Tamam - ancak bazı sorunlar çıktı!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation>
+        <translation type="unfinished">
 en az bir eş eklenemedi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation>
+        <translation type="unfinished">
 en az bir eş bir gruba eklenemedi</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Select file for importing your friendlist from</source>
-        <translation>Arkadaş listenizin içe aktarılacağı dosyayı seçin</translation>
+        <translation type="unfinished">Arkadaş listenizin içe aktarılacağı dosyayı seçin</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+7"/>
         <source>XML File (*.xml);;All Files (*)</source>
-        <translation>XML Dosyası (*.xml);;Tüm Dosyalar (*)</translation>
+        <translation type="unfinished">XML Dosyası (*.xml);;Tüm Dosyalar (*)</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Select a file for exporting your friendlist to</source>
-        <translation>Arkadaş listenizin dışa aktarılacağı bir dosya seçin</translation>
+        <translation type="unfinished">Arkadaş listenizin dışa aktarılacağı bir dosya seçin</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+120"/>
         <source>Error</source>
-        <translation>Hata</translation>
+        <translation type="unfinished">Hata</translation>
     </message>
     <message>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation>Dosya yazılabilir değil!
+        <translation type="unfinished">Dosya yazılabilir değil!
 </translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation>Dosya okunabilir değil!
+        <translation type="unfinished">Dosya okunabilir değil!
 </translation>
     </message>
 </context>
@@ -16020,7 +16020,7 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location filename="../gui/NewsFeed.ui" line="+79"/>
         <source>Activity Stream</source>
-        <translation>Etkinlik akışı</translation>
+        <translation type="unfinished">Etkinlik akışı</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16045,12 +16045,12 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location line="+11"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Etkinlik akışı&lt;/h1&gt;&lt;p&gt;Etkinlik akışı ağınızdaki son olayları, alınma zamanına göre sıralanmış olarak görüntüler.   Böylece arkadaşlarınızın etkinliklerinin bir özetini alırsınız.   Hangi olayların gösterileceğini &lt;b&gt;Ayarlar&lt;/b&gt; düğmesine basarak yapılandırabilirsiniz. &lt;/p&gt;&lt;p&gt;Gösterilen olaylar şunlardır:   &lt;ul&gt;    &lt;li&gt;Bağlantı girişimleri (yeni kişilerle arkadaş olmak ve size kimin ulaşmaya çalıştığını denetlemek için yararlı)&lt;/li&gt;    &lt;li&gt;Kanal, forum ve pano gönderileri&lt;/li&gt;    &lt;li&gt;Çevre üyelik istekleri ve davetleri&lt;/li&gt;    &lt;li&gt;Abone olabileceğiniz yeni kanallar, forumlar ve panolar&lt;/li&gt;    &lt;li&gt;Kanal ve pano yorumları&lt;/li&gt;    &lt;li&gt;Yeni posta iletileri&lt;/li&gt;    &lt;li&gt;Arkadaşlarınızdan gelen özel iletiler&lt;/li&gt;    &lt;li&gt;Yeni Wire pulse&apos;ları ve anılmalar&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Etkinlik akışı&lt;/h1&gt;&lt;p&gt;Etkinlik akışı ağınızdaki son olayları, alınma zamanına göre sıralanmış olarak görüntüler.   Böylece arkadaşlarınızın etkinliklerinin bir özetini alırsınız.   Hangi olayların gösterileceğini &lt;b&gt;Ayarlar&lt;/b&gt; düğmesine basarak yapılandırabilirsiniz. &lt;/p&gt;&lt;p&gt;Gösterilen olaylar şunlardır:   &lt;ul&gt;    &lt;li&gt;Bağlantı girişimleri (yeni kişilerle arkadaş olmak ve size kimin ulaşmaya çalıştığını denetlemek için yararlı)&lt;/li&gt;    &lt;li&gt;Kanal, forum ve pano gönderileri&lt;/li&gt;    &lt;li&gt;Çevre üyelik istekleri ve davetleri&lt;/li&gt;    &lt;li&gt;Abone olabileceğiniz yeni kanallar, forumlar ve panolar&lt;/li&gt;    &lt;li&gt;Kanal ve pano yorumları&lt;/li&gt;    &lt;li&gt;Yeni posta iletileri&lt;/li&gt;    &lt;li&gt;Arkadaşlarınızdan gelen özel iletiler&lt;/li&gt;    &lt;li&gt;Yeni Wire pulse&apos;ları ve anılmalar&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"/>
         <source>Activity</source>
-        <translation>Etkinlik</translation>
+        <translation type="unfinished">Etkinlik</translation>
     </message>
 </context>
 <context>
@@ -16058,22 +16058,22 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location filename="../gui/feeds/NewsFeedUserNotify.cpp" line="+52"/>
         <source>You have %1 logged events</source>
-        <translation>%1 kayıtlı olayınız var</translation>
+        <translation type="unfinished">%1 kayıtlı olayınız var</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 logged event</source>
-        <translation>%1 kayıtlı olayınız var</translation>
+        <translation type="unfinished">%1 kayıtlı olayınız var</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 logged events</source>
-        <translation>%1 kayıtlı olay</translation>
+        <translation type="unfinished">%1 kayıtlı olay</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 logged event</source>
-        <translation>%1 kayıtlı olay</translation>
+        <translation type="unfinished">%1 kayıtlı olay</translation>
     </message>
 </context>
 <context>
@@ -16096,7 +16096,7 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location line="+7"/>
         <source>Boards</source>
-        <translation>Panolar</translation>
+        <translation type="unfinished">Panolar</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16153,12 +16153,12 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location line="-36"/>
         <source>Activity</source>
-        <translation>Etkinlik</translation>
+        <translation type="unfinished">Etkinlik</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16175,12 +16175,12 @@ en az bir eş bir gruba eklenemedi</translation>
         <location line="+59"/>
         <location line="+101"/>
         <source>Friend Requests</source>
-        <translation>Arkadaşlık istekleri</translation>
+        <translation type="unfinished">Arkadaşlık istekleri</translation>
     </message>
     <message>
         <location line="-146"/>
         <source>Non-Retroshare connections</source>
-        <translation>Retroshare dışı bağlantılar</translation>
+        <translation type="unfinished">Retroshare dışı bağlantılar</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -16205,7 +16205,7 @@ en az bir eş bir gruba eklenemedi</translation>
     <message>
         <location line="+45"/>
         <source>Toaster position</source>
-        <translation>Bildirim konumu</translation>
+        <translation type="unfinished">Bildirim konumu</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -16351,17 +16351,17 @@ Düşük Trafik: %10 standart trafik ve YAPILACAK: tüm dosya aktarımları dura
     <message>
         <location filename="../gui/statistics/OutQueueStatistics.cpp" line="+89"/>
         <source>Outqueue statistics</source>
-        <translation>Giden kuyruk istatistikleri</translation>
+        <translation type="unfinished">Giden kuyruk istatistikleri</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By priority:</source>
-        <translation>Önceliğe göre:</translation>
+        <translation type="unfinished">Önceliğe göre:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By service :</source>
-        <translation>Hizmete göre :</translation>
+        <translation type="unfinished">Hizmete göre :</translation>
     </message>
 </context>
 <context>
@@ -16462,7 +16462,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Friend options</source>
-        <translation>Arkadaş seçenekleri</translation>
+        <translation type="unfinished">Arkadaş seçenekleri</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16472,7 +16472,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-223"/>
         <source>Keysigning:</source>
-        <translation>Anahtar imzalama:</translation>
+        <translation type="unfinished">Anahtar imzalama:</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -16522,7 +16522,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu seçenek, bu profilden gelen bir iletide önerilen dosyayı otomatik olarak indirmenizi sağlar (ör. ileti yazarı bu profile ait imzalı bir kimlikse). Örneğin kendi düğümleriniz arasında dosya göndermek için kullanılabilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu seçenek, bu profilden gelen bir iletide önerilen dosyayı otomatik olarak indirmenizi sağlar (ör. ileti yazarı bu profile ait imzalı bir kimlikse). Örneğin kendi düğümleriniz arasında dosya göndermek için kullanılabilir.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16638,17 +16638,17 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+67"/>
         <source>Profile password needed.</source>
-        <translation>Profil parolası gerekli.</translation>
+        <translation type="unfinished">Profil parolası gerekli.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Kimlik oluşturulamadı</translation>
+        <translation type="unfinished">Kimlik oluşturulamadı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
+        <translation type="unfinished">Profil parolanız olmadan profilinize bağlı bir kimlik oluşturulamaz.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16658,7 +16658,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+0"/>
         <source>Check the password!</source>
-        <translation>Parolayı denetleyin!</translation>
+        <translation type="unfinished">Parolayı denetleyin!</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -16756,7 +16756,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+20"/>
         <source>Time offset:</source>
-        <translation>Saat farkı:</translation>
+        <translation type="unfinished">Saat farkı:</translation>
     </message>
     <message>
         <location line="+119"/>
@@ -16776,7 +16776,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+3"/>
         <source>Connection refused by peer</source>
-        <translation>Bağlantı eş tarafından reddedildi</translation>
+        <translation type="unfinished">Bağlantı eş tarafından reddedildi</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16786,7 +16786,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+3"/>
         <source>Friend Time Offset</source>
-        <translation>Arkadaş saat farkı</translation>
+        <translation type="unfinished">Arkadaş saat farkı</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16797,7 +16797,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation>Bilinmeyen eş</translation>
+        <translation type="unfinished">Bilinmeyen eş</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16809,7 +16809,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
         <location line="+1"/>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation>Bilinmiyor</translation>
+        <translation type="unfinished">Bilinmiyor</translation>
     </message>
     <message>
         <location line="+90"/>
@@ -16872,22 +16872,22 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="-28"/>
         <source>Invite to Circle</source>
-        <translation>Çevreye davet et</translation>
+        <translation type="unfinished">Çevreye davet et</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Send message</source>
-        <translation>İleti gönder</translation>
+        <translation type="unfinished">İleti gönder</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Send invite</source>
-        <translation>Davet gönder</translation>
+        <translation type="unfinished">Davet gönder</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Add to Contacts</source>
-        <translation>Kişilere Ekle</translation>
+        <translation type="unfinished">Kişilere Ekle</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16930,12 +16930,12 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+3"/>
         <source>use &quot;positive&quot; as the default opinion for contacts (instead of neutral)</source>
-        <translation>kişiler için varsayılan görüş olarak &quot;olumlu&quot; kullan (tarafsız yerine)</translation>
+        <translation type="unfinished">kişiler için varsayılan görüş olarak &quot;olumlu&quot; kullan (tarafsız yerine)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Automatically add identities owned by friend nodes to my contacts</source>
-        <translation>Arkadaş düğümlerine ait kimlikleri kişilerime otomatik olarak ekle</translation>
+        <translation type="unfinished">Arkadaş düğümlerine ait kimlikleri kişilerime otomatik olarak ekle</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -16960,7 +16960,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="+13"/>
         <source>Delete banned identities after (0 means never):</source>
-        <translation>Engellenen kimlikleri şu süreden sonra sil (0 hiçbir zaman demektir):</translation>
+        <translation type="unfinished">Engellenen kimlikleri şu süreden sonra sil (0 hiçbir zaman demektir):</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16999,37 +16999,37 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location line="-52"/>
         <source>Album / Photo Name</source>
-        <translation>Albüm / fotoğraf adı</translation>
+        <translation type="unfinished">Albüm / fotoğraf adı</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Details</source>
-        <translation>Ayrıntılar</translation>
+        <translation type="unfinished">Ayrıntılar</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>50 %</source>
-        <translation>50 %</translation>
+        <translation type="unfinished">50 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>75 %</source>
-        <translation>75 %</translation>
+        <translation type="unfinished">75 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>100 %</source>
-        <translation>100 %</translation>
+        <translation type="unfinished">100 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>200 %</source>
-        <translation>200 %</translation>
+        <translation type="unfinished">200 %</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -17059,7 +17059,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"/>
         <source>Album</source>
-        <translation>Albüm</translation>
+        <translation type="unfinished">Albüm</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"/>
@@ -17067,7 +17067,7 @@ Uyarı: Dosya-Aktarımı ayarlarınızda, doğrudan indirmeye İzin verilmemiş.
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Fotoğraf görünümü&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -17075,136 +17075,136 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>Peer</source>
-        <translation>Eş</translation>
+        <translation type="unfinished">Eş</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Slideshow</source>
-        <translation>Slayt gösterisi</translation>
+        <translation type="unfinished">Slayt gösterisi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Photo</source>
-        <translation>Fotoğraf</translation>
+        <translation type="unfinished">Fotoğraf</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Thumb Image</source>
-        <translation>Küçük resim</translation>
+        <translation type="unfinished">Küçük resim</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image Name</source>
-        <translation>Görsel adı</translation>
+        <translation type="unfinished">Görsel adı</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+138"/>
         <source>Comment</source>
-        <translation>Yorum</translation>
+        <translation type="unfinished">Yorum</translation>
     </message>
     <message>
         <location line="-133"/>
         <location line="+103"/>
         <source>Date</source>
-        <translation>Tarih</translation>
+        <translation type="unfinished">Tarih</translation>
     </message>
     <message>
         <location line="-98"/>
         <location line="+108"/>
         <source>Location</source>
-        <translation>Konum</translation>
+        <translation type="unfinished">Konum</translation>
     </message>
     <message>
         <location line="-103"/>
         <source>Size</source>
-        <translation>Boyut</translation>
+        <translation type="unfinished">Boyut</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PeerId</source>
-        <translation>Eş Kodu</translation>
+        <translation type="unfinished">Eş Kodu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PhotoId</source>
-        <translation>Fotoğraf kimliği</translation>
+        <translation type="unfinished">Fotoğraf kimliği</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+3"/>
         <source>Add Photo(s)</source>
-        <translation>Fotoğraf ekle</translation>
+        <translation type="unfinished">Fotoğraf ekle</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add Photo SlideShow</source>
-        <translation>Slayt gösterisi ekle</translation>
+        <translation type="unfinished">Slayt gösterisi ekle</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Update Details</source>
-        <translation>Ayrıntıları güncelle</translation>
+        <translation type="unfinished">Ayrıntıları güncelle</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation>Fotoğraf </translation>
+        <translation type="unfinished">Fotoğraf </translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Description</source>
-        <translation>Açıklama</translation>
+        <translation type="unfinished">Açıklama</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.cpp" line="+137"/>
         <source>Insert Show Lists</source>
-        <translation>Gösteri listeleri ekle</translation>
+        <translation type="unfinished">Gösteri listeleri ekle</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Open</source>
-        <translation>Aç</translation>
+        <translation type="unfinished">Aç</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Excellent</source>
-        <translation>Mükemmel</translation>
+        <translation type="unfinished">Mükemmel</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Good</source>
-        <translation>İyi</translation>
+        <translation type="unfinished">İyi</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Average</source>
-        <translation>Ortalama</translation>
+        <translation type="unfinished">Ortalama</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Below avarage</source>
-        <translation>Ortalamanın altında</translation>
+        <translation type="unfinished">Ortalamanın altında</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Bad</source>
-        <translation>Kötü</translation>
+        <translation type="unfinished">Kötü</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unrated</source>
-        <translation>Değerlendirilmemiş</translation>
+        <translation type="unfinished">Değerlendirilmemiş</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Rating</source>
-        <translation>Değerlendirme</translation>
+        <translation type="unfinished">Değerlendirme</translation>
     </message>
 </context>
 <context>
@@ -17274,12 +17274,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Edit Album Details</source>
-        <translation>Albüm ayrıntılarını düzenle</translation>
+        <translation type="unfinished">Albüm ayrıntılarını düzenle</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Edit Album Photos</source>
-        <translation>Albüm fotoğraflarını düzenle</translation>
+        <translation type="unfinished">Albüm fotoğraflarını düzenle</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17326,7 +17326,7 @@ lütfen bir albüm seçin!</translation>
     <message>
         <location filename="../gui/PhotoShare/PhotoShare.h" line="+56"/>
         <source>Photo Albums</source>
-        <translation>Fotoğraf albümleri</translation>
+        <translation type="unfinished">Fotoğraf albümleri</translation>
     </message>
 </context>
 <context>
@@ -17334,117 +17334,117 @@ lütfen bir albüm seçin!</translation>
     <message>
         <location filename="../gui/unfinished/PhotoShow.ui" line="+14"/>
         <source>Photo Show</source>
-        <translation>Fotoğraf gösterisi</translation>
+        <translation type="unfinished">Fotoğraf gösterisi</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Date:</source>
-        <translation>Tarih:</translation>
+        <translation type="unfinished">Tarih:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Location:</source>
-        <translation>Konum:</translation>
+        <translation type="unfinished">Konum:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Comment:</source>
-        <translation>Yorum:</translation>
+        <translation type="unfinished">Yorum:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Display Size:</source>
-        <translation>Görüntü boyutu:</translation>
+        <translation type="unfinished">Görüntü boyutu:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>320 x 320</source>
-        <translation>320 x 320</translation>
+        <translation type="unfinished">320 x 320</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>640 x 640</source>
-        <translation>640 x 640</translation>
+        <translation type="unfinished">640 x 640</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full Size</source>
-        <translation>Tam boyut</translation>
+        <translation type="unfinished">Tam boyut</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Play Rate:</source>
-        <translation>Oynatma hızı:</translation>
+        <translation type="unfinished">Oynatma hızı:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>1 Sec</source>
-        <translation>1 sn</translation>
+        <translation type="unfinished">1 sn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>2 Sec</source>
-        <translation>2 sn</translation>
+        <translation type="unfinished">2 sn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>5 Sec</source>
-        <translation>5 sn</translation>
+        <translation type="unfinished">5 sn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>10 Sec</source>
-        <translation>10 sn</translation>
+        <translation type="unfinished">10 sn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>20 Sec</source>
-        <translation>20 sn</translation>
+        <translation type="unfinished">20 sn</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1 Min</source>
-        <translation>1 dk</translation>
+        <translation type="unfinished">1 dk</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Edit Photo Details</source>
-        <translation>Fotoğraf ayrıntılarını düzenle</translation>
+        <translation type="unfinished">Fotoğraf ayrıntılarını düzenle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Save Photo</source>
-        <translation>Fotoğrafı kaydet</translation>
+        <translation type="unfinished">Fotoğrafı kaydet</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No Photo Selected</source>
-        <translation>Fotoğraf seçilmedi</translation>
+        <translation type="unfinished">Fotoğraf seçilmedi</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Back</source>
-        <translation>Geri</translation>
+        <translation type="unfinished">Geri</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Start</source>
-        <translation>Başlat</translation>
+        <translation type="unfinished">Başlat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation>Oynat </translation>
+        <translation type="unfinished">Oynat </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Pause</source>
-        <translation>Duraklat</translation>
+        <translation type="unfinished">Duraklat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forward</source>
-        <translation>İlet</translation>
+        <translation type="unfinished">İlet</translation>
     </message>
 </context>
 <context>
@@ -17506,59 +17506,59 @@ lütfen bir albüm seçin!</translation>
     <message>
         <location filename="../gui/Posted/PhotoView.ui" line="+14"/>
         <source>Photo View</source>
-        <translation>Fotoğraf görünümü</translation>
+        <translation type="unfinished">Fotoğraf görünümü</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+121"/>
         <location line="+12"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Önceki&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Önceki&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Posted by</source>
-        <translation>Gönderen</translation>
+        <translation type="unfinished">Gönderen</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>ago</source>
-        <translation>önce</translation>
+        <translation type="unfinished">önce</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy RetroShare link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Share</source>
-        <translation>Paylaş</translation>
+        <translation type="unfinished">Paylaş</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sonraki&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sonraki&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
         <source>information</source>
-        <translation>bilgiler</translation>
+        <translation type="unfinished">bilgiler</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>Retroshare bağlantısı panonuza kopyalandı.</translation>
+        <translation type="unfinished">Retroshare bağlantısı panonuza kopyalandı.</translation>
     </message>
 </context>
 <context>
@@ -17794,28 +17794,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/chat/PopupChatWindow.cpp" line="+107"/>
         <source>Ban this person (Sets negative opinion)</source>
-        <translation>Bu kişiyi engelle (Olumsuz olarak değerlendirir)</translation>
+        <translation type="unfinished">Bu kişiyi engelle (Olumsuz olarak değerlendirir)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give neutral opinion</source>
-        <translation>Tarafsız görüş bildir</translation>
+        <translation type="unfinished">Tarafsız görüş bildir</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give positive opinion</source>
-        <translation>Olumlu olarak değerlendir</translation>
+        <translation type="unfinished">Olumlu olarak değerlendir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Choose window color...</source>
-        <translation>Pencere rengini seç...</translation>
+        <translation type="unfinished">Pencere rengini seç...</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+2"/>
         <source>Dock window</source>
-        <translation>Pencereyi yerleştir</translation>
+        <translation type="unfinished">Pencereyi yerleştir</translation>
     </message>
 </context>
 <context>
@@ -17836,52 +17836,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-74"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Uçtan uca şifreli görüşme kuruldu</translation>
+        <translation type="unfinished">Uçtan uca şifreli görüşme kuruldu</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Tunnel is being established. Please wait...</source>
-        <translation>Tünel kuruluyor. Lütfen bekleyin...</translation>
+        <translation type="unfinished">Tünel kuruluyor. Lütfen bekleyin...</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Connexion refused.</source>
-        <translation>Bağlantı reddedildi.</translation>
+        <translation type="unfinished">Bağlantı reddedildi.</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+2"/>
         <source>The distant peer refuses distant chat.</source>
-        <translation>Uzak eş uzak sohbeti reddediyor.</translation>
+        <translation type="unfinished">Uzak eş uzak sohbeti reddediyor.</translation>
     </message>
     <message>
         <location line="-1"/>
         <location line="+24"/>
         <location line="+30"/>
         <source>Chat status</source>
-        <translation>Sohbet durumu</translation>
+        <translation type="unfinished">Sohbet durumu</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+1"/>
         <location line="+3"/>
         <source>Your partner closed the conversation.</source>
-        <translation>Karşı taraf görüşmeyi kapattı.</translation>
+        <translation type="unfinished">Karşı taraf görüşmeyi kapattı.</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tunnel is secured. You can talk!</source>
-        <translation>Tünel güvenli. Konuşabilirsiniz!</translation>
+        <translation type="unfinished">Tünel güvenli. Konuşabilirsiniz!</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Closing this window will end the conversation. Unsent messages will be dropped.</source>
-        <translation>Bu pencereyi kapatmak görüşmeyi sonlandırır. Gönderilmemiş iletiler kaybolur.</translation>
+        <translation type="unfinished">Bu pencereyi kapatmak görüşmeyi sonlandırır. Gönderilmemiş iletiler kaybolur.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Close conversation?</source>
-        <translation>Görüşme kapatılsın mı?</translation>
+        <translation type="unfinished">Görüşme kapatılsın mı?</translation>
     </message>
 </context>
 <context>
@@ -17889,94 +17889,94 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCardView.ui" line="+146"/>
         <source>Posted by</source>
-        <translation>Gönderen</translation>
+        <translation type="unfinished">Gönderen</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Vote up</source>
-        <translation>Beğendim</translation>
+        <translation type="unfinished">Beğendim</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Beğenmedim</translation>
+        <translation type="unfinished">Beğenmedim</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/Posted/PostedCardView.cpp" line="+323"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share</source>
-        <translation>Paylaş</translation>
+        <translation type="unfinished">Paylaş</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Set as read and remove item</source>
-        <translation>Okundu olarak işaretle ve ögeyi kaldır</translation>
+        <translation type="unfinished">Okundu olarak işaretle ve ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCardView.cpp" line="-261"/>
         <location line="+266"/>
         <source>Comment</source>
-        <translation>Yorum</translation>
+        <translation type="unfinished">Yorum</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation>Yorumlar </translation>
+        <translation type="unfinished">Yorumlar </translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Loading</source>
-        <translation>Yükleniyor</translation>
+        <translation type="unfinished">Yükleniyor</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Yazarı kişiler sekmesinde göster</translation>
+        <translation type="unfinished">Yazarı kişiler sekmesinde göster</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -17984,7 +17984,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+73"/>
         <source>Create a new Post</source>
-        <translation>Yeni gönderi oluştur</translation>
+        <translation type="unfinished">Yeni gönderi oluştur</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -17999,92 +17999,92 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"/>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation>İleti çok büyük.&lt;br /&gt;gerçek boyut: %1 bayt, en büyük boyut: %2 bayt.</translation>
+        <translation type="unfinished">İleti çok büyük.&lt;br /&gt;gerçek boyut: %1 bayt, en büyük boyut: %2 bayt.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Error while creating post</source>
-        <translation>Gönderi oluşturulurken hata</translation>
+        <translation type="unfinished">Gönderi oluşturulurken hata</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>An error occurred while creating the post.</source>
-        <translation>Gönderi oluşturulurken bir hata oluştu.</translation>
+        <translation type="unfinished">Gönderi oluşturulurken bir hata oluştu.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Load Picture File</source>
-        <translation>Görsel Dosyası Yükle</translation>
+        <translation type="unfinished">Görsel Dosyası Yükle</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Image Too Large</source>
-        <translation>Görsel çok büyük</translation>
+        <translation type="unfinished">Görsel çok büyük</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Animated images must be under 194KB. This image is %1KB.
 
 Please use a smaller animated image or a static image instead.</source>
-        <translation>Hareketli görseller 194KB&apos;tan küçük olmalıdır. Bu görsel %1KB.
+        <translation type="unfinished">Hareketli görseller 194KB&apos;tan küçük olmalıdır. Bu görsel %1KB.
 
 Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invalid Image</source>
-        <translation>Geçersiz görsel</translation>
+        <translation type="unfinished">Geçersiz görsel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The selected animated image is corrupted or invalid.</source>
-        <translation>Seçilen hareketli görsel bozuk ya da geçersiz.</translation>
+        <translation type="unfinished">Seçilen hareketli görsel bozuk ya da geçersiz.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Error</source>
-        <translation>Hata</translation>
+        <translation type="unfinished">Hata</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not read animated image file.</source>
-        <translation>Hareketli görsel dosyası okunamadı.</translation>
+        <translation type="unfinished">Hareketli görsel dosyası okunamadı.</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+3"/>
         <source>Post image</source>
-        <translation>Gönderi görseli</translation>
+        <translation type="unfinished">Gönderi görseli</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation>Özgün görseli paylaşıp bağlantı vermek istiyor musunuz?</translation>
+        <translation type="unfinished">Özgün görseli paylaşıp bağlantı vermek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation>Zaten bir bağlantı eklediniz.&lt;br /&gt;Değiştirmek istiyor musunuz?</translation>
+        <translation type="unfinished">Zaten bir bağlantı eklediniz.&lt;br /&gt;Değiştirmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>No clipboard image found.</source>
-        <translation>Panoda görsel bulunamadı.</translation>
+        <translation type="unfinished">Panoda görsel bulunamadı.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no image data in the clipboard to paste</source>
-        <translation>Panoda yapıştırılacak görsel verisi yok</translation>
+        <translation type="unfinished">Panoda yapıştırılacak görsel verisi yok</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Close this window?</source>
-        <translation>Bu pencere kapatılsın mı?</translation>
+        <translation type="unfinished">Bu pencere kapatılsın mı?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>Gönderinizden gerçekten vazgeçmek istiyor musunuz?</translation>
+        <translation type="unfinished">Gönderinizden gerçekten vazgeçmek istiyor musunuz?</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -18094,63 +18094,63 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.ui" line="+14"/>
         <source>Create a Post</source>
-        <translation>Gönderi oluştur</translation>
+        <translation type="unfinished">Gönderi oluştur</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Preview</source>
-        <translation>Önizleme</translation>
+        <translation type="unfinished">Önizleme</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Add Picture</source>
-        <translation>Görsel ekle</translation>
+        <translation type="unfinished">Görsel ekle</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Post size is limited to 32 KB, pictures will be downscaled.</source>
-        <translation>Gönderi boyutu 32 KB ile sınırlıdır, görseller küçültülecek.</translation>
+        <translation type="unfinished">Gönderi boyutu 32 KB ile sınırlıdır, görseller küçültülecek.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste image from clipboard</source>
-        <translation>Panodan görsel yapıştır</translation>
+        <translation type="unfinished">Panodan görsel yapıştır</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste Picture</source>
-        <translation>Görsel yapıştır</translation>
+        <translation type="unfinished">Görsel yapıştır</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Remove image</source>
-        <translation>Görseli kaldır</translation>
+        <translation type="unfinished">Görseli kaldır</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Url</source>
-        <translation>URL</translation>
+        <translation type="unfinished">URL</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Post as</source>
-        <translation>Gönderen kimlik</translation>
+        <translation type="unfinished">Gönderen kimlik</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+28"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Image</source>
-        <translation>Görsel</translation>
+        <translation type="unfinished">Görsel</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>You are submitting a post. The key to a successful submission is interesting content and a descriptive title.</source>
-        <translation>Bir gönderi gönderiyorsunuz. Başarılı bir gönderinin anahtarı ilginç içerik ve açıklayıcı bir başlıktır.</translation>
+        <translation type="unfinished">Bir gönderi gönderiyorsunuz. Başarılı bir gönderinin anahtarı ilginç içerik ve açıklayıcı bir başlıktır.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -18168,38 +18168,38 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Panolar&lt;/h1&gt;&lt;p&gt;Panolar hizmeti, forumlar ve   kanallar gibi Retroshare düğümleri arasında yayılan görselleri, blog yazılarını ve internet bağlantılarını paylaşmanızı sağlar&lt;/p&gt;&lt;p&gt;Gönderilere abone kullanıcılar yorum yapabilir. Bir öne çıkarma sistemi de   önemli bağlantıları vurgulama olanağı sunar.&lt;/p&gt;&lt;p&gt;Paylaşılan bağlantılar üzerinde bir kısıtlama yoktur. Bunlara tıklarken dikkatli olun.&lt;/p&gt;&lt;p&gt;Siz değiştirmedikçe panolar %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Panolar&lt;/h1&gt;&lt;p&gt;Panolar hizmeti, forumlar ve   kanallar gibi Retroshare düğümleri arasında yayılan görselleri, blog yazılarını ve internet bağlantılarını paylaşmanızı sağlar&lt;/p&gt;&lt;p&gt;Gönderilere abone kullanıcılar yorum yapabilir. Bir öne çıkarma sistemi de   önemli bağlantıları vurgulama olanağı sunar.&lt;/p&gt;&lt;p&gt;Paylaşılan bağlantılar üzerinde bir kısıtlama yoktur. Bunlara tıklarken dikkatli olun.&lt;/p&gt;&lt;p&gt;Siz değiştirmedikçe panolar %2 gün saklanır ve son %3 gün için eşitlenir.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"/>
         <source>Boards</source>
-        <translation>Panolar</translation>
+        <translation type="unfinished">Panolar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Create Board</source>
-        <translation>Pano oluştur</translation>
+        <translation type="unfinished">Pano oluştur</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Boards</source>
-        <translation>Panolarım</translation>
+        <translation type="unfinished">Panolarım</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribed Boards</source>
-        <translation>Abone olunan panolar</translation>
+        <translation type="unfinished">Abone olunan panolar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Popular Boards</source>
-        <translation>Popüler panolar</translation>
+        <translation type="unfinished">Popüler panolar</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other Boards</source>
-        <translation>Diğer panolar</translation>
+        <translation type="unfinished">Diğer panolar</translation>
     </message>
 </context>
 <context>
@@ -18207,7 +18207,7 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+75"/>
         <source>Create New Board</source>
-        <translation>Yeni pano oluştur</translation>
+        <translation type="unfinished">Yeni pano oluştur</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18217,27 +18217,27 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+3"/>
         <source>Board</source>
-        <translation>Pano</translation>
+        <translation type="unfinished">Pano</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Board</source>
-        <translation>Panoyu düzenle</translation>
+        <translation type="unfinished">Panoyu düzenle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Board</source>
-        <translation>Panoyu güncelle</translation>
+        <translation type="unfinished">Panoyu güncelle</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Board Admins</source>
-        <translation>Pano yöneticileri ekle</translation>
+        <translation type="unfinished">Pano yöneticileri ekle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Board Admins</source>
-        <translation>Pano yöneticilerini seç</translation>
+        <translation type="unfinished">Pano yöneticilerini seç</translation>
     </message>
 </context>
 <context>
@@ -18245,12 +18245,12 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/feeds/PostedGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Son etkinlik</translation>
+        <translation type="unfinished">Son etkinlik</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -18260,16 +18260,16 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Abone Ol</translation>
+        <translation type="unfinished">Abone Ol</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+243"/>
         <source>Expand</source>
         <translation>Genişlet</translation>
     </message>
@@ -18281,22 +18281,22 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+71"/>
         <source>Board Description</source>
-        <translation>Pano açıklaması</translation>
+        <translation type="unfinished">Pano açıklaması</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>New Board</source>
-        <translation>Yeni pano</translation>
+        <translation type="unfinished">Yeni pano</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -18313,19 +18313,19 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     </message>
     <message>
         <location line="+370"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+638"/>
         <source>Comments</source>
         <translation>Yorumlar </translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-213"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Yazarı kişiler sekmesinde göster</translation>
+        <translation type="unfinished">Yazarı kişiler sekmesinde göster</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -18336,22 +18336,22 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation>Yorumlar </translation>
+        <translation type="unfinished">Yorumlar </translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Bu iletinin yazarı (%1 kodlu) engellendi.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Click to view Picture</source>
-        <translation>Görseli görmek için tıklayın</translation>
+        <translation type="unfinished">Görseli görmek için tıklayın</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="-395"/>
@@ -18386,18 +18386,18 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+38"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Posted by</source>
-        <translation>Gönderen</translation>
+        <translation type="unfinished">Gönderen</translation>
     </message>
     <message>
         <location line="+87"/>
         <location filename="../gui/Posted/PostedItem.cpp" line="+6"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -18407,12 +18407,12 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+56"/>
         <source>Share</source>
-        <translation>Paylaş</translation>
+        <translation type="unfinished">Paylaş</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Notes</source>
-        <translation>Notlar</translation>
+        <translation type="unfinished">Notlar</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -18422,7 +18422,7 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location line="+49"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-340"/>
@@ -18435,159 +18435,159 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedListWidget.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Create Post</source>
-        <translation>Gönderi oluştur</translation>
+        <translation type="unfinished">Gönderi oluştur</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Sıralama seçin&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Sıralama seçin&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Hot</source>
-        <translation>Popüler</translation>
+        <translation type="unfinished">Popüler</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>En iyi</translation>
+        <translation type="unfinished">En iyi</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Classic view</source>
-        <translation>Klasik görünüm</translation>
+        <translation type="unfinished">Klasik görünüm</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Card View</source>
-        <translation>Kart görünümü</translation>
+        <translation type="unfinished">Kart görünümü</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Önceki</translation>
+        <translation type="unfinished">Önceki</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Sonraki</translation>
+        <translation type="unfinished">Sonraki</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oy verirken kullanılan varsayılan kimlik&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oy verirken kullanılan varsayılan kimlik&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Board Details</source>
-        <translation>Pano ayrıntıları</translation>
+        <translation type="unfinished">Pano ayrıntıları</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Popularity</source>
-        <translation>Popülerlik</translation>
+        <translation type="unfinished">Popülerlik</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Posts</source>
-        <translation>Gönderiler</translation>
+        <translation type="unfinished">Gönderiler</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Created</source>
-        <translation>Oluşturuldu</translation>
+        <translation type="unfinished">Oluşturuldu</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+20"/>
         <location line="+23"/>
         <source>unknown</source>
-        <translation>bilinmiyor</translation>
+        <translation type="unfinished">bilinmiyor</translation>
     </message>
     <message>
         <location line="-30"/>
         <source>Administrator:</source>
-        <translation>Yönetici:</translation>
+        <translation type="unfinished">Yönetici:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Distribution:</source>
-        <translation>Dağıtım:</translation>
+        <translation type="unfinished">Dağıtım:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Last Post:</source>
-        <translation>Son gönderi:</translation>
+        <translation type="unfinished">Son gönderi:</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"/>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Bağlantılara abone olmak, abone olduğunuz arkadaşlarınızdan 	                                        mevcut gönderileri toplar ve 	                                        bağlantıları diğer tüm arkadaşlarınıza görünür kılar.&lt;/p&gt;&lt;p&gt;Daha sonra soldaki bağlantı listesinin bağlam menüsünden abonelikten ayrılabilirsiniz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Bağlantılara abone olmak, abone olduğunuz arkadaşlarınızdan 	                                        mevcut gönderileri toplar ve 	                                        bağlantıları diğer tüm arkadaşlarınıza görünür kılar.&lt;/p&gt;&lt;p&gt;Daha sonra soldaki bağlantı listesinin bağlam menüsünden abonelikten ayrılabilirsiniz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please create or choose a default identity to use for voting</source>
-        <translation>Lütfen oy vermek için kullanılacak varsayılan bir kimlik oluşturun ya da seçin</translation>
+        <translation type="unfinished">Lütfen oy vermek için kullanılacak varsayılan bir kimlik oluşturun ya da seçin</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Public</source>
-        <translation>Herkese Açık</translation>
+        <translation type="unfinished">Herkese Açık</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Şu çevrenin üyeleriyle sınırlı &quot;</translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Şu çevrenin üyeleriyle sınırlı </translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Yalnızca siz</translation>
+        <translation type="unfinished">Yalnızca siz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Siz ve arkadaş düğümleriniz</translation>
+        <translation type="unfinished">Siz ve arkadaş düğümleriniz</translation>
     </message>
 </context>
 <context>
@@ -18595,37 +18595,37 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Details</source>
-        <translation>Ayrıntılar</translation>
+        <translation type="unfinished">Ayrıntılar</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Board Details</source>
-        <translation>Pano ayrıntıları</translation>
+        <translation type="unfinished">Pano ayrıntıları</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Arkadaş düğümlerindeki en fazla veri ögesi sayısı (gönderiler, yorumlar ve oylar dahil).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Arkadaş düğümlerindeki en fazla veri ögesi sayısı (gönderiler, yorumlar ve oylar dahil).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Items (at friends):</source>
-        <translation>Ögeler (arkadaşlarda):</translation>
+        <translation type="unfinished">Ögeler (arkadaşlarda):</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Yönetici:</translation>
+        <translation type="unfinished">Yönetici:</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -18633,276 +18633,276 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
         <location line="+88"/>
         <location line="+46"/>
         <source>unknown</source>
-        <translation>bilinmiyor</translation>
+        <translation type="unfinished">bilinmiyor</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Distribution:</source>
-        <translation>Dağıtım:</translation>
+        <translation type="unfinished">Dağıtım:</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>Last activity:</source>
-        <translation>Son etkinlik:</translation>
+        <translation type="unfinished">Son etkinlik:</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Created</source>
-        <translation>Oluşturuldu</translation>
+        <translation type="unfinished">Oluşturuldu</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Popularity:</source>
-        <translation>Popülerlik:</translation>
+        <translation type="unfinished">Popülerlik:</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>Sync period:</source>
-        <translation>Eşitleme süresi:</translation>
+        <translation type="unfinished">Eşitleme süresi:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Number of subscribed friend nodes</source>
-        <translation>Abone olan arkadaş düğümü sayısı</translation>
+        <translation type="unfinished">Abone olan arkadaş düğümü sayısı</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>Posts</source>
-        <translation>Gönderiler</translation>
+        <translation type="unfinished">Gönderiler</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Create Post</source>
-        <translation>Gönderi oluştur</translation>
+        <translation type="unfinished">Gönderi oluştur</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Sıralama seçin&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Sıralama seçin&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>En iyi</translation>
+        <translation type="unfinished">En iyi</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Hot</source>
-        <translation>Popüler</translation>
+        <translation type="unfinished">Popüler</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Search</source>
-        <translation>Arama</translation>
+        <translation type="unfinished">Arama</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Classic view</source>
-        <translation>Klasik görünüm</translation>
+        <translation type="unfinished">Klasik görünüm</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Önceki</translation>
+        <translation type="unfinished">Önceki</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Sonraki</translation>
+        <translation type="unfinished">Sonraki</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oy verirken kullanılan varsayılan kimlik&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oy verirken kullanılan varsayılan kimlik&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"/>
         <source>No files in this post, or no post selected</source>
-        <translation>Bu gönderide dosya yok ya da gönderi seçilmedi</translation>
+        <translation type="unfinished">Bu gönderide dosya yok ya da gönderi seçilmedi</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>No posts available in this board</source>
-        <translation>Bu panoda kullanılabilir gönderi yok</translation>
+        <translation type="unfinished">Bu panoda kullanılabilir gönderi yok</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Click to switch to card view</source>
-        <translation>Kart görünümüne geçmek için tıklayın</translation>
+        <translation type="unfinished">Kart görünümüne geçmek için tıklayın</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Click to switch to compact view</source>
-        <translation>Sıkışık görünüme geçmek için tıklayın</translation>
+        <translation type="unfinished">Sıkışık görünüme geçmek için tıklayın</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Empty</source>
-        <translation>Boş</translation>
+        <translation type="unfinished">Boş</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Copy http Link</source>
-        <translation>http bağlantısını kopyala</translation>
+        <translation type="unfinished">http bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show author in People tab</source>
-        <translation>Yazarı Kişiler sekmesinde göster</translation>
+        <translation type="unfinished">Yazarı Kişiler sekmesinde göster</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Edit</source>
-        <translation>Düzenle</translation>
+        <translation type="unfinished">Düzenle</translation>
     </message>
     <message>
         <location line="+127"/>
         <location line="+32"/>
         <source>information</source>
-        <translation>bilgiler</translation>
+        <translation type="unfinished">bilgiler</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>Retroshare bağlantısı panonuza kopyalandı.</translation>
+        <translation type="unfinished">Retroshare bağlantısı panonuza kopyalandı.</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+32"/>
         <source>Link creation error</source>
-        <translation>Bağlantı oluşturma hatası</translation>
+        <translation type="unfinished">Bağlantı oluşturma hatası</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation>Bağlantı oluşturulamadı: </translation>
+        <translation type="unfinished">Bağlantı oluşturulamadı: </translation>
     </message>
     <message>
         <location line="+318"/>
         <source>[No name]</source>
-        <translation>[Adsız]</translation>
+        <translation type="unfinished">[Adsız]</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Subscribed</source>
-        <translation>Abone</translation>
+        <translation type="unfinished">Abone</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribe</source>
-        <translation>Abone Ol</translation>
+        <translation type="unfinished">Abone Ol</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 gün</translation>
+        <translation type="unfinished">5 gün</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 hafta</translation>
+        <translation type="unfinished">2 hafta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 ay</translation>
+        <translation type="unfinished">1 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 ay</translation>
+        <translation type="unfinished">3 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 ay</translation>
+        <translation type="unfinished">6 ay</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 yıl</translation>
+        <translation type="unfinished">1 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 yıl</translation>
+        <translation type="unfinished">3 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 yıl</translation>
+        <translation type="unfinished">5 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>süresiz</translation>
+        <translation type="unfinished">süresiz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Bilinmiyor</translation>
+        <translation type="unfinished">Bilinmiyor</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Public</source>
-        <translation>Herkese Açık</translation>
+        <translation type="unfinished">Herkese Açık</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Şu çevrenin üyeleriyle sınırlı &quot;</translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Şu çevrenin üyeleriyle sınırlı </translation>
+        <translation type="unfinished">Şu çevrenin üyeleriyle sınırlı </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Yalnızca siz</translation>
+        <translation type="unfinished">Yalnızca siz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Siz ve arkadaş düğümleriniz</translation>
+        <translation type="unfinished">Siz ve arkadaş düğümleriniz</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Could not vote</source>
-        <translation>Oy verilemedi</translation>
+        <translation type="unfinished">Oy verilemedi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation>Oy verilirken hata oluştu: </translation>
+        <translation type="unfinished">Oy verilirken hata oluştu: </translation>
     </message>
 </context>
 <context>
@@ -18915,12 +18915,12 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/settings/PostedPage.cpp" line="+33"/>
         <source>Open each board in a new tab</source>
-        <translation>Her panoyu yeni bir sekmede aç</translation>
+        <translation type="unfinished">Her panoyu yeni bir sekmede aç</translation>
     </message>
     <message>
         <location filename="../gui/settings/PostedPage.h" line="+43"/>
         <source>Boards</source>
-        <translation>Panolar</translation>
+        <translation type="unfinished">Panolar</translation>
     </message>
 </context>
 <context>
@@ -18928,22 +18928,22 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"/>
         <source>Board Post</source>
-        <translation>Pano gönderisi</translation>
+        <translation type="unfinished">Pano gönderisi</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>You have %1 new board posts</source>
-        <translation>%1 yeni pano gönderiniz var</translation>
+        <translation type="unfinished">%1 yeni pano gönderiniz var</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new board post</source>
-        <translation>%1 yeni pano gönderiniz var</translation>
+        <translation type="unfinished">%1 yeni pano gönderiniz var</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new board post</source>
-        <translation>%1 yeni pano gönderisi</translation>
+        <translation type="unfinished">%1 yeni pano gönderisi</translation>
     </message>
 </context>
 <context>
@@ -18989,98 +18989,98 @@ Lütfen daha küçük bir hareketli görsel ya da durağan bir görsel kullanın
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.ui" line="+14"/>
         <source>Profile Edit</source>
-        <translation>Profil düzenleme</translation>
+        <translation type="unfinished">Profil düzenleme</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Category</source>
-        <translation>Kategori</translation>
+        <translation type="unfinished">Kategori</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Düşünceler</translation>
+        <translation type="unfinished">Düşünceler</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Edit Profile Category</source>
-        <translation>Profil kategorisini düzenle</translation>
+        <translation type="unfinished">Profil kategorisini düzenle</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Birthday</source>
-        <translation>Doğum günü</translation>
+        <translation type="unfinished">Doğum günü</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>School</source>
-        <translation>Okul</translation>
+        <translation type="unfinished">Okul</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>University</source>
-        <translation>Üniversite</translation>
+        <translation type="unfinished">Üniversite</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Phone Number</source>
-        <translation>Telefon numarası</translation>
+        <translation type="unfinished">Telefon numarası</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Books</source>
-        <translation>Sevdiğim kitaplar</translation>
+        <translation type="unfinished">Sevdiğim kitaplar</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Music</source>
-        <translation>Sevdiğim müzikler</translation>
+        <translation type="unfinished">Sevdiğim müzikler</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Films</source>
-        <translation>Sevdiğim filmler</translation>
+        <translation type="unfinished">Sevdiğim filmler</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>or Custom Entry</source>
-        <translation>ya da özel kayıt</translation>
+        <translation type="unfinished">ya da özel kayıt</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Add Entry</source>
-        <translation>Kayıt ekle</translation>
+        <translation type="unfinished">Kayıt ekle</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+11"/>
         <source>Move</source>
-        <translation>Taşı</translation>
+        <translation type="unfinished">Taşı</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Close Editor</source>
-        <translation>Düzenleyiciyi kapat</translation>
+        <translation type="unfinished">Düzenleyiciyi kapat</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.cpp" line="+49"/>
         <source>Remove Profile Entry</source>
-        <translation>Profil kaydını kaldır</translation>
+        <translation type="unfinished">Profil kaydını kaldır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Up</source>
-        <translation>Profil kaydını yukarı taşı</translation>
+        <translation type="unfinished">Profil kaydını yukarı taşı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Down</source>
-        <translation>Profil kaydını aşağı taşı</translation>
+        <translation type="unfinished">Profil kaydını aşağı taşı</translation>
     </message>
 </context>
 <context>
@@ -19102,7 +19102,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -19223,23 +19223,23 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.ui" line="+14"/>
         <source>Profile View</source>
-        <translation>Profil görünümü</translation>
+        <translation type="unfinished">Profil görünümü</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+183"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="-165"/>
         <source>Peer ID</source>
-        <translation>Eş kimliği</translation>
+        <translation type="unfinished">Eş kimliği</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Last Post:</source>
-        <translation>Son gönderi:</translation>
+        <translation type="unfinished">Son gönderi:</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -19248,7 +19248,7 @@ Kimliği İçe Aktar düğmesine tıklayarak yükleyebilirsiniz</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
@@ -19258,77 +19258,77 @@ p, li { white-space: pre-wrap; }
         <location line="+24"/>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"/>
         <source>Edit Profile</source>
-        <translation>Profili düzenle</translation>
+        <translation type="unfinished">Profili düzenle</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Category</source>
-        <translation>Kategori</translation>
+        <translation type="unfinished">Kategori</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Düşünceler</translation>
+        <translation type="unfinished">Düşünceler</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Favourite Files</source>
-        <translation>Sevdiğim dosyalar</translation>
+        <translation type="unfinished">Sevdiğim dosyalar</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Size</source>
-        <translation>Boyut</translation>
+        <translation type="unfinished">Boyut</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Karma</translation>
+        <translation type="unfinished">Karma</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Close Profile</source>
-        <translation>Profili kapat</translation>
+        <translation type="unfinished">Profili kapat</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="-22"/>
         <source>Clear Photo</source>
-        <translation>Fotoğrafı temizle</translation>
+        <translation type="unfinished">Fotoğrafı temizle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Change Photo</source>
-        <translation>Fotoğrafı değiştir</translation>
+        <translation type="unfinished">Fotoğrafı değiştir</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Remove Favourite</source>
-        <translation>Sık kullanılanlardan kaldır</translation>
+        <translation type="unfinished">Sık kullanılanlardan kaldır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Clear Favourites</source>
-        <translation>Sık kullanılanları temizle</translation>
+        <translation type="unfinished">Sık kullanılanları temizle</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download File</source>
-        <translation>Dosyayı İndir</translation>
+        <translation type="unfinished">Dosyayı İndir</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download All</source>
-        <translation>Tümünü indir</translation>
+        <translation type="unfinished">Tümünü indir</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error : cannot get peer details.</source>
-        <translation>Hata : eş ayrıntıları alınamıyor.</translation>
+        <translation type="unfinished">Hata : eş ayrıntıları alınamıyor.</translation>
     </message>
 </context>
 <context>
@@ -19451,58 +19451,58 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-308"/>
         <source>GroupLabel</source>
-        <translation>GroupLabel</translation>
+        <translation type="unfinished">GroupLabel</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>IDLabel</source>
-        <translation>IDLabel</translation>
+        <translation type="unfinished">IDLabel</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>From:</source>
-        <translation>Kimden:</translation>
+        <translation type="unfinished">Kimden:</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Head</source>
-        <translation>Başlık</translation>
+        <translation type="unfinished">Başlık</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Head Shot</source>
-        <translation>Başlık fotoğrafı</translation>
+        <translation type="unfinished">Başlık fotoğrafı</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation>Yanıt duygusu: </translation>
+        <translation type="unfinished">Yanıt duygusu: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No Sentiment</source>
-        <translation>Duygu yok</translation>
+        <translation type="unfinished">Duygu yok</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation>Olumlu</translation>
+        <translation type="unfinished">Olumlu</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Neutral</source>
-        <translation>Tarafsız</translation>
+        <translation type="unfinished">Tarafsız</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation>Olumsuz</translation>
+        <translation type="unfinished">Olumsuz</translation>
     </message>
     <message>
         <location line="+35"/>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+178"/>
         <source>Whats happening?</source>
-        <translation>Neler oluyor?</translation>
+        <translation type="unfinished">Neler oluyor?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -19514,27 +19514,27 @@ p, li { white-space: pre-wrap; }
         <location line="+4"/>
         <location line="+4"/>
         <source>Drag and Drop Image</source>
-        <translation>Görseli sürükleyip bırakın</translation>
+        <translation type="unfinished">Görseli sürükleyip bırakın</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove all images</source>
-        <translation>Tüm görselleri kaldır</translation>
+        <translation type="unfinished">Tüm görselleri kaldır</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Clear Display As</source>
-        <translation>&quot;Şu olarak görüntüle&quot;yi temizle</translation>
+        <translation type="unfinished">&quot;Şu olarak görüntüle&quot;yi temizle</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Add Picture</source>
-        <translation>Görsel ekle</translation>
+        <translation type="unfinished">Görsel ekle</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation>Gönder </translation>
+        <translation type="unfinished">Gönder </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19544,47 +19544,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation>Gönderi</translation>
+        <translation type="unfinished">Gönderi</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Reply to Pulse</source>
-        <translation>Pulse&apos;ı yanıtla</translation>
+        <translation type="unfinished">Pulse&apos;ı yanıtla</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pulse your reply</source>
-        <translation>Yanıtınızı gönderin</translation>
+        <translation type="unfinished">Yanıtınızı gönderin</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Republish Pulse</source>
-        <translation>Pulse&apos;ı yeniden yayınla</translation>
+        <translation type="unfinished">Pulse&apos;ı yeniden yayınla</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Like Pulse</source>
-        <translation>Pulse&apos;ı beğen</translation>
+        <translation type="unfinished">Pulse&apos;ı beğen</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+371"/>
         <source>Hide Pictures</source>
-        <translation>Görselleri gizle</translation>
+        <translation type="unfinished">Görselleri gizle</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Pictures</source>
-        <translation>Görsel ekle</translation>
+        <translation type="unfinished">Görsel ekle</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Load Picture File</source>
-        <translation>Görsel Dosyası Yükle</translation>
+        <translation type="unfinished">Görsel Dosyası Yükle</translation>
     </message>
 </context>
 <context>
@@ -19592,7 +19592,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseMessage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -19600,7 +19600,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Click to view picture</source>
-        <translation>Görseli görmek için tıklayın</translation>
+        <translation type="unfinished">Görseli görmek için tıklayın</translation>
     </message>
     <message>
         <location line="-54"/>
@@ -19608,7 +19608,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Image</source>
-        <translation>Görsel</translation>
+        <translation type="unfinished">Görsel</translation>
     </message>
 </context>
 <context>
@@ -19616,84 +19616,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"/>
         <source>icn</source>
-        <translation>icn</translation>
+        <translation type="unfinished">icn</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>retweeted</source>
-        <translation>yeniden paylaştı</translation>
+        <translation type="unfinished">yeniden paylaştı</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>REPLY</source>
-        <translation>YANITLA</translation>
+        <translation type="unfinished">YANITLA</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>YENİDEN YAYINLA</translation>
+        <translation type="unfinished">YENİDEN YAYINLA</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>BEĞEN</translation>
+        <translation type="unfinished">BEĞEN</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>GÖSTER</translation>
+        <translation type="unfinished">GÖSTER</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>TAKİP ET</translation>
+        <translation type="unfinished">TAKİP ET</translation>
     </message>
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation> yanıt istatistikleri için </translation>
+        <translation type="unfinished"> yanıt istatistikleri için </translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  13 Nis ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  13 Nis ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlık&lt;/p&gt;&lt;p&gt;fotoğrafı&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlık&lt;/p&gt;&lt;p&gt;fotoğrafı&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler adlı kişiye yanıt&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler adlı kişiye yanıt&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -19701,130 +19701,130 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseTopLevel.ui" line="+123"/>
         <source>retweeted</source>
-        <translation>yeniden paylaştı</translation>
+        <translation type="unfinished">yeniden paylaştı</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>open Parent Pulse</source>
-        <translation>üst pulse&apos;ı aç</translation>
+        <translation type="unfinished">üst pulse&apos;ı aç</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW PARENT</source>
-        <translation>ÜSTÜ GÖSTER</translation>
+        <translation type="unfinished">ÜSTÜ GÖSTER</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>follow Parent Group</source>
-        <translation>üst grubu takip et</translation>
+        <translation type="unfinished">üst grubu takip et</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+96"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlık&lt;/p&gt;&lt;p&gt;fotoğrafı&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Başlık&lt;/p&gt;&lt;p&gt;fotoğrafı&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-106"/>
         <source>open Group</source>
-        <translation>grubu aç</translation>
+        <translation type="unfinished">grubu aç</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW GROUP</source>
-        <translation>GRUBU GÖSTER</translation>
+        <translation type="unfinished">GRUBU GÖSTER</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Nis 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Nis 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yanıtlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yanıtlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yeniden yayınlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yeniden yayınlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Beğeniler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Beğeniler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>REPLY</source>
-        <translation>YANITLA</translation>
+        <translation type="unfinished">YANITLA</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>YENİDEN YAYINLA</translation>
+        <translation type="unfinished">YENİDEN YAYINLA</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>BEĞEN</translation>
+        <translation type="unfinished">BEĞEN</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>GÖSTER</translation>
+        <translation type="unfinished">GÖSTER</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>COPY LINK</source>
-        <translation>BAĞLANTIYI KOPYALA</translation>
+        <translation type="unfinished">BAĞLANTIYI KOPYALA</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>TAKİP ET</translation>
+        <translation type="unfinished">TAKİP ET</translation>
     </message>
 </context>
 <context>
@@ -19832,95 +19832,95 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseViewGroup.ui" line="+116"/>
         <source>headshot</source>
-        <translation>profil fotoğrafı</translation>
+        <translation type="unfinished">profil fotoğrafı</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Nis 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;03:58 · 13 Nis 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation>Konum</translation>
+        <translation type="unfinished">Konum</translation>
     </message>
     <message>
         <location line="-64"/>
         <source>Edit profile</source>
-        <translation>Profili düzenle</translation>
+        <translation type="unfinished">Profili düzenle</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>COPY LINK</source>
-        <translation>BAĞLANTIYI KOPYALA</translation>
+        <translation type="unfinished">BAĞLANTIYI KOPYALA</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Tag Line</source>
-        <translation>Slogan</translation>
+        <translation type="unfinished">Slogan</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+34"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulse&apos;lar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulse&apos;lar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yanıtlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yanıtlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yeniden yayınlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Yeniden yayınlar&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Beğeniler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Beğeniler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Takip edilenler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Takip edilenler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Takipçiler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Takipçiler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>FOLLOW</source>
-        <translation>TAKİP ET</translation>
+        <translation type="unfinished">TAKİP ET</translation>
     </message>
 </context>
 <context>
@@ -19958,22 +19958,22 @@ için tıklayın ve Arkadaş Ekleme Yardımcısını açın.
     <message>
         <location line="+79"/>
         <source>Identity added to People</source>
-        <translation>Kimlik Kişiler&apos;e eklendi</translation>
+        <translation type="unfinished">Kimlik Kişiler&apos;e eklendi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The identity was added to people. You can now chat with it, send messages to it, etc.</source>
-        <translation>Kimlik Kişiler&apos;e eklendi. Artık onunla sohbet edebilir, ona ileti gönderebilirsiniz.</translation>
+        <translation type="unfinished">Kimlik Kişiler&apos;e eklendi. Artık onunla sohbet edebilir, ona ileti gönderebilirsiniz.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity cannot be added to People</source>
-        <translation>Kimlik Kişiler&apos;e eklenemiyor</translation>
+        <translation type="unfinished">Kimlik Kişiler&apos;e eklenemiyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The identity was not added to people. Some error occured. The link is probably corrupted.</source>
-        <translation>Kimlik Kişiler&apos;e eklenmedi. Bir hata oluştu. Bağlantı büyük olasılıkla bozuk.</translation>
+        <translation type="unfinished">Kimlik Kişiler&apos;e eklenmedi. Bir hata oluştu. Bağlantı büyük olasılıkla bozuk.</translation>
     </message>
     <message>
         <location line="+101"/>
@@ -20088,22 +20088,22 @@ için tıklayın ve Arkadaş Ekleme Yardımcısını açın.
     <message>
         <location line="+7"/>
         <source>Wire not found</source>
-        <translation>Wire bulunamadı</translation>
+        <translation type="unfinished">Wire bulunamadı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wires not found</source>
-        <translation>Wire&apos;lar bulunamadı</translation>
+        <translation type="unfinished">Wire&apos;lar bulunamadı</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire message not found</source>
-        <translation>Wire iletisi bulunamadı</translation>
+        <translation type="unfinished">Wire iletisi bulunamadı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wire messages not found</source>
-        <translation>Wire iletileri bulunamadı</translation>
+        <translation type="unfinished">Wire iletileri bulunamadı</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -20128,22 +20128,22 @@ için tıklayın ve Arkadaş Ekleme Yardımcısını açın.
     <message>
         <location line="-1032"/>
         <source>Click to browse/download this file collection</source>
-        <translation>Bu dosya koleksiyonuna göz atmak/indirmek için tıklayın</translation>
+        <translation type="unfinished">Bu dosya koleksiyonuna göz atmak/indirmek için tıklayın</translation>
     </message>
     <message>
         <location line="+185"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2)</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Identity link (name=%1, ID=%2)</source>
-        <translation>Kimlik bağlantısı (ad=%1, kimlik=%2)</translation>
+        <translation type="unfinished">Kimlik bağlantısı (ad=%1, kimlik=%2)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 (%2 files, %3)</source>
-        <translation>%1 (%2 dosya, %3)</translation>
+        <translation type="unfinished">%1 (%2 dosya, %3)</translation>
     </message>
     <message>
         <location line="+821"/>
@@ -20163,7 +20163,7 @@ için tıklayın ve Arkadaş Ekleme Yardımcısını açın.
     <message>
         <location line="+17"/>
         <source>Chat room not found</source>
-        <translation>Sohbet odası bulunamadı</translation>
+        <translation type="unfinished">Sohbet odası bulunamadı</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -20211,12 +20211,12 @@ Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replace
     <message>
         <location filename="../main.cpp" line="+137"/>
         <source>Retroshare commandline arguments</source>
-        <translation>Retroshare komut satırı bağımsız değişkenleri</translation>
+        <translation type="unfinished">Retroshare komut satırı bağımsız değişkenleri</translation>
     </message>
     <message>
         <location line="+258"/>
         <source>Display this help</source>
-        <translation>Bu yardımı görüntüle</translation>
+        <translation type="unfinished">Bu yardımı görüntüle</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -20252,40 +20252,40 @@ Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replace
     <message>
         <location line="+35"/>
         <source>Cannot start Tor Manager!</source>
-        <translation>Tor yöneticisi başlatılamıyor!</translation>
+        <translation type="unfinished">Tor yöneticisi başlatılamıyor!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation>Tor sisteminizde başlatılamıyor: 
+        <translation type="unfinished">Tor sisteminizde başlatılamıyor: 
 
 </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Cannot start Tor</source>
-        <translation>Tor başlatılamıyor</translation>
+        <translation type="unfinished">Tor başlatılamıyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Sorry but Tor cannot be started on your system!
 
 The error reported is:&quot;</source>
-        <translation>Maalesef Tor sisteminizde başlatılamıyor!
+        <translation type="unfinished">Maalesef Tor sisteminizde başlatılamıyor!
 
 Bildirilen hata:&quot;</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cannot start a hidden tor service!</source>
-        <translation>Gizli tor hizmeti başlatılamıyor!</translation>
+        <translation type="unfinished">Gizli tor hizmeti başlatılamıyor!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>It was not possible to start a hidden service.</source>
-        <translation>Gizli bir hizmet başlatılamadı.</translation>
+        <translation type="unfinished">Gizli bir hizmet başlatılamadı.</translation>
     </message>
     <message>
         <location filename="../rshare.cpp" line="+632"/>
@@ -20313,22 +20313,22 @@ Kilit dosyası:
     <message>
         <location line="+5"/>
         <source>Old certificate</source>
-        <translation>Eski sertifika</translation>
+        <translation type="unfinished">Eski sertifika</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This node uses old certificate settings that are considered too weak by your current OpenSSL library version. You need to create a new node possibly using the same profile.</source>
-        <translation>Bu düğüm, kullandığınız OpenSSL kitaplığı sürümünün çok zayıf saydığı eski sertifika ayarlarını kullanıyor. Büyük olasılıkla aynı profili kullanarak yeni bir düğüm oluşturmanız gerekir.</translation>
+        <translation type="unfinished">Bu düğüm, kullandığınız OpenSSL kitaplığı sürümünün çok zayıf saydığı eski sertifika ayarlarını kullanıyor. Büyük olasılıkla aynı profili kullanarak yeni bir düğüm oluşturmanız gerekir.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor error</source>
-        <translation>Tor hatası</translation>
+        <translation type="unfinished">Tor hatası</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot run/configure Tor. Make sure it is installed on your system.</source>
-        <translation>Tor çalıştırılamıyor/yapılandırılamıyor. Sisteminizde kurulu olduğundan emin olun.</translation>
+        <translation type="unfinished">Tor çalıştırılamıyor/yapılandırılamıyor. Sisteminizde kurulu olduğundan emin olun.</translation>
     </message>
     <message>
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
@@ -20338,17 +20338,17 @@ Kilit dosyası:
     <message>
         <location line="+13"/>
         <source>Tunnel is pending</source>
-        <translation>Tünel bekliyor</translation>
+        <translation type="unfinished">Tünel bekliyor</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>(some undelivered messages)</source>
-        <translation>(bazı iletiler teslim edilmedi)</translation>
+        <translation type="unfinished">(bazı iletiler teslim edilmedi)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Uçtan uca şifreli görüşme kuruldu</translation>
+        <translation type="unfinished">Uçtan uca şifreli görüşme kuruldu</translation>
     </message>
     <message>
         <location filename="../gui/RetroShareLink.cpp" line="-1078"/>
@@ -20570,12 +20570,12 @@ Güvenlik: İsimsiz kodlar kullanılamaz</translation>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 yıl</translation>
+        <translation type="unfinished">3 yıl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 yıl</translation>
+        <translation type="unfinished">5 yıl</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -20585,229 +20585,229 @@ Güvenlik: İsimsiz kodlar kullanılamaz</translation>
     <message>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="-101"/>
         <source>Processing</source>
-        <translation>İşleniyor</translation>
+        <translation type="unfinished">İşleniyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Choosing group</source>
-        <translation>Grup seçiliyor</translation>
+        <translation type="unfinished">Grup seçiliyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creating receipt</source>
-        <translation>Alındı oluşturuluyor</translation>
+        <translation type="unfinished">Alındı oluşturuluyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Signing receipt</source>
-        <translation>Alındı imzalanıyor</translation>
+        <translation type="unfinished">Alındı imzalanıyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Serializing</source>
-        <translation>Serileştiriliyor</translation>
+        <translation type="unfinished">Serileştiriliyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creating payload</source>
-        <translation>Yük oluşturuluyor</translation>
+        <translation type="unfinished">Yük oluşturuluyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Encrypting payload</source>
-        <translation>Yük şifreleniyor</translation>
+        <translation type="unfinished">Yük şifreleniyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Publishing</source>
-        <translation>Yayınlanıyor</translation>
+        <translation type="unfinished">Yayınlanıyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for receipt</source>
-        <translation>Alındı bekleniyor</translation>
+        <translation type="unfinished">Alındı bekleniyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Receipt received</source>
-        <translation>Alındı geldi</translation>
+        <translation type="unfinished">Alındı geldi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Receipt signature failed</source>
-        <translation>Alındı imzası başarısız</translation>
+        <translation type="unfinished">Alındı imzası başarısız</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Encryption failed</source>
-        <translation>Şifreleme başarısız</translation>
+        <translation type="unfinished">Şifreleme başarısız</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="-418"/>
         <source>Discovery</source>
-        <translation>Keşif</translation>
+        <translation type="unfinished">Keşif</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat</source>
-        <translation>Sohbet</translation>
+        <translation type="unfinished">Sohbet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages</source>
-        <translation>İletiler</translation>
+        <translation type="unfinished">İletiler</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Turtle</source>
-        <translation>Turtle</translation>
+        <translation type="unfinished">Turtle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heartbeat</source>
-        <translation>Heartbeat</translation>
+        <translation type="unfinished">Heartbeat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer</source>
-        <translation>Dosya aktarımı</translation>
+        <translation type="unfinished">Dosya aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router</source>
-        <translation>Genel yönlendirici</translation>
+        <translation type="unfinished">Genel yönlendirici</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File database</source>
-        <translation>Dosya veritabanı</translation>
+        <translation type="unfinished">Dosya veritabanı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service info</source>
-        <translation>Hizmet bilgisi</translation>
+        <translation type="unfinished">Hizmet bilgisi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bandwidth control</source>
-        <translation>Bant genişliği denetimi</translation>
+        <translation type="unfinished">Bant genişliği denetimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Mail</source>
-        <translation>Posta</translation>
+        <translation type="unfinished">Posta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant mail</source>
-        <translation>Uzak posta</translation>
+        <translation type="unfinished">Uzak posta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service control</source>
-        <translation>Hizmet denetimi</translation>
+        <translation type="unfinished">Hizmet denetimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant chat</source>
-        <translation>Uzak sohbet</translation>
+        <translation type="unfinished">Uzak sohbet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Tunnel</source>
-        <translation>GXS tüneli</translation>
+        <translation type="unfinished">GXS tüneli</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ban list</source>
-        <translation>Engel listesi</translation>
+        <translation type="unfinished">Engel listesi</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+17"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node</source>
-        <translation>Düğüm</translation>
+        <translation type="unfinished">Düğüm</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Address</source>
-        <translation>Adres</translation>
+        <translation type="unfinished">Adres</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>NXS</source>
-        <translation>NXS</translation>
+        <translation type="unfinished">NXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identities</source>
-        <translation>Kimlikler</translation>
+        <translation type="unfinished">Kimlikler</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Photo</source>
-        <translation>GXS Fotoğraf</translation>
+        <translation type="unfinished">GXS Fotoğraf</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Wiki</source>
-        <translation>GXS Wiki</translation>
+        <translation type="unfinished">GXS Wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS TheWire</source>
-        <translation>GXS TheWire</translation>
+        <translation type="unfinished">GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forums</source>
-        <translation>Forumlar</translation>
+        <translation type="unfinished">Forumlar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Boards</source>
-        <translation>Panolar</translation>
+        <translation type="unfinished">Panolar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Channels</source>
-        <translation>Kanallar</translation>
+        <translation type="unfinished">Kanallar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circles</source>
-        <translation>Çevreler</translation>
+        <translation type="unfinished">Çevreler</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reputation</source>
-        <translation>İtibar</translation>
+        <translation type="unfinished">İtibar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Recogn</source>
-        <translation>Recogn</translation>
+        <translation type="unfinished">Recogn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Transport</source>
-        <translation>GXS aktarımı</translation>
+        <translation type="unfinished">GXS aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>JSon API</source>
-        <translation>JSon API</translation>
+        <translation type="unfinished">JSon API</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -20821,223 +20821,223 @@ Güvenlik: İsimsiz kodlar kullanılamaz</translation>
     <message>
         <location line="+1"/>
         <source>Group admin signature creation</source>
-        <translation>Grup yöneticisi imzası oluşturma</translation>
+        <translation type="unfinished">Grup yöneticisi imzası oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature validation</source>
-        <translation>Grup yöneticisi imzası doğrulama</translation>
+        <translation type="unfinished">Grup yöneticisi imzası doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature creation</source>
-        <translation>Grup yazarı imzası oluşturma</translation>
+        <translation type="unfinished">Grup yazarı imzası oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature validation</source>
-        <translation>Grup yazarı imzası doğrulama</translation>
+        <translation type="unfinished">Grup yazarı imzası doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature creation</source>
-        <translation>İleti yazarı imzası oluşturma</translation>
+        <translation type="unfinished">İleti yazarı imzası oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature validation</source>
-        <translation>İleti yazarı imzası doğrulama</translation>
+        <translation type="unfinished">İleti yazarı imzası doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine group author signature check.</source>
-        <translation>Rutin grup yazarı imza denetimi.</translation>
+        <translation type="unfinished">Rutin grup yazarı imza denetimi.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine message author signature check</source>
-        <translation>Rutin ileti yazarı imza denetimi</translation>
+        <translation type="unfinished">Rutin ileti yazarı imza denetimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat room signature validation</source>
-        <translation>Sohbet odası imzası doğrulama</translation>
+        <translation type="unfinished">Sohbet odası imzası doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message validation</source>
-        <translation>Genel yönlendirici iletisi doğrulama</translation>
+        <translation type="unfinished">Genel yönlendirici iletisi doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message creation</source>
-        <translation>Genel yönlendirici iletisi oluşturma</translation>
+        <translation type="unfinished">Genel yönlendirici iletisi oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange validation for GXS tunnel</source>
-        <translation>GXS tüneli için DH anahtar değişimi doğrulama</translation>
+        <translation type="unfinished">GXS tüneli için DH anahtar değişimi doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange creation for GXS tunnel</source>
-        <translation>GXS tüneli için DH anahtar değişimi oluşturma</translation>
+        <translation type="unfinished">GXS tüneli için DH anahtar değişimi oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity from GXS sync</source>
-        <translation>GXS eşitlemesinden yeni kimlik</translation>
+        <translation type="unfinished">GXS eşitlemesinden yeni kimlik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New friend identity from discovery</source>
-        <translation>Keşiften yeni arkadaş kimliği</translation>
+        <translation type="unfinished">Keşiften yeni arkadaş kimliği</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity requested from friend node</source>
-        <translation>Arkadaş düğümünden istenen yeni kimlik</translation>
+        <translation type="unfinished">Arkadaş düğümünden istenen yeni kimlik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature validation</source>
-        <translation>Genel imza doğrulama</translation>
+        <translation type="unfinished">Genel imza doğrulama</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature creation</source>
-        <translation>Genel imza oluşturma</translation>
+        <translation type="unfinished">Genel imza oluşturma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data decryption</source>
-        <translation>Genel veri şifresini çözme</translation>
+        <translation type="unfinished">Genel veri şifresini çözme</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data encryption</source>
-        <translation>Genel veri şifreleme</translation>
+        <translation type="unfinished">Genel veri şifreleme</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circle membership checking</source>
-        <translation>Çevre üyeliği denetimi</translation>
+        <translation type="unfinished">Çevre üyeliği denetimi</translation>
     </message>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="-14"/>
         <source>Click to pause the hashing process</source>
-        <translation>Karma hesaplamayı duraklatmak için tıklayın</translation>
+        <translation type="unfinished">Karma hesaplamayı duraklatmak için tıklayın</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>[Hashing is paused]</source>
-        <translation>[Karma hesaplama duraklatıldı]</translation>
+        <translation type="unfinished">[Karma hesaplama duraklatıldı]</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to resume the hashing process</source>
-        <translation>Karma hesaplamayı sürdürmek için tıklayın</translation>
+        <translation type="unfinished">Karma hesaplamayı sürdürmek için tıklayın</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"/>
         <source>Idle</source>
-        <translation>Boşta</translation>
+        <translation type="unfinished">Boşta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Virtual peers available</source>
-        <translation>Sanal eşler kullanılabilir</translation>
+        <translation type="unfinished">Sanal eşler kullanılabilir</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Passive</source>
-        <translation>Pasif</translation>
+        <translation type="unfinished">Pasif</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active</source>
-        <translation>Etkin</translation>
+        <translation type="unfinished">Etkin</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation>Eşler isteniyor</translation>
+        <translation type="unfinished">Eşler isteniyor</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tunnel OK</source>
-        <translation>Tünel tamam</translation>
+        <translation type="unfinished">Tünel tamam</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel active</source>
-        <translation>Tünel etkin</translation>
+        <translation type="unfinished">Tünel etkin</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Client</source>
-        <translation>İstemci</translation>
+        <translation type="unfinished">İstemci</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Server</source>
-        <translation>Sunucu</translation>
+        <translation type="unfinished">Sunucu</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-69"/>
         <source>Missing channel post</source>
-        <translation>Eksik kanal gönderisi</translation>
+        <translation type="unfinished">Eksik kanal gönderisi</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"/>
         <location line="+17"/>
         <source>[System]</source>
-        <translation>[Sistem]</translation>
+        <translation type="unfinished">[Sistem]</translation>
     </message>
     <message>
         <location filename="../gui/common/RsCollection.cpp" line="+166"/>
         <source>Unknown error</source>
-        <translation>Bilinmeyen hata</translation>
+        <translation type="unfinished">Bilinmeyen hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No error</source>
-        <translation>Hata yok</translation>
+        <translation type="unfinished">Hata yok</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error while openning file</source>
-        <translation>Dosya açılırken hata</translation>
+        <translation type="unfinished">Dosya açılırken hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collection file contains potentially harmful code</source>
-        <translation>Koleksiyon dosyası zararlı olabilecek kod içeriyor</translation>
+        <translation type="unfinished">Koleksiyon dosyası zararlı olabilecek kod içeriyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invalid root node. RsCollection node was expected.</source>
-        <translation>Geçersiz kök düğüm. RsCollection düğümü bekleniyordu.</translation>
+        <translation type="unfinished">Geçersiz kök düğüm. RsCollection düğümü bekleniyordu.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>XML parsing error in collection file</source>
-        <translation>Koleksiyon dosyasında XML ayrıştırma hatası</translation>
+        <translation type="unfinished">Koleksiyon dosyasında XML ayrıştırma hatası</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleItem.cpp" line="+154"/>
         <source>Group details</source>
-        <translation>Grup ayrıntıları</translation>
+        <translation type="unfinished">Grup ayrıntıları</translation>
     </message>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation>Bu eşle sohbet et</translation>
+        <translation type="unfinished">Bu eşle sohbet et</translation>
     </message>
 </context>
 <context>
@@ -21405,7 +21405,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21463,7 +21463,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21493,12 +21493,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Add Friend</source>
-        <translation>Arkadaş Ekle</translation>
+        <translation type="unfinished">Arkadaş Ekle</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Launch Invite Email</source>
-        <translation>Davet e-postası başlat</translation>
+        <translation type="unfinished">Davet e-postası başlat</translation>
     </message>
     <message>
         <location line="+113"/>
@@ -21516,7 +21516,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anonymously shared&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21562,7 +21562,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21669,122 +21669,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"/>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation>Arkadaşlar arasında konum bilgisi alışverişi. Değişken IP durumunda gerçek adresi bulmaya yardımcı olur&lt;br&gt;Bu olmadan güncel adresleri almak için yalnızca DHT&apos;ye güvenmeniz gerekir</translation>
+        <translation type="unfinished">Arkadaşlar arasında konum bilgisi alışverişi. Değişken IP durumunda gerçek adresi bulmaya yardımcı olur&lt;br&gt;Bu olmadan güncel adresleri almak için yalnızca DHT&apos;ye güvenmeniz gerekir</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
-        <translation>Doğrudan F2F sohbet, uzak sohbet ve sohbet odaları tarafından kullanılır</translation>
+        <translation type="unfinished">Doğrudan F2F sohbet, uzak sohbet ve sohbet odaları tarafından kullanılır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mailing service. Also required for direct f2f chat</source>
-        <translation>Posta hizmeti. Doğrudan f2f sohbet için de gereklidir</translation>
+        <translation type="unfinished">Posta hizmeti. Doğrudan f2f sohbet için de gereklidir</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation>Anonim yönlendirme. Dosya aktarımları ve dosya araması,&lt;br&gt; uzak sohbet, uzak posta ve uzak kanal vb. eşitlemesi tarafından kullanılır</translation>
+        <translation type="unfinished">Anonim yönlendirme. Dosya aktarımları ve dosya araması,&lt;br&gt; uzak sohbet, uzak posta ve uzak kanal vb. eşitlemesi tarafından kullanılır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation>Eşlerin canlı olup olmadığını denetler</translation>
+        <translation type="unfinished">Eşlerin canlı olup olmadığını denetler</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer. If you kill it - you won&apos;t be able to dl files from friend shares. Anonymous access unnaffected</source>
-        <translation>Dosya aktarımı. Kapatırsanız arkadaş paylaşımlarından dosya indiremezsiniz. Anonim erişim etkilenmez</translation>
+        <translation type="unfinished">Dosya aktarımı. Kapatırsanız arkadaş paylaşımlarından dosya indiremezsiniz. Anonim erişim etkilenmez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for immediate delivery using anonymous tunnels (turtle router)</source>
-        <translation>Uzak posta tarafından anonim tüneller (turtle yönlendirici) kullanarak anında teslim için kullanılır</translation>
+        <translation type="unfinished">Uzak posta tarafından anonim tüneller (turtle yönlendirici) kullanarak anında teslim için kullanılır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Exchange shared directories info, aka browsable(visible) files</source>
-        <translation>Paylaşılan klasör bilgisi alışverişi, yani göz atılabilir (görünür) dosyalar</translation>
+        <translation type="unfinished">Paylaşılan klasör bilgisi alışverişi, yani göz atılabilir (görünür) dosyalar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows your node to tell to your friends which service are ON on your side, and vice-versa</source>
-        <translation>Düğümünüzün arkadaşlarınıza sizin tarafınızda hangi hizmetlerin AÇIK olduğunu söylemesini sağlar, tersi de geçerlidir</translation>
+        <translation type="unfinished">Düğümünüzün arkadaşlarınıza sizin tarafınızda hangi hizmetlerin AÇIK olduğunu söylemesini sağlar, tersi de geçerlidir</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed management</source>
-        <translation>Hız yönetimi</translation>
+        <translation type="unfinished">Hız yönetimi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant chat, distant mail, and distant channels sync for transfer data using anonymous tunnels</source>
-        <translation>Uzak sohbet, uzak posta ve uzak kanal eşitlemesi tarafından anonim tüneller kullanarak veri aktarmak için kullanılır</translation>
+        <translation type="unfinished">Uzak sohbet, uzak posta ve uzak kanal eşitlemesi tarafından anonim tüneller kullanarak veri aktarmak için kullanılır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP filter lists exchange</source>
-        <translation>IP süzgeç listeleri alışverişi</translation>
+        <translation type="unfinished">IP süzgeç listeleri alışverişi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share user status like online, away, busy with friends</source>
-        <translation>Çevrimiçi, uzakta, meşgul gibi kullanıcı durumunu arkadaşlarla paylaş</translation>
+        <translation type="unfinished">Çevrimiçi, uzakta, meşgul gibi kullanıcı durumunu arkadaşlarla paylaş</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identity data exchange. Required by all identities-related functions like chats, forums, mail, etc</source>
-        <translation>Kimlik verisi alışverişi. Sohbetler, forumlar, posta gibi kimlikle ilgili tüm işlevler için gereklidir</translation>
+        <translation type="unfinished">Kimlik verisi alışverişi. Sohbetler, forumlar, posta gibi kimlikle ilgili tüm işlevler için gereklidir</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Forums</source>
-        <translation>Forum aktarımı</translation>
+        <translation type="unfinished">Forum aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Posted</source>
-        <translation>Pano aktarımı</translation>
+        <translation type="unfinished">Pano aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Channels</source>
-        <translation>Kanal aktarımı</translation>
+        <translation type="unfinished">Kanal aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Circles</source>
-        <translation>Çevre aktarımı</translation>
+        <translation type="unfinished">Çevre aktarımı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Votes exchange - bans/upvotes for Identities</source>
-        <translation>Oy alışverişi - kimlikler için engellemeler/olumlu oylar</translation>
+        <translation type="unfinished">Oy alışverişi - kimlikler için engellemeler/olumlu oylar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for deferred delivery - stored at friends when target offline</source>
-        <translation>Uzak posta tarafından ertelenmiş teslim için kullanılır - hedef çevrimdışıyken arkadaşlarda saklanır</translation>
+        <translation type="unfinished">Uzak posta tarafından ertelenmiş teslim için kullanılır - hedef çevrimdışıyken arkadaşlarda saklanır</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measures the Round Trip Time between you and your friends</source>
-        <translation>Sizinle arkadaşlarınız arasındaki gidiş-dönüş süresini ölçer</translation>
+        <translation type="unfinished">Sizinle arkadaşlarınız arasındaki gidiş-dönüş süresini ölçer</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>unknown</source>
-        <translation>bilinmiyor</translation>
+        <translation type="unfinished">bilinmiyor</translation>
     </message>
     <message>
         <location line="-222"/>
@@ -21807,22 +21807,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RSTextBrowser.cpp" line="+294"/>
         <source>View &amp;Source</source>
-        <translation>&amp;Kaynağı görüntüle</translation>
+        <translation type="unfinished">&amp;Kaynağı görüntüle</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Save image</source>
-        <translation>Görseli kaydet</translation>
+        <translation type="unfinished">Görseli kaydet</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Görseli kopyala</translation>
+        <translation type="unfinished">Görseli kopyala</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Document source</source>
-        <translation>Belge kaynağı</translation>
+        <translation type="unfinished">Belge kaynağı</translation>
     </message>
 </context>
 <context>
@@ -21835,33 +21835,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Show Header</source>
-        <translation>Başlığı göster</translation>
+        <translation type="unfinished">Başlığı göster</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Sort by column …</source>
-        <translation>Sütuna göre sırala …</translation>
+        <translation type="unfinished">Sütuna göre sırala …</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sort Descending Order</source>
-        <translation>Azalan Düzende Sırala</translation>
+        <translation type="unfinished">Azalan Düzende Sırala</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sort Ascending Order</source>
-        <translation>Artan Düzende Sırala</translation>
+        <translation type="unfinished">Artan Düzende Sırala</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation> [başlıksız]</translation>
+        <translation type="unfinished"> [başlıksız]</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Show column …</source>
-        <translation>Sütunu göster …</translation>
+        <translation type="unfinished">Sütunu göster …</translation>
     </message>
 </context>
 <context>
@@ -21887,7 +21887,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-840"/>
         <source>Download...</source>
-        <translation>İndir...</translation>
+        <translation type="unfinished">İndir...</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -21933,234 +21933,234 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/RichTextEdit.ui" line="+56"/>
         <source>Paragraph formatting</source>
-        <translation>Paragraf biçimlendirme</translation>
+        <translation type="unfinished">Paragraf biçimlendirme</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Font size</source>
-        <translation>Yazı Boyutu</translation>
+        <translation type="unfinished">Yazı Boyutu</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Text foreground color</source>
-        <translation>Metin ön plan rengi</translation>
+        <translation type="unfinished">Metin ön plan rengi</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+19"/>
         <source>.</source>
-        <translation>.</translation>
+        <translation type="unfinished">.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Text background color</source>
-        <translation>Metin arka plan rengi</translation>
+        <translation type="unfinished">Metin arka plan rengi</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Undo (CTRL+Z)</source>
-        <translation>Geri al (CTRL+Z)</translation>
+        <translation type="unfinished">Geri al (CTRL+Z)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>Geri al</translation>
+        <translation type="unfinished">Geri al</translation>
     </message>
     <message>
         <location line="+23"/>
         <location line="+3"/>
         <source>Redo</source>
-        <translation>Yinele</translation>
+        <translation type="unfinished">Yinele</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Cut (CTRL+X)</source>
-        <translation>Kes (CTRL+X)</translation>
+        <translation type="unfinished">Kes (CTRL+X)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cut</source>
-        <translation>Kes</translation>
+        <translation type="unfinished">Kes</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy (CTRL+C)</source>
-        <translation>Kopyala (CTRL+C)</translation>
+        <translation type="unfinished">Kopyala (CTRL+C)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy</source>
-        <translation>Kopyala</translation>
+        <translation type="unfinished">Kopyala</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste (CTRL+V)</source>
-        <translation>Yapıştır (CTRL+V)</translation>
+        <translation type="unfinished">Yapıştır (CTRL+V)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Yapıştır</translation>
+        <translation type="unfinished">Yapıştır</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Link (CTRL+L)</source>
-        <translation>Bağlantı (CTRL+L)</translation>
+        <translation type="unfinished">Bağlantı (CTRL+L)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Link</source>
-        <translation>Bağlantı</translation>
+        <translation type="unfinished">Bağlantı</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Bold</source>
-        <translation>Kalın</translation>
+        <translation type="unfinished">Kalın</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Italic (CTRL+I)</source>
-        <translation>Yatık (CTRL+I)</translation>
+        <translation type="unfinished">Yatık (CTRL+I)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Italic</source>
-        <translation>Yatık</translation>
+        <translation type="unfinished">Yatık</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Underline (CTRL+U)</source>
-        <translation>Altı çizili (CTRL+U)</translation>
+        <translation type="unfinished">Altı çizili (CTRL+U)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Underline</source>
-        <translation>Altı çizili</translation>
+        <translation type="unfinished">Altı çizili</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Bullet list (CTRL+-)</source>
-        <translation>Madde işaretli liste (CTRL+-)</translation>
+        <translation type="unfinished">Madde işaretli liste (CTRL+-)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Bullet list</source>
-        <translation>Madde işaretli liste</translation>
+        <translation type="unfinished">Madde işaretli liste</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Ordered list (CTRL+=)</source>
-        <translation>Numaralı liste (CTRL+=)</translation>
+        <translation type="unfinished">Numaralı liste (CTRL+=)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ordered list</source>
-        <translation>Numaralı liste</translation>
+        <translation type="unfinished">Numaralı liste</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Decrease indentation (CTRL+,)</source>
-        <translation>Girintiyi azalt (CTRL+,)</translation>
+        <translation type="unfinished">Girintiyi azalt (CTRL+,)</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Increase indentation (CTRL+.)</source>
-        <translation>Girintiyi artır (CTRL+.)</translation>
+        <translation type="unfinished">Girintiyi artır (CTRL+.)</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Attach a Picture</source>
-        <translation>Görsel Ekle</translation>
+        <translation type="unfinished">Görsel Ekle</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Text</source>
-        <translation>Metin</translation>
+        <translation type="unfinished">Metin</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location filename="../util/RichTextEdit.cpp" line="+69"/>
         <source>Standard</source>
-        <translation>Standart</translation>
+        <translation type="unfinished">Standart</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 1</source>
-        <translation>1. Başlık</translation>
+        <translation type="unfinished">1. Başlık</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 2</source>
-        <translation>2. Başlık</translation>
+        <translation type="unfinished">2. Başlık</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 3</source>
-        <translation>3. Başlık</translation>
+        <translation type="unfinished">3. Başlık</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 4</source>
-        <translation>4. Başlık</translation>
+        <translation type="unfinished">4. Başlık</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Monospace</source>
-        <translation>Eş aralıklı</translation>
+        <translation type="unfinished">Eş aralıklı</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Remove character formatting</source>
-        <translation>Karakter biçimlendirmesini kaldır</translation>
+        <translation type="unfinished">Karakter biçimlendirmesini kaldır</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove all formatting</source>
-        <translation>Tüm biçimlendirmeyi kaldır</translation>
+        <translation type="unfinished">Tüm biçimlendirmeyi kaldır</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit document source</source>
-        <translation>Belge kaynağını düzenle</translation>
+        <translation type="unfinished">Belge kaynağını düzenle</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Document source</source>
-        <translation>Belge kaynağı</translation>
+        <translation type="unfinished">Belge kaynağı</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Create a link</source>
-        <translation>Bağlantı oluştur</translation>
+        <translation type="unfinished">Bağlantı oluştur</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Link URL:</source>
-        <translation>Bağlantı URL:</translation>
+        <translation type="unfinished">Bağlantı URL:</translation>
     </message>
     <message>
         <location line="+287"/>
         <source>Load Picture File</source>
-        <translation>Görsel Dosyası Yükle</translation>
+        <translation type="unfinished">Görsel Dosyası Yükle</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
+        <translation type="unfinished">HTML dönüşümünden sonra %1 karakter kalıyor.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
+        <translation type="unfinished">Uyarı: Bu ileti HTML dönüşümünden sonra %1 karakter fazla büyük.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Text (optional)</source>
-        <translation>Metin (isteğe bağlı)</translation>
+        <translation type="unfinished">Metin (isteğe bağlı)</translation>
     </message>
 </context>
 <context>
@@ -22168,7 +22168,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../rshare.cpp" line="-143"/>
         <source>built-in</source>
-        <translation>yerleşik</translation>
+        <translation type="unfinished">yerleşik</translation>
     </message>
 </context>
 <context>
@@ -22253,12 +22253,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+289"/>
         <source>Destination:</source>
-        <translation>Hedef:</translation>
+        <translation type="unfinished">Hedef:</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Right click to change download directory</source>
-        <translation>İndirme klasörünü değiştirmek için sağ tıklayın</translation>
+        <translation type="unfinished">İndirme klasörünü değiştirmek için sağ tıklayın</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -22311,22 +22311,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-13"/>
         <source>Download files</source>
-        <translation>Dosyaları indir</translation>
+        <translation type="unfinished">Dosyaları indir</translation>
     </message>
     <message>
         <location line="+107"/>
         <source>Specify...</source>
-        <translation>Belirtin...</translation>
+        <translation type="unfinished">Belirtin...</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Choose directory</source>
-        <translation>Klasör seçin</translation>
+        <translation type="unfinished">Klasör seçin</translation>
     </message>
     <message>
         <location line="-156"/>
         <source>Could not load collection file</source>
-        <translation>Koleksiyon dosyası yüklenemedi</translation>
+        <translation type="unfinished">Koleksiyon dosyası yüklenemedi</translation>
     </message>
     <message>
         <location line="+335"/>
@@ -22355,68 +22355,68 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Please wait for all files to be properly processed before saving.</source>
-        <translation>Kaydetmeden önce lütfen tüm dosyaların düzgün işlenmesini bekleyin.</translation>
+        <translation type="unfinished">Kaydetmeden önce lütfen tüm dosyaların düzgün işlenmesini bekleyin.</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Too many places selected</source>
-        <translation>Çok fazla yer seçildi</translation>
+        <translation type="unfinished">Çok fazla yer seçildi</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+13"/>
         <source>Please select at most one directory where to create the new folder</source>
-        <translation>Lütfen yeni klasörün oluşturulacağı en fazla bir klasör seçin</translation>
+        <translation type="unfinished">Lütfen yeni klasörün oluşturulacağı en fazla bir klasör seçin</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selected place cannot be a file</source>
-        <translation>Seçilen yer bir dosya olamaz</translation>
+        <translation type="unfinished">Seçilen yer bir dosya olamaz</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Unable to make path</source>
-        <translation>Yol oluşturulamadı</translation>
+        <translation type="unfinished">Yol oluşturulamadı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Unable to make path:</source>
-        <translation>Yol oluşturulamadı:</translation>
+        <translation type="unfinished">Yol oluşturulamadı:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Incompatible filename.</source>
-        <translation>Uyumsuz dosya adı.</translation>
+        <translation type="unfinished">Uyumsuz dosya adı.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This filename is not usable on your system.</source>
-        <translation>Bu dosya adı sisteminizde kullanılamaz.</translation>
+        <translation type="unfinished">Bu dosya adı sisteminizde kullanılamaz.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Retroshare can replace every problematic chars by &apos;_&apos;.</source>
-        <translation>Retroshare her sorunlu karakteri &apos;_&apos; ile değiştirebilir.</translation>
+        <translation type="unfinished">Retroshare her sorunlu karakteri &apos;_&apos; ile değiştirebilir.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Correct filename</source>
-        <translation>Dosya adını düzelt</translation>
+        <translation type="unfinished">Dosya adını düzelt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Correct all</source>
-        <translation>Tümünü düzelt</translation>
+        <translation type="unfinished">Tümünü düzelt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip this file</source>
-        <translation>Bu dosyayı atla</translation>
+        <translation type="unfinished">Bu dosyayı atla</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip all</source>
-        <translation>Tümünü atla</translation>
+        <translation type="unfinished">Tümünü atla</translation>
     </message>
     <message>
         <location line="-114"/>
@@ -22475,27 +22475,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionModel.cpp" line="+118"/>
         <source>File</source>
-        <translation>Dosya</translation>
+        <translation type="unfinished">Dosya</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
-        <translation>Boyut</translation>
+        <translation type="unfinished">Boyut</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>Karma</translation>
+        <translation type="unfinished">Karma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Count</source>
-        <translation>Sayı</translation>
+        <translation type="unfinished">Sayı</translation>
     </message>
     <message>
         <location line="+297"/>
         <source>[File is being hashed]</source>
-        <translation>[Dosya karması hesaplanıyor]</translation>
+        <translation type="unfinished">[Dosya karması hesaplanıyor]</translation>
     </message>
 </context>
 <context>
@@ -22504,114 +22504,114 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-2297"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
         <comment>i.e: file size</comment>
-        <translation>Boyut</translation>
+        <translation type="unfinished">Boyut</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Completed</source>
-        <translation>Tamamlandı</translation>
+        <translation type="unfinished">Tamamlandı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed</source>
         <comment>i.e: Download speed</comment>
-        <translation>Hız</translation>
+        <translation type="unfinished">Hız</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Progress / Availability</source>
         <comment>i.e: % downloaded</comment>
-        <translation>İlerleme / Kullanılabilirlik</translation>
+        <translation type="unfinished">İlerleme / Kullanılabilirlik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sources</source>
         <comment>i.e: Sources</comment>
-        <translation>Kaynaklar</translation>
+        <translation type="unfinished">Kaynaklar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed / Queue position</source>
-        <translation>Hız / Kuyruk Sırası</translation>
+        <translation type="unfinished">Hız / Kuyruk Sırası</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remaining</source>
-        <translation>Kalan</translation>
+        <translation type="unfinished">Kalan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download time</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
-        <translation>İndirme Süresi</translation>
+        <translation type="unfinished">İndirme Süresi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>Karma</translation>
+        <translation type="unfinished">Karma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last Time Seen</source>
         <comment>i.e: Last Time Receiced Data</comment>
-        <translation>Son Görülme</translation>
+        <translation type="unfinished">Son Görülme</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Path</source>
         <comment>i.e: Where file is saved</comment>
-        <translation>Yol</translation>
+        <translation type="unfinished">Yol</translation>
     </message>
     <message>
         <location line="+113"/>
         <source>Failed</source>
-        <translation>Başarısız</translation>
+        <translation type="unfinished">Başarısız</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Okay</source>
-        <translation>Tamam</translation>
+        <translation type="unfinished">Tamam</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting</source>
-        <translation>Bekliyor</translation>
+        <translation type="unfinished">Bekliyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Downloading</source>
-        <translation>İndiriliyor</translation>
+        <translation type="unfinished">İndiriliyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Complete</source>
-        <translation>Tamamlandı</translation>
+        <translation type="unfinished">Tamamlandı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Queued</source>
-        <translation>Kuyrukta</translation>
+        <translation type="unfinished">Kuyrukta</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Paused</source>
-        <translation>Duraklatılmış</translation>
+        <translation type="unfinished">Duraklatılmış</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checking...</source>
-        <translation>Denetleniyor...</translation>
+        <translation type="unfinished">Denetleniyor...</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -22624,32 +22624,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendListModel.cpp" line="+377"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last contact</source>
-        <translation>Son iletişim</translation>
+        <translation type="unfinished">Son iletişim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation>Profil kimliği </translation>
+        <translation type="unfinished">Profil kimliği </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation> (Henüz doğrulanmadı)</translation>
+        <translation type="unfinished"> (Henüz doğrulanmadı)</translation>
     </message>
 </context>
 <context>
@@ -22657,87 +22657,87 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/RsGUIEventManager.cpp" line="+128"/>
         <source>Passphrase required</source>
-        <translation>Parola zorunludur</translation>
+        <translation type="unfinished">Parola zorunludur</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your node&apos;s certificate.</source>
-        <translation>Düğümünüzün sertifikasını imzalamalısınız.</translation>
+        <translation type="unfinished">Düğümünüzün sertifikasını imzalamalısınız.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your forum/chatrooms identity.</source>
-        <translation>Forum ve sohbet odası kimliğinizi imzalamalısınız.</translation>
+        <translation type="unfinished">Forum ve sohbet odası kimliğinizi imzalamalısınız.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Wrong password !</source>
-        <translation>Parola Yanlış !</translation>
+        <translation type="unfinished">Parola Yanlış !</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation>Lütfen RetroShare parolanızı yazın</translation>
+        <translation type="unfinished">Lütfen RetroShare parolanızı yazın</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Unregistered plugin/executable</source>
-        <translation>Kaydedilmemiş eklenti ya da çalıştırılabilir dosya</translation>
+        <translation type="unfinished">Kaydedilmemiş eklenti ya da çalıştırılabilir dosya</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation>RetroShare kaydedilmemiş bir eklenti algıladı. Bu iki durumda olur: &lt;UL&gt;&lt;LI&gt;Çalıştırılabilir RetroShare dosyanız değişmiştir.&lt;/LI&gt;&lt;LI&gt;Eklenti değişmiştir&lt;/LI&gt;&lt;/UL&gt;Bu eklentiyi onaylamak için Evet, reddetmek için Hayır üzerine tıklayın. Daha sonra değiştirmek için Ayarlar -&gt; Eklentiler bölümüne gidin ve RetroShare yazılımını yeniden başlatın.</translation>
+        <translation type="unfinished">RetroShare kaydedilmemiş bir eklenti algıladı. Bu iki durumda olur: &lt;UL&gt;&lt;LI&gt;Çalıştırılabilir RetroShare dosyanız değişmiştir.&lt;/LI&gt;&lt;LI&gt;Eklenti değişmiştir&lt;/LI&gt;&lt;/UL&gt;Bu eklentiyi onaylamak için Evet, reddetmek için Hayır üzerine tıklayın. Daha sonra değiştirmek için Ayarlar -&gt; Eklentiler bölümüne gidin ve RetroShare yazılımını yeniden başlatın.</translation>
     </message>
     <message>
         <location line="+182"/>
         <source>System time mismatch</source>
-        <translation>Sistem saati uyuşmazlığı</translation>
+        <translation type="unfinished">Sistem saati uyuşmazlığı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
-        <translation>Saat kayması sorunu bildirimi. Bilgisayarınızın saatinin doğru olduğundan emin olun, yoksa sohbet odaları bozulur.</translation>
+        <translation type="unfinished">Saat kayması sorunu bildirimi. Bilgisayarınızın saatinin doğru olduğundan emin olun, yoksa sohbet odaları bozulur.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Internal error</source>
-        <translation>İç hata</translation>
+        <translation type="unfinished">İç hata</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Test</source>
-        <translation>Deneme</translation>
+        <translation type="unfinished">Deneme</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a test.</source>
-        <translation>Bu bir denemedir.</translation>
+        <translation type="unfinished">Bu bir denemedir.</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Unknown title</source>
-        <translation>Başlık bilinmiyor</translation>
+        <translation type="unfinished">Başlık bilinmiyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Encrypted message</source>
-        <translation>Şifreli ileti</translation>
+        <translation type="unfinished">Şifreli ileti</translation>
     </message>
     <message>
         <location line="+313"/>
         <source>Low disk space warning</source>
-        <translation>Düşük disk alanı uyarısı</translation>
+        <translation type="unfinished">Düşük disk alanı uyarısı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The disk space in your</source>
-        <translation>Bilgisayarınızdaki</translation>
+        <translation type="unfinished">Bilgisayarınızdaki</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>directory is running low (current limit is</source>
-        <translation>klasöründe yer azaldı (geçerli sınır</translation>
+        <translation type="unfinished">klasöründe yer azaldı (geçerli sınır</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -22746,7 +22746,7 @@ p, li { white-space: pre-wrap; }
  RetroShare will now safely suspend any disk access to this directory. 
 
  Please make some free space and click Ok.</source>
-        <translation>MB).
+        <translation type="unfinished">MB).
 
 RetroShare güvenli olarak bu klasöre erişimi durduracak.
 
@@ -22758,33 +22758,33 @@ Lütfen biraz boş disk alanı açıp Tamam düğmesine tıklayın.</translation
     <message>
         <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+341"/>
         <source>Title</source>
-        <translation>Başlık</translation>
+        <translation type="unfinished">Başlık</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>UnRead</source>
-        <translation>Okunmadı</translation>
+        <translation type="unfinished">Okunmadı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Date</source>
-        <translation>Tarih</translation>
+        <translation type="unfinished">Tarih</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Author</source>
-        <translation>Yazar</translation>
+        <translation type="unfinished">Yazar</translation>
     </message>
     <message>
         <location line="+215"/>
         <source>Information for this identity is currently missing.</source>
-        <translation>Bu kimlikle ilgili bilgiler şu anda eksik.</translation>
+        <translation type="unfinished">Bu kimlikle ilgili bilgiler şu anda eksik.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You have banned this ID. The message will not be
 displayed nor forwarded to your friends.</source>
-        <translation>Bu kimliği engellediniz. İleti arkadaşlarınıza
+        <translation type="unfinished">Bu kimliği engellediniz. İleti arkadaşlarınıza
 görüntülenmeyecek ve iletilmeyecek.</translation>
     </message>
     <message>
@@ -22792,29 +22792,29 @@ görüntülenmeyecek ve iletilmeyecek.</translation>
         <source>You have not set an opinion for this person,
  and your friends do not vote positively: Spam regulation 
 prevents the message to be forwarded to your friends.</source>
-        <translation>Bu kişiyle ilgili bir değerlendirme yapmamışsınız ve
+        <translation type="unfinished">Bu kişiyle ilgili bir değerlendirme yapmamışsınız ve
 arkadaşlarınız da olumlu olarak değerlendirmemiş:
 İstenmeyen ileti kuralı bu iletinin arkadaşlarınıza iletilmesini engeller.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message will be forwarded to your friends.</source>
-        <translation>İleti arkadaşlarınıza iletilecek.</translation>
+        <translation type="unfinished">İleti arkadaşlarınıza iletilecek.</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>[ ... Redacted message ... ]</source>
-        <translation>[ ... Gizlenmiş ileti ... ]</translation>
+        <translation type="unfinished">[ ... Gizlenmiş ileti ... ]</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>[Notification]</source>
-        <translation>[Bildirim]</translation>
+        <translation type="unfinished">[Bildirim]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Bilinmiyor]</translation>
+        <translation type="unfinished">[Bilinmiyor]</translation>
     </message>
 </context>
 <context>
@@ -22822,28 +22822,28 @@ arkadaşlarınız da olumlu olarak değerlendirmemiş:
     <message>
         <location filename="../gui/Identity/IdentityListModel.cpp" line="+404"/>
         <source>Name</source>
-        <translation>Ad</translation>
+        <translation type="unfinished">Ad</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owner Id</source>
-        <translation>Sahip kimliği</translation>
+        <translation type="unfinished">Sahip kimliği</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Sahip</translation>
+        <translation type="unfinished">Sahip</translation>
     </message>
     <message>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation>
+        <translation type="unfinished">
 Bu kimliğin parmak izi güvenli değil ve artık desteklenmiyor (büyük olasılıkla oldukça eski).</translation>
     </message>
     <message>
@@ -22851,7 +22851,7 @@ Bu kimliğin parmak izi güvenli değil ve artık desteklenmiyor (büyük olası
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation>
+        <translation type="unfinished">
 Kullanmayı bırakıp yeni bir tane oluşturmalısınız.
 .</translation>
     </message>
@@ -22860,44 +22860,44 @@ Kullanmayı bırakıp yeni bir tane oluşturmalısınız.
         <source>This identity is owned by you but was created in a format
 that is now deprecated. Just select &quot;edit&quot; from the context menu
 and press &quot;update&quot; in order to fix this.</source>
-        <translation>Bu kimlik size ait, ancak artık kullanımdan kalkmış bir biçimde
+        <translation type="unfinished">Bu kimlik size ait, ancak artık kullanımdan kalkmış bir biçimde
 oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi seçip
 &quot;güncelle&quot; düğmesine basmanız yeterli.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>This identity is owned by you</source>
-        <translation>Bu kimlik size ait</translation>
+        <translation type="unfinished">Bu kimlik size ait</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Identity owned by profile</source>
-        <translation>Profile ait kimlik</translation>
+        <translation type="unfinished">Profile ait kimlik</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity possibly owned by unknown profile</source>
-        <translation>Büyük olasılıkla bilinmeyen bir profile ait kimlik</translation>
+        <translation type="unfinished">Büyük olasılıkla bilinmeyen bir profile ait kimlik</translation>
     </message>
     <message>
         <location line="+209"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+140"/>
         <source>My own identities</source>
-        <translation>Kendi kimliklerim</translation>
+        <translation type="unfinished">Kendi kimliklerim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My contacts</source>
-        <translation>Kişilerim</translation>
+        <translation type="unfinished">Kişilerim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>All</source>
-        <translation>Tümü</translation>
+        <translation type="unfinished">Tümü</translation>
     </message>
 </context>
 <context>
@@ -22905,84 +22905,84 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location filename="../gui/msgs/MessageModel.cpp" line="+171"/>
         <source>Date</source>
-        <translation>Tarih</translation>
+        <translation type="unfinished">Tarih</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>From</source>
-        <translation>Kimden</translation>
+        <translation type="unfinished">Kimden</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To</source>
-        <translation>Kime</translation>
+        <translation type="unfinished">Kime</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subject</source>
-        <translation>Konu</translation>
+        <translation type="unfinished">Konu</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation>Etiketler</translation>
+        <translation type="unfinished">Etiketler</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Click to sort by attachments</source>
-        <translation>Dosya eklerine göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Dosya eklerine göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by subject</source>
-        <translation>Konuya göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Konuya göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by read status</source>
-        <translation>Okunma durumuna göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Okunma durumuna göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by author</source>
-        <translation>Yazara göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Yazara göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by destination</source>
-        <translation>Alıcıya göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Alıcıya göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by date</source>
-        <translation>Tarihe göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Tarihe göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation>Etiketlere göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Etiketlere göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by star</source>
-        <translation>Yıldızlara göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">Yıldızlara göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by junk status</source>
-        <translation>İstenmeyen durumuna göre sıralamak için tıklayın</translation>
+        <translation type="unfinished">İstenmeyen durumuna göre sıralamak için tıklayın</translation>
     </message>
     <message>
         <location line="+351"/>
         <location line="+14"/>
         <location line="+17"/>
         <source>[Notification]</source>
-        <translation>[Bildirim]</translation>
+        <translation type="unfinished">[Bildirim]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Bilinmiyor]</translation>
+        <translation type="unfinished">[Bilinmiyor]</translation>
     </message>
 </context>
 <context>
@@ -23012,32 +23012,55 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="+11"/>
         <source>Graph View</source>
-        <translation>Grafik görünümü</translation>
+        <translation type="unfinished">Grafik görünümü</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Table View</source>
-        <translation>Tablo görünümü</translation>
+        <translation type="unfinished">Tablo görünümü</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Peer Name</source>
-        <translation>Eş adı</translation>
+        <translation type="unfinished">Eş adı</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RTT (ms)</source>
-        <translation>RTT (ms)</translation>
+        <translation type="unfinished">RTT (ms)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>Düğüm kimliği</translation>
+        <translation type="unfinished">Düğüm kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>IP Address</source>
-        <translation>IP adresi</translation>
+        <translation type="unfinished">IP adresi</translation>
+    </message>
+</context>
+<context>
+    <name>SFListDelegate</name>
+    <message>
+        <location filename="../Unused/SFListDelegate.cpp" line="+42"/>
+        <source>B</source>
+        <translation type="unfinished">B</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>KB</source>
+        <translation type="unfinished">KB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB</source>
+        <translation type="unfinished">MB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>GB</source>
+        <translation type="unfinished">GB</translation>
     </message>
 </context>
 <context>
@@ -23248,7 +23271,7 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="+3"/>
         <source>Mark as bad</source>
-        <translation>Kötü olarak işaretle</translation>
+        <translation type="unfinished">Kötü olarak işaretle</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -23263,7 +23286,7 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="+164"/>
         <source>Error open RsCollection file</source>
-        <translation>RsCollection dosyası açılırken hata</translation>
+        <translation type="unfinished">RsCollection dosyası açılırken hata</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -23301,7 +23324,7 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation>Şunun aracılığıyla alındı: </translation>
+        <translation type="unfinished">Şunun aracılığıyla alındı: </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23528,13 +23551,13 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
         <location line="+16"/>
         <location line="+9"/>
         <source>Connection attempt from</source>
-        <translation>Bağlantı girişimi:</translation>
+        <translation type="unfinished">Bağlantı girişimi:</translation>
     </message>
     <message>
         <location line="-9"/>
         <location line="+9"/>
         <source>Not a Retroshare user.</source>
-        <translation>Bir Retroshare kullanıcısı değil.</translation>
+        <translation type="unfinished">Bir Retroshare kullanıcısı değil.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -23544,22 +23567,22 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="+68"/>
         <source>SSL request</source>
-        <translation>SSL isteği</translation>
+        <translation type="unfinished">SSL isteği</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation>Bilinmeyen bir eş</translation>
+        <translation type="unfinished">Bilinmeyen bir eş</translation>
     </message>
     <message>
         <location line="-31"/>
         <source>Unknown</source>
-        <translation>Bilinmiyor</translation>
+        <translation type="unfinished">Bilinmiyor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation>Profil kimliği: </translation>
+        <translation type="unfinished">Profil kimliği: </translation>
     </message>
     <message>
         <location line="+129"/>
@@ -23643,7 +23666,7 @@ oluşturulmuş. Düzeltmek için bağlam menüsünden &quot;düzenle&quot;yi se�
     <message>
         <location line="-962"/>
         <source>NAT</source>
-        <translation>NAT</translation>
+        <translation type="unfinished">NAT</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -23726,22 +23749,22 @@ yardımcı olur.</translation>
         <location line="-1036"/>
         <location line="+1"/>
         <source>Tor has been automatically configured by Retroshare. You shouldn&apos;t need to change anything here.</source>
-        <translation>Tor, Retroshare tarafından otomatik olarak yapılandırıldı. Burada hiçbir şeyi değiştirmeniz gerekmez.</translation>
+        <translation type="unfinished">Tor, Retroshare tarafından otomatik olarak yapılandırıldı. Burada hiçbir şeyi değiştirmeniz gerekmez.</translation>
     </message>
     <message>
         <location line="+829"/>
         <source>sec</source>
-        <translation>sn</translation>
+        <translation type="unfinished">sn</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>local</source>
-        <translation>yerel</translation>
+        <translation type="unfinished">yerel</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>external</source>
-        <translation>dış</translation>
+        <translation type="unfinished">dış</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -23749,7 +23772,7 @@ yardımcı olur.</translation>
 
 List of found external IP:
 </source>
-        <translation>
+        <translation type="unfinished">
 
 Bulunan dış IP listesi:
 </translation>
@@ -23805,23 +23828,23 @@ Bulunan dış IP listesi:
     <message>
         <location line="+8"/>
         <source>SAMv3 is running and accessible</source>
-        <translation>SAMv3 çalışıyor ve erişilebilir</translation>
+        <translation type="unfinished">SAMv3 çalışıyor ve erişilebilir</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>SAMv3 is not accessible! Is i2p running and SAM enabled?</source>
-        <translation>SAMv3 erişilebilir değil! i2p çalışıyor ve SAM etkin mi?</translation>
+        <translation type="unfinished">SAMv3 erişilebilir değil! i2p çalışıyor ve SAM etkin mi?</translation>
     </message>
     <message>
         <location line="+311"/>
         <source>Your key uses the following algorithms: %1 and %2</source>
-        <translation>Anahtarınız şu algoritmaları kullanıyor: %1 ve %2</translation>
+        <translation type="unfinished">Anahtarınız şu algoritmaları kullanıyor: %1 ve %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+118"/>
         <source>unkown key type</source>
-        <translation>bilinmeyen anahtar türü</translation>
+        <translation type="unfinished">bilinmeyen anahtar türü</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -23831,7 +23854,7 @@ Bulunan dış IP listesi:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation>RetroShare, %2:%3 üzerinde bir %1 tüneli kurmak için SAMv3 kullanır
+        <translation type="unfinished">RetroShare, %2:%3 üzerinde bir %1 tüneli kurmak için SAMv3 kullanır
 (kimlik: %4)
 
 Seçenekleri değiştirirken SAMv3&apos;ü yeniden başlatmak için alttaki düğmeleri kullanın.
@@ -23842,74 +23865,74 @@ Seçenekleri değiştirirken SAMv3&apos;ü yeniden başlatmak için alttaki dü�
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation>Çevrimdışı, henüz SAM oturumu kurulmadı.
+        <translation type="unfinished">Çevrimdışı, henüz SAM oturumu kurulmadı.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation>SAM bir oturum kurmaya çalışıyor ... bu biraz zaman alabilir.
+        <translation type="unfinished">SAM bir oturum kurmaya çalışıyor ... bu biraz zaman alabilir.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation>SAM oturumu kuruldu! Şimdi bir yönlendirme oturumu ayarlanıyor ...
+        <translation type="unfinished">SAM oturumu kuruldu! Şimdi bir yönlendirme oturumu ayarlanıyor ...
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation>Çevrimiçi, SAM beklendiği gibi çalışıyor
+        <translation type="unfinished">Çevrimiçi, SAM beklendiği gibi çalışıyor
 </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation>Anahtarınız imzalama için %1, şifreleme için %2 kullanıyor</translation>
+        <translation type="unfinished">Anahtarınız imzalama için %1, şifreleme için %2 kullanıyor</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>stop SAM tunnel first to generate a new key</source>
-        <translation>yeni anahtar oluşturmak için önce SAM tünelini durdurun</translation>
+        <translation type="unfinished">yeni anahtar oluşturmak için önce SAM tünelini durdurun</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to load a key</source>
-        <translation>anahtar yüklemek için önce SAM tünelini durdurun</translation>
+        <translation type="unfinished">anahtar yüklemek için önce SAM tünelini durdurun</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to disable SAM</source>
-        <translation>SAM&apos;i devre dışı bırakmak için önce SAM tünelini durdurun</translation>
+        <translation type="unfinished">SAM&apos;i devre dışı bırakmak için önce SAM tünelini durdurun</translation>
     </message>
     <message>
         <location line="-136"/>
         <source>client</source>
-        <translation>istemci</translation>
+        <translation type="unfinished">istemci</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>server</source>
-        <translation>sunucu</translation>
+        <translation type="unfinished">sunucu</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>unknown</source>
-        <translation>bilinmiyor</translation>
+        <translation type="unfinished">bilinmiyor</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>request a new server key</source>
-        <translation>yeni bir sunucu anahtarı iste</translation>
+        <translation type="unfinished">yeni bir sunucu anahtarı iste</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>load server key from base64</source>
-        <translation>sunucu anahtarını base64&apos;ten yükle</translation>
+        <translation type="unfinished">sunucu anahtarını base64&apos;ten yükle</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -23964,13 +23987,13 @@ Ayrıca kapı ayarlarınızı da denetleyin!</translation>
         <location line="+336"/>
         <source>WARNING:
 These values don&apos;t take into account the Relays.</source>
-        <translation>UYARI:
+        <translation type="unfinished">UYARI:
 Bu değerler aktarıcıları hesaba katmaz.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tor ve I2P SOCKS vekil sunucunuzu burada yapılandırın. Bu, gizli düğümlere de &lt;/p&gt;&lt;p&gt;bağlanmanızı sağlar.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tor ve I2P SOCKS vekil sunucunuzu burada yapılandırın. Bu, gizli düğümlere de &lt;/p&gt;&lt;p&gt;bağlanmanızı sağlar.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -23981,7 +24004,7 @@ Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; le
 Now enter the address (e.g. 127.0.0.1) and the port you&apos;ve picked before for the I2P Proxy.
 
 You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</source>
-        <translation>Varsayılan Tor Socks vekil sunucusu: 127.0.0.1:9050.  torrc yapılandırmasında ayarlayın ve burada güncelleyin.
+        <translation type="unfinished">Varsayılan Tor Socks vekil sunucusu: 127.0.0.1:9050.  torrc yapılandırmasında ayarlayın ve burada güncelleyin.
 
 I2P Socks vekil sunucusu: bir istemci tüneli kurmak için http://127.0.0.1:7657/i2ptunnelmgr adresine bakın:
 Tünel Yardımcısı -&gt; İstemci Tüneli -&gt; SOCKS 4/4a/5 -&gt; bir ad girin -&gt; &apos;Outproxies&apos; alanını boş bırakın -&gt; kapıyı girin (unutmayın!) [ulaşılabilirliği 127.0.0.1 olarak ayarlamak da isteyebilirsiniz] -&gt; İleri -&gt; &apos;Auto Start&apos; seçeneğini işaretleyin -&gt; bitir!
@@ -23992,87 +24015,87 @@ Standart bir düğüm çalıştırıyor olsanız bile gizli düğümlere bağlan
     <message>
         <location line="+253"/>
         <source>enableds advanced settings</source>
-        <translation>gelişmiş ayarları etkinleştirir</translation>
+        <translation type="unfinished">gelişmiş ayarları etkinleştirir</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>advanced mode</source>
-        <translation>gelişmiş kip</translation>
+        <translation type="unfinished">gelişmiş kip</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>I2P Instance address</source>
-        <translation>I2P kopya adresi</translation>
+        <translation type="unfinished">I2P kopya adresi</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>Address</source>
-        <translation>Adres</translation>
+        <translation type="unfinished">Adres</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>.b32.i2p</source>
-        <translation>.b32.i2p</translation>
+        <translation type="unfinished">.b32.i2p</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>generate new</source>
-        <translation>yeni oluştur</translation>
+        <translation type="unfinished">yeni oluştur</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Tunnel length (in/out)</source>
-        <translation>Tünel uzunluğu (gelen/giden)</translation>
+        <translation type="unfinished">Tünel uzunluğu (gelen/giden)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Tunnel quantity (in/out)</source>
-        <translation>Tünel sayısı (gelen/giden)</translation>
+        <translation type="unfinished">Tünel sayısı (gelen/giden)</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Tunnel variance (in/out)</source>
-        <translation>Tünel değişkenliği (gelen/giden)</translation>
+        <translation type="unfinished">Tünel değişkenliği (gelen/giden)</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sunucu anahtarı - Bir anahtar ayarlandığında I2P için gizli bir&lt;br/&gt;hizmet kurmak üzere kullanılır. Aksi halde yalnızca bir istemci tüneli oluşturulur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Sunucu anahtarı - Bir anahtar ayarlandığında I2P için gizli bir&lt;br/&gt;hizmet kurmak üzere kullanılır. Aksi halde yalnızca bir istemci tüneli oluşturulur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>load key</source>
-        <translation>anahtar yükle</translation>
+        <translation type="unfinished">anahtar yükle</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Start</source>
-        <translation>Başlat</translation>
+        <translation type="unfinished">Başlat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Restart</source>
-        <translation>Yeniden başlat</translation>
+        <translation type="unfinished">Yeniden başlat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Stop</source>
-        <translation>Durdur</translation>
+        <translation type="unfinished">Durdur</translation>
     </message>
     <message>
         <location line="-633"/>
         <source>Incoming</source>
-        <translation>Gelen</translation>
+        <translation type="unfinished">Gelen</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gizli adresinizi (ve gerekirse kapıyı) ayarlayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Gizli adresinizi (ve gerekirse kapıyı) ayarlayın&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -24098,7 +24121,7 @@ This is your external address on the Tor/I2P network.
 Finally make sure that the Ports match the configuration.
 
 If you have issues connecting over Tor check the Tor logs too.</source>
-        <translation>Bağlantı almak için önce bir Tor/I2P gizli hizmeti kurmanız gerekir. 
+        <translation type="unfinished">Bağlantı almak için önce bir Tor/I2P gizli hizmeti kurmanız gerekir. 
 
 Tor için: Ayrıntılar için torrc ve belgelere bakın.
 
@@ -24114,114 +24137,114 @@ Tor üzerinden bağlanırken sorun yaşarsanız Tor günlüklerine de bakın.</t
     <message>
         <location line="+32"/>
         <source>Automatic I2P</source>
-        <translation>Otomatik I2P</translation>
+        <translation type="unfinished">Otomatik I2P</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable I2P SAMv3 - changing this requires a restart to fully take effect</source>
-        <translation>I2P SAMv3&apos;ü etkinleştir - bunu değiştirmenin tam olarak geçerli olması için yeniden başlatma gerekir</translation>
+        <translation type="unfinished">I2P SAMv3&apos;ü etkinleştir - bunu değiştirmenin tam olarak geçerli olması için yeniden başlatma gerekir</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>I2P Simple Anonymous Messaging</source>
-        <translation>I2P Simple Anonymous Messaging</translation>
+        <translation type="unfinished">I2P Simple Anonymous Messaging</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>SAM accessible</source>
-        <translation>SAM erişilebilir</translation>
+        <translation type="unfinished">SAM erişilebilir</translation>
     </message>
     <message>
         <location line="+350"/>
         <source>SAM status</source>
-        <translation>SAM durumu</translation>
+        <translation type="unfinished">SAM durumu</translation>
     </message>
     <message>
         <location line="+301"/>
         <source>Relay</source>
-        <translation>Aktarıcı</translation>
+        <translation type="unfinished">Aktarıcı</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable Relay Connections</source>
-        <translation>Aktarıcı bağlantılarını etkinleştir</translation>
+        <translation type="unfinished">Aktarıcı bağlantılarını etkinleştir</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Use Relay Servers</source>
-        <translation>Aktarıcı sunucuları kullan</translation>
+        <translation type="unfinished">Aktarıcı sunucuları kullan</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Relay options</source>
-        <translation>Aktarıcı seçenekleri</translation>
+        <translation type="unfinished">Aktarıcı seçenekleri</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Number</source>
-        <translation>Sayı</translation>
+        <translation type="unfinished">Sayı</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Bandwidth per link</source>
-        <translation>Bağlantı başına bant genişliği</translation>
+        <translation type="unfinished">Bağlantı başına bant genişliği</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Total Bandwidth</source>
-        <translation>Toplam bant genişliği</translation>
+        <translation type="unfinished">Toplam bant genişliği</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Friends</source>
-        <translation>Arkadaşlar</translation>
+        <translation type="unfinished">Arkadaşlar</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Friends of Friends</source>
-        <translation>Arkadaşların Arkadaşları</translation>
+        <translation type="unfinished">Arkadaşların Arkadaşları</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>General</source>
-        <translation>Genel</translation>
+        <translation type="unfinished">Genel</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Total:</source>
-        <translation>Toplam:</translation>
+        <translation type="unfinished">Toplam:</translation>
     </message>
     <message>
         <location line="+270"/>
         <source>Warning: This bandwidth adds up to the max bandwidth.</source>
-        <translation>Uyarı: Bu bant genişliği en yüksek bant genişliğine eklenir.</translation>
+        <translation type="unfinished">Uyarı: Bu bant genişliği en yüksek bant genişliğine eklenir.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Relay Server Setup</source>
-        <translation>Aktarıcı sunucu ayarı</translation>
+        <translation type="unfinished">Aktarıcı sunucu ayarı</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Add Server</source>
-        <translation>Sunucu ekle</translation>
+        <translation type="unfinished">Sunucu ekle</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Server DHT Key</source>
-        <translation>Sunucu DHT anahtarı</translation>
+        <translation type="unfinished">Sunucu DHT anahtarı</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Remove Server</source>
-        <translation>Sunucuyu kaldır</translation>
+        <translation type="unfinished">Sunucuyu kaldır</translation>
     </message>
     <message>
         <location line="+240"/>
         <source>&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they&apos;re firewalled.&lt;/p&gt;
 &lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
 &lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Aktarıcıları etkinleştirerek Retroshare düğümünüzün, örneğin güvenlik duvarı arkasında oldukları için doğrudan bağlanamayan Retroshare kullanıcıları arasında köprü görevi görmesine izin verirsiniz.&lt;/p&gt;
+        <translation type="unfinished">&lt;p&gt;Aktarıcıları etkinleştirerek Retroshare düğümünüzün, örneğin güvenlik duvarı arkasında oldukları için doğrudan bağlanamayan Retroshare kullanıcıları arasında köprü görevi görmesine izin verirsiniz.&lt;/p&gt;
 &lt;p&gt;&lt;i&gt;aktarıcı bağlantılarını etkinleştir&lt;/i&gt; seçeneğini işaretleyerek aktarıcı olmayı seçebilir ya da &lt;i&gt;aktarıcı sunucuları kullan&lt;/i&gt; seçeneğini işaretleyerek yalnızca aktarıcı görevi gören diğer eşlerden yararlanabilirsiniz. İlk durumda, arkadaşlarınız, arkadaşlarınızın arkadaşları ya da Retroshare ağındaki herkes için aktarıcı olurken ayrılan bant genişliğini belirtebilirsiniz.&lt;/p&gt;
 &lt;p&gt;Her durumda, aktarıcı görevi gören bir Retroshare düğümü aktarılan trafiği göremez, çünkü trafik aktarılan iki düğüm tarafından şifrelenir ve doğrulanır.&lt;/p&gt;</translation>
     </message>
@@ -24238,7 +24261,7 @@ Tor üzerinden bağlanırken sorun yaşarsanız Tor günlüklerine de bakın.</t
     <message>
         <location line="+6"/>
         <source>Activate IP filtering</source>
-        <translation>IP süzmeyi etkinleştir</translation>
+        <translation type="unfinished">IP süzmeyi etkinleştir</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -24321,13 +24344,13 @@ Tor üzerinden bağlanırken sorun yaşarsanız Tor günlüklerine de bakın.</t
     <message>
         <location line="-43"/>
         <source>Allow RetroShare to ask my ip to these DNS servers:</source>
-        <translation>RetroShare&apos;in IP adresimi şu DNS sunucularına sormasına izin ver:</translation>
+        <translation type="unfinished">RetroShare&apos;in IP adresimi şu DNS sunucularına sormasına izin ver:</translation>
     </message>
     <message>
         <location line="+16"/>
         <location filename="../gui/settings/ServerPage.cpp" line="+819"/>
         <source>List of OpenDns servers used.</source>
-        <translation>Kullanılan OpenDns sunucularının listesi.</translation>
+        <translation type="unfinished">Kullanılan OpenDns sunucularının listesi.</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -24477,7 +24500,7 @@ Tor üzerinden bağlanırken sorun yaşarsanız Tor günlüklerine de bakın.</t
     <message>
         <location line="-938"/>
         <source>Outgoing Manual Tor/I2P</source>
-        <translation>Giden elle Tor/I2P</translation>
+        <translation type="unfinished">Giden elle Tor/I2P</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -24561,7 +24584,7 @@ Tor üzerinden bağlanırken sorun yaşarsanız Tor günlüklerine de bakın.</t
     <message>
         <location filename="../gui/settings/settings.ui" line="+14"/>
         <source>Options</source>
-        <translation>Ayarlar</translation>
+        <translation type="unfinished">Ayarlar</translation>
     </message>
 </context>
 <context>
@@ -24781,12 +24804,12 @@ Kanalınızı paylaşmak istediğiniz Arkadaşlarınızı seçin.</translation>
     <message>
         <location line="+8"/>
         <source>Show only files and folders that have been successfully uploaded to other peers</source>
-        <translation>Yalnızca diğer eşlere başarıyla yüklenmiş dosya ve klasörleri göster</translation>
+        <translation type="unfinished">Yalnızca diğer eşlere başarıyla yüklenmiş dosya ve klasörleri göster</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popular files</source>
-        <translation>Popüler dosyalar</translation>
+        <translation type="unfinished">Popüler dosyalar</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -24811,7 +24834,7 @@ Kanalınızı paylaşmak istediğiniz Arkadaşlarınızı seçin.</translation>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tüm paylaşılan klasörlerin yeniden denetlenmesini zorlar. Otomatik dosya denetimi verimlilik nedeniyle yalnızca yeni/kaldırılmış dosyalarla ilgilenirken, bu düğme tüm dosyaların yeniden taranmasını zorlar ve değişmiş olabilecek mevcut dosyaların karmasını yeniden hesaplayabilir. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tüm paylaşılan klasörlerin yeniden denetlenmesini zorlar. Otomatik dosya denetimi verimlilik nedeniyle yalnızca yeni/kaldırılmış dosyalarla ilgilenirken, bu düğme tüm dosyaların yeniden taranmasını zorlar ve değişmiş olabilecek mevcut dosyaların karmasını yeniden hesaplayabilir. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24867,7 +24890,7 @@ Kanalınızı paylaşmak istediğiniz Arkadaşlarınızı seçin.</translation>
     <message>
         <location line="-3"/>
         <source>Stop sharing this file</source>
-        <translation>Bu dosyayı paylaşmayı durdur</translation>
+        <translation type="unfinished">Bu dosyayı paylaşmayı durdur</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -24887,37 +24910,37 @@ Kanalınızı paylaşmak istediğiniz Arkadaşlarınızı seçin.</translation>
     <message>
         <location line="+454"/>
         <source>Some files have been omitted because they have not been indexed yet.</source>
-        <translation>Bazı dosyalar henüz dizinlenmediği için atlandı.</translation>
+        <translation type="unfinished">Bazı dosyalar henüz dizinlenmediği için atlandı.</translation>
     </message>
     <message>
         <location line="+516"/>
         <source>More than %1 results...</source>
-        <translation>%1 sonuçtan fazla...</translation>
+        <translation type="unfinished">%1 sonuçtan fazla...</translation>
     </message>
     <message>
         <location line="+265"/>
         <source>Search string should be at least 3 characters long.</source>
-        <translation>Arama metni en az 3 karakter uzunluğunda olmalıdır.</translation>
+        <translation type="unfinished">Arama metni en az 3 karakter uzunluğunda olmalıdır.</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>More than 3000 results. Add more/longer search words to select less.</source>
-        <translation>3000&apos;den fazla sonuç. Daha az seçmek için daha fazla/daha uzun arama sözcükleri ekleyin.</translation>
+        <translation type="unfinished">3000&apos;den fazla sonuç. Daha az seçmek için daha fazla/daha uzun arama sözcükleri ekleyin.</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Warning: You reach max (%1) files in flat list. No more will be added.</source>
-        <translation>Uyarı: Düz listede en fazla dosya sayısına (%1) ulaştınız. Daha fazlası eklenmeyecek.</translation>
+        <translation type="unfinished">Uyarı: Düz listede en fazla dosya sayısına (%1) ulaştınız. Daha fazlası eklenmeyecek.</translation>
     </message>
     <message>
         <location line="-384"/>
         <source>No result.</source>
-        <translation>Sonuç yok.</translation>
+        <translation type="unfinished">Sonuç yok.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>%1 sonuç bulundu.</translation>
+        <translation type="unfinished">%1 sonuç bulundu.</translation>
     </message>
 </context>
 <context>
@@ -25049,7 +25072,7 @@ Kanalınızı paylaşmak istediğiniz Arkadaşlarınızı seçin.</translation>
         <location line="+268"/>
         <location filename="../gui/StartDialog.cpp" line="+100"/>
         <source>Password</source>
-        <translation>Parola</translation>
+        <translation type="unfinished">Parola</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -25077,7 +25100,7 @@ Geçerli kimlikler ve konumlar etkilenmez.</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -25096,7 +25119,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+18"/>
         <source>Wrong password</source>
-        <translation>Parola yanlış</translation>
+        <translation type="unfinished">Parola yanlış</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -25112,7 +25135,7 @@ p, li { white-space: pre-wrap; }
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>SSL sertifikanızın (düğümünüzün) parolası masaüstü anahtarlığınızda şifrelenmiş olarak saklanacak. 
+        <translation type="unfinished">SSL sertifikanızın (düğümünüzün) parolası masaüstü anahtarlığınızda şifrelenmiş olarak saklanacak. 
 
  PGP parolanız saklanmayacak.
 
@@ -25150,84 +25173,84 @@ Bu seçim ayarlardan değiştirilebilir.</translation>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.ui" line="+521"/>
         <source>Statistics</source>
-        <translation>İstatistikler</translation>
+        <translation type="unfinished">İstatistikler</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Now</source>
-        <translation>Şimdi</translation>
+        <translation type="unfinished">Şimdi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Transfer</source>
-        <translation>Aktarım</translation>
+        <translation type="unfinished">Aktarım</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session UL:DL Ratio:</source>
-        <translation>Oturum yükleme:indirme oranı:</translation>
+        <translation type="unfinished">Oturum yükleme:indirme oranı:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Cumulative UL:DL Ratio</source>
-        <translation>Toplam yükleme:indirme oranı</translation>
+        <translation type="unfinished">Toplam yükleme:indirme oranı</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download</source>
-        <translation>İndirme</translation>
+        <translation type="unfinished">İndirme</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session:</source>
-        <translation>Oturum:</translation>
+        <translation type="unfinished">Oturum:</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+28"/>
         <source>Downloaded:</source>
-        <translation>İndirilen:</translation>
+        <translation type="unfinished">İndirilen:</translation>
     </message>
     <message>
         <location line="-20"/>
         <location line="+28"/>
         <source>Count of Downloads:</source>
-        <translation>İndirme sayısı:</translation>
+        <translation type="unfinished">İndirme sayısı:</translation>
     </message>
     <message>
         <location line="-19"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Overall</source>
-        <translation>Genel</translation>
+        <translation type="unfinished">Genel</translation>
     </message>
     <message>
         <location line="-107"/>
         <source>Upload</source>
-        <translation>Yükleme</translation>
+        <translation type="unfinished">Yükleme</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Session</source>
-        <translation>Oturum</translation>
+        <translation type="unfinished">Oturum</translation>
     </message>
     <message>
         <location line="-125"/>
         <source>Uploaded:</source>
-        <translation>Yüklenen:</translation>
+        <translation type="unfinished">Yüklenen:</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+28"/>
         <source>Count of Uploads:</source>
-        <translation>Yükleme sayısı:</translation>
+        <translation type="unfinished">Yükleme sayısı:</translation>
     </message>
     <message>
         <location line="-8"/>
         <source>Uploaded</source>
-        <translation>Yüklendi</translation>
+        <translation type="unfinished">Yüklendi</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -25235,116 +25258,116 @@ Bu seçim ayarlardan değiştirilebilir.</translation>
         <location line="+28"/>
         <location line="+105"/>
         <source>Connections:</source>
-        <translation>Bağlantılar:</translation>
+        <translation type="unfinished">Bağlantılar:</translation>
     </message>
     <message>
         <location line="-125"/>
         <location line="+28"/>
         <location line="+105"/>
         <source>Peers:</source>
-        <translation>Eşler:</translation>
+        <translation type="unfinished">Eşler:</translation>
     </message>
     <message>
         <location line="-95"/>
         <source>Time Statistics</source>
-        <translation>Zaman istatistikleri</translation>
+        <translation type="unfinished">Zaman istatistikleri</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+28"/>
         <source>Uptime</source>
-        <translation>Çalışma süresi</translation>
+        <translation type="unfinished">Çalışma süresi</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Since:</source>
-        <translation>Başlangıç:</translation>
+        <translation type="unfinished">Başlangıç:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cumulative</source>
-        <translation>Toplam</translation>
+        <translation type="unfinished">Toplam</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Records</source>
-        <translation>Rekorlar</translation>
+        <translation type="unfinished">Rekorlar</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Uploadspeed:</source>
-        <translation>Yükleme hızı:</translation>
+        <translation type="unfinished">Yükleme hızı:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Downloadspeed:</source>
-        <translation>İndirme hızı:</translation>
+        <translation type="unfinished">İndirme hızı:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Uptime:</source>
-        <translation>Çalışma süresi:</translation>
+        <translation type="unfinished">Çalışma süresi:</translation>
     </message>
     <message>
         <location line="+70"/>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="+252"/>
         <source>Show Settings</source>
-        <translation>Ayarları göster</translation>
+        <translation type="unfinished">Ayarları göster</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Reset</source>
-        <translation>Sıfırla</translation>
+        <translation type="unfinished">Sıfırla</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Receive Rate</source>
-        <translation>Alma hızı</translation>
+        <translation type="unfinished">Alma hızı</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Send Rate</source>
-        <translation>Gönderme hızı</translation>
+        <translation type="unfinished">Gönderme hızı</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Always On Top</source>
-        <translation>Her zaman üstte</translation>
+        <translation type="unfinished">Her zaman üstte</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>100</source>
-        <translation>100</translation>
+        <translation type="unfinished">100</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>% Opaque</source>
-        <translation>% Mat</translation>
+        <translation type="unfinished">% Mat</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Changes the transparency of the Bandwidth Graph</source>
-        <translation>Bant genişliği grafiğinin saydamlığını ayarlar</translation>
+        <translation type="unfinished">Bant genişliği grafiğinin saydamlığını ayarlar</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Save</source>
-        <translation>Kaydet</translation>
+        <translation type="unfinished">Kaydet</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>İptal</translation>
+        <translation type="unfinished">İptal</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="-135"/>
         <source>%1 days</source>
-        <translation>%1 gün</translation>
+        <translation type="unfinished">%1 gün</translation>
     </message>
     <message>
         <location line="+131"/>
         <source>Hide Settings</source>
-        <translation>Ayarları gizle</translation>
+        <translation type="unfinished">Ayarları gizle</translation>
     </message>
 </context>
 <context>
@@ -25423,7 +25446,7 @@ Bu seçim ayarlardan değiştirilebilir.</translation>
     <message>
         <location line="+3"/>
         <source>Identities</source>
-        <translation>Kimlikler</translation>
+        <translation type="unfinished">Kimlikler</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25433,7 +25456,7 @@ Bu seçim ayarlardan değiştirilebilir.</translation>
     <message>
         <location line="+3"/>
         <source>Gxs Transport</source>
-        <translation>Gxs aktarımı</translation>
+        <translation type="unfinished">Gxs aktarımı</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25734,7 +25757,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Remove this item</source>
-        <translation>Bu ögeyi kaldır</translation>
+        <translation type="unfinished">Bu ögeyi kaldır</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SubFileItem.cpp" line="-374"/>
@@ -25835,53 +25858,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/TLSItem.ui" line="+136"/>
         <source>Incoming IP:</source>
-        <translation>Gelen IP:</translation>
+        <translation type="unfinished">Gelen IP:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>iplabel</source>
-        <translation>iplabel</translation>
+        <translation type="unfinished">iplabel</translation>
     </message>
     <message>
         <location line="+45"/>
         <location filename="../gui/feeds/TLSItem.cpp" line="+119"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu öge, Retroshare kopyalarından gelmeyen bağlantı girişimlerini kaydeder. Bunlar çoğunlukla internette açık TLS kapıları arayan botlardan kaynaklanır. Retroshare uygun sertifika sunmadıkları için onları erkenden reddeder.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu öge, Retroshare kopyalarından gelmeyen bağlantı girişimlerini kaydeder. Bunlar çoğunlukla internette açık TLS kapıları arayan botlardan kaynaklanır. Retroshare uygun sertifika sunmadıkları için onları erkenden reddeder.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Non-Retroshare connection attempt (TLS)</source>
-        <translation>Retroshare dışı bağlantı girişimi (TLS)</translation>
+        <translation type="unfinished">Retroshare dışı bağlantı girişimi (TLS)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Origin IP Address</source>
-        <translation>Kaynak IP adresi</translation>
+        <translation type="unfinished">Kaynak IP adresi</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Time</source>
-        <translation>Zaman</translation>
+        <translation type="unfinished">Zaman</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Write Message</source>
-        <translation>İleti Yaz</translation>
+        <translation type="unfinished">İleti Yaz</translation>
     </message>
     <message>
         <location filename="../gui/feeds/TLSItem.cpp" line="-6"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
 </context>
 <context>
@@ -25944,20 +25967,20 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+20"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+20"/>
         <source>Dialog</source>
-        <translation>Pencere</translation>
+        <translation type="unfinished">Pencere</translation>
     </message>
     <message>
         <location line="+12"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+12"/>
         <source>Setting up Tor...</source>
-        <translation>Tor ayarlanıyor...</translation>
+        <translation type="unfinished">Tor ayarlanıyor...</translation>
     </message>
     <message>
         <location line="+27"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+39"/>
         <location line="+46"/>
         <source>Tor status:</source>
-        <translation>Tor durumu:</translation>
+        <translation type="unfinished">Tor durumu:</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -25971,22 +25994,22 @@ p, li { white-space: pre-wrap; }
         <location line="+7"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+7"/>
         <source>Not started</source>
-        <translation>Başlatılmadı</translation>
+        <translation type="unfinished">Başlatılmadı</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hidden service address:</source>
-        <translation>Gizli hizmet adresi:</translation>
+        <translation type="unfinished">Gizli hizmet adresi:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tor bootstrap status:</source>
-        <translation>Tor önyükleme durumu:</translation>
+        <translation type="unfinished">Tor önyükleme durumu:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.ui" line="+13"/>
         <source>Hidden address:</source>
-        <translation>Gizli adres:</translation>
+        <translation type="unfinished">Gizli adres:</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+10"/>
@@ -25994,70 +26017,70 @@ p, li { white-space: pre-wrap; }
         <location filename="../TorControl/TorControlWindow.ui" line="+26"/>
         <location line="+23"/>
         <source>Not set</source>
-        <translation>Ayarlanmadı</translation>
+        <translation type="unfinished">Ayarlanmadı</translation>
     </message>
     <message>
         <location line="-10"/>
         <location filename="../TorControl/TorControlWindow.ui" line="-10"/>
         <source>Onion address:</source>
-        <translation>Onion adresi:</translation>
+        <translation type="unfinished">Onion adresi:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.cpp" line="-13"/>
         <source>Error</source>
-        <translation>Hata</translation>
+        <translation type="unfinished">Hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not connected</source>
-        <translation>Bağlı değil</translation>
+        <translation type="unfinished">Bağlı değil</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Connecting</source>
-        <translation>Bağlanıyor</translation>
+        <translation type="unfinished">Bağlanıyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Socket connected</source>
-        <translation>Soket bağlandı</translation>
+        <translation type="unfinished">Soket bağlandı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticating</source>
-        <translation>Kimlik doğrulanıyor</translation>
+        <translation type="unfinished">Kimlik doğrulanıyor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticated</source>
-        <translation>Kimlik doğrulandı</translation>
+        <translation type="unfinished">Kimlik doğrulandı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hidden service ready</source>
-        <translation>Gizli hizmet hazır</translation>
+        <translation type="unfinished">Gizli hizmet hazır</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation>Tor çevrimdışı</translation>
+        <translation type="unfinished">Tor çevrimdışı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tor ready</source>
-        <translation>Tor hazır</translation>
+        <translation type="unfinished">Tor hazır</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+6"/>
         <source>Check that Tor is accessible in your executable path</source>
-        <translation>Tor&apos;un çalıştırılabilir dosya yolunuzda erişilebilir olduğunu denetleyin</translation>
+        <translation type="unfinished">Tor&apos;un çalıştırılabilir dosya yolunuzda erişilebilir olduğunu denetleyin</translation>
     </message>
     <message>
         <location line="+18"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+17"/>
         <source>[Waiting for Tor...]</source>
-        <translation>[Tor bekleniyor...]</translation>
+        <translation type="unfinished">[Tor bekleniyor...]</translation>
     </message>
 </context>
 <context>
@@ -26065,53 +26088,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statusbar/torstatus.cpp" line="+46"/>
         <source>Tor</source>
-        <translation>Tor</translation>
+        <translation type="unfinished">Tor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Retroshare&apos;in bu sürümü güvendiğiniz düğümlere bağlanmak için Tor kullanır.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Retroshare&apos;in bu sürümü güvendiğiniz düğümlere bağlanmak için Tor kullanır.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Tor is currently offline</source>
-        <translation>Tor şu anda çevrimdışı</translation>
+        <translation type="unfinished">Tor şu anda çevrimdışı</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor is OK</source>
-        <translation>Tor sorunsuz</translation>
+        <translation type="unfinished">Tor sorunsuz</translation>
     </message>
     <message>
         <location line="+6"/>
         <location line="+55"/>
         <source>No tor configuration</source>
-        <translation>Tor yapılandırması yok</translation>
+        <translation type="unfinished">Tor yapılandırması yok</translation>
     </message>
     <message>
         <location line="-28"/>
         <source>Tor proxy is OK</source>
-        <translation>Tor vekil sunucusu sorunsuz</translation>
+        <translation type="unfinished">Tor vekil sunucusu sorunsuz</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor proxy is not available</source>
-        <translation>Tor vekil sunucusu kullanılamıyor</translation>
+        <translation type="unfinished">Tor vekil sunucusu kullanılamıyor</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished">I2P</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>i2p proxy is OK</source>
-        <translation>i2p vekil sunucusu sorunsuz</translation>
+        <translation type="unfinished">i2p vekil sunucusu sorunsuz</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>i2p proxy is not available</source>
-        <translation>i2p vekil sunucusu kullanılamıyor</translation>
+        <translation type="unfinished">i2p vekil sunucusu kullanılamıyor</translation>
     </message>
 </context>
 <context>
@@ -26140,12 +26163,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-35"/>
         <source>Directories</source>
-        <translation>Klasörler</translation>
+        <translation type="unfinished">Klasörler</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Configure shared directories</source>
-        <translation>Paylaşılan klasörleri yapılandır</translation>
+        <translation type="unfinished">Paylaşılan klasörleri yapılandır</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -26155,7 +26178,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare paylaşılan klasörleri yeni/kaldırılmış dosyalar için hızla tarar. Verimlilik nedeniyle mevcut dosyalardaki değişiklikleri algılamaz. Ancak paylaşılan dosyalar sekmesindeki &amp;quot;dosyaları denetle&amp;quot; düğmesiyle, değişmiş olabilecek dosyalar dahil tüm hiyerarşinin tam olarak yeniden taranmasını zorlayabilirsiniz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare paylaşılan klasörleri yeni/kaldırılmış dosyalar için hızla tarar. Verimlilik nedeniyle mevcut dosyalardaki değişiklikleri algılamaz. Ancak paylaşılan dosyalar sekmesindeki &amp;quot;dosyaları denetle&amp;quot; düğmesiyle, değişmiş olabilecek dosyalar dahil tüm hiyerarşinin tam olarak yeniden taranmasını zorlayabilirsiniz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26175,42 +26198,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Simgesel bağlantıları izlerken Retroshare aynı klasör/dosyayla birden fazla kez karşılaşabilir. İşaretlenirse bu seçenek Retroshare&apos;in dosyayı sessizce yok saymasını sağlar. Bu seçenek Retroshare dizinlemesini klasör döngülerine karşı korur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Simgesel bağlantıları izlerken Retroshare aynı klasör/dosyayla birden fazla kez karşılaşabilir. İşaretlenirse bu seçenek Retroshare&apos;in dosyayı sessizce yok saymasını sağlar. Bu seçenek Retroshare dizinlemesini klasör döngülerine karşı korur.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ignore duplicate files/directories</source>
-        <translation>Yinelenen dosyaları/klasörleri yok say</translation>
+        <translation type="unfinished">Yinelenen dosyaları/klasörleri yok say</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Maximum depth (0=unlimited):</source>
-        <translation>En fazla derinlik (0=sınırsız):</translation>
+        <translation type="unfinished">En fazla derinlik (0=sınırsız):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu değer, temel klasörden başlayarak dizinlediğiniz klasör hiyerarşisinin derinliğini sınırlamanızı sağlar. Retroshare&apos;in simgesel bağlantıları izlemesine izin verip &amp;quot;Yinelenen dosyaları/klasörleri yok say&amp;quot; seçeneğini kaldırdıysanız, bu seçenek Retroshare&apos;in klasörleri işlerken sonsuz döngüye girmesini önler.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu değer, temel klasörden başlayarak dizinlediğiniz klasör hiyerarşisinin derinliğini sınırlamanızı sağlar. Retroshare&apos;in simgesel bağlantıları izlemesine izin verip &amp;quot;Yinelenen dosyaları/klasörleri yok say&amp;quot; seçeneğini kaldırdıysanız, bu seçenek Retroshare&apos;in klasörleri işlerken sonsuz döngüye girmesini önler.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Ignore files ending with:</source>
-        <translation>Şununla biten dosyaları yok say:</translation>
+        <translation type="unfinished">Şununla biten dosyaları yok say:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;quot;;&amp;quot; ile ayrılmış herhangi bir sonek birleşimi ekleyin, örneğin &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;quot;;&amp;quot; ile ayrılmış herhangi bir sonek birleşimi ekleyin, örneğin &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>ignore files starting with:</source>
-        <translation>şununla başlayan dosyaları yok say:</translation>
+        <translation type="unfinished">şununla başlayan dosyaları yok say:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;quot;;&amp;quot; ile ayrılmış herhangi bir önek birleşimi ekleyin, örneğin &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&amp;quot;;&amp;quot; ile ayrılmış herhangi bir önek birleşimi ekleyin, örneğin &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26226,12 +26249,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;UYARI&lt;/span&gt;: Bazı koleksiyonlar çok sayıda dosya içerebilir.&lt;/p&gt;&lt;p&gt;Bu seçenekle indirmeden önce koleksiyon içeriğini denetleyemezsiniz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;UYARI&lt;/span&gt;: Bazı koleksiyonlar çok sayıda dosya içerebilir.&lt;/p&gt;&lt;p&gt;Bu seçenekle indirmeden önce koleksiyon içeriğini denetleyemezsiniz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
-        <translation>RsCollection dosya içeriğini otomatik olarak indir (önerilmez)</translation>
+        <translation type="unfinished">RsCollection dosya içeriğini otomatik olarak indir (önerilmez)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26241,27 +26264,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>Upload Statistics</source>
-        <translation>Yükleme istatistikleri</translation>
+        <translation type="unfinished">Yükleme istatistikleri</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Keep upload statistics for:</source>
-        <translation>Yükleme istatistiklerini şu süre sakla:</translation>
+        <translation type="unfinished">Yükleme istatistiklerini şu süre sakla:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation> gün (0 = sonsuza kadar)</translation>
+        <translation type="unfinished"> gün (0 = sonsuza kadar)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu gün sayısından eski yükleme istatistikleri silinir. Sonsuza kadar saklamak için 0 yapın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bu gün sayısından eski yükleme istatistikleri silinir. Sonsuza kadar saklamak için 0 yapın.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Clear upload statistics</source>
-        <translation>Yükleme istatistiklerini temizle</translation>
+        <translation type="unfinished">Yükleme istatistiklerini temizle</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -26274,7 +26297,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -26287,12 +26310,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Minimum font size for Shared Files</source>
-        <translation>Paylaşılan dosyalar için en küçük yazı tipi boyutu</translation>
+        <translation type="unfinished">Paylaşılan dosyalar için en küçük yazı tipi boyutu</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Maximum uploads per friend (0 = no limit)</source>
-        <translation>Arkadaş başına en fazla yükleme (0 = sınırsız)</translation>
+        <translation type="unfinished">Arkadaş başına en fazla yükleme (0 = sınırsız)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -26307,12 +26330,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>Allow direct download:</source>
-        <translation>Doğrudan indirmeye izin ver:</translation>
+        <translation type="unfinished">Doğrudan indirmeye izin ver:</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=&quot; font-weight:600;&quot;&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Akış &lt;/span&gt;kipinde aktarım, 1MB&apos;lık dosya parçalarını artan sırayla ister ve indirme sırasında önizlemeyi kolaylaştırır. &lt;span style=&quot; font-weight:600;&quot;&gt;Rastgele&lt;/span&gt; tamamen rastgeledir ve sürü davranışını destekler (ancak Windows sistemlerde önerilmez). &lt;span style=&quot; font-weight:600;&quot;&gt;Kademeli&lt;/span&gt; iyi bir uzlaşmadır; sonraki parçayı kısmi dosyanın sonundan sonraki 50MB içinde rastgele seçer. Bu, büyük boş dosyaların hazırlanma sürelerini önlerken bir miktar rastgelelik sağlar.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Akış &lt;/span&gt;kipinde aktarım, 1MB&apos;lık dosya parçalarını artan sırayla ister ve indirme sırasında önizlemeyi kolaylaştırır. &lt;span style=&quot; font-weight:600;&quot;&gt;Rastgele&lt;/span&gt; tamamen rastgeledir ve sürü davranışını destekler (ancak Windows sistemlerde önerilmez). &lt;span style=&quot; font-weight:600;&quot;&gt;Kademeli&lt;/span&gt; iyi bir uzlaşmadır; sonraki parçayı kısmi dosyanın sonundan sonraki 50MB içinde rastgele seçer. Bu, büyük boş dosyaların hazırlanma sürelerini önlerken bir miktar rastgelelik sağlar.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26337,7 +26360,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RS&apos;nin doğrudan indirme ayarını nasıl yöneteceği.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RS&apos;nin doğrudan indirme ayarını nasıl yöneteceği.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26352,12 +26375,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Per user</source>
-        <translation>Kullanıcı başına</translation>
+        <translation type="unfinished">Kullanıcı başına</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation>Yasaklı dosyalar konusunda arkadaş düğümlerine güven</translation>
+        <translation type="unfinished">Yasaklı dosyalar konusunda arkadaş düğümlerine güven</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -26377,12 +26400,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"/>
         <source>Warning</source>
-        <translation>Uyarı</translation>
+        <translation type="unfinished">Uyarı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation>Windows sistemlerde büyük boş dosyaların ortasına rastgele yazmak yazılımı birkaç saniye dondurabilir. Yine de bu seçeneği kullanmak istiyor musunuz (yoksa &quot;kademeli&quot; kullanın)?</translation>
+        <translation type="unfinished">Windows sistemlerde büyük boş dosyaların ortasına rastgele yazmak yazılımı birkaç saniye dondurabilir. Yine de bu seçeneği kullanmak istiyor musunuz (yoksa &quot;kademeli&quot; kullanın)?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26392,7 +26415,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. Have you got the right to write on it?</source>
-        <translation>Geçersiz giriş. Buraya yazma hakkınız var mı?</translation>
+        <translation type="unfinished">Geçersiz giriş. Buraya yazma hakkınız var mı?</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -26402,7 +26425,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. It can&apos;t be an already shared directory.</source>
-        <translation>Geçersiz giriş. Zaten paylaşılan bir klasör olamaz.</translation>
+        <translation type="unfinished">Geçersiz giriş. Zaten paylaşılan bir klasör olamaz.</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.h" line="+42"/>
@@ -26420,22 +26443,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>You have %1 completed transfers</source>
-        <translation>%1 tamamlanmış aktarımınız var</translation>
+        <translation type="unfinished">%1 tamamlanmış aktarımınız var</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 completed transfer</source>
-        <translation>%1 tamamlanmış aktarımınız var</translation>
+        <translation type="unfinished">%1 tamamlanmış aktarımınız var</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 completed transfers</source>
-        <translation>%1 tamamlanmış aktarım</translation>
+        <translation type="unfinished">%1 tamamlanmış aktarım</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 completed transfer</source>
-        <translation>%1 tamamlanmış aktarım</translation>
+        <translation type="unfinished">%1 tamamlanmış aktarım</translation>
     </message>
 </context>
 <context>
@@ -26540,7 +26563,7 @@ p, li { white-space: pre-wrap; }
         <location line="-58"/>
         <source>Peer</source>
         <comment>i.e: user name / tunnel id</comment>
-        <translation>Eş</translation>
+        <translation type="unfinished">Eş</translation>
     </message>
     <message>
         <location line="+61"/>
@@ -26693,7 +26716,7 @@ p, li { white-space: pre-wrap; }
         <location line="+1"/>
         <location line="+5"/>
         <source>Tunnel</source>
-        <translation>Tünel</translation>
+        <translation type="unfinished">Tünel</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -26741,12 +26764,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+28"/>
         <source>Warning</source>
-        <translation>Uyarı</translation>
+        <translation type="unfinished">Uyarı</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway?</source>
-        <translation>Windows sistemlerde büyük boş dosyaların ortasına yazmak yazılımı birkaç saniye dondurabilir. Yine de bu seçeneği kullanmak istiyor musunuz?</translation>
+        <translation type="unfinished">Windows sistemlerde büyük boş dosyaların ortasına yazmak yazılımı birkaç saniye dondurabilir. Yine de bu seçeneği kullanmak istiyor musunuz?</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -26766,7 +26789,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+237"/>
         <source>Error openning collection file</source>
-        <translation>Koleksiyon dosyası açılırken hata</translation>
+        <translation type="unfinished">Koleksiyon dosyası açılırken hata</translation>
     </message>
     <message>
         <location line="-1574"/>
@@ -26872,18 +26895,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Peer</source>
-        <translation>Eş</translation>
+        <translation type="unfinished">Eş</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>Show Peer Column</source>
-        <translation>Eş sütununu göster</translation>
+        <translation type="unfinished">Eş sütununu göster</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Transferred Column</source>
-        <translation>Aktarılan sütununu göster</translation>
+        <translation type="unfinished">Aktarılan sütununu göster</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -26893,7 +26916,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Show Progress Column</source>
-        <translation>İlerleme sütununu göster</translation>
+        <translation type="unfinished">İlerleme sütununu göster</translation>
     </message>
     <message>
         <location line="+378"/>
@@ -26944,7 +26967,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Dosya aktarımı&lt;/h1&gt;&lt;p&gt;Retroshare iki dosya aktarım yöntemi sunar: arkadaşlarınızdan doğrudan    aktarımlar ve uzak, anonim, tünelli    aktarımlar. Ayrıca dosya aktarımı çok kaynaklıdır ve    sürü kullanımına izin verir (indirirken kaynak olabilirsiniz)&lt;/p&gt;&lt;p&gt;Dosyaları sol kenar çubuğundaki    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   simgesiyle paylaşabilirsiniz. Bu dosyalar    Dosyalarım sekmesinde listelenir. Her arkadaş grubu için   bu dosyaları Arkadaş Dosyaları sekmesinde görüp göremeyeceklerine karar verebilirsiniz&lt;/p&gt;&lt;p&gt;Arama sekmesi arkadaşlarınızın dosya listelerindeki dosyaları   ve çok atlamalı tünel sistemiyle anonim olarak ulaşılabilen    uzak dosyaları bildirir.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Dosya aktarımı&lt;/h1&gt;&lt;p&gt;Retroshare iki dosya aktarım yöntemi sunar: arkadaşlarınızdan doğrudan    aktarımlar ve uzak, anonim, tünelli    aktarımlar. Ayrıca dosya aktarımı çok kaynaklıdır ve    sürü kullanımına izin verir (indirirken kaynak olabilirsiniz)&lt;/p&gt;&lt;p&gt;Dosyaları sol kenar çubuğundaki    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   simgesiyle paylaşabilirsiniz. Bu dosyalar    Dosyalarım sekmesinde listelenir. Her arkadaş grubu için   bu dosyaları Arkadaş Dosyaları sekmesinde görüp göremeyeceklerine karar verebilirsiniz&lt;/p&gt;&lt;p&gt;Arama sekmesi arkadaşlarınızın dosya listelerindeki dosyaları   ve çok atlamalı tünel sistemiyle anonim olarak ulaşılabilen    uzak dosyaları bildirir.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -26954,7 +26977,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+302"/>
         <source>%1 tunnels</source>
-        <translation>%1 tünel</translation>
+        <translation type="unfinished">%1 tünel</translation>
     </message>
     <message>
         <location line="+249"/>
@@ -26990,12 +27013,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1635"/>
         <source>Show Empty</source>
-        <translation>Boşları göster</translation>
+        <translation type="unfinished">Boşları göster</translation>
     </message>
     <message>
         <location line="+1523"/>
         <source>Temporary shared files</source>
-        <translation>Geçici paylaşılan dosyalar</translation>
+        <translation type="unfinished">Geçici paylaşılan dosyalar</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -27008,7 +27031,7 @@ p, li { white-space: pre-wrap; }
         <location line="-94"/>
         <location line="+5"/>
         <source>Empty</source>
-        <translation>Boş</translation>
+        <translation type="unfinished">Boş</translation>
     </message>
     <message>
         <location line="-860"/>
@@ -27068,7 +27091,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Yüklendi</translation>
+        <translation type="unfinished">Yüklendi</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27091,84 +27114,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TrustView.ui" line="+33"/>
         <source>Zoom :</source>
-        <translation>Yakınlaştırma :</translation>
+        <translation type="unfinished">Yakınlaştırma :</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Update</source>
-        <translation>Güncelle</translation>
+        <translation type="unfinished">Güncelle</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../gui/TrustView.cpp" line="+243"/>
         <source>Showing: whole network</source>
-        <translation>Gösterilen: tüm ağ</translation>
+        <translation type="unfinished">Gösterilen: tüm ağ</translation>
     </message>
     <message>
         <location filename="../gui/TrustView.cpp" line="-212"/>
         <source>This table normally auto-updates every 10 seconds.</source>
-        <translation>Bu tablo normalde her 10 saniyede bir kendiliğinden güncellenir.</translation>
+        <translation type="unfinished">Bu tablo normalde her 10 saniyede bir kendiliğinden güncellenir.</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>Self</source>
-        <translation>Kendisi</translation>
+        <translation type="unfinished">Kendisi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Trust</source>
-        <translation>Güven</translation>
+        <translation type="unfinished">Güven</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>is authenticated (one way) by</source>
-        <translation>şunun tarafından (tek yönlü) doğrulanmış:</translation>
+        <translation type="unfinished">şunun tarafından (tek yönlü) doğrulanmış:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Half</source>
-        <translation>Yarım</translation>
+        <translation type="unfinished">Yarım</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>authenticated himself</source>
-        <translation>kendini doğruladı</translation>
+        <translation type="unfinished">kendini doğruladı</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>and</source>
-        <translation>ve</translation>
+        <translation type="unfinished">ve</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated each other</source>
-        <translation>birbirini doğruladı</translation>
+        <translation type="unfinished">birbirini doğruladı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full</source>
-        <translation>Tam</translation>
+        <translation type="unfinished">Tam</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>is authenticated by</source>
-        <translation>şunun tarafından doğrulanmış:</translation>
+        <translation type="unfinished">şunun tarafından doğrulanmış:</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+3"/>
         <source>peers, including him(her)self.</source>
-        <translation>eş, kendisi dahil.</translation>
+        <translation type="unfinished">eş, kendisi dahil.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated</source>
-        <translation>doğrulanmış</translation>
+        <translation type="unfinished">doğrulanmış</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Showing: peers connected to</source>
-        <translation>Gösterilen: şuna bağlı eşler</translation>
+        <translation type="unfinished">Gösterilen: şuna bağlı eşler</translation>
     </message>
 </context>
 <context>
@@ -27177,42 +27200,42 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/statistics/TunnelStatisticsDialog.cpp" line="+119"/>
         <location line="+19"/>
         <source>Unknown Peer</source>
-        <translation>Bilinmeyen eş</translation>
+        <translation type="unfinished">Bilinmeyen eş</translation>
     </message>
     <message>
         <location filename="../gui/statistics/TunnelStatisticsDialog.ui" line="+14"/>
         <source>Tunnel Statistics</source>
-        <translation>Tünel istatistikleri</translation>
+        <translation type="unfinished">Tünel istatistikleri</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Tunnel ID</source>
-        <translation>Tünel kimliği</translation>
+        <translation type="unfinished">Tünel kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>From</source>
-        <translation>Kimden</translation>
+        <translation type="unfinished">Kimden</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>To</source>
-        <translation>Kime</translation>
+        <translation type="unfinished">Kime</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Durum</translation>
+        <translation type="unfinished">Durum</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total sent</source>
-        <translation>Toplam gönderilen</translation>
+        <translation type="unfinished">Toplam gönderilen</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total received</source>
-        <translation>Toplam alınan</translation>
+        <translation type="unfinished">Toplam alınan</translation>
     </message>
 </context>
 <context>
@@ -27243,7 +27266,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-50"/>
         <source>last 50 received TRs out of %1</source>
-        <translation>%1 içinden alınan son 50 TR</translation>
+        <translation type="unfinished">%1 içinden alınan son 50 TR</translation>
     </message>
 </context>
 <context>
@@ -27256,53 +27279,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Requests</source>
-        <translation>İstekler</translation>
+        <translation type="unfinished">İstekler</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Request ID</source>
-        <translation>İstek kimliği</translation>
+        <translation type="unfinished">İstek kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+56"/>
         <source>From</source>
-        <translation>Kimden</translation>
+        <translation type="unfinished">Kimden</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Time</source>
-        <translation>Zaman</translation>
+        <translation type="unfinished">Zaman</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>String</source>
-        <translation>Dize</translation>
+        <translation type="unfinished">Dize</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Tunnels</source>
-        <translation>Tüneller</translation>
+        <translation type="unfinished">Tüneller</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Hashes \ Tunnel ID</source>
-        <translation>Karmalar \ tünel kimliği</translation>
+        <translation type="unfinished">Karmalar \ tünel kimliği</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Speed</source>
-        <translation>Hız</translation>
+        <translation type="unfinished">Hız</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Transfer</source>
-        <translation>Son aktarım</translation>
+        <translation type="unfinished">Son aktarım</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>To</source>
-        <translation>Kime</translation>
+        <translation type="unfinished">Kime</translation>
     </message>
 </context>
 <context>
@@ -27330,7 +27353,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>File transfer tunnels</source>
-        <translation>Dosya aktarım tünelleri</translation>
+        <translation type="unfinished">Dosya aktarım tünelleri</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27340,7 +27363,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1"/>
         <source>GXS sync tunnels</source>
-        <translation>GXS eşitleme tünelleri</translation>
+        <translation type="unfinished">GXS eşitleme tünelleri</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -27532,7 +27555,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Status:</source>
-        <translation>Durum:</translation>
+        <translation type="unfinished">Durum:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -27542,52 +27565,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation>Parola:</translation>
+        <translation type="unfinished">Parola:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Web interface directory:</source>
-        <translation>Web arayüzü klasörü:</translation>
+        <translation type="unfinished">Web arayüzü klasörü:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Web arayüzü dosyaları için klasör seçin (gelişmiş)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Web arayüzü dosyaları için klasör seçin (gelişmiş)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Apply settings</source>
-        <translation>Ayarları uygula</translation>
+        <translation type="unfinished">Ayarları uygula</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Start web browser</source>
-        <translation>Web tarayıcısını başlat</translation>
+        <translation type="unfinished">Web tarayıcısını başlat</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Not: Bu ayarlar, web arayüzünü etkinleştirmek ve dinleme kapısını seçmek için bir komut satırı seçeneği olan retroshare-service hizmetini etkilemez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Not: Bu ayarlar, web arayüzünü etkinleştirmek ve dinleme kapısını seçmek için bir komut satırı seçeneği olan retroshare-service hizmetini etkilemez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-28"/>
         <source>Allow access from all IP addresses (Default: localhost only)</source>
-        <translation>Tüm IP adreslerinden erişime izin ver (varsayılan: yalnızca localhost)</translation>
+        <translation type="unfinished">Tüm IP adreslerinden erişime izin ver (varsayılan: yalnızca localhost)</translation>
     </message>
     <message>
         <location filename="../gui/settings/WebuiPage.cpp" line="+76"/>
         <source>Please select the directory were to find retroshare webinterface files</source>
-        <translation>Lütfen retroshare web arayüzü dosyalarının bulunduğu klasörü seçin</translation>
+        <translation type="unfinished">Lütfen retroshare web arayüzü dosyalarının bulunduğu klasörü seçin</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Missing passphrase</source>
-        <translation>Parola eksik</translation>
+        <translation type="unfinished">Parola eksik</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation>WEB arayüzüne erişimi korumak için lütfen bir parola ayarlayın.</translation>
+        <translation type="unfinished">WEB arayüzüne erişimi korumak için lütfen bir parola ayarlayın.</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -27786,12 +27809,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+84"/>
         <source>Page</source>
-        <translation>Sayfa</translation>
+        <translation type="unfinished">Sayfa</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Comments</source>
-        <translation>Yorumlar</translation>
+        <translation type="unfinished">Yorumlar</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -27821,27 +27844,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Create Group</source>
-        <translation>Grup oluştur</translation>
+        <translation type="unfinished">Grup oluştur</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>Mark as read</source>
-        <translation>Okundu olarak işaretle</translation>
+        <translation type="unfinished">Okundu olarak işaretle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mark as unread</source>
-        <translation>Okunmadı olarak işaretle</translation>
+        <translation type="unfinished">Okunmadı olarak işaretle</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Show Page Id</source>
-        <translation>Sayfa kimliğini göster</translation>
+        <translation type="unfinished">Sayfa kimliğini göster</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Show Orig Id</source>
-        <translation>Özgün kimliği göster</translation>
+        <translation type="unfinished">Özgün kimliği göster</translation>
     </message>
     <message>
         <location line="+431"/>
@@ -27866,7 +27889,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -27889,7 +27912,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Merge for Republish</source>
-        <translation>Yeniden yayınlamak için birleştir</translation>
+        <translation type="unfinished">Yeniden yayınlamak için birleştir</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -27939,7 +27962,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+37"/>
         <source>History</source>
-        <translation>Geçmiş</translation>
+        <translation type="unfinished">Geçmiş</translation>
     </message>
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+437"/>
@@ -27977,24 +28000,24 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-978"/>
         <source>Merge Error</source>
-        <translation>Birleştirme hatası</translation>
+        <translation type="unfinished">Birleştirme hatası</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please select at least one edit to merge.</source>
-        <translation>Lütfen birleştirmek için en az bir düzenleme seçin.</translation>
+        <translation type="unfinished">Lütfen birleştirmek için en az bir düzenleme seçin.</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+923"/>
         <source>Merge Failed</source>
-        <translation>Birleştirme başarısız</translation>
+        <translation type="unfinished">Birleştirme başarısız</translation>
     </message>
     <message>
         <location line="-922"/>
         <location line="+923"/>
         <source>Could not fetch content from selected edits.</source>
-        <translation>Seçilen düzenlemelerin içeriği alınamadı.</translation>
+        <translation type="unfinished">Seçilen düzenlemelerin içeriği alınamadı.</translation>
     </message>
     <message>
         <location line="-642"/>
@@ -28026,47 +28049,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Error loading wiki group</source>
-        <translation>Wiki grubu yüklenirken hata</translation>
+        <translation type="unfinished">Wiki grubu yüklenirken hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki group data could not be loaded.
 Please try again later.</source>
-        <translation>Wiki grubu verileri yüklenemedi.
+        <translation type="unfinished">Wiki grubu verileri yüklenemedi.
 Lütfen daha sonra yeniden deneyin.</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Error loading wiki page</source>
-        <translation>Wiki sayfası yüklenirken hata</translation>
+        <translation type="unfinished">Wiki sayfası yüklenirken hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki page data could not be loaded.
 Please try again later.</source>
-        <translation>Wiki sayfası verileri yüklenemedi.
+        <translation type="unfinished">Wiki sayfası verileri yüklenemedi.
 Lütfen daha sonra yeniden deneyin.</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>History loading failed</source>
-        <translation>Geçmiş yüklenemedi</translation>
+        <translation type="unfinished">Geçmiş yüklenemedi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unable to load the wiki page history. Please check your connection and try again.</source>
-        <translation>Wiki sayfası geçmişi yüklenemiyor. Lütfen bağlantınızı denetleyip yeniden deneyin.</translation>
+        <translation type="unfinished">Wiki sayfası geçmişi yüklenemiyor. Lütfen bağlantınızı denetleyip yeniden deneyin.</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>Error loading wiki history</source>
-        <translation>Wiki geçmişi yüklenirken hata</translation>
+        <translation type="unfinished">Wiki geçmişi yüklenirken hata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki edit history could not be loaded.
 Please try again later.</source>
-        <translation>Wiki düzenleme geçmişi yüklenemedi.
+        <translation type="unfinished">Wiki düzenleme geçmişi yüklenemedi.
 Lütfen daha sonra yeniden deneyin.</translation>
     </message>
     <message>
@@ -28074,37 +28097,37 @@ Lütfen daha sonra yeniden deneyin.</translation>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation>&lt;!-- BİRDEN FAZLA DÜZENLEMEDEN BİRLEŞTİRİLMİŞ İÇERİK --&gt;
+        <translation type="unfinished">&lt;!-- BİRDEN FAZLA DÜZENLEMEDEN BİRLEŞTİRİLMİŞ İÇERİK --&gt;
 
 </translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Unknown date</source>
-        <translation>Bilinmeyen tarih</translation>
+        <translation type="unfinished">Bilinmeyen tarih</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation>&lt;!-- %1 tarafından %2 tarihinde düzenlendi --&gt;
+        <translation type="unfinished">&lt;!-- %1 tarafından %2 tarihinde düzenlendi --&gt;
 </translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Merge Complete</source>
-        <translation>Birleştirme tamamlandı</translation>
+        <translation type="unfinished">Birleştirme tamamlandı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Content from %1 edit(s) has been merged. Review and submit.</source>
-        <translation>%1 düzenlemenin içeriği birleştirildi. Gözden geçirip gönderin.</translation>
+        <translation type="unfinished">%1 düzenlemenin içeriği birleştirildi. Gözden geçirip gönderin.</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+14"/>
         <source>Unknown author</source>
-        <translation>Bilinmeyen yazar</translation>
+        <translation type="unfinished">Bilinmeyen yazar</translation>
     </message>
 </context>
 <context>
@@ -28137,27 +28160,27 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location line="+9"/>
         <source>Moderators</source>
-        <translation>Moderatörler</translation>
+        <translation type="unfinished">Moderatörler</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>List of users who can moderate this wiki</source>
-        <translation>Bu wikiyi yönetebilecek kullanıcıların listesi</translation>
+        <translation type="unfinished">Bu wikiyi yönetebilecek kullanıcıların listesi</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Moderator</source>
-        <translation>Moderatör</translation>
+        <translation type="unfinished">Moderatör</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Moderator</source>
-        <translation>Moderatör ekle</translation>
+        <translation type="unfinished">Moderatör ekle</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -28165,109 +28188,109 @@ Lütfen daha sonra yeniden deneyin.</translation>
         <location line="+8"/>
         <location line="+6"/>
         <source>Remove Moderator</source>
-        <translation>Moderatörü kaldır</translation>
+        <translation type="unfinished">Moderatörü kaldır</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>[Unknown]</source>
-        <translation>[Bilinmiyor]</translation>
+        <translation type="unfinished">[Bilinmiyor]</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>[None]</source>
-        <translation>[Yok]</translation>
+        <translation type="unfinished">[Yok]</translation>
     </message>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation> (Etkin değil)</translation>
+        <translation type="unfinished"> (Etkin değil)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Moderators can be managed after the group is created.</source>
-        <translation>Moderatörler grup oluşturulduktan sonra yönetilebilir.</translation>
+        <translation type="unfinished">Moderatörler grup oluşturulduktan sonra yönetilebilir.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Only group administrators can manage moderators</source>
-        <translation>Yalnızca grup yöneticileri moderatörleri yönetebilir</translation>
+        <translation type="unfinished">Yalnızca grup yöneticileri moderatörleri yönetebilir</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Moderator management is not available</source>
-        <translation>Moderatör yönetimi kullanılamıyor</translation>
+        <translation type="unfinished">Moderatör yönetimi kullanılamıyor</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Select Moderators</source>
-        <translation>Moderatörleri seç</translation>
+        <translation type="unfinished">Moderatörleri seç</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show:</source>
-        <translation>Göster:</translation>
+        <translation type="unfinished">Göster:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>All People</source>
-        <translation>Tüm kişiler</translation>
+        <translation type="unfinished">Tüm kişiler</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Kişilerim</translation>
+        <translation type="unfinished">Kişilerim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Moderators:</source>
-        <translation>Moderatörler:</translation>
+        <translation type="unfinished">Moderatörler:</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Add Moderators</source>
-        <translation>Moderatör ekle</translation>
+        <translation type="unfinished">Moderatör ekle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No new moderators selected.</source>
-        <translation>Yeni moderatör seçilmedi.</translation>
+        <translation type="unfinished">Yeni moderatör seçilmedi.</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+58"/>
         <source>Error</source>
-        <translation>Hata</translation>
+        <translation type="unfinished">Hata</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>Failed to submit moderator add requests.</source>
-        <translation>Moderatör ekleme istekleri gönderilemedi.</translation>
+        <translation type="unfinished">Moderatör ekleme istekleri gönderilemedi.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning</source>
-        <translation>Uyarı</translation>
+        <translation type="unfinished">Uyarı</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Some moderator requests could not be submitted.</source>
-        <translation>Bazı moderatör istekleri gönderilemedi.</translation>
+        <translation type="unfinished">Bazı moderatör istekleri gönderilemedi.</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+8"/>
         <source>Please select a moderator to remove.</source>
-        <translation>Lütfen kaldırılacak bir moderatör seçin.</translation>
+        <translation type="unfinished">Lütfen kaldırılacak bir moderatör seçin.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Are you sure you want to remove this moderator?</source>
-        <translation>Bu moderatörü kaldırmak istediğinizden emin misiniz?</translation>
+        <translation type="unfinished">Bu moderatörü kaldırmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Failed to submit moderator remove request.</source>
-        <translation>Moderatör kaldırma isteği gönderilemedi.</translation>
+        <translation type="unfinished">Moderatör kaldırma isteği gönderilemedi.</translation>
     </message>
     <message>
         <location line="-476"/>
@@ -28285,7 +28308,7 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -28293,22 +28316,22 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.ui" line="+65"/>
         <source>Create Account</source>
-        <translation>Hesap oluştur</translation>
+        <translation type="unfinished">Hesap oluştur</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Post Pulse</source>
-        <translation>Pulse gönder</translation>
+        <translation type="unfinished">Pulse gönder</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Home</source>
-        <translation>Ana Sayfa</translation>
+        <translation type="unfinished">Ana Sayfa</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation>Ayarlar</translation>
+        <translation type="unfinished">Ayarlar</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -28318,62 +28341,62 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location line="+15"/>
         <source>Others</source>
-        <translation>Diğerleri</translation>
+        <translation type="unfinished">Diğerleri</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Search...</source>
-        <translation>Ara...</translation>
+        <translation type="unfinished">Ara...</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Who to Follow</source>
-        <translation>Kimi takip etmeli</translation>
+        <translation type="unfinished">Kimi takip etmeli</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>HomePage</source>
-        <translation>Ana sayfa</translation>
+        <translation type="unfinished">Ana sayfa</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="unfinished">&lt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Most Recent</source>
-        <translation>En yeni</translation>
+        <translation type="unfinished">En yeni</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation>Gönderileri göster: </translation>
+        <translation type="unfinished">Gönderileri göster: </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation> Tüm zamanlar</translation>
+        <translation type="unfinished"> Tüm zamanlar</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 24 hours</source>
-        <translation>Son 24 saat</translation>
+        <translation type="unfinished">Son 24 saat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 7 days</source>
-        <translation>Son 7 gün</translation>
+        <translation type="unfinished">Son 7 gün</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 30 days</source>
-        <translation>Son 30 gün</translation>
+        <translation type="unfinished">Son 30 gün</translation>
     </message>
     <message>
         <location line="-227"/>
@@ -28388,59 +28411,59 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.cpp" line="+98"/>
         <source>Sort by Ascending</source>
-        <translation>Artan sırada sırala</translation>
+        <translation type="unfinished">Artan sırada sırala</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sort by Name</source>
-        <translation>Ada Göre Sırala</translation>
+        <translation type="unfinished">Ada Göre Sırala</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Sort by Activity</source>
-        <translation>Etkinliğe göre sırala</translation>
+        <translation type="unfinished">Etkinliğe göre sırala</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide inactive (&gt;30d)</source>
-        <translation>Etkin olmayanları gizle (&gt;30 gün)</translation>
+        <translation type="unfinished">Etkin olmayanları gizle (&gt;30 gün)</translation>
     </message>
     <message>
         <location line="+312"/>
         <location line="+94"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="-94"/>
         <location line="+94"/>
         <source>Please create or choose Wire Groupd first</source>
-        <translation>Lütfen önce bir Wire grubu oluşturun ya da seçin</translation>
+        <translation type="unfinished">Lütfen önce bir Wire grubu oluşturun ya da seçin</translation>
     </message>
     <message>
         <location line="+908"/>
         <source>All (%1)</source>
-        <translation>Tümü (%1)</translation>
+        <translation type="unfinished">Tümü (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Yourself (%1)</source>
-        <translation>Siz (%1)</translation>
+        <translation type="unfinished">Siz (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Following (%1)</source>
-        <translation>Takip edilenler (%1)</translation>
+        <translation type="unfinished">Takip edilenler (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Others (%1)</source>
-        <translation>Diğerleri (%1)</translation>
+        <translation type="unfinished">Diğerleri (%1)</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireDialog.h" line="+84"/>
         <source>The Wire</source>
-        <translation>The Wire</translation>
+        <translation type="unfinished">The Wire</translation>
     </message>
 </context>
 <context>
@@ -28448,37 +28471,37 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupDialog.cpp" line="+78"/>
         <source>Create New Wire</source>
-        <translation>Yeni Wire oluştur</translation>
+        <translation type="unfinished">Yeni Wire oluştur</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Oluştur</translation>
+        <translation type="unfinished">Oluştur</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Wire</source>
-        <translation>Wire&apos;ı düzenle</translation>
+        <translation type="unfinished">Wire&apos;ı düzenle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Wire</source>
-        <translation>Wire&apos;ı güncelle</translation>
+        <translation type="unfinished">Wire&apos;ı güncelle</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Wire Admins</source>
-        <translation>Wire yöneticileri ekle</translation>
+        <translation type="unfinished">Wire yöneticileri ekle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Wire Admins</source>
-        <translation>Wire yöneticilerini seç</translation>
+        <translation type="unfinished">Wire yöneticilerini seç</translation>
     </message>
 </context>
 <context>
@@ -28486,44 +28509,44 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+36"/>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+71"/>
         <location line="+7"/>
         <source>MastHead background Image</source>
-        <translation>Başlık arka plan görseli</translation>
+        <translation type="unfinished">Başlık arka plan görseli</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Select Image</source>
-        <translation>Görsel seç</translation>
+        <translation type="unfinished">Görsel seç</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Tagline:</source>
-        <translation>Slogan:</translation>
+        <translation type="unfinished">Slogan:</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Remove</source>
-        <translation>Kaldır</translation>
+        <translation type="unfinished">Kaldır</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Location:</source>
-        <translation>Konum:</translation>
+        <translation type="unfinished">Konum:</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="-34"/>
         <source>Load Masthead</source>
-        <translation>Başlık görselini yükle</translation>
+        <translation type="unfinished">Başlık görselini yükle</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Use the mouse to zoom and adjust the image for your background.</source>
-        <translation>Görseli arka planınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın.</translation>
+        <translation type="unfinished">Görseli arka planınıza göre yakınlaştırmak ve ayarlamak için fareyi kullanın.</translation>
     </message>
 </context>
 <context>
@@ -28531,83 +28554,83 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.ui" line="+14"/>
         <source>Form</source>
-        <translation>Form</translation>
+        <translation type="unfinished">Form</translation>
     </message>
     <message>
         <location line="+53"/>
         <location line="+65"/>
         <source>Avatar</source>
-        <translation>Avatar</translation>
+        <translation type="unfinished">Avatar</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>WireGroupName</source>
-        <translation>WireGroupName</translation>
+        <translation type="unfinished">WireGroupName</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Type</source>
-        <translation>Tür</translation>
+        <translation type="unfinished">Tür</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation> GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mark all as read all</source>
-        <translation>Tümünü okundu olarak işaretle</translation>
+        <translation type="unfinished">Tümünü okundu olarak işaretle</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sub/Un</source>
-        <translation>Abone/Ayrıl</translation>
+        <translation type="unfinished">Abone/Ayrıl</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Edit Profile</source>
-        <translation>Profili düzenle</translation>
+        <translation type="unfinished">Profili düzenle</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation>Kendi</translation>
+        <translation type="unfinished">Kendi</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>N/A</source>
-        <translation>Kullanılamıyor</translation>
+        <translation type="unfinished">Kullanılamıyor</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Following</source>
-        <translation>Takip edilen</translation>
+        <translation type="unfinished">Takip edilen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unfollow</source>
-        <translation>Takibi bırak</translation>
+        <translation type="unfinished">Takibi bırak</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Other</source>
-        <translation>Diğer</translation>
+        <translation type="unfinished">Diğer</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Follow</source>
-        <translation>Takip et</translation>
+        <translation type="unfinished">Takip et</translation>
     </message>
 </context>
 <context>
@@ -28615,73 +28638,73 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/feeds/WireNotifyGroupItem.ui" line="+225"/>
         <source>Last activity</source>
-        <translation>Son etkinlik</translation>
+        <translation type="unfinished">Son etkinlik</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kullanıcıyı takip et&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kullanıcıyı takip et&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Follow</source>
-        <translation>Takip et</translation>
+        <translation type="unfinished">Takip et</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+258"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Wire Description</source>
-        <translation>Wire açıklaması</translation>
+        <translation type="unfinished">Wire açıklaması</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-167"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Now Following</source>
-        <translation>Artık takip ediliyor</translation>
+        <translation type="unfinished">Artık takip ediliyor</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire Updated</source>
-        <translation>Wire güncellendi</translation>
+        <translation type="unfinished">Wire güncellendi</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>New Wire</source>
-        <translation>Yeni Wire</translation>
+        <translation type="unfinished">Yeni Wire</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
 </context>
 <context>
@@ -28691,103 +28714,103 @@ Lütfen daha sonra yeniden deneyin.</translation>
         <location line="+37"/>
         <location line="+74"/>
         <source>TextLabel</source>
-        <translation>Metin Etiketi</translation>
+        <translation type="unfinished">Metin Etiketi</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>New</source>
-        <translation>Yeni</translation>
+        <translation type="unfinished">Yeni</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Toggle Message Read Status</source>
-        <translation>İleti Okundu Durumunu Değiştir</translation>
+        <translation type="unfinished">İleti Okundu Durumunu Değiştir</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Unsubscribe From Wire</source>
-        <translation>Wire aboneliğinden ayrıl</translation>
+        <translation type="unfinished">Wire aboneliğinden ayrıl</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Abonelikten Ayrıl</translation>
+        <translation type="unfinished">Abonelikten Ayrıl</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare bağlantısını kopyala</translation>
+        <translation type="unfinished">RetroShare bağlantısını kopyala</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+338"/>
         <source>Expand</source>
-        <translation>Genişlet</translation>
+        <translation type="unfinished">Genişlet</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Set as read and remove item</source>
-        <translation>Okundu olarak işaretle ve ögeyi kaldır</translation>
+        <translation type="unfinished">Okundu olarak işaretle ve ögeyi kaldır</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Ögeyi kaldır</translation>
+        <translation type="unfinished">Ögeyi kaldır</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-207"/>
         <source>Loading...</source>
-        <translation>Yükleniyor...</translation>
+        <translation type="unfinished">Yükleniyor...</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>New Pulse</source>
-        <translation>Yeni pulse</translation>
+        <translation type="unfinished">Yeni pulse</translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+130"/>
         <source>Hide</source>
-        <translation>Gizle</translation>
+        <translation type="unfinished">Gizle</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Like</source>
-        <translation>Beğen</translation>
+        <translation type="unfinished">Beğen</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Republish</source>
-        <translation>Yeniden Yayınla</translation>
+        <translation type="unfinished">Yeniden Yayınla</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reply</source>
-        <translation>Yanıtla</translation>
+        <translation type="unfinished">Yanıtla</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pulse</source>
-        <translation>Pulse</translation>
+        <translation type="unfinished">Pulse</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>New Like</source>
-        <translation>Yeni beğeni</translation>
+        <translation type="unfinished">Yeni beğeni</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Republish</source>
-        <translation>Yeni yeniden yayın</translation>
+        <translation type="unfinished">Yeni yeniden yayın</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Reply</source>
-        <translation>Yeni yanıt</translation>
+        <translation type="unfinished">Yeni yanıt</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire Feed</source>
-        <translation>Wire akışı</translation>
+        <translation type="unfinished">Wire akışı</translation>
     </message>
 </context>
 <context>
@@ -28795,7 +28818,7 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"/>
         <source>Wire Post</source>
-        <translation>Wire gönderisi</translation>
+        <translation type="unfinished">Wire gönderisi</translation>
     </message>
 </context>
 <context>
@@ -28841,7 +28864,7 @@ Lütfen daha sonra yeniden deneyin.</translation>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation> PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28910,7 +28933,7 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location line="+23"/>
         <source>Pictures (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</source>
-        <translation>Görseller (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
+        <translation type="unfinished">Görseller (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
     </message>
 </context>
 <context>
@@ -28918,82 +28941,82 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation> Bu profil tarafından imzalanmış bağlantıları kabul ediyor musunuz?</translation>
+        <translation type="unfinished"> Bu profil tarafından imzalanmış bağlantıları kabul ediyor musunuz?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Name of the profile</source>
-        <translation>Profilin adı</translation>
+        <translation type="unfinished">Profilin adı</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation>Bu sütun belirttiğiniz güven düzeyini ve profilin PGP anahtarını imzalayıp imzalamadığınızı gösterir</translation>
+        <translation type="unfinished">Bu sütun belirttiğiniz güven düzeyini ve profilin PGP anahtarını imzalayıp imzalamadığınızı gösterir</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Did that peer sign your own profile PGP key</source>
-        <translation>Bu eş kendi profilinizin PGP anahtarını imzaladı mı</translation>
+        <translation type="unfinished">Bu eş kendi profilinizin PGP anahtarını imzaladı mı</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PGP Key Id of that profile</source>
-        <translation>Bu profilin PGP anahtar kimliği</translation>
+        <translation type="unfinished">Bu profilin PGP anahtar kimliği</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last time this key was used (received time, or to check connection)</source>
-        <translation>Bu anahtarın son kullanılma zamanı (alınma zamanı ya da bağlantı denetimi)</translation>
+        <translation type="unfinished">Bu anahtarın son kullanılma zamanı (alınma zamanı ya da bağlantı denetimi)</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Connections</source>
-        <translation>Bağlantılar</translation>
+        <translation type="unfinished">Bağlantılar</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Trust level</source>
-        <translation>Güven düzeyi</translation>
+        <translation type="unfinished">Güven düzeyi</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Has signed your key?</source>
-        <translation>Anahtarınızı imzaladı mı?</translation>
+        <translation type="unfinished">Anahtarınızı imzaladı mı?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Id</source>
-        <translation>Kimlik</translation>
+        <translation type="unfinished">Kimlik</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last used</source>
-        <translation>Son kullanım</translation>
+        <translation type="unfinished">Son kullanım</translation>
     </message>
     <message>
         <location line="+111"/>
         <source>Personal signature</source>
-        <translation>Kişisel imza</translation>
+        <translation type="unfinished">Kişisel imza</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Marginally trusted peer</source>
-        <translation>Kısmen güvenilen eş</translation>
+        <translation type="unfinished">Kısmen güvenilen eş</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Fully trusted peer</source>
-        <translation>Tamamen güvenilen eş</translation>
+        <translation type="unfinished">Tamamen güvenilen eş</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Untrusted peer</source>
-        <translation>Güvenilmeyen eş</translation>
+        <translation type="unfinished">Güvenilmeyen eş</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -29008,43 +29031,43 @@ Lütfen daha sonra yeniden deneyin.</translation>
     <message>
         <location line="+10"/>
         <source>Last hour</source>
-        <translation>Son bir saat</translation>
+        <translation type="unfinished">Son bir saat</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Today</source>
-        <translation>Bugün</translation>
+        <translation type="unfinished">Bugün</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Never</source>
-        <translation>Hiçbir zaman</translation>
+        <translation type="unfinished">Hiçbir zaman</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 days ago</source>
-        <translation>%1 gün önce</translation>
+        <translation type="unfinished">%1 gün önce</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Accepted</source>
-        <translation>Onaylanmış</translation>
+        <translation type="unfinished">Onaylanmış</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Denied</source>
-        <translation>Reddedildi</translation>
+        <translation type="unfinished">Reddedildi</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>PGP key signed by you</source>
-        <translation>Sizin imzaladığınız PGP anahtarı</translation>
+        <translation type="unfinished">Sizin imzaladığınız PGP anahtarı</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation> sizi doğruladı. 
+        <translation type="unfinished"> sizi doğruladı. 
 Bağlanabilmek için sağ tıklayıp &apos;arkadaş ol&apos; seçeneğini seçin.</translation>
     </message>
 </context>
@@ -29053,17 +29076,17 @@ Bağlanabilmek için sağ tıklayıp &apos;arkadaş ol&apos; seçeneğini seçin
     <message>
         <location filename="../gui/settings/PluginsPage.cpp" line="+62"/>
         <source>Plugin disabled. Click the enable button and restart Retroshare</source>
-        <translation>Uygulama eki devre dışı. Etkinleştir düğmesine tıklayıp RetroShare yazılımını yeniden başlatın</translation>
+        <translation type="unfinished">Uygulama eki devre dışı. Etkinleştir düğmesine tıklayıp RetroShare yazılımını yeniden başlatın</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>[disabled]</source>
-        <translation>[Devre Dışı]</translation>
+        <translation type="unfinished">[Devre Dışı]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No API number supplied. Please read plugin development manual.</source>
-        <translation>Herhangi bir API numarası belirtilmemiş. Lütfen uygulama eki geliştirme kılavuzunu okuyun.</translation>
+        <translation type="unfinished">Herhangi bir API numarası belirtilmemiş. Lütfen uygulama eki geliştirme kılavuzunu okuyun.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -29072,37 +29095,37 @@ Bağlanabilmek için sağ tıklayıp &apos;arkadaş ol&apos; seçeneğini seçin
         <location line="+4"/>
         <location line="+4"/>
         <source>[loading problem]</source>
-        <translation>[yükleme sorunu]</translation>
+        <translation type="unfinished">[yükleme sorunu]</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>No SVN number supplied. Please read plugin development manual.</source>
-        <translation>Herhangi bir SVN numarası belirtilmemiş. Lütfen uygulama eki geliştirme kılavuzunu okuyun.</translation>
+        <translation type="unfinished">Herhangi bir SVN numarası belirtilmemiş. Lütfen uygulama eki geliştirme kılavuzunu okuyun.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Loading error.</source>
-        <translation>Yükleme hatası.</translation>
+        <translation type="unfinished">Yükleme hatası.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Missing symbol. Wrong version?</source>
-        <translation>Sembol eksik. Sürüm yanlış olabilir mi?</translation>
+        <translation type="unfinished">Sembol eksik. Sürüm yanlış olabilir mi?</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No plugin object</source>
-        <translation>Herhangi bir uygulama eki nesnesi yok</translation>
+        <translation type="unfinished">Herhangi bir uygulama eki nesnesi yok</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Plugins is loaded.</source>
-        <translation>Uygulama ekleri yüklendi.</translation>
+        <translation type="unfinished">Uygulama ekleri yüklendi.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unknown status.</source>
-        <translation>Durum bilinmiyor.</translation>
+        <translation type="unfinished">Durum bilinmiyor.</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -29110,7 +29133,7 @@ Bağlanabilmek için sağ tıklayıp &apos;arkadaş ol&apos; seçeneğini seçin
 be checked for the hash. However, in normal
 times, checking the hash protects you from
 malicious behavior of crafted plugins.</source>
-        <translation>Uygulama eki geliştirirken bu seçeneği işaretleyin.
+        <translation type="unfinished">Uygulama eki geliştirirken bu seçeneği işaretleyin.
 Böylece karma denetimi yapılmaz. Ancak
 normal zamanlarda karma denetimi sizi
 uygulama eklerinde bulunabilecek zararlı yazılımlardan korur.</translation>
@@ -29118,12 +29141,12 @@ uygulama eklerinde bulunabilecek zararlı yazılımlardan korur.</translation>
     <message>
         <location line="+7"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               &quot;Enable&quot; button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Uygulama&amp;nbsp;Ekleri&lt;/h1&gt;                   &lt;p&gt;Uygulama ekleri aşağıdaki listedeki klasörlerden yüklenir.&lt;/p&gt;                       &lt;p&gt;Güvenlik nedeniyle onaylanmış uygulama ekleri temel RetroShare çalıştırılabilir dosyası ya da uygulama eki kitaplıkları değişene kadar otomatik olarak yüklenir. Bu durumda kullanıcı uygulama eklerini yeniden onaylamalıdır. Bir uygulama ekini el ile etkinleştirmek için &quot;Etkinleştir&quot; düğmesine tıklayıp RetroShare yazılımını yeniden başlatın.&lt;/p&gt;&lt;p&gt;Kendi uygulama eklerinizi geliştirmek isterseniz, geliştirici ekibiyle görüşebilirsiniz. Size seve seve yardımcı olurlar!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Uygulama&amp;nbsp;Ekleri&lt;/h1&gt;                   &lt;p&gt;Uygulama ekleri aşağıdaki listedeki klasörlerden yüklenir.&lt;/p&gt;                       &lt;p&gt;Güvenlik nedeniyle onaylanmış uygulama ekleri temel RetroShare çalıştırılabilir dosyası ya da uygulama eki kitaplıkları değişene kadar otomatik olarak yüklenir. Bu durumda kullanıcı uygulama eklerini yeniden onaylamalıdır. Bir uygulama ekini el ile etkinleştirmek için &quot;Etkinleştir&quot; düğmesine tıklayıp RetroShare yazılımını yeniden başlatın.&lt;/p&gt;&lt;p&gt;Kendi uygulama eklerinizi geliştirmek isterseniz, geliştirici ekibiyle görüşebilirsiniz. Size seve seve yardımcı olurlar!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"/>
         <source>Plugins</source>
-        <translation>Uygulama Ekleri</translation>
+        <translation type="unfinished">Uygulama Ekleri</translation>
     </message>
 </context>
 </TS>
