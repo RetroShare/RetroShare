@@ -2427,7 +2427,7 @@ Double-cliquez sur un salon pour y entrer et discuter.</translation>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation type="unfinished">Diffusion</translation>
+        <translation type="unfinished">Tchat entre amis</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -4572,7 +4572,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation type="unfinished">Publication</translation>
+        <translation type="unfinished">Publier</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4870,7 +4870,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation type="unfinished">Publication</translation>
+        <translation type="unfinished">Publier</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7375,7 +7375,7 @@ Vérifiez aussi vos ports !</translation>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Réseau&lt;/h1&gt;&lt;p&gt;L&apos;onglet Réseau affiche vos nœuds Retroshare amis : les nœuds Retroshare voisins qui sont connectés à vous.&lt;/p&gt;&lt;p&gt;Vous pouvez regrouper des nœuds pour un contrôle plus fin de l&apos;accès aux informations, par exemple pour ne permettre   qu&apos;à certains nœuds de voir certains de vos fichiers.&lt;/p&gt;&lt;p&gt;À droite, vous trouverez 3 onglets utiles :   &lt;ul&gt;    &lt;li&gt;Diffusion envoie des messages à tous les nœuds connectés en une fois&lt;/li&gt;    &lt;li&gt;Le graphe du réseau local montre le réseau autour de vous, d&apos;après les informations de découverte&lt;/li&gt;    &lt;li&gt;Le trousseau contient les clés de nœuds que vous avez collectées, la plupart transmises par vos nœuds amis&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Réseau&lt;/h1&gt;&lt;p&gt;L&apos;onglet Réseau affiche vos nœuds Retroshare amis : les nœuds Retroshare voisins qui sont connectés à vous.&lt;/p&gt;&lt;p&gt;Vous pouvez regrouper des nœuds pour un contrôle plus fin de l&apos;accès aux informations, par exemple pour ne permettre   qu&apos;à certains nœuds de voir certains de vos fichiers.&lt;/p&gt;&lt;p&gt;À droite, vous trouverez 3 onglets utiles :   &lt;ul&gt;    &lt;li&gt;Le tchat entre amis envoie des messages à tous les nœuds connectés en une fois&lt;/li&gt;    &lt;li&gt;Le graphe du réseau local montre le réseau autour de vous, d&apos;après les informations de découverte&lt;/li&gt;    &lt;li&gt;Le trousseau contient les clés de nœuds que vous avez collectées, la plupart transmises par vos nœuds amis&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+131"/>
@@ -8518,7 +8518,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Files can be accessed using anonymous &amp; end-to-end encrypted tunnels</source>
-        <translation type="unfinished">Les fichiers peuvent être accessible anonymement et par des tunnels cryptés bout en bout</translation>
+        <translation type="unfinished">Les fichiers peuvent être accessibles par des tunnels anonymes et chiffrés de bout en bout</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -9675,7 +9675,7 @@ et appuyer sur &quot;Mettre à jour&quot; pour le signer à nouveau dans le nouv
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished"> , que vous avez invité, a rejoint ce cercle que vous administrez.</translation>
+        <translation type="unfinished">, que vous avez invité, a rejoint ce cercle que vous administrez.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9891,7 +9891,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation type="unfinished">Publication</translation>
+        <translation type="unfinished">Publier</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
@@ -15258,7 +15258,7 @@ Voulez-vous enregistrer votre message ?</translation>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation type="unfinished">Aucun message disponible avec l&apos;étiquette %1.</translation>
+        <translation type="unfinished">Aucun message disponible avec le mot clé %1.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16054,7 +16054,7 @@ au moins un contact n&apos;a pas été ajouté à un groupe</translation>
     <message>
         <location line="+11"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Fil d&apos;activité&lt;/h1&gt;&lt;p&gt;Le fil d&apos;activité affiche les derniers événements de votre réseau, triés selon l&apos;heure à laquelle vous les avez reçus.   Il vous donne un résumé de l&apos;activité de vos amis.   Vous pouvez choisir les événements à afficher en cliquant sur &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Les différents événements affichés sont :   &lt;ul&gt;    &lt;li&gt;Les tentatives de connexion (utiles pour devenir ami avec de nouvelles personnes et contrôler qui essaie de vous joindre)&lt;/li&gt;    &lt;li&gt;Les publications des chaînes, forums et tableaux&lt;/li&gt;    &lt;li&gt;Les demandes d&apos;adhésion et invitations aux cercles&lt;/li&gt;    &lt;li&gt;Les nouveaux chaînes, forums et tableaux auxquels vous pouvez vous abonner&lt;/li&gt;    &lt;li&gt;Les commentaires des chaînes et tableaux&lt;/li&gt;    &lt;li&gt;Les nouveaux messages&lt;/li&gt;    &lt;li&gt;Les messages privés de vos amis&lt;/li&gt;    &lt;li&gt;Les nouveaux pulses et mentions du Wire&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Fil d&apos;activité&lt;/h1&gt;&lt;p&gt;Le fil d&apos;activité affiche les derniers événements de votre réseau, triés selon l&apos;heure à laquelle vous les avez reçus.   Il vous donne un résumé de l&apos;activité de vos amis.   Vous pouvez choisir les événements à afficher en cliquant sur &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;Les différents événements affichés sont :   &lt;ul&gt;    &lt;li&gt;Les tentatives de connexion (utiles pour devenir ami avec de nouvelles personnes et contrôler qui essaie de vous joindre)&lt;/li&gt;    &lt;li&gt;Les publications des chaînes, forums et tableaux&lt;/li&gt;    &lt;li&gt;Les demandes d&apos;adhésion et invitations aux cercles&lt;/li&gt;    &lt;li&gt;Les nouveaux forums, chaînes et tableaux auxquels vous pouvez vous abonner&lt;/li&gt;    &lt;li&gt;Les commentaires des chaînes et tableaux&lt;/li&gt;    &lt;li&gt;Les nouveaux messages&lt;/li&gt;    &lt;li&gt;Les messages privés de vos amis&lt;/li&gt;    &lt;li&gt;Les nouveaux pulses et mentions du Wire&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"/>
@@ -17453,7 +17453,7 @@ avant de vouloir le modifier !</translation>
     <message>
         <location line="+7"/>
         <source>Forward</source>
-        <translation type="unfinished">Transférer</translation>
+        <translation type="unfinished">Suivant</translation>
     </message>
 </context>
 <context>
@@ -18068,7 +18068,7 @@ Veuillez utiliser une image animée plus petite ou une image fixe.</translation>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation type="unfinished">Voulez-vous partager l&apos;image originale et y faire un lien ?</translation>
+        <translation type="unfinished">Voulez-vous partager l&apos;image originale et ajouter un lien vers celle-ci ?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -19495,7 +19495,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation type="unfinished">Positive</translation>
+        <translation type="unfinished">Positif</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -19505,7 +19505,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation type="unfinished">Négative</translation>
+        <translation type="unfinished">Négatif</translation>
     </message>
     <message>
         <location line="+35"/>
@@ -19553,7 +19553,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation type="unfinished">Publication</translation>
+        <translation type="unfinished">Publier</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -19861,7 +19861,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation type="unfinished">Emplacement</translation>
+        <translation type="unfinished">Localisation</translation>
     </message>
     <message>
         <location line="-64"/>
@@ -19971,7 +19971,7 @@ et ouvrir Ajouter un ami.</translation>
     <message>
         <location line="+0"/>
         <source>The identity was added to people. You can now chat with it, send messages to it, etc.</source>
-        <translation type="unfinished">L&apos;identité a été ajoutée à Personnes. Vous pouvez maintenant tchatter avec elle, lui envoyer des messages, etc.</translation>
+        <translation type="unfinished">L&apos;identité a été ajoutée à Personnes. Vous pouvez maintenant tchater avec elle, lui envoyer des messages, etc.</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -21045,7 +21045,7 @@ Securité : pas d&apos;IDs anomymes</translation>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation type="unfinished">Tchatter avec ce contact</translation>
+        <translation type="unfinished">Tchater avec ce contact</translation>
     </message>
 </context>
 <context>
@@ -22695,7 +22695,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation type="unfinished">Retroshare a détecté une extension non enregistrée. Cela se produit dans deux cas: &lt;UL&gt; &lt;LI&gt;Votre exécutable Retroshare a changé.&lt;/LI&gt;&lt;LI&gt;L&apos;extension a changé&lt;/LI&gt; &lt;/UL&gt;Cliquez sur Oui pour autoriser cette extension, ou Non pour la refuser. Vous pouvez changer d&apos;avis plus tard dans Options -&gt; Extensions, puis redémarrez.</translation>
+        <translation type="unfinished">Retroshare a détecté une extension non enregistrée. Cela se produit dans deux cas : &lt;UL&gt; &lt;LI&gt;Votre exécutable Retroshare a changé.&lt;/LI&gt;&lt;LI&gt;L&apos;extension a changé&lt;/LI&gt; &lt;/UL&gt;Cliquez sur Oui pour autoriser cette extension, ou Non pour la refuser. Vous pouvez changer d&apos;avis plus tard dans Options -&gt; Extensions, puis redémarrez.</translation>
     </message>
     <message>
         <location line="+182"/>
@@ -22705,7 +22705,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
-        <translation type="unfinished">Notification de décalage horaire. Assurez-vous que votre machine est à l&apos;heure, sinon les salons de tchat ne fonctionneront pas.</translation>
+        <translation type="unfinished">Notification d&apos;un problème de décalage de l&apos;horloge. Assurez-vous que votre machine est à l&apos;heure, sinon les salons de tchat ne fonctionneront pas.</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -22933,7 +22933,7 @@ et appuyez sur &quot;mettre à jour&quot; pour corriger cela.</translation>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation type="unfinished">Étiquettes</translation>
+        <translation type="unfinished">Mots clés</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -22968,7 +22968,7 @@ et appuyez sur &quot;mettre à jour&quot; pour corriger cela.</translation>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation type="unfinished">Cliquez pour trier par étiquettes</translation>
+        <translation type="unfinished">Cliquez pour trier par mots clés</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -26185,7 +26185,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare analyse rapidement les dossiers partagés à la recherche de fichiers nouveaux/supprimés. Pour des raisons d&apos;efficacité, il ne détecte pas les modifications des fichiers existants. Il est toutefois possible de forcer une réanalyse complète de toute l&apos;arborescence, y compris des fichiers éventuellement modifiés, avec le bouton &amp;quot;vérifier les fichiers&amp;quot; de l&apos;onglet Fichiers partagés.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare analyse rapidement les dossiers partagés à la recherche de fichiers nouveaux/supprimés. Pour des raisons d&apos;efficacité, il ne détecte pas les modifications des fichiers existants. Il est toutefois possible de forcer une réanalyse complète de toute l&apos;arborescence, y compris des fichiers éventuellement modifiés, avec le bouton &amp;quot;Vérifier vos fichiers&amp;quot; de l&apos;onglet Fichiers partagés.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26412,7 +26412,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation type="unfinished">Sous Windows, écrire aléatoirement au milieu de gros fichiers vides peut bloquer le logiciel pendant plusieurs secondes. Voulez-vous quand même utiliser cette option (sinon utilisez &quot;progressif&quot;) ?</translation>
+        <translation type="unfinished">Sous Windows, écrire aléatoirement au milieu de gros fichiers vides peut bloquer le logiciel pendant plusieurs secondes. Voulez-vous quand même utiliser cette option (sinon utilisez &quot;Progressive&quot;) ?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26974,7 +26974,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Transfert de fichiers&lt;/h1&gt;&lt;p&gt;Retroshare propose deux façons de transférer des fichiers : les transferts    directs depuis vos amis, et les transferts anonymes distants    via des tunnels. De plus, le transfert de fichiers est multi-source et    permet l&apos;essaimage (vous pouvez être une source pendant le téléchargement)&lt;/p&gt;&lt;p&gt;Vous pouvez partager des fichiers avec l&apos;icône    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   de la barre latérale gauche. Ces fichiers seront listés dans    l&apos;onglet Mes fichiers. Vous pouvez décider pour chaque groupe d&apos;amis   s&apos;ils peuvent ou non voir ces fichiers dans leur onglet Fichiers des amis&lt;/p&gt;&lt;p&gt;L&apos;onglet Recherche affiche les fichiers des listes de vos amis,   ainsi que les fichiers distants accessibles anonymement grâce au    système de tunnels multi-sauts.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Transfert de fichiers&lt;/h1&gt;&lt;p&gt;Retroshare propose deux façons de transférer des fichiers : les transferts    directs depuis vos amis, et les transferts anonymes distants    via des tunnels. De plus, le transfert de fichiers est multi-source et    permet l&apos;essaimage (vous pouvez être une source pendant le téléchargement)&lt;/p&gt;&lt;p&gt;Vous pouvez partager des fichiers avec l&apos;icône    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   de la barre latérale gauche. Ces fichiers seront listés dans    l&apos;onglet Vos fichiers. Vous pouvez décider pour chaque groupe d&apos;amis   s&apos;ils peuvent ou non voir ces fichiers dans leur onglet Fichiers de vos amis&lt;/p&gt;&lt;p&gt;L&apos;onglet Recherche affiche les fichiers des listes de vos amis,   ainsi que les fichiers distants accessibles anonymement grâce au    système de tunnels multi-sauts.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -27307,7 +27307,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>String</source>
-        <translation type="unfinished">Chaîne</translation>
+        <translation type="unfinished">Chaîne de recherche</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -28612,7 +28612,7 @@ Veuillez réessayer plus tard.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation type="unfinished">Propre</translation>
+        <translation type="unfinished">Le vôtre</translation>
     </message>
     <message>
         <location line="+1"/>

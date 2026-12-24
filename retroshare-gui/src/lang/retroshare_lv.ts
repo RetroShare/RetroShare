@@ -15591,11 +15591,11 @@ Do you want to delete them permanently ?
 
 Notes: Your old keyring will be backed up.
     The removal may fail when running multiple Retroshare instances on the same machine.</source>
-        <translation type="unfinished">Tālāk atlasītās atslēgas nav izmantotas pēdējo 3&#xa0;mēnešu laikā. 
-Vai vēlaties tos neatgriezeniski dzēst? 
+        <translation type="unfinished">Tālāk atlasītās atslēgas nav izmantotas pēdējo 3 mēnešu laikā. 
+Vai vēlaties tās neatgriezeniski dzēst? 
 
-Piezīmes. Jūsu vecais atslēgu piekariņš tiks dublēts.
-    Izņemšana var neizdoties, ja vienā datorā tiek darbināti vairāki Retroshare gadījumi.</translation>
+Piezīmes. Jūsu vecais atslēgu saišķis tiks dublēts.
+    Izņemšana var neizdoties, ja vienā datorā darbojas vairākas Retroshare instances.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -23597,7 +23597,7 @@ un nospiediet &quot;atjaunināt&quot;, lai to labotu.</translation>
     <message>
         <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
-        <translation type="unfinished">Sertifikātā ir nepareizs paraksts!! Šis vienaudzis nav tas, par ko viņš apgalvo.</translation>
+        <translation type="unfinished">Sertifikātā ir nepareizs paraksts!! Šis partneris nav tas, par ko uzdodas.</translation>
     </message>
     <message>
         <location line="+34"/>

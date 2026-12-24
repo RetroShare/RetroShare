@@ -10465,7 +10465,7 @@ sular féidir leat trácht a dhéanamh</translation>
     <message>
         <location line="+65"/>
         <source>Anonymous/unknown posts forwarded if reputation is positive</source>
-        <translation type="unfinished">Poist anaithnid/anaithnid curtha ar aghaidh má tá clú dearfach</translation>
+        <translation type="unfinished">Poist gan ainm/anaithnid curtha ar aghaidh má tá clú dearfach</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -12510,7 +12510,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Céannachtaí&lt;/h1&gt;&lt;p&gt;Sa chluaisín seo is féidir leat &lt;b&gt;céannachtaí bréag-anaithnide&lt;/b&gt; agus &lt;b&gt;ciorcail&lt;/b&gt; a chruthú/a chur in eagar.&lt;/p&gt;&lt;p&gt;Úsáidtear &lt;b&gt;céannachtaí&lt;/b&gt; chun do shonraí a aithint go slán: teachtaireachtaí a shíniú i seomraí comhrá, postálacha fóraim agus cainéil,   aiseolas a fháil trí chóras ríomhphoist ionsuite Retroshare, tráchtanna a phostáil   faoi phostálacha cainéil, comhrá a dhéanamh trí thollláin slána, srl.&lt;/p&gt;&lt;p&gt;Is féidir céannachtaí a bheith &lt;b&gt;sínithe&lt;/b&gt; ag teastas do nóid Retroshare más mian leat.   Tá sé níos éasca muinín a bheith agat as céannachtaí sínithe ach is furasta iad a nascadh le seoladh IP do nóid.&lt;/p&gt;&lt;p&gt;Ligeann &lt;b&gt;céannachtaí anaithnide&lt;/b&gt; duit idirghníomhú go hanaithnid le húsáideoirí eile. Ní féidir iad a   bhréagnú, ach ní féidir le duine ar bith a chruthú cé leis céannacht áirithe i ndáiríre.&lt;/p&gt;&lt;p&gt;Is grúpaí céannachtaí (anaithnid nó sínithe) iad &lt;b&gt;ciorcail&lt;/b&gt;, a roinntear i gcéin thar an líonra. Is féidir iad a   úsáid chun infheictheacht fóram, cainéal, srl. a theorannú. &lt;/p&gt;&lt;p&gt;Is féidir &lt;b&gt;ciorcal&lt;/b&gt; a theorannú do chiorcal eile, rud a theorannaíonn a infheictheacht do bhaill an chiorcail sin,   nó fiú a bheith féinteoranta, rud a chiallaíonn nach bhfuil sé le feiceáil ach ag baill a fuair cuireadh.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Céannachtaí&lt;/h1&gt;&lt;p&gt;Sa chluaisín seo is féidir leat &lt;b&gt;céannachtaí bréag-anaithnide&lt;/b&gt; agus &lt;b&gt;ciorcail&lt;/b&gt; a chruthú/a chur in eagar.&lt;/p&gt;&lt;p&gt;Úsáidtear &lt;b&gt;céannachtaí&lt;/b&gt; chun do shonraí a aithint go slán: teachtaireachtaí a shíniú i seomraí comhrá, postálacha fóraim agus cainéil,   aiseolas a fháil trí chóras ríomhphoist ionsuite Retroshare, tráchtanna a phostáil   faoi phostálacha cainéil, comhrá a dhéanamh trí tholláin slána, srl.&lt;/p&gt;&lt;p&gt;Is féidir céannachtaí a bheith &lt;b&gt;sínithe&lt;/b&gt; ag teastas do nóid Retroshare más mian leat.   Tá sé níos éasca muinín a bheith agat as céannachtaí sínithe ach is furasta iad a nascadh le seoladh IP do nóid.&lt;/p&gt;&lt;p&gt;Ligeann &lt;b&gt;céannachtaí anaithnide&lt;/b&gt; duit idirghníomhú go hanaithnid le húsáideoirí eile. Ní féidir iad a   bhrionnú, ach ní féidir le duine ar bith a chruthú cé leis céannacht áirithe i ndáiríre.&lt;/p&gt;&lt;p&gt;Is grúpaí céannachtaí (anaithnid nó sínithe) iad &lt;b&gt;ciorcail&lt;/b&gt;, a roinntear i gcéin thar an líonra. Is féidir iad a   úsáid chun infheictheacht fóram, cainéal, srl. a theorannú. &lt;/p&gt;&lt;p&gt;Is féidir &lt;b&gt;ciorcal&lt;/b&gt; a theorannú do chiorcal eile, rud a theorannaíonn a infheictheacht do bhaill an chiorcail sin,   nó fiú a bheith féinteoranta, rud a chiallaíonn nach bhfuil sé le feiceáil ach ag baill a fuair cuireadh.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+298"/>
@@ -15595,7 +15595,7 @@ Notes: Your old keyring will be backed up.
 Ar mhaith leat iad a scriosadh go buan ? 
 
 Nótaí: Déanfar cúltaca de do sheanfháinne eochracha.
-    Seans go dteipfidh ar an mbaint nuair a bhíonn roinnt cásanna Retroshare á rith ar an meaisín céanna.</translation>
+    Seans go dteipfidh ar an mbaint nuair a bhíonn roinnt ásc Retroshare á rith ar an meaisín céanna.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -16336,7 +16336,7 @@ níor cuireadh piaraí amháin ar a laghad le grúpa</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Rabhadh: Díchumasaíonn an mód oibriúcháin seo an tseirbhís tollánaithe. Ciallaíonn sé seo gur féidir leat comhrá i gcéin a úsáid ach ní féidir leat comhaid a íoslódáil go hanaithnid agus beidh an tseirbhís ríomhphoist níos moille.&lt;/p&gt;&lt;p&gt;Sábhálfar an staid seo tar éis atosú, mar sin ná déan dearmad gur athraigh tú é!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Rabhadh: Díchumasaíonn an mód oibriúcháin seo an tseirbhís tollánaithe. Ciallaíonn sé seo nach féidir leat comhrá i gcéin a úsáid ná comhaid a íoslódáil go hanaithnid agus beidh an tseirbhís ríomhphoist níos moille.&lt;/p&gt;&lt;p&gt;Sábhálfar an staid seo tar éis atosú, mar sin ná déan dearmad gur athraigh tú é!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -16383,7 +16383,7 @@ níor cuireadh piaraí amháin ar a laghad le grúpa</translation>
     <message>
         <location line="-10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you&apos;re dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Is tréith de chuid na heochrach PGP é méarlorg na heochrach PGP, nach féidir a bhréagnú, de réir dealraimh. Chun a chinntiú go bhfuil an eochair cheart agat, déan comparáid idir na méarloirg.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Is tréith de chuid na heochrach PGP é méarlorg na heochrach PGP, nach féidir a bhrionnú, de réir dealraimh. Chun a chinntiú go bhfuil an eochair cheart agat, déan comparáid idir na méarloirg.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -26073,7 +26073,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+6"/>
         <source>Check that Tor is accessible in your executable path</source>
-        <translation type="unfinished">Cinntigh go bhfuil rochtain ag Tor ar do chosán inrite</translation>
+        <translation type="unfinished">Cinntigh go bhfuil Tor le fáil i do chosán inrite</translation>
     </message>
     <message>
         <location line="+18"/>

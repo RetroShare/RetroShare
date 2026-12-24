@@ -3757,7 +3757,7 @@ even if you don&apos;t make friends.</source>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation type="unfinished">فشل التوقيع. قم بإلغاء تحديد مربع التوقيع الرئيسي إذا كنت تريد تكوين صداقات دون التوقيع على شهادة الأصدقاء</translation>
+        <translation type="unfinished">فشل التوقيع. قم بإلغاء تحديد مربع توقيع المفتاح إذا كنت تريد تكوين صداقات دون التوقيع على شهادة الأصدقاء</translation>
     </message>
     <message>
         <location line="+17"/>

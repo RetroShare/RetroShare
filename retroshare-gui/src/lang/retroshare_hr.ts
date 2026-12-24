@@ -16336,7 +16336,7 @@ barem jedan partner nije dodan u grupu</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Upozorenje: ovaj način rada onemogućuje uslugu tuneliranja. To znači da udaljeni razgovor možete koristiti, ali datoteke ne možete preuzimati anonimno, a usluga pošte bit će sporija.&lt;/p&gt;&lt;p&gt;Ovo će stanje biti spremljeno nakon ponovnog pokretanja, stoga ne zaboravite da ste ga promijenili!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Upozorenje: ovaj način rada onemogućuje uslugu tuneliranja. To znači da ne možete koristiti udaljeni razgovor ni anonimno preuzimati datoteke, a usluga pošte bit će sporija.&lt;/p&gt;&lt;p&gt;Ovo će stanje biti spremljeno nakon ponovnog pokretanja, stoga ne zaboravite da ste ga promijenili!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -24401,7 +24401,7 @@ Ako imate problema s povezivanjem preko Tora, provjerite i zapisnike Tora.</tran
     <message>
         <location line="+25"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ova lampica postaje zelena samo ako pokrenete aktivni test pomoću gornjeg gumba. &lt;/p&gt;&lt;p&gt;Kada se to dogodi, znači da je vaš skriveni čvor dostupan s bilo kojeg mjesta putem mreže Tor (odnosno I2P) &lt;/p&gt;&lt;p&gt;. Čestitamo!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ova lampica postaje zelena samo ako pokrenete aktivni test pomoću gornjeg gumba. &lt;/p&gt;&lt;p&gt;Kada se to dogodi, znači da je vaš skriveni čvor dostupan s bilo kojeg mjesta putem mreže Tor (odnosno I2P). &lt;/p&gt;&lt;p&gt;Čestitamo!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26714,7 +26714,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+301"/>
         <source>Anonymous end-to-end encrypted tunnel 0x</source>
-        <translation type="unfinished">Anonimni sveobuhvatno šifrirani tunel 0x</translation>
+        <translation type="unfinished">Anonimni šifriran s kraja na kraj tunel 0x</translation>
     </message>
     <message>
         <location line="+1"/>
