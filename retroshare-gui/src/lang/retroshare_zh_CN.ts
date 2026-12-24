@@ -7,12 +7,12 @@
         <location filename="../gui/AboutWidget.cpp" line="+231"/>
         <location line="+2"/>
         <source>RetroShare version</source>
-        <translation>RetroShare 版本</translation>
+        <translation type="unfinished">RetroShare 版本</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>libretroshare version</source>
-        <translation>libretroshare 版本</translation>
+        <translation type="unfinished">libretroshare 版本</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -224,57 +224,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Quality:</source>
-        <translation>质量:</translation>
+        <translation type="unfinished">质量:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation>仅嵌入 (&lt;50Kb)</translation>
+        <translation type="unfinished">仅嵌入 (&lt;50Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Share Original Images</source>
-        <translation>分享原始图片</translation>
+        <translation type="unfinished">分享原始图片</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Copy Original Images (extra disk space)</source>
-        <translation>复制原始图片 (占用额外磁盘空间)</translation>
+        <translation type="unfinished">复制原始图片 (占用额外磁盘空间)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation>调整图片大小 (&lt; 200Kb)</translation>
+        <translation type="unfinished">调整图片大小 (&lt; 200Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation>调整图片大小 (&lt; 1Mb)</translation>
+        <translation type="unfinished">调整图片大小 (&lt; 1Mb)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Caption:</source>
-        <translation>标题:</translation>
+        <translation type="unfinished">标题:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Photographer:</source>
-        <translation>拍照人:</translation>
+        <translation type="unfinished">拍照人:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Where:</source>
-        <translation>地点:</translation>
+        <translation type="unfinished">地点:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>When:</source>
-        <translation>时间:</translation>
+        <translation type="unfinished">时间:</translation>
     </message>
 </context>
 <context>
@@ -282,37 +282,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumGroupDialog.cpp" line="+81"/>
         <source>Create New Album</source>
-        <translation>创建新相册</translation>
+        <translation type="unfinished">创建新相册</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>创建</translation>
+        <translation type="unfinished">创建</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Album</source>
-        <translation>相册</translation>
+        <translation type="unfinished">相册</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit ALbum</source>
-        <translation>编辑相册</translation>
+        <translation type="unfinished">编辑相册</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Album</source>
-        <translation>更新相册</translation>
+        <translation type="unfinished">更新相册</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Album Admins</source>
-        <translation>添加相册管理员</translation>
+        <translation type="unfinished">添加相册管理员</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Album Admins</source>
-        <translation>选择相册管理员</translation>
+        <translation type="unfinished">选择相册管理员</translation>
     </message>
 </context>
 <context>
@@ -376,12 +376,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Date Format</source>
-        <translation>日期格式</translation>
+        <translation type="unfinished">日期格式</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose the date display format</source>
-        <translation>选择日期显示格式</translation>
+        <translation type="unfinished">选择日期显示格式</translation>
     </message>
     <message>
         <location line="+385"/>
@@ -461,12 +461,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Fonts</source>
-        <translation>字体</translation>
+        <translation type="unfinished">字体</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation>最小字体大小 </translation>
+        <translation type="unfinished">最小字体大小 </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -566,17 +566,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/AppearancePage.cpp" line="+100"/>
         <source>System Default</source>
-        <translation>系统默认</translation>
+        <translation type="unfinished">系统默认</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ISO 8601</source>
-        <translation>ISO 8601</translation>
+        <translation type="unfinished">ISO 8601</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Text</source>
-        <translation>文本</translation>
+        <translation type="unfinished">文本</translation>
     </message>
 </context>
 <context>
@@ -620,12 +620,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/AspectRatioPixmapLabel.cpp" line="+78"/>
         <source>Save image</source>
-        <translation>保存图像</translation>
+        <translation type="unfinished">保存图像</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy image</source>
-        <translation>复制图像</translation>
+        <translation type="unfinished">复制图像</translation>
     </message>
 </context>
 <context>
@@ -656,7 +656,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+52"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -666,7 +666,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Browse...</source>
-        <translation>浏览...</translation>
+        <translation type="unfinished">浏览...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -681,17 +681,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+25"/>
         <source>Import image</source>
-        <translation>导入图片</translation>
+        <translation type="unfinished">导入图片</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>图片文件 (*.jpg *.png);;所有文件 (*)</translation>
+        <translation type="unfinished">图片文件 (*.jpg *.png);;所有文件 (*)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use the mouse to zoom and adjust the image for your avatar.</source>
-        <translation>使用鼠标缩放和调整头像图片。</translation>
+        <translation type="unfinished">使用鼠标缩放和调整头像图片。</translation>
     </message>
 </context>
 <context>
@@ -728,22 +728,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+47"/>
         <source>PushButton</source>
-        <translation>PushButton</translation>
+        <translation type="unfinished">PushButton</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Up</source>
-        <translation>上传</translation>
+        <translation type="unfinished">上传</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Down</source>
-        <translation>下载</translation>
+        <translation type="unfinished">下载</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Clears the graph</source>
-        <translation>清除图表</translation>
+        <translation type="unfinished">清除图表</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -753,7 +753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -826,32 +826,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;协作文件控制&lt;/span&gt;：下面的列表包含您选择在&lt;span style=&quot; font-weight:600;&quot;&gt;本地&lt;/span&gt;网络中屏蔽的文件：您不会向好友转发这些文件的搜索结果或数据。此列表会安全地分享给您的好友，除非他们取消勾选 &amp;quot;信任我的好友屏蔽不需要的内容&amp;quot; 选项。除非同一网络中有相当比例的用户决定屏蔽某个文件，否则此功能无法在全局范围内隐藏该文件。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;协作文件控制&lt;/span&gt;：下面的列表包含您选择在&lt;span style=&quot; font-weight:600;&quot;&gt;本地&lt;/span&gt;网络中屏蔽的文件：您不会向好友转发这些文件的搜索结果或数据。此列表会安全地分享给您的好友，除非他们取消勾选 &amp;quot;信任我的好友屏蔽不需要的内容&amp;quot; 选项。除非同一网络中有相当比例的用户决定屏蔽某个文件，否则此功能无法在全局范围内隐藏该文件。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filename</source>
-        <translation>文件名</translation>
+        <translation type="unfinished">文件名</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>散列值</translation>
+        <translation type="unfinished">散列值</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Size</source>
-        <translation>大小</translation>
+        <translation type="unfinished">大小</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Banned since...</source>
-        <translation>屏蔽时间...</translation>
+        <translation type="unfinished">屏蔽时间...</translation>
     </message>
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+65"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
 </context>
 <context>
@@ -859,42 +859,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+69"/>
         <source>Comment</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>1 comment</source>
-        <translation>1 条评论</translation>
+        <translation type="unfinished">1 条评论</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 comments</source>
-        <translation>%1 条评论</translation>
+        <translation type="unfinished">%1 条评论</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No comments yet. Click to add one.</source>
-        <translation>暂无评论。点击添加一条。</translation>
+        <translation type="unfinished">暂无评论。点击添加一条。</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Loading</source>
-        <translation>正在载入</translation>
+        <translation type="unfinished">正在载入</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>ago</source>
-        <translation>前</translation>
+        <translation type="unfinished">前</translation>
     </message>
 </context>
 <context>
@@ -902,57 +902,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_card.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Posted by</source>
-        <translation>发布者</translation>
+        <translation type="unfinished">发布者</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
 </context>
 <context>
@@ -960,67 +960,67 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_compact.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Click to view picture</source>
-        <translation>点击查看图片</translation>
+        <translation type="unfinished">点击查看图片</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PictureLabel_compact</source>
-        <translation>PictureLabel_compact</translation>
+        <translation type="unfinished">PictureLabel_compact</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Posted by</source>
-        <translation>发布者</translation>
+        <translation type="unfinished">发布者</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
 </context>
 <context>
@@ -1028,78 +1028,78 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.ui" line="+67"/>
         <source>I like this</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>头像</translation>
+        <translation type="unfinished">头像</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>新评论</translation>
+        <translation type="unfinished">新评论</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+575"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>标为已读并移除条目</translation>
+        <translation type="unfinished">标为已读并移除条目</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location line="+198"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Comm value</source>
-        <translation>评论值</translation>
+        <translation type="unfinished">评论值</translation>
     </message>
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="-116"/>
         <source>Comment</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation>评论 </translation>
+        <translation type="unfinished">评论 </translation>
     </message>
     <message>
         <location line="+106"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
 </context>
 <context>
@@ -1107,48 +1107,48 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/BoardsPostItem.ui" line="+122"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+533"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>标为已读并移除条目</translation>
+        <translation type="unfinished">标为已读并移除条目</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-390"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+199"/>
         <source>Board</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
 </context>
 <context>
@@ -1166,122 +1166,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>In (kB/s)</source>
-        <translation>入站 (kB/s)</translation>
+        <translation type="unfinished">入站 (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total In</source>
-        <translation>入站总量</translation>
+        <translation type="unfinished">入站总量</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InMax (kB/s)</source>
-        <translation>入站上限 (kB/s)</translation>
+        <translation type="unfinished">入站上限 (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InQueue items</source>
-        <translation>入站队列条目</translation>
+        <translation type="unfinished">入站队列条目</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Out (kB/s)</source>
-        <translation>出站 (kB/s)</translation>
+        <translation type="unfinished">出站 (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total Out</source>
-        <translation>出站总量</translation>
+        <translation type="unfinished">出站总量</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutMax (kB/s)</source>
-        <translation>出站上限 (kB/s)</translation>
+        <translation type="unfinished">出站上限 (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutAllowed (kB/s)</source>
-        <translation>允许出站 (kB/s)</translation>
+        <translation type="unfinished">允许出站 (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue items</source>
-        <translation>出站队列条目</translation>
+        <translation type="unfinished">出站队列条目</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue bytes</source>
-        <translation>出站队列字节</translation>
+        <translation type="unfinished">出站队列字节</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Drain (s)</source>
-        <translation>清空时间 (秒)</translation>
+        <translation type="unfinished">清空时间 (秒)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
         <source>The name of this peer.</source>
-        <translation>此节点的名称。</translation>
+        <translation type="unfinished">此节点的名称。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The unique RetroShare Peer ID for this peer.</source>
-        <translation>此节点唯一的 RetroShare 节点 ID。</translation>
+        <translation type="unfinished">此节点唯一的 RetroShare 节点 ID。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time download speed from this peer.</source>
-        <translation>当前从此节点下载的实时速度。</translation>
+        <translation type="unfinished">当前从此节点下载的实时速度。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum download speed currently allocated to this peer. This value is passed to the peer.</source>
-        <translation>当前分配给此节点的最大下载速度。此值会传递给该节点。</translation>
+        <translation type="unfinished">当前分配给此节点的最大下载速度。此值会传递给该节点。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of incoming data packets waiting to be processed.</source>
-        <translation>等待处理的入站数据包数量。</translation>
+        <translation type="unfinished">等待处理的入站数据包数量。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time upload speed to this peer.</source>
-        <translation>当前向此节点上传的实时速度。</translation>
+        <translation type="unfinished">当前向此节点上传的实时速度。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum upload speed currently allocated to this peer.</source>
-        <translation>当前分配给此节点的最大上传速度。</translation>
+        <translation type="unfinished">当前分配给此节点的最大上传速度。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Upload limit requested by the remote peer (their own InMax).</source>
-        <translation>远程节点请求的上传限制 (其自身的入站上限)。</translation>
+        <translation type="unfinished">远程节点请求的上传限制 (其自身的入站上限)。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of data packets waiting to be sent to this peer.</source>
-        <translation>等待发送到此节点的数据包数量。</translation>
+        <translation type="unfinished">等待发送到此节点的数据包数量。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total size of data currently buffered in the output queue.</source>
-        <translation>当前缓存在输出队列中的数据总量。</translation>
+        <translation type="unfinished">当前缓存在输出队列中的数据总量。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Estimated time to empty the current output queue at the current speed.</source>
-        <translation>以当前速度清空当前输出队列的预计时间。</translation>
+        <translation type="unfinished">以当前速度清空当前输出队列的预计时间。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data received during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>本次会话接收的数据总量。对于&quot;总计&quot;行，包括已断开连接的节点的流量。</translation>
+        <translation type="unfinished">本次会话接收的数据总量。对于&quot;总计&quot;行，包括已断开连接的节点的流量。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data sent during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>本次会话发送的数据总量。对于&quot;总计&quot;行，包括已断开连接的节点的流量。</translation>
+        <translation type="unfinished">本次会话发送的数据总量。对于&quot;总计&quot;行，包括已断开连接的节点的流量。</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -1291,7 +1291,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
-        <translation>活动节点的汇总数据。注意：入站/出站总量也包括以前节点的流量。</translation>
+        <translation type="unfinished">活动节点的汇总数据。注意：入站/出站总量也包括以前节点的流量。</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
@@ -1339,7 +1339,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Legend:</source>
-        <translation>图例:</translation>
+        <translation type="unfinished">图例:</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -1359,12 +1359,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation>默认</translation>
+        <translation type="unfinished">默认</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Dark</source>
-        <translation>暗色</translation>
+        <translation type="unfinished">暗色</translation>
     </message>
 </context>
 <context>
@@ -1372,77 +1372,77 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/CalDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Local Calendars</source>
-        <translation>本地日历</translation>
+        <translation type="unfinished">本地日历</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Shared Calendar List</source>
-        <translation>共享日历列表</translation>
+        <translation type="unfinished">共享日历列表</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Share Details</source>
-        <translation>共享详情</translation>
+        <translation type="unfinished">共享详情</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Name:</source>
-        <translation>名称:</translation>
+        <translation type="unfinished">名称:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Location:</source>
-        <translation>位置:</translation>
+        <translation type="unfinished">位置:</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Status:</source>
-        <translation>状态:</translation>
+        <translation type="unfinished">状态:</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Private</source>
-        <translation>私人</translation>
+        <translation type="unfinished">私人</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Public</source>
-        <translation>公开</translation>
+        <translation type="unfinished">公开</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Allow List:</source>
-        <translation>允许列表:</translation>
+        <translation type="unfinished">允许列表:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&lt;Disabled&gt;</source>
-        <translation>&lt;已禁用&gt;</translation>
+        <translation type="unfinished">&lt;已禁用&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Add</source>
-        <translation>添加</translation>
+        <translation type="unfinished">添加</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Peer Calendars</source>
-        <translation>节点日历</translation>
+        <translation type="unfinished">节点日历</translation>
     </message>
 </context>
 <context>
@@ -1465,17 +1465,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"/>
         <source>Load Emoticons</source>
-        <translation>加载表情</translation>
+        <translation type="unfinished">加载表情</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Downloads</source>
-        <translation>下载</translation>
+        <translation type="unfinished">下载</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Maximum Auto Download Size (in GBs)</source>
-        <translation>最大自动下载大小 (GB)</translation>
+        <translation type="unfinished">最大自动下载大小 (GB)</translation>
     </message>
     <message>
         <location filename="../gui/settings/ChannelPage.cpp" line="+33"/>
@@ -1488,12 +1488,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+282"/>
         <source>files</source>
-        <translation>个文件</translation>
+        <translation type="unfinished">个文件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>file</source>
-        <translation>个文件</translation>
+        <translation type="unfinished">个文件</translation>
     </message>
 </context>
 <context>
@@ -1503,7 +1503,7 @@ p, li { white-space: pre-wrap; }
         <source>Use mouse to center and zoom
 into the image, so as to
  crop it for your post.</source>
-        <translation>使用鼠标居中并缩放
+        <translation type="unfinished">使用鼠标居中并缩放
 图片，以便
 为您的帖子裁剪图片。</translation>
     </message>
@@ -1513,73 +1513,73 @@ into the image, so as to
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+204"/>
         <source>I like this</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>头像</translation>
+        <translation type="unfinished">头像</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>新评论</translation>
+        <translation type="unfinished">新评论</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+428"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>标为已读并移除条目</translation>
+        <translation type="unfinished">标为已读并移除条目</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation>新评论来自 </translation>
+        <translation type="unfinished">新评论来自 </translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Comm value</source>
-        <translation>评论值</translation>
+        <translation type="unfinished">评论值</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-8"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
 </context>
 <context>
@@ -1765,12 +1765,12 @@ into the image, so as to
     <message>
         <location line="+75"/>
         <source>Redock to Main window</source>
-        <translation>重新停靠到主窗口</translation>
+        <translation type="unfinished">重新停靠到主窗口</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Undock to a new window</source>
-        <translation>分离到新窗口</translation>
+        <translation type="unfinished">分离到新窗口</translation>
     </message>
 </context>
 <context>
@@ -1791,22 +1791,22 @@ into the image, so as to
     <message>
         <location line="+97"/>
         <source>You have %1 mentions</source>
-        <translation>您有 %1 条提及</translation>
+        <translation type="unfinished">您有 %1 条提及</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>您有 %1 条提及</translation>
+        <translation type="unfinished">您有 %1 条提及</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 条提及</translation>
+        <translation type="unfinished">%1 条提及</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 条提及</translation>
+        <translation type="unfinished">%1 条提及</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1882,7 +1882,7 @@ into the image, so as to
     <message>
         <location line="+46"/>
         <source>You&apos;re subscribed to this chat room; Double click to show window and chat.</source>
-        <translation>您已订阅此聊天室；双击以显示窗口并聊天。</translation>
+        <translation type="unfinished">您已订阅此聊天室；双击以显示窗口并聊天。</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1945,7 +1945,7 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="-708"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can&apos;t see it, unless you   invite them with &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;聊天室&lt;/h1&gt;&lt;p&gt;聊天室的工作方式与 IRC 非常相似。   它们让您可以与许多人匿名交谈，而无需添加好友。&lt;/p&gt;&lt;p&gt;聊天室可以是公开的 (您的好友可以看到) 或私密的 (您的好友看不到，除非您   通过 &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; 邀请他们)。   一旦您被邀请进入私密聊天室，当您的好友   使用它时您就能看到它。&lt;/p&gt;&lt;p&gt;左侧列表显示   您的好友正在参与的聊天室。您可以   &lt;ul&gt;     &lt;li&gt;右键单击创建新聊天室&lt;/li&gt;     &lt;li&gt;双击某个聊天室进入、聊天并将其展示给您的好友&lt;/li&gt;   &lt;/ul&gt;   注意：为了让聊天室正常工作，您的电脑时间必须准确。  请检查您的系统时钟！&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;聊天室&lt;/h1&gt;&lt;p&gt;聊天室的工作方式与 IRC 非常相似。   它们让您可以与许多人匿名交谈，而无需添加好友。&lt;/p&gt;&lt;p&gt;聊天室可以是公开的 (您的好友可以看到) 或私密的 (您的好友看不到，除非您   通过 &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; 邀请他们)。   一旦您被邀请进入私密聊天室，当您的好友   使用它时您就能看到它。&lt;/p&gt;&lt;p&gt;左侧列表显示   您的好友正在参与的聊天室。您可以   &lt;ul&gt;     &lt;li&gt;右键单击创建新聊天室&lt;/li&gt;     &lt;li&gt;双击某个聊天室进入、聊天并将其展示给您的好友&lt;/li&gt;   &lt;/ul&gt;   注意：为了让聊天室正常工作，您的电脑时间必须准确。  请检查您的系统时钟！&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+709"/>
@@ -1985,12 +1985,12 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+87"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;创建新聊天室&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;创建新聊天室&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chat Room info</source>
-        <translation>聊天室信息</translation>
+        <translation type="unfinished">聊天室信息</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -2051,13 +2051,13 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="-50"/>
         <source>Private Subscribed</source>
-        <translation>私密，已订阅</translation>
+        <translation type="unfinished">私密，已订阅</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+581"/>
         <source>Public Subscribed</source>
-        <translation>公开，已订阅</translation>
+        <translation type="unfinished">公开，已订阅</translation>
     </message>
     <message>
         <location line="-541"/>
@@ -2156,7 +2156,7 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="-294"/>
         <source>General settings</source>
-        <translation>常规设置</translation>
+        <translation type="unfinished">常规设置</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2315,124 +2315,124 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="-879"/>
         <source>Search</source>
-        <translation>搜索</translation>
+        <translation type="unfinished">搜索</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>When focus on text browser after showing chat room</source>
-        <translation>显示聊天室后聚焦到文本浏览器</translation>
+        <translation type="unfinished">显示聊天室后聚焦到文本浏览器</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Shrink text edit field when not needed</source>
-        <translation>不需要时缩小文本编辑框</translation>
+        <translation type="unfinished">不需要时缩小文本编辑框</translation>
     </message>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation>字体</translation>
+        <translation type="unfinished">字体</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Enable custom font color</source>
-        <translation>启用自定义字体颜色</translation>
+        <translation type="unfinished">启用自定义字体颜色</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Minimum displayed font size</source>
-        <translation>最小显示字体大小</translation>
+        <translation type="unfinished">最小显示字体大小</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>If your system is set up correctly, this next square should measure 1 cm.</source>
-        <translation>如果您的系统设置正确，下面这个方块应为 1 厘米。</translation>
+        <translation type="unfinished">如果您的系统设置正确，下面这个方块应为 1 厘米。</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>This next square is scaled accordingly to your system font size.</source>
-        <translation>下面这个方块会根据您的系统字体大小进行缩放。</translation>
+        <translation type="unfinished">下面这个方块会根据您的系统字体大小进行缩放。</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+485"/>
         <source>Chat rooms</source>
-        <translation>聊天室</translation>
+        <translation type="unfinished">聊天室</translation>
     </message>
     <message>
         <location line="-477"/>
         <source>Checked, if the identity and the text above occurrences must be in the same case to trigger count.</source>
-        <translation>勾选后，身份和上述文本必须大小写一致才会计数。</translation>
+        <translation type="unfinished">勾选后，身份和上述文本必须大小写一致才会计数。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Case sensitive search</source>
-        <translation>区分大小写搜索</translation>
+        <translation type="unfinished">区分大小写搜索</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Default identity for chat rooms:</source>
-        <translation>聊天室默认身份:</translation>
+        <translation type="unfinished">聊天室默认身份:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Hide join/leave messages</source>
-        <translation>隐藏加入/离开消息</translation>
+        <translation type="unfinished">隐藏加入/离开消息</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Count all unread messages</source>
-        <translation>计数所有未读信息</translation>
+        <translation type="unfinished">计数所有未读信息</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Count occurrences of my current identity</source>
-        <translation>计数我当前身份的出现次数</translation>
+        <translation type="unfinished">计数我当前身份的出现次数</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Count occurrences of any of the following texts (separate by newlines):</source>
-        <translation>计数以下任意文本的出现次数 (每行一个):</translation>
+        <translation type="unfinished">计数以下任意文本的出现次数 (每行一个):</translation>
     </message>
     <message>
         <location line="+66"/>
         <location line="+202"/>
         <location line="+451"/>
         <source>Author:</source>
-        <translation>作者:</translation>
+        <translation type="unfinished">作者:</translation>
     </message>
     <message>
         <location line="-629"/>
         <location line="+208"/>
         <location line="+451"/>
         <source>Description:</source>
-        <translation>描述:</translation>
+        <translation type="unfinished">描述:</translation>
     </message>
     <message>
         <location line="-605"/>
         <source>Accept chat from:</source>
-        <translation>接受来自以下的聊天:</translation>
+        <translation type="unfinished">接受来自以下的聊天:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Contacts only</source>
-        <translation>仅联系人</translation>
+        <translation type="unfinished">仅联系人</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+137"/>
         <source>Enable Emoticons</source>
-        <translation>启用表情</translation>
+        <translation type="unfinished">启用表情</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation>广播</translation>
+        <translation type="unfinished">广播</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Node-to-node chat</source>
-        <translation>节点对节点聊天</translation>
+        <translation type="unfinished">节点对节点聊天</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -2447,7 +2447,7 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+74"/>
         <source>Distant chat</source>
-        <translation>远程聊天</translation>
+        <translation type="unfinished">远程聊天</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -2576,22 +2576,22 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+28"/>
         <source>You have %1 mentions</source>
-        <translation>您有 %1 条提及</translation>
+        <translation type="unfinished">您有 %1 条提及</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>您有 %1 条提及</translation>
+        <translation type="unfinished">您有 %1 条提及</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 条提及</translation>
+        <translation type="unfinished">%1 条提及</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 条提及</translation>
+        <translation type="unfinished">%1 条提及</translation>
     </message>
 </context>
 <context>
@@ -2604,12 +2604,12 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+207"/>
         <source>Insert sticker</source>
-        <translation>插入贴纸</translation>
+        <translation type="unfinished">插入贴纸</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Set font &amp; color</source>
-        <translation>设置字体和颜色</translation>
+        <translation type="unfinished">设置字体和颜色</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -2634,7 +2634,7 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="-616"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;聊天菜单&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;聊天菜单&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+412"/>
@@ -2720,7 +2720,7 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+9"/>
         <source>Import sticker</source>
-        <translation>导入贴纸</translation>
+        <translation type="unfinished">导入贴纸</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2746,12 +2746,12 @@ Double click a chat room to enter and chat.</source>
     <message>
         <location line="+12"/>
         <source>Send as CommonMark</source>
-        <translation>以 CommonMark 格式发送</translation>
+        <translation type="unfinished">以 CommonMark 格式发送</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Text will be formatted using CommonMark.</source>
-        <translation>文本将使用 CommonMark 格式化。</translation>
+        <translation type="unfinished">文本将使用 CommonMark 格式化。</translation>
     </message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+1263"/>
@@ -2897,7 +2897,7 @@ after HTML conversion.</source>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation>
+        <translation type="unfinished">
 双击可将其名称添加到文本编辑器。</translation>
     </message>
     <message>
@@ -3142,38 +3142,38 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-102"/>
         <source>Retroshare ID</source>
-        <translation>Retroshare ID</translation>
+        <translation type="unfinished">Retroshare ID</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation>&lt;p&gt;此 Retroshare ID 包含:</translation>
+        <translation type="unfinished">&lt;p&gt;此 Retroshare ID 包含:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation>&lt;li&gt; &lt;b&gt;onion 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;li&gt; &lt;b&gt;onion 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;li&gt;&lt;b&gt;IP 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;b&gt;IP 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;b&gt;IP 地址&lt;/b&gt;和&lt;b&gt;端口&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation>
+        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;您可以使用此 Retroshare ID 结交新好友。通过电子邮件发送，或当面交给对方。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;您可以使用此 Retroshare ID 结交新好友。通过电子邮件发送，或当面交给对方。&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -3228,7 +3228,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+59"/>
         <source>Connectivity</source>
-        <translation>连通性</translation>
+        <translation type="unfinished">连通性</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -3244,12 +3244,12 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+18"/>
         <source>short format</source>
-        <translation>短格式</translation>
+        <translation type="unfinished">短格式</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include IP history</source>
-        <translation>包含 IP 历史</translation>
+        <translation type="unfinished">包含 IP 历史</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-104"/>
@@ -3409,37 +3409,37 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-694"/>
         <source>Please paste below your friend&apos;s Retroshare ID</source>
-        <translation>请在下方粘贴好友的 Retroshare ID</translation>
+        <translation type="unfinished">请在下方粘贴好友的 Retroshare ID</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Paste ID of your friend from Clipboard</source>
-        <translation>从剪贴板粘贴好友的 ID</translation>
+        <translation type="unfinished">从剪贴板粘贴好友的 ID</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>粘贴</translation>
+        <translation type="unfinished">粘贴</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Open</source>
-        <translation>打开</translation>
+        <translation type="unfinished">打开</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Please, paste your friend&apos;s Retroshare ID into the box below</source>
-        <translation>请将好友的 Retroshare ID 粘贴到下方的输入框中</translation>
+        <translation type="unfinished">请将好友的 Retroshare ID 粘贴到下方的输入框中</translation>
     </message>
     <message>
         <location line="+501"/>
         <source>Signers:</source>
-        <translation>签名者:</translation>
+        <translation type="unfinished">签名者:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Known IP:</source>
-        <translation>已知 IP:</translation>
+        <translation type="unfinished">已知 IP:</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3474,7 +3474,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+60"/>
         <source>Profile ID:</source>
-        <translation>档案 ID:</translation>
+        <translation type="unfinished">档案 ID:</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -3489,7 +3489,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+432"/>
         <source>To accept the Friend Request, click the Accept button.</source>
-        <translation>要接受好友请求，请点击&quot;接受&quot;按钮。</translation>
+        <translation type="unfinished">要接受好友请求，请点击&quot;接受&quot;按钮。</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-123"/>
@@ -3575,7 +3575,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+38"/>
         <location line="+16"/>
         <source>Accept</source>
-        <translation>接受</translation>
+        <translation type="unfinished">接受</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -3620,37 +3620,37 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+233"/>
         <source>Profile password needed.</source>
-        <translation>需要档案密码。</translation>
+        <translation type="unfinished">需要档案密码。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>身份创建失败</translation>
+        <translation type="unfinished">身份创建失败</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>没有档案密码，无法创建与您档案关联的身份。</translation>
+        <translation type="unfinished">没有档案密码，无法创建与您档案关联的身份。</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Signature failed</source>
-        <translation>签名失败</translation>
+        <translation type="unfinished">签名失败</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation>签名失败。如果您想在不签署好友证书的情况下添加好友，请取消勾选密钥签名选项</translation>
+        <translation type="unfinished">签名失败。如果您想在不签署好友证书的情况下添加好友，请取消勾选密钥签名选项</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Valid Retroshare ID</source>
-        <translation>有效的 Retroshare ID</translation>
+        <translation type="unfinished">有效的 Retroshare ID</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Valid certificate</source>
-        <translation>有效的证书</translation>
+        <translation type="unfinished">有效的证书</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3736,7 +3736,7 @@ even if you don&apos;t make friends.</source>
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you&apos;re downloading the file.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend&apos;s file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare 会定期检查您好友的可浏览文件列表，查找与您的传输相匹配的文件，以建立直接传输。在这种情况下，您的好友会知道您正在下载该文件。&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;如需仅对此好友阻止此行为，请取消勾选此框。如果您明确要求，仍然可以进行直接传输，例如从好友的文件列表中下载。此设置适用于具有相同档案密钥的所有节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare 会定期检查您好友的可浏览文件列表，查找与您的传输相匹配的文件，以建立直接传输。在这种情况下，您的好友会知道您正在下载该文件。&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;如需仅对此好友阻止此行为，请取消勾选此框。如果您明确要求，仍然可以进行直接传输，例如从好友的文件列表中下载。此设置适用于具有相同档案密钥的所有节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -3836,7 +3836,7 @@ even if you don&apos;t make friends.</source>
     <message>
         <location line="+132"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -3849,7 +3849,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4290,12 +4290,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-193"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The circle name, contact author and invited member list will be visible to all invited members. If the circle is not private, it will also be visible to neighbor nodes of the nodes who host the invited members.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;圈子名称、联系作者和受邀成员列表对所有受邀成员可见。如果圈子不是私密的，它也会对托管受邀成员的节点的邻居节点可见。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;圈子名称、联系作者和受邀成员列表对所有受邀成员可见。如果圈子不是私密的，它也会对托管受邀成员的节点的邻居节点可见。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;圈子的创建者完全是可选的。不过，对于公开圈子来说很有用，这样大家就知道该与谁讨论成员资格问题。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;圈子的创建者完全是可选的。不过，对于公开圈子来说很有用，这样大家就知道该与谁讨论成员资格问题。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+70"/>
@@ -4305,7 +4305,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Only &amp;visible to members of:</source>
-        <translation>仅对以下成员&amp;可见:</translation>
+        <translation type="unfinished">仅对以下成员&amp;可见:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -4315,12 +4315,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>Profile</source>
-        <translation>档案</translation>
+        <translation type="unfinished">档案</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Signed by friend node</source>
-        <translation>由好友节点签名</translation>
+        <translation type="unfinished">由好友节点签名</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4330,7 +4330,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -4418,21 +4418,21 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Circle created</source>
-        <translation>圈子已创建</translation>
+        <translation type="unfinished">圈子已创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your new circle has been created:
    Name: %1
    Id: %2.</source>
-        <translation>您的新圈子已创建:
+        <translation type="unfinished">您的新圈子已创建:
    名称: %1
    Id: %2.</translation>
     </message>
     <message>
         <location line="+247"/>
         <source>[Unknown]</source>
-        <translation>[未知]</translation>
+        <translation type="unfinished">[未知]</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+91"/>
@@ -4469,7 +4469,7 @@ p, li { white-space: pre-wrap; }
         <location line="+145"/>
         <location line="+61"/>
         <source>[Anonymous Id]</source>
-        <translation>[匿名 ID]</translation>
+        <translation type="unfinished">[匿名 ID]</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4570,12 +4570,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -4586,7 +4586,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4597,32 +4597,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In &apos;Auto&apos; mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;选择宽高比策略。在&apos;自动&apos;模式下，将为您选择最合适的宽高比。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;选择宽高比策略。在&apos;自动&apos;模式下，将为您选择最合适的宽高比。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Auto</source>
-        <translation>自动</translation>
+        <translation type="unfinished">自动</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1:1</source>
-        <translation>1:1</translation>
+        <translation type="unfinished">1:1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>3:4</source>
-        <translation>3:4</translation>
+        <translation type="unfinished">3:4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>16:9</source>
-        <translation>16:9</translation>
+        <translation type="unfinished">16:9</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;移除缩略图&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;移除缩略图&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -4649,27 +4649,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-116"/>
         <source>Title</source>
-        <translation>标题</translation>
+        <translation type="unfinished">标题</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;隐藏&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;隐藏&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;从剪贴板粘贴 retroshare 链接。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;从剪贴板粘贴 retroshare 链接。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;移除文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;移除文件&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4710,7 +4710,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+128"/>
         <source>Attachments (%1)</source>
-        <translation>附件 (%1)</translation>
+        <translation type="unfinished">附件 (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4726,27 +4726,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-242"/>
         <source>This file already in this post:</source>
-        <translation>此文件已在此帖子中:</translation>
+        <translation type="unfinished">此文件已在此帖子中:</translation>
     </message>
     <message>
         <location line="+218"/>
         <source>Post refers to non shared files</source>
-        <translation>帖子引用了未分享的文件</translation>
+        <translation type="unfinished">帖子引用了未分享的文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This post contains files that you are currently not sharing. Do you still want to post?</source>
-        <translation>此帖子包含您当前未分享的文件。您仍要发布吗？</translation>
+        <translation type="unfinished">此帖子包含您当前未分享的文件。您仍要发布吗？</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Post refers to temporary shared files</source>
-        <translation>帖子引用了临时分享的文件</translation>
+        <translation type="unfinished">帖子引用了临时分享的文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files will only be shared for 30 days. Think about adding them to a shared directory.</source>
-        <translation>以下文件仅会分享 30 天。请考虑将它们添加到共享目录中。</translation>
+        <translation type="unfinished">以下文件仅会分享 30 天。请考虑将它们添加到共享目录中。</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4756,7 +4756,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Cannot publish post</source>
-        <translation>无法发布帖子</translation>
+        <translation type="unfinished">无法发布帖子</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4766,12 +4766,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+123"/>
         <source>Show</source>
-        <translation>显示</translation>
+        <translation type="unfinished">显示</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="-469"/>
@@ -4786,22 +4786,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-171"/>
         <source>Edit Channel Post</source>
-        <translation>编辑频道帖子</translation>
+        <translation type="unfinished">编辑频道帖子</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>更新</translation>
+        <translation type="unfinished">更新</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Close this window?</source>
-        <translation>关闭此窗口？</translation>
+        <translation type="unfinished">关闭此窗口？</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>您确定要放弃您的帖子吗？</translation>
+        <translation type="unfinished">您确定要放弃您的帖子吗？</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4829,7 +4829,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
@@ -4853,7 +4853,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+109"/>
         <source>Attach a Picture</source>
-        <translation>附加图片</translation>
+        <translation type="unfinished">附加图片</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4868,12 +4868,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="+0"/>
@@ -4883,17 +4883,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>Edit Message</source>
-        <translation>编辑消息</translation>
+        <translation type="unfinished">编辑消息</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Update</source>
-        <translation>更新</translation>
+        <translation type="unfinished">更新</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Text</source>
-        <translation>文本</translation>
+        <translation type="unfinished">文本</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -4908,17 +4908,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Title</source>
-        <translation>标题</translation>
+        <translation type="unfinished">标题</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML 转换后还剩 %1 个字符。</translation>
+        <translation type="unfinished">HTML 转换后还剩 %1 个字符。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>警告：HTML 转换后此消息超出了 %1 个字符。</translation>
+        <translation type="unfinished">警告：HTML 转换后此消息超出了 %1 个字符。</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4940,13 +4940,13 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Cancel Forum Message</source>
-        <translation>取消论坛消息</translation>
+        <translation type="unfinished">取消论坛消息</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forum Message has not been sent yet!
 Do you want to discard this message?</source>
-        <translation>论坛消息尚未发送！
+        <translation type="unfinished">论坛消息尚未发送！
 您要放弃此消息吗？</translation>
     </message>
     <message>
@@ -4957,7 +4957,7 @@ Do you want to discard this message?</source>
     <message>
         <location line="+9"/>
         <source>Load Picture File</source>
-        <translation>载入图片文件</translation>
+        <translation type="unfinished">载入图片文件</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -4996,17 +4996,17 @@ Do you want to discard this message?</source>
     <message>
         <location filename="../gui/chat/CreateLobbyDialog.ui" line="+50"/>
         <source>A chat room is a decentralized and anonymous chat group. All participants receive all messages. Once the room is created you can invite other friend nodes with invite button on top right.</source>
-        <translation>聊天室是一个去中心化的匿名聊天群组。所有参与者都会收到所有消息。聊天室创建后，您可以使用右上角的邀请按钮邀请其他好友节点。</translation>
+        <translation type="unfinished">聊天室是一个去中心化的匿名聊天群组。所有参与者都会收到所有消息。聊天室创建后，您可以使用右上角的邀请按钮邀请其他好友节点。</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Room name:</source>
-        <translation>聊天室名称:</translation>
+        <translation type="unfinished">聊天室名称:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Room topic:</source>
-        <translation>聊天室主题:</translation>
+        <translation type="unfinished">聊天室主题:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -5026,17 +5026,17 @@ Do you want to discard this message?</source>
     <message>
         <location line="+11"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer&apos;s node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果勾选此项，只有经过 PGP 签名的 ID 才能加入此聊天室并发言。此限制可防止匿名发送垃圾信息，因为聊天室中至少有部分人能够定位发送垃圾信息者的节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;如果勾选此项，只有经过 PGP 签名的 ID 才能加入此聊天室并发言。此限制可防止匿名发送垃圾信息，因为聊天室中至少有部分人能够定位发送垃圾信息者的节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Create</source>
-        <translation>创建</translation>
+        <translation type="unfinished">创建</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -5115,22 +5115,22 @@ Do you want to discard this message?</source>
     <message>
         <location line="-248"/>
         <source>Retroshare ID:</source>
-        <translation>Retroshare ID:</translation>
+        <translation type="unfinished">Retroshare ID:</translation>
     </message>
     <message>
         <location line="+210"/>
         <source>Statistics:</source>
-        <translation>统计:</translation>
+        <translation type="unfinished">统计:</translation>
     </message>
     <message>
         <location line="-96"/>
         <source>Export Profile:</source>
-        <translation>导出档案:</translation>
+        <translation type="unfinished">导出档案:</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Show statistics</source>
-        <translation>显示统计</translation>
+        <translation type="unfinished">显示统计</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -5140,17 +5140,17 @@ Do you want to discard this message?</source>
     <message>
         <location line="+157"/>
         <source>Profile path:</source>
-        <translation>档案路径:</translation>
+        <translation type="unfinished">档案路径:</translation>
     </message>
     <message>
         <location line="-220"/>
         <source>Profile</source>
-        <translation>档案</translation>
+        <translation type="unfinished">档案</translation>
     </message>
     <message>
         <location line="+468"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此选项包含您档案密钥的所有签名。签名不是必需的，只是表达您对某个档案信任的一种方式。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此选项包含您档案密钥的所有签名。签名不是必需的，只是表达您对某个档案信任的一种方式。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5160,17 +5160,17 @@ Do you want to discard this message?</source>
     <message>
         <location filename="../gui/settings/CryptoPage.cpp" line="+85"/>
         <source>Export Identity</source>
-        <translation>导出身份</translation>
+        <translation type="unfinished">导出身份</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>RetroShare Identity files (*.asc)</source>
-        <translation>RetroShare 身份文件 (*.asc)</translation>
+        <translation type="unfinished">RetroShare 身份文件 (*.asc)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Identity saved</source>
-        <translation>身份已保存</translation>
+        <translation type="unfinished">身份已保存</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5179,7 +5179,7 @@ It is encrypted
 
 You can now copy it to another computer
 and use the import button to load it</source>
-        <translation>您的身份保存成功
+        <translation type="unfinished">您的身份保存成功
 并已加密
 
 您现在可以将其复制到其他电脑中
@@ -5188,22 +5188,22 @@ and use the import button to load it</source>
     <message>
         <location line="+2"/>
         <source>Identity not saved</source>
-        <translation>身份未保存</translation>
+        <translation type="unfinished">身份未保存</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your identity was not saved. An error occurred.</source>
-        <translation>您的身份未保存。发生错误。</translation>
+        <translation type="unfinished">您的身份未保存。发生错误。</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>RetroShare version:</source>
-        <translation>RetroShare 版本:</translation>
+        <translation type="unfinished">RetroShare 版本:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>libretroshare version:</source>
-        <translation>libretroshare 版本:</translation>
+        <translation type="unfinished">libretroshare 版本:</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -5260,47 +5260,47 @@ and use the import button to load it</source>
     <message>
         <location line="+38"/>
         <source>PGP Id:</source>
-        <translation>PGP Id:</translation>
+        <translation type="unfinished">PGP Id:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;使用此按钮导出您的档案密钥。然后您可以在另一台电脑上导入它，并使用相同的档案创建一个新节点。这样，您也添加到新节点中的现有好友会自动将该新节点识别为好友。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;使用此按钮导出您的档案密钥。然后您可以在另一台电脑上导入它，并使用相同的档案创建一个新节点。这样，您也添加到新节点中的现有好友会自动将该新节点识别为好友。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Export profile</source>
-        <translation>导出用户档案</translation>
+        <translation type="unfinished">导出用户档案</translation>
     </message>
     <message>
         <location line="+221"/>
         <source>Export Friendslist:</source>
-        <translation>导出好友列表:</translation>
+        <translation type="unfinished">导出好友列表:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Export friends list</source>
-        <translation>导出好友列表</translation>
+        <translation type="unfinished">导出好友列表</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;短格式仅包含档案指纹，认证基于节点 ID (SSL 密钥的 ID)。如果您选择旧的 (长) 格式，证书将包含完整的档案公钥。两种方式添加好友并无本质区别，因为连接后会交换档案公钥并根据指纹进行验证。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;短格式仅包含档案指纹，认证基于节点 ID (SSL 密钥的 ID)。如果您选择旧的 (长) 格式，证书将包含完整的档案公钥。两种方式添加好友并无本质区别，因为连接后会交换档案公钥并根据指纹进行验证。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Short format</source>
-        <translation>短格式</translation>
+        <translation type="unfinished">短格式</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP 历史是您一段时间以来使用过的 IP 列表。包含它可能有助于您的好友联系到您。出于隐私考虑，此项为可选。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP 历史是您一段时间以来使用过的 IP 列表。包含它可能有助于您的好友联系到您。出于隐私考虑，此项为可选。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Include IP history</source>
-        <translation>包含 IP 历史</translation>
+        <translation type="unfinished">包含 IP 历史</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5310,7 +5310,7 @@ and use the import button to load it</source>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;将您的档案密钥对保存到文件中。这样您就可以在另一台电脑上导入此密钥对，为同一档案创建一个新节点。已经接受您连接的好友，在您自己添加他们之后，会自动接受来自该新节点的连接。您的密钥以加密形式导出，创建新档案时需要您的登录密码。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;将您的档案密钥对保存到文件中。这样您就可以在另一台电脑上导入此密钥对，为同一档案创建一个新节点。已经接受您连接的好友，在您自己添加他们之后，会自动接受来自该新节点的连接。您的密钥以加密形式导出，创建新档案时需要您的登录密码。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5341,7 +5341,7 @@ and use the import button to load it</source>
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;Retroshare uses Bittorrent&apos;s DHT as a proxy for connexions. It does not &quot;store&quot; your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Retroshare 使用 Bittorrent 的 DHT 作为连接代理。它不会在 DHT 中&quot;存储&quot;您的 IP。 				                        相反，DHT 被您信任的节点用来在处理标准 DHT 请求时联系到您。 												一旦 Retroshare 从您信任的节点之一获得 DHT 响应，状态指示灯就会变绿。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Retroshare 使用 Bittorrent 的 DHT 作为连接代理。它不会在 DHT 中&quot;存储&quot;您的 IP。 				                        相反，DHT 被您信任的节点用来在处理标准 DHT 请求时联系到您。 												一旦 Retroshare 从您信任的节点之一获得 DHT 响应，状态指示灯就会变绿。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -5395,7 +5395,7 @@ and use the import button to load it</source>
     <message>
         <location line="+156"/>
         <source>Faster</source>
-        <translation>更快</translation>
+        <translation type="unfinished">更快</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -5405,7 +5405,7 @@ and use the import button to load it</source>
     <message>
         <location line="+2"/>
         <source>Slower</source>
-        <translation>更慢</translation>
+        <translation type="unfinished">更慢</translation>
     </message>
     <message>
         <location line="+64"/>
@@ -5647,7 +5647,7 @@ and use the import button to load it</source>
     <message>
         <location line="+3"/>
         <source>Restarting</source>
-        <translation>正在重启</translation>
+        <translation type="unfinished">正在重启</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6054,7 +6054,7 @@ and use the import button to load it</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;好友&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -6062,72 +6062,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>#</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person</source>
-        <translation>人物</translation>
+        <translation type="unfinished">人物</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auto Connect</source>
-        <translation>自动连接</translation>
+        <translation type="unfinished">自动连接</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Trust Level</source>
-        <translation>信任级别</translation>
+        <translation type="unfinished">信任级别</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Peer Address</source>
-        <translation>节点地址</translation>
+        <translation type="unfinished">节点地址</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Contact</source>
-        <translation>上次联系</translation>
+        <translation type="unfinished">上次联系</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Organization</source>
-        <translation>组织</translation>
+        <translation type="unfinished">组织</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Location</source>
-        <translation>位置</translation>
+        <translation type="unfinished">位置</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Country</source>
-        <translation>国家</translation>
+        <translation type="unfinished">国家</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person Id</source>
-        <translation>人物 ID</translation>
+        <translation type="unfinished">人物 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auth Code</source>
-        <translation>验证码</translation>
+        <translation type="unfinished">验证码</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ExampleDialog.cpp" line="+95"/>
         <source>Vote Up</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Vote Down</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
 </context>
 <context>
@@ -6148,7 +6148,7 @@ p, li { white-space: pre-wrap; }
         <location line="+20"/>
         <location line="+70"/>
         <source>yyyy-MM-dd</source>
-        <translation>yyyy-MM-dd</translation>
+        <translation type="unfinished">yyyy-MM-dd</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -6187,7 +6187,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+71"/>
         <source>N/A</source>
-        <translation>不适用</translation>
+        <translation type="unfinished">不适用</translation>
     </message>
 </context>
 <context>
@@ -6420,12 +6420,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation>APK </translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation>DLL </translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6443,7 +6443,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source># Files</source>
-        <translation>文件数</translation>
+        <translation type="unfinished">文件数</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6473,7 +6473,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>已上传</translation>
+        <translation type="unfinished">已上传</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6491,151 +6491,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/LibraryDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Manage the physical folders in your library.</source>
-        <translation>管理您资料库中的物理文件夹。</translation>
+        <translation type="unfinished">管理您资料库中的物理文件夹。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Share Files</source>
-        <translation>分享文件</translation>
+        <translation type="unfinished">分享文件</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Shares</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
     <message>
         <location line="+50"/>
         <location line="+24"/>
         <source>Organiser</source>
-        <translation>整理器</translation>
+        <translation type="unfinished">整理器</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>All Files</source>
-        <translation>所有文件</translation>
+        <translation type="unfinished">所有文件</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Favorites</source>
-        <translation>收藏夹</translation>
+        <translation type="unfinished">收藏夹</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Ghost Files</source>
-        <translation>幽灵文件</translation>
+        <translation type="unfinished">幽灵文件</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Applications</source>
-        <translation>我的应用程序</translation>
+        <translation type="unfinished">我的应用程序</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Applications</source>
-        <translation>所有应用程序</translation>
+        <translation type="unfinished">所有应用程序</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My eBooks</source>
-        <translation>我的电子书</translation>
+        <translation type="unfinished">我的电子书</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All eBooks</source>
-        <translation>所有电子书</translation>
+        <translation type="unfinished">所有电子书</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Documents</source>
-        <translation>我的文档</translation>
+        <translation type="unfinished">我的文档</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Documents</source>
-        <translation>所有文档</translation>
+        <translation type="unfinished">所有文档</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Images</source>
-        <translation>我的图片</translation>
+        <translation type="unfinished">我的图片</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Images</source>
-        <translation>所有图片</translation>
+        <translation type="unfinished">所有图片</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Music</source>
-        <translation>我的音乐</translation>
+        <translation type="unfinished">我的音乐</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Music</source>
-        <translation>所有音乐</translation>
+        <translation type="unfinished">所有音乐</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Album</source>
-        <translation>按专辑</translation>
+        <translation type="unfinished">按专辑</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Artist</source>
-        <translation>按艺术家</translation>
+        <translation type="unfinished">按艺术家</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Genre</source>
-        <translation>按流派</translation>
+        <translation type="unfinished">按流派</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Video</source>
-        <translation>我的视频</translation>
+        <translation type="unfinished">我的视频</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Video</source>
-        <translation>所有视频</translation>
+        <translation type="unfinished">所有视频</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Films</source>
-        <translation>电影</translation>
+        <translation type="unfinished">电影</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Music Videos</source>
-        <translation>音乐视频</translation>
+        <translation type="unfinished">音乐视频</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>TV Shows</source>
-        <translation>电视节目</translation>
+        <translation type="unfinished">电视节目</translation>
     </message>
     <message>
         <location line="+78"/>
         <location line="+344"/>
         <source>Search</source>
-        <translation>搜索</translation>
+        <translation type="unfinished">搜索</translation>
     </message>
     <message>
         <location line="-294"/>
         <location line="+147"/>
         <source>Tile View</source>
-        <translation>平铺视图</translation>
+        <translation type="unfinished">平铺视图</translation>
     </message>
     <message>
         <location line="-124"/>
         <location line="+144"/>
         <source>Show Details</source>
-        <translation>显示细节</translation>
+        <translation type="unfinished">显示细节</translation>
     </message>
     <message>
         <location line="-118"/>
@@ -6644,7 +6644,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6657,7 +6657,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6666,12 +6666,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+105"/>
         <source>Create Album</source>
-        <translation>创建相册</translation>
+        <translation type="unfinished">创建相册</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete Album</source>
-        <translation>删除相册</translation>
+        <translation type="unfinished">删除相册</translation>
     </message>
 </context>
 <context>
@@ -6709,12 +6709,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Minimum font size</source>
-        <translation>最小字体</translation>
+        <translation type="unfinished">最小字体</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Minimum text contrast</source>
-        <translation>最小文本对比度</translation>
+        <translation type="unfinished">最小文本对比度</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -6729,7 +6729,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/ForumPage.h" line="+40"/>
         <source>Forums</source>
-        <translation>论坛</translation>
+        <translation type="unfinished">论坛</translation>
     </message>
 </context>
 <context>
@@ -6737,7 +6737,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendList.ui" line="+84"/>
         <source>Friends</source>
-        <translation>好友</translation>
+        <translation type="unfinished">好友</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -6748,7 +6748,7 @@ p, li { white-space: pre-wrap; }
         <location line="+10"/>
         <location filename="../gui/common/FriendList.cpp" line="+151"/>
         <source>ID</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -6832,7 +6832,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Search ID</source>
-        <translation>搜索 ID</translation>
+        <translation type="unfinished">搜索 ID</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7107,7 +7107,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+4"/>
         <source>Filter only connected</source>
-        <translation>仅筛选已连接</translation>
+        <translation type="unfinished">仅筛选已连接</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -7136,116 +7136,116 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/FriendServerControl.ui" line="+19"/>
         <source>Server onion address:</source>
-        <translation>服务器 onion 地址:</translation>
+        <translation type="unfinished">服务器 onion 地址:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在此输入提供给您的好友服务器的 onion 地址。输入后会自动检查该地址，如果服务器在线，将显示绿色指示灯。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在此输入提供给您的好友服务器的 onion 地址。输入后会自动检查该地址，如果服务器在线，将显示绿色指示灯。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Onion address of the friend server</source>
-        <translation>好友服务器的 onion 地址</translation>
+        <translation type="unfinished">好友服务器的 onion 地址</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;服务器的通信端口。通常您会得到 某字符串.onion:端口 形式的服务器地址。端口就是 &amp;quot;:&amp;quot; 后面的数字&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;服务器的通信端口。通常您会得到 某字符串.onion:端口 形式的服务器地址。端口就是 &amp;quot;:&amp;quot; 后面的数字&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Retroshare passphrase:</source>
-        <translation>Retroshare 密码:</translation>
+        <translation type="unfinished">Retroshare 密码:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;需要您的 Retroshare 登录密码，以确保与好友服务器之间数据交换的安全。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;需要您的 Retroshare 登录密码，以确保与好友服务器之间数据交换的安全。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your retroshare passphrase</source>
-        <translation>您的 retroshare 密码</translation>
+        <translation type="unfinished">您的 retroshare 密码</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>On/Off</source>
-        <translation>开/关</translation>
+        <translation type="unfinished">开/关</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation>要请求的好友数: </translation>
+        <translation type="unfinished">要请求的好友数: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Auto accept received certificates as friends</source>
-        <translation>自动接受收到的证书为好友</translation>
+        <translation type="unfinished">自动接受收到的证书为好友</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Auto-accept</source>
-        <translation>自动接受</translation>
+        <translation type="unfinished">自动接受</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>节点 ID</translation>
+        <translation type="unfinished">节点 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished">地址</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;好友服务器&lt;/h1&gt;                                                     &lt;p&gt;此配置面板允许您指定一个                                                               好友服务器的 onion 地址。Retroshare 会通过 Tor 与该服务器匿名通信，                                                           并利用它获取固定数量的好友。&lt;/p&gt;                                                                               &lt;p&gt;好友服务器会持续提供新好友，直到达到该数量。                                                  特别是如果您手动添加自己的好友，好友服务器可能就没有用处了，                                             禁用它可以节省带宽。禁用后，您仍会保留现有好友。&lt;/p&gt;                                                                                      &lt;p&gt;好友服务器只知道您的节点 ID 和档案公钥，不知道您的 IP 地址。&lt;/p&gt;                            </translation>
+        <translation type="unfinished">                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;好友服务器&lt;/h1&gt;                                                     &lt;p&gt;此配置面板允许您指定一个                                                               好友服务器的 onion 地址。Retroshare 会通过 Tor 与该服务器匿名通信，                                                           并利用它获取固定数量的好友。&lt;/p&gt;                                                                               &lt;p&gt;好友服务器会持续提供新好友，直到达到该数量。                                                  特别是如果您手动添加自己的好友，好友服务器可能就没有用处了，                                             禁用它可以节省带宽。禁用后，您仍会保留现有好友。&lt;/p&gt;                                                                                      &lt;p&gt;好友服务器只知道您的节点 ID 和档案公钥，不知道您的 IP 地址。&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Make friend</source>
-        <translation>添加好友</translation>
+        <translation type="unfinished">添加好友</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Missing profile passphrase.</source>
-        <translation>缺少档案密码。</translation>
+        <translation type="unfinished">缺少档案密码。</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation>缺少您的档案密码。请在启用好友服务器之前在下面的字段中输入。</translation>
+        <translation type="unfinished">缺少您的档案密码。请在启用好友服务器之前在下面的字段中输入。</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Trying to contact friend server
 This may take up to 1 min.</source>
-        <translation>正在尝试联系好友服务器
+        <translation type="unfinished">正在尝试联系好友服务器
 这可能需要最多 1 分钟。</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Friend server is currently reachable.</source>
-        <translation>好友服务器当前可以访问。</translation>
+        <translation type="unfinished">好友服务器当前可以访问。</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation>代理未启用或中断。
+        <translation type="unfinished">代理未启用或中断。
 所有服务都开启并正常运行吗？
 另外请检查您的端口！</translation>
     </message>
@@ -7360,7 +7360,7 @@ Also check your ports!</source>
     <message>
         <location filename="../gui/FriendsDialog.cpp" line="+60"/>
         <source>Friend Server</source>
-        <translation>好友服务器</translation>
+        <translation type="unfinished">好友服务器</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7370,7 +7370,7 @@ Also check your ports!</source>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;网络&lt;/h1&gt;&lt;p&gt;&quot;网络&quot;选项卡显示您的好友 Retroshare 节点：即与您相连的相邻 Retroshare 节点。&lt;/p&gt;&lt;p&gt;您可以将节点分组，以实现更精细的信息访问控制，例如只允许   部分节点查看您的部分文件。&lt;/p&gt;&lt;p&gt;在右侧，您会找到 3 个实用的选项卡：   &lt;ul&gt;    &lt;li&gt;广播：一次向所有已连接的节点发送消息&lt;/li&gt;    &lt;li&gt;本地网络图：根据发现信息显示您周围的网络&lt;/li&gt;    &lt;li&gt;钥匙环：包含您收集的节点密钥，大多由您的好友节点转发给您&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;网络&lt;/h1&gt;&lt;p&gt;&quot;网络&quot;选项卡显示您的好友 Retroshare 节点：即与您相连的相邻 Retroshare 节点。&lt;/p&gt;&lt;p&gt;您可以将节点分组，以实现更精细的信息访问控制，例如只允许   部分节点查看您的部分文件。&lt;/p&gt;&lt;p&gt;在右侧，您会找到 3 个实用的选项卡：   &lt;ul&gt;    &lt;li&gt;广播：一次向所有已连接的节点发送消息&lt;/li&gt;    &lt;li&gt;本地网络图：根据发现信息显示您周围的网络&lt;/li&gt;    &lt;li&gt;钥匙环：包含您收集的节点密钥，大多由您的好友节点转发给您&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+131"/>
@@ -7383,7 +7383,7 @@ Also check your ports!</source>
     <message>
         <location filename="../gui/unfinished/GamesDialog.ui" line="+13"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -7391,7 +7391,7 @@ Also check your ports!</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;游戏启动器&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -7399,151 +7399,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Game:</source>
-        <translation>游戏:</translation>
+        <translation type="unfinished">游戏:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>GameType: 0. Want to Add your Game here?</source>
-        <translation>游戏类型: 0。想在这里添加您的游戏吗？</translation>
+        <translation type="unfinished">游戏类型: 0。想在这里添加您的游戏吗？</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 1. Get In Touch with the developers</source>
-        <translation>游戏类型: 1。与开发者联系</translation>
+        <translation type="unfinished">游戏类型: 1。与开发者联系</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 2.</source>
-        <translation>游戏类型: 2。</translation>
+        <translation type="unfinished">游戏类型: 2。</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Title / Comment</source>
-        <translation>标题 / 评论</translation>
+        <translation type="unfinished">标题 / 评论</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Create New Game</source>
-        <translation>创建新游戏</translation>
+        <translation type="unfinished">创建新游戏</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invite All Friends</source>
-        <translation>邀请所有好友</translation>
+        <translation type="unfinished">邀请所有好友</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Game Type</source>
-        <translation>游戏类型</translation>
+        <translation type="unfinished">游戏类型</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Server</source>
-        <translation>服务器</translation>
+        <translation type="unfinished">服务器</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Comment</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameID</source>
-        <translation>游戏 ID</translation>
+        <translation type="unfinished">游戏 ID</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Player</source>
-        <translation>玩家</translation>
+        <translation type="unfinished">玩家</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+42"/>
         <source>Invite</source>
-        <translation>邀请</translation>
+        <translation type="unfinished">邀请</translation>
     </message>
     <message>
         <location line="-37"/>
         <source>Interested</source>
-        <translation>感兴趣</translation>
+        <translation type="unfinished">感兴趣</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Accept</source>
-        <translation>接受</translation>
+        <translation type="unfinished">接受</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Delete</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+16"/>
         <source>Move Player</source>
-        <translation>移动玩家</translation>
+        <translation type="unfinished">移动玩家</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Play Game</source>
-        <translation>开始游戏</translation>
+        <translation type="unfinished">开始游戏</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/GamesDialog.cpp" line="+329"/>
         <source>Cancel Game</source>
-        <translation>取消游戏</translation>
+        <translation type="unfinished">取消游戏</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Add to Invite List</source>
-        <translation>添加到邀请列表</translation>
+        <translation type="unfinished">添加到邀请列表</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove from Invite List</source>
-        <translation>从邀请列表中移除</translation>
+        <translation type="unfinished">从邀请列表中移除</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+15"/>
         <source>Interested in Playing</source>
-        <translation>有兴趣玩</translation>
+        <translation type="unfinished">有兴趣玩</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Not Interested in Game</source>
-        <translation>对游戏不感兴趣</translation>
+        <translation type="unfinished">对游戏不感兴趣</translation>
     </message>
     <message>
         <location line="+15"/>
         <location line="+30"/>
         <source>Not Interested</source>
-        <translation>不感兴趣</translation>
+        <translation type="unfinished">不感兴趣</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Confirm Peer in Game</source>
-        <translation>确认节点加入游戏</translation>
+        <translation type="unfinished">确认节点加入游戏</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Peer from Game</source>
-        <translation>将节点移出游戏</translation>
+        <translation type="unfinished">将节点移出游戏</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Interested in Game</source>
-        <translation>对游戏感兴趣</translation>
+        <translation type="unfinished">对游戏感兴趣</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Quit Game</source>
-        <translation>退出游戏</translation>
+        <translation type="unfinished">退出游戏</translation>
     </message>
 </context>
 <context>
@@ -7561,12 +7561,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+163"/>
         <source>SAMv3 support is not available</source>
-        <translation>SAMv3 支持不可用</translation>
+        <translation type="unfinished">SAMv3 支持不可用</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>I2P instance address with SAMv3 enabled</source>
-        <translation>启用了 SAMv3 的 I2P 实例地址</translation>
+        <translation type="unfinished">启用了 SAMv3 的 I2P 实例地址</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -7607,7 +7607,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-535"/>
         <source>PGP Key Length</source>
-        <translation>PGP 密钥长度</translation>
+        <translation type="unfinished">PGP 密钥长度</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -7638,22 +7638,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-210"/>
         <source>Node type:</source>
-        <translation>节点类型:</translation>
+        <translation type="unfinished">节点类型:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Hidden node (over Tor)</source>
-        <translation>隐藏节点 (通过 Tor)</translation>
+        <translation type="unfinished">隐藏节点 (通过 Tor)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hidden node (Tor/I2P - Manually configured)</source>
-        <translation>隐藏节点 (Tor/I2P - 手动配置)</translation>
+        <translation type="unfinished">隐藏节点 (Tor/I2P - 手动配置)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>advanced options</source>
-        <translation>高级选项</translation>
+        <translation type="unfinished">高级选项</translation>
     </message>
     <message>
         <location line="+221"/>
@@ -7668,7 +7668,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Use existing profile...</source>
-        <translation>使用现有档案...</translation>
+        <translation type="unfinished">使用现有档案...</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -7678,7 +7678,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+45"/>
         <source>Use I2P</source>
-        <translation>使用 I2P</translation>
+        <translation type="unfinished">使用 I2P</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -7694,7 +7694,7 @@ p, li { white-space: pre-wrap; }
         <location line="-503"/>
         <location line="+693"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="+273"/>
@@ -7773,67 +7773,67 @@ and use the import button to load it</source>
     <message>
         <location line="-119"/>
         <source>Tor/I2P address</source>
-        <translation>Tor/I2P 地址</translation>
+        <translation type="unfinished">Tor/I2P 地址</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Username</source>
-        <translation>用户名</translation>
+        <translation type="unfinished">用户名</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat name</source>
-        <translation>聊天昵称</translation>
+        <translation type="unfinished">聊天昵称</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Password again</source>
-        <translation>再次输入密码</translation>
+        <translation type="unfinished">再次输入密码</translation>
     </message>
     <message>
         <location line="+107"/>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;您的 IP 仅对受信任的节点可见。如果您的机器上运行着 Tor，您也可以连接到隐藏节点。这是与受信任好友分享的最佳选择。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;您的 IP 仅对受信任的节点可见。如果您的机器上运行着 Tor，您也可以连接到隐藏节点。这是与受信任好友分享的最佳选择。&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;您的 IP 是隐藏的。所有流量都通过 Tor 网络传输。如果您不放心将自己的 IP 告诉好友节点，这是最佳选择。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;您的 IP 是隐藏的。所有流量都通过 Tor 网络传输。如果您不放心将自己的 IP 告诉好友节点，这是最佳选择。&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;仅供高级用户使用的隐藏节点。允许使用其他代理方案，例如 I2P。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;仅供高级用户使用的隐藏节点。允许使用其他代理方案，例如 I2P。&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;请在此输入一个强密码。启动您的 Retroshare 节点时需要此密码，它保护您的所有数据。&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;请在此输入一个强密码。启动您的 Retroshare 节点时需要此密码，它保护您的所有数据。&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;请提供上面所选档案的现有密码。&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;请提供上面所选档案的现有密码。&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;在所有字段正确填写之前，节点创建处于禁用状态。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;在所有字段正确填写之前，节点创建处于禁用状态。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;在收集到足够的随机性之前，节点创建处于禁用状态。请移动鼠标直到至少达到 20%。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;在收集到足够的随机性之前，节点创建处于禁用状态。请移动鼠标直到至少达到 20%。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>I2P instance address</source>
-        <translation>I2P 实例地址</translation>
+        <translation type="unfinished">I2P 实例地址</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>hidden service address</source>
-        <translation>隐藏服务地址</translation>
+        <translation type="unfinished">隐藏服务地址</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -7873,12 +7873,12 @@ and use the import button to load it</source>
     <message>
         <location line="+11"/>
         <source>Tor is not available</source>
-        <translation>Tor 不可用</translation>
+        <translation type="unfinished">Tor 不可用</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No Tor executable has been found on your system. You need to install Tor before creating a hidden identity.</source>
-        <translation>在您的系统上未找到 Tor 可执行文件。创建隐藏身份之前，您需要先安装 Tor。</translation>
+        <translation type="unfinished">在您的系统上未找到 Tor 可执行文件。创建隐藏身份之前，您需要先安装 Tor。</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7959,17 +7959,17 @@ and use the import button to load it</source>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;勾选后，此 retroshare 实例将接受操作系统发起的调用，以打开 Retroshare 集合文件和下载链接。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;勾选后，此 retroshare 实例将接受操作系统发起的调用，以打开 Retroshare 集合文件和下载链接。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Accept operating systems calls</source>
-        <translation>接受操作系统调用</translation>
+        <translation type="unfinished">接受操作系统调用</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="-32"/>
@@ -7994,7 +7994,7 @@ and use the import button to load it</source>
     <message>
         <location line="+7"/>
         <source>Maximum time without keyboard or mouse activity before your status is set to &quot;Inactive&quot;. Set to 0 (Never) to disable this feature.</source>
-        <translation>无键盘或鼠标活动多长时间后将您的状态设为&quot;不活动&quot;。设为 0 (从不) 可禁用此功能。</translation>
+        <translation type="unfinished">无键盘或鼠标活动多长时间后将您的状态设为&quot;不活动&quot;。设为 0 (从不) 可禁用此功能。</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8004,12 +8004,12 @@ and use the import button to load it</source>
     <message>
         <location filename="../gui/settings/GeneralPage.cpp" line="+60"/>
         <source>You have sufficient rights.</source>
-        <translation>您拥有足够的权限。</translation>
+        <translation type="unfinished">您拥有足够的权限。</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>You don&apos;t have sufficient rights. Run RetroShare as Admin to change this setting.</source>
-        <translation>您没有足够的权限。请以管理员身份运行 RetroShare 以更改此设置。</translation>
+        <translation type="unfinished">您没有足够的权限。请以管理员身份运行 RetroShare 以更改此设置。</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -8024,7 +8024,7 @@ and use the import button to load it</source>
     <message>
         <location line="+8"/>
         <source>No Qt-compatible system tray was found on this system.</source>
-        <translation>在此系统上未找到兼容 Qt 的系统托盘。</translation>
+        <translation type="unfinished">在此系统上未找到兼容 Qt 的系统托盘。</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8094,7 +8094,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8114,7 +8114,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Paste your Friends&apos; &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8139,7 +8139,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8175,7 +8175,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If none of this makes sense to you, don&apos;t worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8212,7 +8212,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8360,12 +8360,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Receive time</source>
-        <translation>接收时间</translation>
+        <translation type="unfinished">接收时间</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>发送时间</translation>
+        <translation type="unfinished">发送时间</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8566,7 +8566,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/People/GroupListView.cpp" line="+359"/>
         <source>Anonymous</source>
-        <translation>匿名</translation>
+        <translation type="unfinished">匿名</translation>
     </message>
 </context>
 <context>
@@ -8594,12 +8594,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+16"/>
         <source>Share board admin permissions</source>
-        <translation>分享版块管理权限</translation>
+        <translation type="unfinished">分享版块管理权限</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to edit the board. Select them in the list below. Note: it is not possible to revoke Board admin permissions.</source>
-        <translation>您可以允许好友编辑此版块。请在下面的列表中选择他们。注意：版块管理权限无法撤销。</translation>
+        <translation type="unfinished">您可以允许好友编辑此版块。请在下面的列表中选择他们。注意：版块管理权限无法撤销。</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -8640,17 +8640,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-371"/>
         <source>Number of Unread message</source>
-        <translation>未读消息数</translation>
+        <translation type="unfinished">未读消息数</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Friend&apos;s Posts</source>
-        <translation>好友的帖子</translation>
+        <translation type="unfinished">好友的帖子</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Search Score</source>
-        <translation>搜索得分</translation>
+        <translation type="unfinished">搜索得分</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -8660,7 +8660,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Search entire network...</source>
-        <translation>搜索整个网络...</translation>
+        <translation type="unfinished">搜索整个网络...</translation>
     </message>
     <message>
         <location line="+311"/>
@@ -8675,14 +8675,14 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+21"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>This object has been created and stored 
 in a format that is no longer supported. Please &quot;edit&quot; it 
 and press &quot;Update&quot; to re-sign it in the new format.</source>
-        <translation>此对象以不再受支持的格式创建和存储。
+        <translation type="unfinished">此对象以不再受支持的格式创建和存储。
 请&quot;编辑&quot;它，
 然后按&quot;更新&quot;以新格式重新签名。</translation>
     </message>
@@ -8697,12 +8697,12 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <location line="-368"/>
         <location line="+7"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popularity</source>
-        <translation>活跃度</translation>
+        <translation type="unfinished">活跃度</translation>
     </message>
     <message>
         <location line="+322"/>
@@ -8713,7 +8713,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在可访问的网络中搜索单个关键词。&lt;/p&gt;&lt;p&gt;好友节点已经提供的对象不会被报告。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在可访问的网络中搜索单个关键词。&lt;/p&gt;&lt;p&gt;好友节点已经提供的对象不会被报告。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"/>
@@ -8845,7 +8845,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="-61"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel&apos;s creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable &quot;Allow Comments&quot; if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;频道&lt;/h1&gt;&lt;p&gt;频道允许您发布会在网络中传播的数据 (例如电影、音乐)&lt;/p&gt;&lt;p&gt;您可以看到好友订阅的频道，并且您会自动将已订阅的频道转发给   您的好友。这有助于在网络中推广优质频道。&lt;/p&gt;&lt;p&gt;只有频道的创建者才能在该频道中发布内容。网络中的其他节点   只能阅读，除非该频道是私密的。不过，您可以与好友 Retroshare 节点   分享发布权限或阅读权限。&lt;/p&gt;&lt;p&gt;频道可以是匿名的，也可以关联到某个 Retroshare 身份，以便读者在需要时联系您。   如果您想让用户评论您的帖子，请启用&quot;允许评论&quot;。&lt;/p&gt;&lt;p&gt;频道帖子会保留 %2 天，并同步最近 %3 天的内容，除非您更改此设置。&lt;/p&gt;&lt;p&gt;界面提示：在缩略图视图中使用 Ctrl + 鼠标滚轮控制图片大小。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;频道&lt;/h1&gt;&lt;p&gt;频道允许您发布会在网络中传播的数据 (例如电影、音乐)&lt;/p&gt;&lt;p&gt;您可以看到好友订阅的频道，并且您会自动将已订阅的频道转发给   您的好友。这有助于在网络中推广优质频道。&lt;/p&gt;&lt;p&gt;只有频道的创建者才能在该频道中发布内容。网络中的其他节点   只能阅读，除非该频道是私密的。不过，您可以与好友 Retroshare 节点   分享发布权限或阅读权限。&lt;/p&gt;&lt;p&gt;频道可以是匿名的，也可以关联到某个 Retroshare 身份，以便读者在需要时联系您。   如果您想让用户评论您的帖子，请启用&quot;允许评论&quot;。&lt;/p&gt;&lt;p&gt;频道帖子会保留 %2 天，并同步最近 %3 天的内容，除非您更改此设置。&lt;/p&gt;&lt;p&gt;界面提示：在缩略图视图中使用 Ctrl + 鼠标滚轮控制图片大小。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8910,7 +8910,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <location line="+49"/>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="+102"/>
         <source>Play</source>
-        <translation>播放</translation>
+        <translation type="unfinished">播放</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="-47"/>
@@ -8920,7 +8920,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+45"/>
         <source>Open file</source>
-        <translation>打开文件</translation>
+        <translation type="unfinished">打开文件</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -8955,12 +8955,12 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+49"/>
         <source>Play File</source>
-        <translation>播放文件</translation>
+        <translation type="unfinished">播放文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File %1 does not exist at location.</source>
-        <translation>文件 %1 在该位置不存在。</translation>
+        <translation type="unfinished">文件 %1 在该位置不存在。</translation>
     </message>
 </context>
 <context>
@@ -9006,31 +9006,31 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>最近活动</translation>
+        <translation type="unfinished">最近活动</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe this Channel</source>
-        <translation>订阅此频道</translation>
+        <translation type="unfinished">订阅此频道</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>订阅</translation>
+        <translation type="unfinished">订阅</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+260"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -9045,24 +9045,24 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <translation>频道描述</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-138"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-141"/>
         <source>Loading</source>
         <translation>正在载入</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation>已收到频道的发布权限: </translation>
+        <translation type="unfinished">已收到频道的发布权限: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation>新频道: </translation>
+        <translation type="unfinished">新频道: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9094,7 +9094,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+470"/>
         <source>Play</source>
         <translation>播放</translation>
     </message>
@@ -9106,7 +9106,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+7"/>
         <source>Edit</source>
-        <translation>编辑</translation>
+        <translation type="unfinished">编辑</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -9121,7 +9121,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>退订</translation>
+        <translation type="unfinished">退订</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -9175,19 +9175,19 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <translation>踩</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-464"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location line="+202"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>File</source>
-        <translation>文件</translation>
+        <translation type="unfinished">文件</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9210,34 +9210,34 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.ui" line="+97"/>
         <source>Post to Channel</source>
-        <translation>发布至频道</translation>
+        <translation type="unfinished">发布至频道</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+251"/>
         <source>Add new post</source>
-        <translation>添加新帖子</translation>
+        <translation type="unfinished">添加新帖子</translation>
     </message>
     <message>
         <location line="+39"/>
         <location line="+10"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Search channels</source>
-        <translation>搜索频道</translation>
+        <translation type="unfinished">搜索频道</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Channel details</source>
-        <translation>频道详情</translation>
+        <translation type="unfinished">频道详情</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Channel title</source>
-        <translation>频道标题</translation>
+        <translation type="unfinished">频道标题</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9245,18 +9245,18 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <location line="+16"/>
         <location line="+42"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Distribution:</source>
-        <translation>传播范围:</translation>
+        <translation type="unfinished">传播范围:</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;包含所有帖子、评论和投票。当有新好友连接时，此数字会逐步更新。本地与好友处的差异可能表明，增加同步周期可以获取更早的帖子。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;包含所有帖子、评论和投票。当有新好友连接时，此数字会逐步更新。本地与好友处的差异可能表明，增加同步周期可以获取更早的帖子。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-74"/>
@@ -9264,317 +9264,317 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
         <location line="+64"/>
         <location line="+33"/>
         <source>unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="-107"/>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;包括帖子、帖子的评论以及对评论的投票。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;包括帖子、帖子的评论以及对评论的投票。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last activity:</source>
-        <translation>最近活动:</translation>
+        <translation type="unfinished">最近活动:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>管理员：</translation>
+        <translation type="unfinished">管理员：</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Items (locally / at friends):</source>
-        <translation>条目 (本地 / 好友处):</translation>
+        <translation type="unfinished">条目 (本地 / 好友处):</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Created:</source>
-        <translation>创建时间:</translation>
+        <translation type="unfinished">创建时间:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Sync period:</source>
-        <translation>同步周期:</translation>
+        <translation type="unfinished">同步周期:</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Posts</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击查看帖子。&lt;/p&gt;&lt;p&gt;使用 Ctrl+鼠标滚轮&lt;/p&gt;&lt;p&gt;放大/缩小。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击查看帖子。&lt;/p&gt;&lt;p&gt;使用 Ctrl+鼠标滚轮&lt;/p&gt;&lt;p&gt;放大/缩小。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Details</source>
-        <translation>详情</translation>
+        <translation type="unfinished">详情</translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+87"/>
         <source>Files</source>
-        <translation>文件</translation>
+        <translation type="unfinished">文件</translation>
     </message>
     <message>
         <location line="-61"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+559"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All files</source>
-        <translation>所有文件</translation>
+        <translation type="unfinished">所有文件</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Feeds</source>
-        <translation>动态</translation>
+        <translation type="unfinished">动态</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-631"/>
         <location line="+280"/>
         <source>Click to switch to list view</source>
-        <translation>点击切换到列表视图</translation>
+        <translation type="unfinished">点击切换到列表视图</translation>
     </message>
     <message>
         <location line="-275"/>
         <source>Show unread posts only</source>
-        <translation>仅显示未读帖子</translation>
+        <translation type="unfinished">仅显示未读帖子</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>No files in this post, or no post selected</source>
-        <translation>此帖子中没有文件，或未选择帖子</translation>
+        <translation type="unfinished">此帖子中没有文件，或未选择帖子</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No files in the channel, or no channel selected</source>
-        <translation>此频道中没有文件，或未选择频道</translation>
+        <translation type="unfinished">此频道中没有文件，或未选择频道</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>No text to display</source>
-        <translation>没有可显示的文本</translation>
+        <translation type="unfinished">没有可显示的文本</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search...</source>
-        <translation>搜索...</translation>
+        <translation type="unfinished">搜索...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No posts available in this channel</source>
-        <translation>此频道中没有可用的帖子</translation>
+        <translation type="unfinished">此频道中没有可用的帖子</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Switch to list view</source>
-        <translation>切换到列表视图</translation>
+        <translation type="unfinished">切换到列表视图</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Switch to grid view</source>
-        <translation>切换到网格视图</translation>
+        <translation type="unfinished">切换到网格视图</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Download files</source>
-        <translation>下载文件</translation>
+        <translation type="unfinished">下载文件</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as unread</source>
-        <translation>标为未读</translation>
+        <translation type="unfinished">标为未读</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit</source>
-        <translation>编辑</translation>
+        <translation type="unfinished">编辑</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Click to switch to grid view</source>
-        <translation>点击切换到网格视图</translation>
+        <translation type="unfinished">点击切换到网格视图</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Link creation error</source>
-        <translation>链接创建错误</translation>
+        <translation type="unfinished">链接创建错误</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation>无法创建链接: </translation>
+        <translation type="unfinished">无法创建链接: </translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Download this file:</source>
-        <translation>下载此文件:</translation>
+        <translation type="unfinished">下载此文件:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Download All these %1 files:</source>
-        <translation>下载全部 %1 个文件:</translation>
+        <translation type="unfinished">下载全部 %1 个文件:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Totaling: %1</source>
-        <translation>总计: %1</translation>
+        <translation type="unfinished">总计: %1</translation>
     </message>
     <message>
         <location line="+249"/>
         <source>Comments (%1)</source>
-        <translation>评论 (%1)</translation>
+        <translation type="unfinished">评论 (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>No posts available in this channel.</source>
-        <translation>此频道中没有可用的帖子。</translation>
+        <translation type="unfinished">此频道中没有可用的帖子。</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>[No name]</source>
-        <translation>[无名称]</translation>
+        <translation type="unfinished">[无名称]</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 天</translation>
+        <translation type="unfinished">5 天</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 周</translation>
+        <translation type="unfinished">2 周</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 个月</translation>
+        <translation type="unfinished">1 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 个月</translation>
+        <translation type="unfinished">3 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 个月</translation>
+        <translation type="unfinished">6 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 年</translation>
+        <translation type="unfinished">1 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 年</translation>
+        <translation type="unfinished">3 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 年</translation>
+        <translation type="unfinished">5 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>无限期</translation>
+        <translation type="unfinished">无限期</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Public</source>
-        <translation>公开</translation>
+        <translation type="unfinished">公开</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>仅限于以下圈子的成员 &quot;</translation>
+        <translation type="unfinished">仅限于以下圈子的成员 &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>仅限于圈子的成员 </translation>
+        <translation type="unfinished">仅限于圈子的成员 </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>仅您可见</translation>
+        <translation type="unfinished">仅您可见</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>您和您的好友节点</translation>
+        <translation type="unfinished">您和您的好友节点</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+11"/>
         <source>Copy Retroshare link</source>
-        <translation>复制 Retroshare 链接</translation>
+        <translation type="unfinished">复制 Retroshare 链接</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Subscribed</source>
-        <translation>已订阅</translation>
+        <translation type="unfinished">已订阅</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Subscribe</source>
-        <translation>订阅</translation>
+        <translation type="unfinished">订阅</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Channel info missing</source>
-        <translation>缺少频道信息</translation>
+        <translation type="unfinished">缺少频道信息</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To subscribe, first request the channel information by right-clicking Request Data in the search results.</source>
-        <translation>要订阅，请先在搜索结果中右键单击&quot;请求数据&quot;以请求频道信息。</translation>
+        <translation type="unfinished">要订阅，请先在搜索结果中右键单击&quot;请求数据&quot;以请求频道信息。</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Channel info requested...</source>
-        <translation>已请求频道信息...</translation>
+        <translation type="unfinished">已请求频道信息...</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No Channel Selected</source>
-        <translation>未选择频道</translation>
+        <translation type="unfinished">未选择频道</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Disable Auto-Download</source>
-        <translation>禁用自动下载</translation>
+        <translation type="unfinished">禁用自动下载</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Enable Auto-Download</source>
-        <translation>启用自动下载</translation>
+        <translation type="unfinished">启用自动下载</translation>
     </message>
 </context>
 <context>
@@ -9590,124 +9590,124 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location filename="../gui/feeds/GxsCircleItem.ui" line="+173"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Circle name:</source>
-        <translation>圈子名称:</translation>
+        <translation type="unfinished">圈子名称:</translation>
     </message>
     <message>
         <location line="+51"/>
         <location filename="../gui/feeds/GxsCircleItem.cpp" line="+113"/>
         <source>Accept</source>
-        <translation>接受</translation>
+        <translation type="unfinished">接受</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Revoke</source>
-        <translation>撤销</translation>
+        <translation type="unfinished">撤销</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Details</source>
-        <translation>详情</translation>
+        <translation type="unfinished">详情</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsCircleItem.cpp" line="-33"/>
         <source>Grant membership request</source>
-        <translation>批准成员资格请求</translation>
+        <translation type="unfinished">批准成员资格请求</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+54"/>
         <source>Revoke membership</source>
-        <translation>撤销成员资格</translation>
+        <translation type="unfinished">撤销成员资格</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>You received a membership request a circle you&apos;re administrating:</source>
-        <translation>您收到一个您所管理圈子的成员资格请求:</translation>
+        <translation type="unfinished">您收到一个您所管理圈子的成员资格请求:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Grant membership</source>
-        <translation>授予成员资格</translation>
+        <translation type="unfinished">授予成员资格</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Grant membership to this circle, for this identity</source>
-        <translation>为此身份授予此圈子的成员资格</translation>
+        <translation type="unfinished">为此身份授予此圈子的成员资格</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You received an invitation to join this circle:</source>
-        <translation>您收到加入此圈子的邀请:</translation>
+        <translation type="unfinished">您收到加入此圈子的邀请:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Accept invitation</source>
-        <translation>接受邀请</translation>
+        <translation type="unfinished">接受邀请</translation>
     </message>
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation> 已离开此圈子。</translation>
+        <translation type="unfinished"> 已离开此圈子。</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation> (由您邀请) 已加入您所管理的此圈子。</translation>
+        <translation type="unfinished"> (由您邀请) 已加入您所管理的此圈子。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Revoke membership for that identity</source>
-        <translation>撤销该身份的成员资格</translation>
+        <translation type="unfinished">撤销该身份的成员资格</translation>
     </message>
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation> 已加入此圈子。</translation>
+        <translation type="unfinished"> 已加入此圈子。</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Your identity %1 has been revoked from this circle.</source>
-        <translation>您的身份 %1 已被撤销此圈子的成员资格。</translation>
+        <translation type="unfinished">您的身份 %1 已被撤销此圈子的成员资格。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership request</source>
-        <translation>取消成员资格请求</translation>
+        <translation type="unfinished">取消成员资格请求</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership request from that circle</source>
-        <translation>取消您对该圈子的成员资格请求</translation>
+        <translation type="unfinished">取消您对该圈子的成员资格请求</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your identity %1 as been accepted in this circle.</source>
-        <translation>您的身份 %1 已被此圈子接受。</translation>
+        <translation type="unfinished">您的身份 %1 已被此圈子接受。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership</source>
-        <translation>取消成员资格</translation>
+        <translation type="unfinished">取消成员资格</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership from that circle</source>
-        <translation>取消您在该圈子中的成员资格</translation>
+        <translation type="unfinished">取消您在该圈子中的成员资格</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Received event from unknown Circle:</source>
-        <translation>收到来自未知圈子的事件:</translation>
+        <translation type="unfinished">收到来自未知圈子的事件:</translation>
     </message>
 </context>
 <context>
@@ -9728,7 +9728,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;排序方式&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;排序方式&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9807,7 +9807,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+3"/>
         <source>Copy Comment</source>
-        <translation>复制评论</translation>
+        <translation type="unfinished">复制评论</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -9822,17 +9822,17 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
     <message>
         <location line="+5"/>
         <source>Show Author</source>
-        <translation>显示作者</translation>
+        <translation type="unfinished">显示作者</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Cannot vote</source>
-        <translation>无法投票</translation>
+        <translation type="unfinished">无法投票</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation>投票时出错: </translation>
+        <translation type="unfinished">投票时出错: </translation>
     </message>
 </context>
 <context>
@@ -9849,7 +9849,7 @@ and press &quot;Update&quot; to re-sign it in the new format.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -9858,42 +9858,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+80"/>
         <source>Type in your comment</source>
-        <translation>输入您的评论</translation>
+        <translation type="unfinished">输入您的评论</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Post as:</source>
-        <translation>发布身份:</translation>
+        <translation type="unfinished">发布身份:</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
         <source>Reply to Comment</source>
-        <translation>回复评论</translation>
+        <translation type="unfinished">回复评论</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Replying to</source>
-        <translation>回复给</translation>
+        <translation type="unfinished">回复给</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Type your reply</source>
-        <translation>输入您的回复</translation>
+        <translation type="unfinished">输入您的回复</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -9909,12 +9909,12 @@ before you can comment</source>
     <message>
         <location line="+19"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML 转换后还剩 %1 个字符。</translation>
+        <translation type="unfinished">HTML 转换后还剩 %1 个字符。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>警告：HTML 转换后此消息超出了 %1 个字符。</translation>
+        <translation type="unfinished">警告：HTML 转换后此消息超出了 %1 个字符。</translation>
     </message>
 </context>
 <context>
@@ -9922,7 +9922,7 @@ before you can comment</source>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"/>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;在此填写您的一个身份，以便其他人发送反馈，同时该身份将拥有论坛的版主权限。您也可以将此字段留空，让论坛保持匿名管理。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;在此填写您的一个身份，以便其他人发送反馈，同时该身份将拥有论坛的版主权限。您也可以将此字段留空，让论坛保持匿名管理。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9947,7 +9947,7 @@ before you can comment</source>
     <message>
         <location line="+4"/>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation>论坛版主可以编辑/删除/置顶他人的帖子</translation>
+        <translation type="unfinished">论坛版主可以编辑/删除/置顶他人的帖子</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -9965,16 +9965,16 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>订阅</translation>
+        <translation type="unfinished">订阅</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+314"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -9991,27 +9991,27 @@ before you can comment</source>
     <message>
         <location line="+36"/>
         <source>Moderator list</source>
-        <translation>版主列表</translation>
+        <translation type="unfinished">版主列表</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>Moderator list changed</source>
-        <translation>版主列表已更改</translation>
+        <translation type="unfinished">版主列表已更改</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Forum updated</source>
-        <translation>论坛已更新</translation>
+        <translation type="unfinished">论坛已更新</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10040,11 +10040,11 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>退订</translation>
+        <translation type="unfinished">退订</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+375"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -10064,12 +10064,12 @@ before you can comment</source>
         <translation>回复</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+180"/>
         <source>Forum Feed</source>
         <translation>论坛feed</translation>
     </message>
@@ -10094,24 +10094,24 @@ before you can comment</source>
     <message>
         <location line="+97"/>
         <source>Threaded</source>
-        <translation>树状</translation>
+        <translation type="unfinished">树状</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+20"/>
         <location line="+20"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Flat</source>
-        <translation>平铺</translation>
+        <translation type="unfinished">平铺</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Latest post in thread</source>
-        <translation>主题中的最新帖子</translation>
+        <translation type="unfinished">主题中的最新帖子</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10121,7 +10121,7 @@ before you can comment</source>
     <message>
         <location line="-154"/>
         <source>New Thread</source>
-        <translation>新主题</translation>
+        <translation type="unfinished">新主题</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="+328"/>
@@ -10148,12 +10148,12 @@ before you can comment</source>
     <message>
         <location line="-29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击此处清除当前选中的主题，并显示有关此论坛的更多信息。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击此处清除当前选中的主题，并显示有关此论坛的更多信息。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forum Name</source>
-        <translation>论坛名称</translation>
+        <translation type="unfinished">论坛名称</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -10173,7 +10173,7 @@ before you can comment</source>
     <message>
         <location line="+23"/>
         <source>Next unread message</source>
-        <translation>下一条未读消息</translation>
+        <translation type="unfinished">下一条未读消息</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10209,12 +10209,12 @@ before you can comment</source>
     <message>
         <location line="-286"/>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;订阅论坛将从您已订阅的好友处                                             收集可用的帖子，并使该                                             论坛对所有其他好友可见。&lt;/p&gt;&lt;p&gt;之后，您可以通过左侧论坛列表的右键菜单取消订阅。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;订阅论坛将从您已订阅的好友处                                             收集可用的帖子，并使该                                             论坛对所有其他好友可见。&lt;/p&gt;&lt;p&gt;之后，您可以通过左侧论坛列表的右键菜单取消订阅。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+153"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -10298,7 +10298,7 @@ before you can comment</source>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>所有者</translation>
+        <translation type="unfinished">所有者</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10328,17 +10328,17 @@ before you can comment</source>
     <message>
         <location line="+10"/>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
-        <translation>此消息的作者 (ID 为 %1) 已被禁止。名称为 ( %2 )</translation>
+        <translation type="unfinished">此消息的作者 (ID 为 %1) 已被禁止。名称为 ( %2 )</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages from this author are not forwarded.</source>
-        <translation>来自此作者的消息不会被转发。</translation>
+        <translation type="unfinished">来自此作者的消息不会被转发。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People&apos;s tab.</source>
-        <translation>您可以在&quot;人物&quot;选项卡中为该 ID 设置不同的意见，从而强制显示和转发消息。</translation>
+        <translation type="unfinished">您可以在&quot;人物&quot;选项卡中为该 ID 设置不同的意见，从而强制显示和转发消息。</translation>
     </message>
     <message>
         <location line="+288"/>
@@ -10374,22 +10374,22 @@ before you can comment</source>
     <message>
         <location line="-1362"/>
         <source>New thread</source>
-        <translation>新主题</translation>
+        <translation type="unfinished">新主题</translation>
     </message>
     <message>
         <location line="+356"/>
         <source>Edit</source>
-        <translation>编辑</translation>
+        <translation type="unfinished">编辑</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Un-pin this post</source>
-        <translation>取消置顶此帖子</translation>
+        <translation type="unfinished">取消置顶此帖子</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pin this post up</source>
-        <translation>置顶此帖子</translation>
+        <translation type="unfinished">置顶此帖子</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10425,7 +10425,7 @@ before you can comment</source>
     <message>
         <location line="+13"/>
         <source>Expand subtree</source>
-        <translation>展开子树</translation>
+        <translation type="unfinished">展开子树</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -10440,22 +10440,22 @@ before you can comment</source>
     <message>
         <location line="+21"/>
         <source>Show column</source>
-        <translation>显示列</translation>
+        <translation type="unfinished">显示列</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Read</source>
-        <translation>已读</translation>
+        <translation type="unfinished">已读</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show text from banned persons</source>
-        <translation>显示被禁止者的文本</translation>
+        <translation type="unfinished">显示被禁止者的文本</translation>
     </message>
     <message>
         <location line="+158"/>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation>&lt;b&gt;正在载入...&lt;b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;正在载入...&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -10470,7 +10470,7 @@ before you can comment</source>
     <message>
         <location line="+3"/>
         <source>[None]&lt;br/&gt;</source>
-        <translation>[无]&lt;br/&gt;</translation>
+        <translation type="unfinished">[无]&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -10496,54 +10496,54 @@ before you can comment</source>
     <message>
         <location line="+5"/>
         <source>Last seen at friends:</source>
-        <translation>最后在好友处出现:</translation>
+        <translation type="unfinished">最后在好友处出现:</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Moderators</source>
-        <translation>版主</translation>
+        <translation type="unfinished">版主</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Missing Message:
 This message is missing. You should receive it later.</source>
-        <translation>缺失的消息:
+        <translation type="unfinished">缺失的消息:
 此消息缺失。您稍后应会收到它。</translation>
     </message>
     <message>
         <location line="+632"/>
         <source>No result.</source>
-        <translation>无结果。</translation>
+        <translation type="unfinished">无结果。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>找到 %1 个结果。</translation>
+        <translation type="unfinished">找到 %1 个结果。</translation>
     </message>
     <message>
         <location line="+180"/>
         <source>Failed to retrieve this message. Is the database currently overloaded?</source>
-        <translation>无法获取此消息。数据库当前是否过载？</translation>
+        <translation type="unfinished">无法获取此消息。数据库当前是否过载？</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No data for this message. Is the database corrupted?</source>
-        <translation>此消息没有数据。数据库是否已损坏？</translation>
+        <translation type="unfinished">此消息没有数据。数据库是否已损坏？</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>More than one entry for this message. Is the database corrupted?</source>
-        <translation>此消息有多个条目。数据库是否已损坏？</translation>
+        <translation type="unfinished">此消息有多个条目。数据库是否已损坏？</translation>
     </message>
     <message>
         <location line="-855"/>
         <source>(Latest) </source>
-        <translation>(最新) </translation>
+        <translation type="unfinished">(最新) </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>(Old) </source>
-        <translation>(旧) </translation>
+        <translation type="unfinished">(旧) </translation>
     </message>
     <message>
         <location line="+406"/>
@@ -10604,7 +10604,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;论坛&lt;/h1&gt;&lt;p&gt;Retroshare 论坛看起来像互联网论坛，但以去中心化的方式运行&lt;/p&gt;&lt;p&gt;您可以看到好友订阅的论坛，并且您会将已订阅的论坛转发给   您的好友。这会自动在网络中推广有趣的论坛。&lt;/p&gt;&lt;p&gt;论坛消息会保留 %2 天，并同步最近 %3 天的内容，除非您另行配置。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;论坛&lt;/h1&gt;&lt;p&gt;Retroshare 论坛看起来像互联网论坛，但以去中心化的方式运行&lt;/p&gt;&lt;p&gt;您可以看到好友订阅的论坛，并且您会将已订阅的论坛转发给   您的好友。这会自动在网络中推广有趣的论坛。&lt;/p&gt;&lt;p&gt;论坛消息会保留 %2 天，并同步最近 %3 天的内容，除非您另行配置。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -10756,12 +10756,12 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"/>
         <source>All People</source>
-        <translation>所有人</translation>
+        <translation type="unfinished">所有人</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>我的联系人</translation>
+        <translation type="unfinished">我的联系人</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10816,7 +10816,7 @@ This message is missing. You should receive it later.</source>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation>准备群组元数据失败: </translation>
+        <translation type="unfinished">准备群组元数据失败: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10832,7 +10832,7 @@ This message is missing. You should receive it later.</source>
         <location line="+4"/>
         <location line="+169"/>
         <source>[None]</source>
-        <translation>[无]</translation>
+        <translation type="unfinished">[无]</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -10872,7 +10872,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-140"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you&apos;re creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;只要有人订阅您正在创建的频道/论坛/版块，消息就会传播到远超您好友节点的范围。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;只要有人订阅您正在创建的频道/论坛/版块，消息就会传播到远超您好友节点的范围。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10892,7 +10892,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation>受限节点组 </translation>
+        <translation type="unfinished">受限节点组 </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -10902,27 +10902,27 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-272"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击添加徽标&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;点击添加徽标&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此处的身份可用于发送反馈。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此处的身份可用于发送反馈。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Add moderators</source>
-        <translation>添加版主</translation>
+        <translation type="unfinished">添加版主</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation>必需(&amp;Q)</translation>
+        <translation type="unfinished">必需(&amp;Q)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Encrypted &amp;Msgs</source>
-        <translation>加密消息(&amp;M)</translation>
+        <translation type="unfinished">加密消息(&amp;M)</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -10947,7 +10947,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+201"/>
         <source>Author:</source>
-        <translation>作者:</translation>
+        <translation type="unfinished">作者:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -10963,22 +10963,22 @@ This message is missing. You should receive it later.</source>
         <location line="+59"/>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"/>
         <source>Moderators:</source>
-        <translation>版主:</translation>
+        <translation type="unfinished">版主:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Created</source>
-        <translation>已创建</translation>
+        <translation type="unfinished">已创建</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create</source>
-        <translation>创建</translation>
+        <translation type="unfinished">创建</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -11026,17 +11026,17 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-24"/>
         <source>Remove this search</source>
-        <translation>移除此搜索</translation>
+        <translation type="unfinished">移除此搜索</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove all searches</source>
-        <translation>移除所有搜索</translation>
+        <translation type="unfinished">移除所有搜索</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Request data</source>
-        <translation>请求数据</translation>
+        <translation type="unfinished">请求数据</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -11061,12 +11061,12 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+13"/>
         <source>Share publish permissions...</source>
-        <translation>分享发布权限...</translation>
+        <translation type="unfinished">分享发布权限...</translation>
     </message>
     <message>
         <location line="+725"/>
         <source>Search for</source>
-        <translation>搜索</translation>
+        <translation type="unfinished">搜索</translation>
     </message>
     <message>
         <location line="-720"/>
@@ -11077,55 +11077,55 @@ This message is missing. You should receive it later.</source>
         <location line="-29"/>
         <location line="+12"/>
         <source>5 days</source>
-        <translation>5 天</translation>
+        <translation type="unfinished">5 天</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>2 weeks</source>
-        <translation>2 周</translation>
+        <translation type="unfinished">2 周</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 month</source>
-        <translation>1 个月</translation>
+        <translation type="unfinished">1 个月</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 months</source>
-        <translation>3 个月</translation>
+        <translation type="unfinished">3 个月</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>6 months</source>
-        <translation>6 个月</translation>
+        <translation type="unfinished">6 个月</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 year</source>
-        <translation>1 年</translation>
+        <translation type="unfinished">1 年</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 years</source>
-        <translation>3 年</translation>
+        <translation type="unfinished">3 年</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>5 years</source>
-        <translation>5 年</translation>
+        <translation type="unfinished">5 年</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>Indefinitly</source>
-        <translation>无限期</translation>
+        <translation type="unfinished">无限期</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11178,17 +11178,17 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="-130"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>[None]</source>
-        <translation>[无]</translation>
+        <translation type="unfinished">[无]</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>[Nobody]</source>
-        <translation>[无人]</translation>
+        <translation type="unfinished">[无人]</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -11203,7 +11203,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location line="+5"/>
         <source>Node</source>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11216,7 +11216,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsIdLabel.cpp" line="+64"/>
         <source>[Nobody]</source>
-        <translation>[无人]</translation>
+        <translation type="unfinished">[无人]</translation>
     </message>
 </context>
 <context>
@@ -11224,7 +11224,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>路由统计</translation>
+        <translation type="unfinished">路由统计</translation>
     </message>
 </context>
 <context>
@@ -11232,47 +11232,47 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation>身份总数: </translation>
+        <translation type="unfinished">身份总数: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Usage types</source>
-        <translation>使用类型</translation>
+        <translation type="unfinished">使用类型</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Usage per service</source>
-        <translation>按服务统计使用情况</translation>
+        <translation type="unfinished">按服务统计使用情况</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Identity age (in weeks):</source>
-        <translation>身份年龄 (周):</translation>
+        <translation type="unfinished">身份年龄 (周):</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation>最后使用 (几小时前): </translation>
+        <translation type="unfinished">最后使用 (几小时前): </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>Managed keys</source>
-        <translation>管理密钥</translation>
+        <translation type="unfinished">管理密钥</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation> : 服务 ID =</translation>
+        <translation type="unfinished"> : 服务 ID =</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Routing matrix  (</source>
-        <translation>路由矩阵  (</translation>
+        <translation type="unfinished">路由矩阵  (</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>[Unknown identity]</source>
-        <translation>[未知身份]</translation>
+        <translation type="unfinished">[未知身份]</translation>
     </message>
 </context>
 <context>
@@ -11280,7 +11280,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.cpp" line="+218"/>
         <source>[Unknown]</source>
-        <translation>[未知]</translation>
+        <translation type="unfinished">[未知]</translation>
     </message>
 </context>
 <context>
@@ -11288,7 +11288,7 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/gxs/GxsMessageFramePostWidget.cpp" line="+54"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11301,52 +11301,52 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+337"/>
         <source>Random Bias: %1</source>
-        <translation>随机偏差: %1</translation>
+        <translation type="unfinished">随机偏差: %1</translation>
     </message>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation> (无节点信息)</translation>
+        <translation type="unfinished"> (无节点信息)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>路由统计</translation>
+        <translation type="unfinished">路由统计</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>GXS Groups</source>
-        <translation>GXS 群组</translation>
+        <translation type="unfinished">GXS 群组</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Service</source>
-        <translation>服务</translation>
+        <translation type="unfinished">服务</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Group ID / Master Key</source>
-        <translation>群组 ID / 主密钥</translation>
+        <translation type="unfinished">群组 ID / 主密钥</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Policy</source>
-        <translation>策略</translation>
+        <translation type="unfinished">策略</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last contact</source>
-        <translation>最后联系</translation>
+        <translation type="unfinished">最后联系</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
 </context>
 <context>
@@ -11354,123 +11354,123 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statistics/GxsTransportStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>路由统计</translation>
+        <translation type="unfinished">路由统计</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Refresh the transport statistics</source>
-        <translation>刷新传输统计</translation>
+        <translation type="unfinished">刷新传输统计</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Refresh</source>
-        <translation>刷新</translation>
+        <translation type="unfinished">刷新</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>GroupBox</source>
-        <translation>分组框</translation>
+        <translation type="unfinished">分组框</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>ID</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Destination</source>
-        <translation>目标</translation>
+        <translation type="unfinished">目标</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Data status</source>
-        <translation>数据状态</translation>
+        <translation type="unfinished">数据状态</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Data size</source>
-        <translation>数据大小</translation>
+        <translation type="unfinished">数据大小</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Data hash</source>
-        <translation>数据散列值</translation>
+        <translation type="unfinished">数据散列值</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>发送时间</translation>
+        <translation type="unfinished">发送时间</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Sending time (secs ago)</source>
-        <translation>发送时间(多少秒之前)</translation>
+        <translation type="unfinished">发送时间(多少秒之前)</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Publish TS</source>
-        <translation>发布时间戳</translation>
+        <translation type="unfinished">发布时间戳</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation>消息数 </translation>
+        <translation type="unfinished">消息数 </translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Group ID</source>
-        <translation>群组 ID</translation>
+        <translation type="unfinished">群组 ID</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Destination ID</source>
-        <translation>目标 ID</translation>
+        <translation type="unfinished">目标 ID</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Gxs Transport Groups:</source>
-        <translation>GXS 传输群组:</translation>
+        <translation type="unfinished">GXS 传输群组:</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Group ID / Author</source>
-        <translation>群组 ID / 作者</translation>
+        <translation type="unfinished">群组 ID / 作者</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Local size of data</source>
-        <translation>本地数据大小</translation>
+        <translation type="unfinished">本地数据大小</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Subscribed</source>
-        <translation>已订阅</translation>
+        <translation type="unfinished">已订阅</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Popularity</source>
-        <translation>活跃度</translation>
+        <translation type="unfinished">活跃度</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+162"/>
         <location line="+13"/>
         <source>View details</source>
-        <translation>查看详情</translation>
+        <translation type="unfinished">查看详情</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Unknown Peer</source>
-        <translation>未知节点</translation>
+        <translation type="unfinished">未知节点</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Pending data items</source>
-        <translation>待处理的数据条目</translation>
+        <translation type="unfinished">待处理的数据条目</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -11507,12 +11507,12 @@ This message is missing. You should receive it later.</source>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="+137"/>
         <source>Hashing file</source>
-        <translation>正在计算文件散列值</translation>
+        <translation type="unfinished">正在计算文件散列值</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Saving file index...</source>
-        <translation>正在保存文件索引...</translation>
+        <translation type="unfinished">正在保存文件索引...</translation>
     </message>
 </context>
 <context>
@@ -11708,7 +11708,7 @@ p, li { white-space: pre-wrap; }
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11756,7 +11756,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;German: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Polish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11838,41 +11838,41 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+121"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;将您的 RetroShare ID 复制到剪贴板&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;将您的 RetroShare ID 复制到剪贴板&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation>开源、跨平台、
+        <translation type="unfinished">开源、跨平台、
 私密且安全的去中心化通信平台。
 </translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Add friend</source>
-        <translation>添加好友</translation>
+        <translation type="unfinished">添加好友</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Did you receive a Retroshare ID from a friend?</source>
-        <translation>您从好友那里收到 Retroshare ID 了吗？</translation>
+        <translation type="unfinished">您从好友那里收到 Retroshare ID 了吗？</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Do you need help with Retroshare?</source>
-        <translation>需要 Retroshare 方面的帮助吗？</translation>
+        <translation type="unfinished">需要 Retroshare 方面的帮助吗？</translation>
     </message>
     <message>
         <location line="-239"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;分享您的 RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;分享您的 RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
-        <translation>这是您的 Retroshare ID。复制并分享给您的好友！</translation>
+        <translation type="unfinished">这是您的 Retroshare ID。复制并分享给您的好友！</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11886,7 +11886,7 @@ private and secure decentralized communication platform.
         <translation>打开网络帮助</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+205"/>
+        <location filename="../gui/HomePage.cpp" line="+179"/>
         <source>Copy your Cert to Clipboard</source>
         <translation>复制您的证书到剪贴板</translation>
     </message>
@@ -11901,7 +11901,7 @@ private and secure decentralized communication platform.
         <translation>通过邮件发送</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="-9"/>
         <source>Invite via WebMail</source>
         <translation>通过网络邮件邀请</translation>
     </message>
@@ -11913,71 +11913,71 @@ private and secure decentralized communication platform.
     <message>
         <location line="+3"/>
         <source>Save to File</source>
-        <translation>保存到文件</translation>
+        <translation type="unfinished">保存到文件</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy your Retroshare ID to Clipboard</source>
-        <translation>将您的 Retroshare ID 复制到剪贴板</translation>
+        <translation type="unfinished">将您的 Retroshare ID 复制到剪贴板</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Include current local IP</source>
-        <translation>包含当前本地 IP</translation>
+        <translation type="unfinished">包含当前本地 IP</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include current external IP</source>
-        <translation>包含当前外部 IP</translation>
+        <translation type="unfinished">包含当前外部 IP</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include my DNS</source>
-        <translation>包含我的 DNS</translation>
+        <translation type="unfinished">包含我的 DNS</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include all IPs history</source>
-        <translation>包含所有 IP 历史</translation>
+        <translation type="unfinished">包含所有 IP 历史</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you&apos;ll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends&apos; Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for &quot;Retroshare chat servers&quot; (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;欢迎使用 Retroshare！&lt;/h1&gt;&lt;p&gt;您需要&lt;b&gt;添加好友&lt;/b&gt;！在您建立好友网络或加入现有网络后，   您就可以交换文件、聊天、在论坛中交流等。 &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;为此，请复制此页面上的 Retroshare ID 并发送给好友，同时添加好友的 Retroshare ID。&lt;/p&gt;&lt;p&gt;另一个选择是在互联网上搜索&quot;Retroshare 聊天服务器&quot; (独立管理)。这些服务器允许您与专用的 Retroshare 节点交换   Retroshare ID，通过该节点   您可以匿名结识其他人。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;欢迎使用 Retroshare！&lt;/h1&gt;&lt;p&gt;您需要&lt;b&gt;添加好友&lt;/b&gt;！在您建立好友网络或加入现有网络后，   您就可以交换文件、聊天、在论坛中交流等。 &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;为此，请复制此页面上的 Retroshare ID 并发送给好友，同时添加好友的 Retroshare ID。&lt;/p&gt;&lt;p&gt;另一个选择是在互联网上搜索&quot;Retroshare 聊天服务器&quot; (独立管理)。这些服务器允许您与专用的 Retroshare 节点交换   Retroshare ID，通过该节点   您可以匿名结识其他人。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Include all your known IPs</source>
-        <translation>包含您所有已知的 IP</translation>
+        <translation type="unfinished">包含您所有已知的 IP</translation>
     </message>
     <message>
         <location line="-111"/>
         <source>Use old certificate format</source>
-        <translation>使用旧证书格式</translation>
+        <translation type="unfinished">使用旧证书格式</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Displays the certificate format used up to version 0.6.5
 Old Retroshare nodes will not understand the
 new short format</source>
-        <translation>显示 0.6.5 版本之前使用的证书格式
+        <translation type="unfinished">显示 0.6.5 版本之前使用的证书格式
 旧的 Retroshare 节点无法识别
 新的短格式</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Use new (short) certificate format</source>
-        <translation>使用新的 (短) 证书格式</translation>
+        <translation type="unfinished">使用新的 (短) 证书格式</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>Your Retroshare certificate is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>您的 Retroshare 证书已复制到剪贴板，请粘贴并通过电子邮件或其他方式发送给您的好友</translation>
+        <translation type="unfinished">您的 Retroshare 证书已复制到剪贴板，请粘贴并通过电子邮件或其他方式发送给您的好友</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your Retroshare ID is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>您的 Retroshare ID 已复制到剪贴板，请粘贴并通过电子邮件或其他方式发送给您的好友</translation>
+        <translation type="unfinished">您的 Retroshare ID 已复制到剪贴板，请粘贴并通过电子邮件或其他方式发送给您的好友</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11995,7 +11995,7 @@ new short format</source>
         <translation>RetroShare 证书 (*.rsc );;所有文件 (*)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+47"/>
+        <location filename="../gui/HomePage.h" line="+46"/>
         <source>Home</source>
         <translation>首页</translation>
     </message>
@@ -12107,7 +12107,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Created :</source>
-        <translation>创建时间 :</translation>
+        <translation type="unfinished">创建时间 :</translation>
     </message>
     <message>
         <location line="-24"/>
@@ -12323,27 +12323,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Created on :</source>
-        <translation>创建于 :</translation>
+        <translation type="unfinished">创建于 :</translation>
     </message>
     <message>
         <location line="-66"/>
         <source>Auto-Ban profile</source>
-        <translation>自动禁止档案</translation>
+        <translation type="unfinished">自动禁止档案</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend&apos;s positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;您对某个身份的意见决定了该身份对您和您的好友节点的可见性。您的意见会在好友之间分享，并用于计算信誉分：如果您对某个身份的意见是中立的，信誉分就是好友正面意见与负面意见之差。否则，信誉分由您自己的意见决定。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;总分用于聊天室、论坛和频道中，以决定对每个特定身份采取的措施。当总分低于 -1 时，该身份将被禁止，这会阻止双向转发由该身份发布的所有消息和论坛/频道。有些论坛还设有特殊的反垃圾信息标志，要求信誉等级不为负，因此对负面意见更加敏感。被禁止的身份会逐渐失去活跃度，最终消失 (5 天后)。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;您可以在 首选项 -&amp;gt; 人物 中更改阈值以及删除身份前的不活动时间。 &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;您对某个身份的意见决定了该身份对您和您的好友节点的可见性。您的意见会在好友之间分享，并用于计算信誉分：如果您对某个身份的意见是中立的，信誉分就是好友正面意见与负面意见之差。否则，信誉分由您自己的意见决定。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;总分用于聊天室、论坛和频道中，以决定对每个特定身份采取的措施。当总分低于 -1 时，该身份将被禁止，这会阻止双向转发由该身份发布的所有消息和论坛/频道。有些论坛还设有特殊的反垃圾信息标志，要求信誉等级不为负，因此对负面意见更加敏感。被禁止的身份会逐渐失去活跃度，最终消失 (5 天后)。&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;您可以在 首选项 -&amp;gt; 人物 中更改阈值以及删除身份前的不活动时间。 &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-291"/>
         <source>Edit Identity</source>
-        <translation>编辑身份</translation>
+        <translation type="unfinished">编辑身份</translation>
     </message>
     <message>
         <location line="-153"/>
         <source>Search...</source>
-        <translation>搜索...</translation>
+        <translation type="unfinished">搜索...</translation>
     </message>
     <message>
         <location line="+721"/>
@@ -12505,7 +12505,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;身份&lt;/h1&gt;&lt;p&gt;在此选项卡中，您可以创建/编辑&lt;b&gt;伪匿名身份&lt;/b&gt;和&lt;b&gt;圈子&lt;/b&gt;。&lt;/p&gt;&lt;p&gt;&lt;b&gt;身份&lt;/b&gt;用于安全地标识您的数据：在聊天室中签名消息、发布论坛和频道帖子、   通过 Retroshare 内置邮件系统接收反馈、在频道帖子下   发表评论、通过安全隧道聊天等。&lt;/p&gt;&lt;p&gt;身份可以选择由您的 Retroshare 节点证书进行&lt;b&gt;签名&lt;/b&gt;。   已签名的身份更容易获得信任，但也容易与您节点的 IP 地址关联起来。&lt;/p&gt;&lt;p&gt;&lt;b&gt;匿名身份&lt;/b&gt;让您可以与其他用户匿名互动。它们无法被   冒充，但没有人能证明某个身份真正属于谁。&lt;/p&gt;&lt;p&gt;&lt;b&gt;圈子&lt;/b&gt;是通过网络远程共享的身份组 (匿名或已签名)。它们可以   用来限制论坛、频道等的可见性。 &lt;/p&gt;&lt;p&gt;&lt;b&gt;圈子&lt;/b&gt;可以被限制在另一个圈子中，从而将其可见性限制在该圈子的成员范围内，   甚至可以自我限制，即仅对受邀成员可见。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;身份&lt;/h1&gt;&lt;p&gt;在此选项卡中，您可以创建/编辑&lt;b&gt;伪匿名身份&lt;/b&gt;和&lt;b&gt;圈子&lt;/b&gt;。&lt;/p&gt;&lt;p&gt;&lt;b&gt;身份&lt;/b&gt;用于安全地标识您的数据：在聊天室中签名消息、发布论坛和频道帖子、   通过 Retroshare 内置邮件系统接收反馈、在频道帖子下   发表评论、通过安全隧道聊天等。&lt;/p&gt;&lt;p&gt;身份可以选择由您的 Retroshare 节点证书进行&lt;b&gt;签名&lt;/b&gt;。   已签名的身份更容易获得信任，但也容易与您节点的 IP 地址关联起来。&lt;/p&gt;&lt;p&gt;&lt;b&gt;匿名身份&lt;/b&gt;让您可以与其他用户匿名互动。它们无法被   冒充，但没有人能证明某个身份真正属于谁。&lt;/p&gt;&lt;p&gt;&lt;b&gt;圈子&lt;/b&gt;是通过网络远程共享的身份组 (匿名或已签名)。它们可以   用来限制论坛、频道等的可见性。 &lt;/p&gt;&lt;p&gt;&lt;b&gt;圈子&lt;/b&gt;可以被限制在另一个圈子中，从而将其可见性限制在该圈子的成员范围内，   甚至可以自我限制，即仅对受邀成员可见。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+298"/>
@@ -12570,7 +12570,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>unsubscribed (Only receive invite list). Last seen: %1 days ago.</source>
-        <translation>未订阅 (仅接收邀请列表)。最后出现: %1 天前。</translation>
+        <translation type="unfinished">未订阅 (仅接收邀请列表)。最后出现: %1 天前。</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12650,7 +12650,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Copy retroshare link</source>
-        <translation>复制 retroshare 链接</translation>
+        <translation type="unfinished">复制 retroshare 链接</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -12732,7 +12732,7 @@ These identities will soon be not supported anymore.</source>
     <message>
         <location line="+3"/>
         <source>Identity owned by you, linked to your Retroshare node but not yet validated</source>
-        <translation>属于您的身份，已关联到您的 Retroshare 节点，但尚未验证</translation>
+        <translation type="unfinished">属于您的身份，已关联到您的 Retroshare 节点，但尚未验证</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12747,89 +12747,89 @@ These identities will soon be not supported anymore.</source>
     <message>
         <location line="+117"/>
         <source>Boards</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation>GxsMail 作者 </translation>
+        <translation type="unfinished">GxsMail 作者 </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>GxsCircles</source>
-        <translation>GxsCircles</translation>
+        <translation type="unfinished">GxsCircles</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unknown (service=</source>
-        <translation>未知 (服务=</translation>
+        <translation type="unfinished">未知 (服务=</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Message signature creation in group %1 of service %2</source>
-        <translation>在服务 %2 的群组 %1 中创建消息签名</translation>
+        <translation type="unfinished">在服务 %2 的群组 %1 中创建消息签名</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Group author for group %1 in service %2</source>
-        <translation>服务 %2 中群组 %1 的群组作者</translation>
+        <translation type="unfinished">服务 %2 中群组 %1 的群组作者</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Vote/comment</source>
-        <translation>投票/评论</translation>
+        <translation type="unfinished">投票/评论</translation>
     </message>
     <message>
         <location line="-12"/>
         <location line="+12"/>
         <source>Message</source>
-        <translation>消息</translation>
+        <translation type="unfinished">消息</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Message in chat room %1</source>
-        <translation>聊天室 %1 中的消息</translation>
+        <translation type="unfinished">聊天室 %1 中的消息</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Received from GXS sync.</source>
-        <translation>从 GXS 同步接收。</translation>
+        <translation type="unfinished">从 GXS 同步接收。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend node identity received through discovery.</source>
-        <translation>通过发现接收到的好友节点身份。</translation>
+        <translation type="unfinished">通过发现接收到的好友节点身份。</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Generic signature creation (e.g. chat room message, global router,...).</source>
-        <translation>通用签名创建 (例如聊天室消息、全局路由等)。</translation>
+        <translation type="unfinished">通用签名创建 (例如聊天室消息、全局路由等)。</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Membership verification in circle (ID=%1).</source>
-        <translation>圈子成员资格验证 (ID=%1)。</translation>
+        <translation type="unfinished">圈子成员资格验证 (ID=%1)。</translation>
     </message>
     <message>
         <location line="+525"/>
         <location line="+26"/>
         <source>information</source>
-        <translation>信息</translation>
+        <translation type="unfinished">信息</translation>
     </message>
     <message>
         <location line="-26"/>
         <source>This identity link was copied to your clipboard. Paste it in a mail, or a message to transmit the identity to someone.</source>
-        <translation>此身份链接已复制到剪贴板。将其粘贴到邮件或消息中即可将该身份发送给他人。</translation>
+        <translation type="unfinished">此身份链接已复制到剪贴板。将其粘贴到邮件或消息中即可将该身份发送给他人。</translation>
     </message>
     <message>
         <location line="-68"/>
         <source>Copy identity to clipboard</source>
-        <translation>复制身份到剪贴板</translation>
+        <translation type="unfinished">复制身份到剪贴板</translation>
     </message>
     <message>
         <location line="-2093"/>
@@ -12911,7 +12911,7 @@ These identities will soon be not supported anymore.</source>
     <message>
         <location line="+39"/>
         <source>%2 in %3 service %1</source>
-        <translation>%3 服务 %1 中的 %2</translation>
+        <translation type="unfinished">%3 服务 %1 中的 %2</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12951,29 +12951,29 @@ These identities will soon be not supported anymore.</source>
     <message>
         <location line="+22"/>
         <source>Membership verification in circle %1.</source>
-        <translation>圈子 %1 的成员资格验证。</translation>
+        <translation type="unfinished">圈子 %1 的成员资格验证。</translation>
     </message>
     <message>
         <location line="+259"/>
         <source>Do you really want to delete this identity?
 This cannot be undone.</source>
-        <translation>您确定要删除此身份吗？
+        <translation type="unfinished">您确定要删除此身份吗？
 此操作无法撤销。</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Id</source>
-        <translation>所有者 ID</translation>
+        <translation type="unfinished">所有者 ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Name</source>
-        <translation>所有者名称</translation>
+        <translation type="unfinished">所有者名称</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -13003,7 +13003,7 @@ This cannot be undone.</source>
     <message>
         <location line="+83"/>
         <source>This circle link was copied to your clipboard.</source>
-        <translation>此圈子链接已复制到剪贴板。</translation>
+        <translation type="unfinished">此圈子链接已复制到剪贴板。</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -13018,12 +13018,12 @@ This cannot be undone.</source>
     <message>
         <location line="+11"/>
         <source>Too many identities</source>
-        <translation>身份过多</translation>
+        <translation type="unfinished">身份过多</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;不建议一次向超过 20 人发送消息。大规模传播数据 (包括好友邀请) 使用论坛效率要高得多。点击&quot;确定&quot;仍然继续。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;不建议一次向超过 20 人发送消息。大规模传播数据 (包括好友邀请) 使用论坛效率要高得多。点击&quot;确定&quot;仍然继续。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -13155,24 +13155,24 @@ This cannot be undone.</source>
     <message>
         <location filename="../gui/Identity/IdEditDialog.cpp" line="+132"/>
         <source>Import image</source>
-        <translation>导入图片</translation>
+        <translation type="unfinished">导入图片</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>图片文件 (*.jpg *.png);;所有文件 (*)</translation>
+        <translation type="unfinished">图片文件 (*.jpg *.png);;所有文件 (*)</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+141"/>
         <source>No Avatar chosen. A default image will be automatically displayed from your new identity.</source>
-        <translation>未选择头像。将为您的新身份自动显示一张默认图片。</translation>
+        <translation type="unfinished">未选择头像。将为您的新身份自动显示一张默认图片。</translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+95"/>
         <source>Use the mouse to zoom and adjust the image for your avatar. Hit Del to remove it.</source>
-        <translation>使用鼠标缩放和调整头像图片。按 Del 键可将其移除。</translation>
+        <translation type="unfinished">使用鼠标缩放和调整头像图片。按 Del 键可将其移除。</translation>
     </message>
     <message>
         <location line="-84"/>
@@ -13201,7 +13201,7 @@ This cannot be undone.</source>
     <message>
         <location line="-119"/>
         <source>No avatar chosen</source>
-        <translation>未选择头像</translation>
+        <translation type="unfinished">未选择头像</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13212,13 +13212,13 @@ This cannot be undone.</source>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>更新</translation>
+        <translation type="unfinished">更新</translation>
     </message>
     <message>
         <location line="+353"/>
         <location line="+74"/>
         <source>Profile password needed.</source>
-        <translation>需要档案密码。</translation>
+        <translation type="unfinished">需要档案密码。</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -13226,43 +13226,43 @@ This cannot be undone.</source>
         <location line="+3"/>
         <location line="+55"/>
         <source>Identity creation failed</source>
-        <translation>身份创建失败</translation>
+        <translation type="unfinished">身份创建失败</translation>
     </message>
     <message>
         <location line="-74"/>
         <location line="+74"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>没有档案密码，无法创建与您档案关联的身份。</translation>
+        <translation type="unfinished">没有档案密码，无法创建与您档案关联的身份。</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Identity creation success</source>
-        <translation>身份创建成功</translation>
+        <translation type="unfinished">身份创建成功</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your new identity was successfuly created, its ID is %1.</source>
-        <translation>您的新身份已成功创建，其 ID 为 %1。</translation>
+        <translation type="unfinished">您的新身份已成功创建，其 ID 为 %1。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Cannot create identity. Something went wrong.</source>
-        <translation>无法创建身份。出现错误。</translation>
+        <translation type="unfinished">无法创建身份。出现错误。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cannot create identity. Something went wrong. Check your profile password.</source>
-        <translation>无法创建身份。出现错误。请检查您的档案密码。</translation>
+        <translation type="unfinished">无法创建身份。出现错误。请检查您的档案密码。</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Identity update failed</source>
-        <translation>身份更新失败</translation>
+        <translation type="unfinished">身份更新失败</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot update identity. Something went wrong. Check your profile password.</source>
-        <translation>无法更新身份。出现错误。请检查您的档案密码。</translation>
+        <translation type="unfinished">无法更新身份。出现错误。请检查您的档案密码。</translation>
     </message>
     <message>
         <location line="-410"/>
@@ -13292,12 +13292,12 @@ This cannot be undone.</source>
     <message>
         <location line="+182"/>
         <source>Choose image...</source>
-        <translation>选择图片...</translation>
+        <translation type="unfinished">选择图片...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13326,12 +13326,12 @@ This cannot be undone.</source>
     <message>
         <location line="+61"/>
         <source>Create</source>
-        <translation>创建</translation>
+        <translation type="unfinished">创建</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location line="-210"/>
@@ -13381,18 +13381,18 @@ This cannot be undone.</source>
     <message>
         <location line="+75"/>
         <source>Positive votes</source>
-        <translation>赞成票</translation>
+        <translation type="unfinished">赞成票</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Negative votes</source>
-        <translation>反对票</translation>
+        <translation type="unfinished">反对票</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -13437,7 +13437,7 @@ This cannot be undone.</source>
     <message>
         <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-305"/>
         <source>%1 &apos;s Message History</source>
-        <translation>%1 的消息历史</translation>
+        <translation type="unfinished">%1 的消息历史</translation>
     </message>
     <message>
         <location line="+304"/>
@@ -13457,7 +13457,7 @@ This cannot be undone.</source>
     <message>
         <location line="+4"/>
         <source>Quote</source>
-        <translation>引用</translation>
+        <translation type="unfinished">引用</translation>
     </message>
 </context>
 <context>
@@ -13471,12 +13471,12 @@ This cannot be undone.</source>
     <message>
         <location line="-7"/>
         <source>Save Picture File</source>
-        <translation>保存图片文件</translation>
+        <translation type="unfinished">保存图片文件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pictures (*.png *.xpm *.jpg)</source>
-        <translation>图片 (*.png *.xpm *.jpg)</translation>
+        <translation type="unfinished">图片 (*.png *.xpm *.jpg)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -13486,7 +13486,7 @@ This cannot be undone.</source>
     <message>
         <location line="+33"/>
         <source>Copy image</source>
-        <translation>复制图像</translation>
+        <translation type="unfinished">复制图像</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -13500,82 +13500,82 @@ This cannot be undone.</source>
     <message>
         <location filename="../gui/settings/JsonApiPage.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>JSON API Server</source>
-        <translation>JSON API 服务器</translation>
+        <translation type="unfinished">JSON API 服务器</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable RetroShare JSON API Server</source>
-        <translation>启用 RetroShare JSON API 服务器</translation>
+        <translation type="unfinished">启用 RetroShare JSON API 服务器</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Port:</source>
-        <translation>端口:</translation>
+        <translation type="unfinished">端口:</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Listen Address:</source>
-        <translation>监听地址:</translation>
+        <translation type="unfinished">监听地址:</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Status:</source>
-        <translation>状态:</translation>
+        <translation type="unfinished">状态:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Token:</source>
-        <translation>令牌:</translation>
+        <translation type="unfinished">令牌:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;令牌格式应为 &amp;quot;用户:密码&amp;quot;，其中用户和密码均为字母数字字符串。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;令牌格式应为 &amp;quot;用户:密码&amp;quot;，其中用户和密码均为字母数字字符串。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add</source>
-        <translation>添加</translation>
+        <translation type="unfinished">添加</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Authenticated Tokens:</source>
-        <translation>已认证的令牌:</translation>
+        <translation type="unfinished">已认证的令牌:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Registered services:</source>
-        <translation>已注册的服务:</translation>
+        <translation type="unfinished">已注册的服务:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply settings</source>
-        <translation>应用设置</translation>
+        <translation type="unfinished">应用设置</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"/>
         <source>JSON API</source>
-        <translation>JSON API</translation>
+        <translation type="unfinished">JSON API</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you&apos;re doing, you shouldn&apos;t need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;网页界面&lt;/h1&gt;       &lt;p&gt;Retroshare 提供 JSON API，允许其他软件通过发送到 http://localhost:[端口] 的令牌控制 HTTP 请求与其核心通信。         有关如何使用此功能，请参阅 Retroshare 文档。 &lt;/p&gt;        &lt;p&gt;除非您清楚自己在做什么，否则无需更改此页面上的任何内容。        例如，网页界面会自动向 JSON API 注册自己的令牌，启用后该令牌将显示         在已认证令牌列表中。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;网页界面&lt;/h1&gt;       &lt;p&gt;Retroshare 提供 JSON API，允许其他软件通过发送到 http://localhost:[端口] 的令牌控制 HTTP 请求与其核心通信。         有关如何使用此功能，请参阅 Retroshare 文档。 &lt;/p&gt;        &lt;p&gt;除非您清楚自己在做什么，否则无需更改此页面上的任何内容。        例如，网页界面会自动向 JSON API 注册自己的令牌，启用后该令牌将显示         在已认证令牌列表中。&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -13604,22 +13604,22 @@ This cannot be undone.</source>
     <message>
         <location line="+724"/>
         <source>Retroshare Collection</source>
-        <translation>Retroshare 集合</translation>
+        <translation type="unfinished">Retroshare 集合</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Recommend in a message to...</source>
-        <translation>在消息中推荐给...</translation>
+        <translation type="unfinished">在消息中推荐给...</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share on channel...</source>
-        <translation>分享到频道...</translation>
+        <translation type="unfinished">分享到频道...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share on forum...</source>
-        <translation>分享到论坛...</translation>
+        <translation type="unfinished">分享到论坛...</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -13756,7 +13756,7 @@ This cannot be undone.</source>
     <message>
         <location line="+32"/>
         <source>Close window</source>
-        <translation>关闭窗口</translation>
+        <translation type="unfinished">关闭窗口</translation>
     </message>
     <message>
         <location line="+184"/>
@@ -13817,17 +13817,17 @@ This cannot be undone.</source>
     <message>
         <location line="+1"/>
         <source>Never ask me again</source>
-        <translation>不再询问</translation>
+        <translation type="unfinished">不再询问</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved only for this session.</source>
-        <translation>仅在本次会话中保存。</translation>
+        <translation type="unfinished">仅在本次会话中保存。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved permanently. You&apos;ll need to clean RetroShare.conf to revert.</source>
-        <translation>将永久保存。如需恢复，您需要清理 RetroShare.conf。</translation>
+        <translation type="unfinished">将永久保存。如需恢复，您需要清理 RetroShare.conf。</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -14147,12 +14147,12 @@ Do you want to save message to draft box?</source>
     <message>
         <location line="+492"/>
         <source>Will not reply</source>
-        <translation>不会回复</translation>
+        <translation type="unfinished">不会回复</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no point in replying to a notification message!</source>
-        <translation>回复通知消息毫无意义！</translation>
+        <translation type="unfinished">回复通知消息毫无意义！</translation>
     </message>
     <message>
         <location line="+887"/>
@@ -14417,22 +14417,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+8"/>
         <source>Invite message</source>
-        <translation>邀请消息</translation>
+        <translation type="unfinished">邀请消息</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Message Size: %1</source>
-        <translation>消息大小: %1</translation>
+        <translation type="unfinished">消息大小: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML 转换后还剩 %1 个字符。</translation>
+        <translation type="unfinished">HTML 转换后还剩 %1 个字符。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>警告：HTML 转换后此消息超出了 %1 个字符。</translation>
+        <translation type="unfinished">警告：HTML 转换后此消息超出了 %1 个字符。</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -14562,7 +14562,7 @@ Do you want to save message ?</source>
     <message>
         <location line="-9"/>
         <source>Load Emoticons</source>
-        <translation>加载表情</translation>
+        <translation type="unfinished">加载表情</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -14597,17 +14597,17 @@ Do you want to save message ?</source>
     <message>
         <location line="+51"/>
         <source>Fonts</source>
-        <translation>字体</translation>
+        <translation type="unfinished">字体</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation>最小字体大小 </translation>
+        <translation type="unfinished">最小字体大小 </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Font size</source>
-        <translation>字体大小</translation>
+        <translation type="unfinished">字体大小</translation>
     </message>
     <message>
         <location filename="../gui/settings/MessagePage.cpp" line="+55"/>
@@ -14637,7 +14637,7 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/settings/MessagePage.h" line="+44"/>
         <source>Mail</source>
-        <translation>邮件</translation>
+        <translation type="unfinished">邮件</translation>
     </message>
 </context>
 <context>
@@ -14658,22 +14658,22 @@ Do you want to save message ?</source>
     <message>
         <location line="+27"/>
         <source>You have %1 new mails</source>
-        <translation>您有 %1 封新邮件</translation>
+        <translation type="unfinished">您有 %1 封新邮件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new mail</source>
-        <translation>您有 %1 封新邮件</translation>
+        <translation type="unfinished">您有 %1 封新邮件</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new mails</source>
-        <translation>%1 封新邮件</translation>
+        <translation type="unfinished">%1 封新邮件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 new mail</source>
-        <translation>%1 封新邮件</translation>
+        <translation type="unfinished">%1 封新邮件</translation>
     </message>
 </context>
 <context>
@@ -14721,42 +14721,42 @@ Do you want to save message ?</source>
     <message>
         <location line="-126"/>
         <source>Reply</source>
-        <translation>回复</translation>
+        <translation type="unfinished">回复</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;回复全部&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;回复全部&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reply all</source>
-        <translation>回复全部</translation>
+        <translation type="unfinished">回复全部</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;转发选中的消息&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;转发选中的消息&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward</source>
-        <translation>转发</translation>
+        <translation type="unfinished">转发</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;更多操作&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;更多操作&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>More</source>
-        <translation>更多</translation>
+        <translation type="unfinished">更多</translation>
     </message>
     <message>
         <location line="+410"/>
@@ -14766,7 +14766,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+115"/>
         <source>Message Size:</source>
-        <translation>消息大小:</translation>
+        <translation type="unfinished">消息大小:</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -14797,18 +14797,18 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Save as</source>
-        <translation>另存为</translation>
+        <translation type="unfinished">另存为</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Buttons Text Beside Icon</source>
-        <translation>按钮文本在图标旁</translation>
+        <translation type="unfinished">按钮文本在图标旁</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Buttons Icon only</source>
-        <translation>按钮仅显示图标</translation>
+        <translation type="unfinished">按钮仅显示图标</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.cpp" line="+80"/>
@@ -14823,7 +14823,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+78"/>
         <source>View source</source>
-        <translation>查看源代码</translation>
+        <translation type="unfinished">查看源代码</translation>
     </message>
     <message>
         <location line="+193"/>
@@ -14838,37 +14838,37 @@ Do you want to save message ?</source>
     <message>
         <location line="+222"/>
         <source>You got an invite to make friend! You may accept this request.</source>
-        <translation>您收到了一个好友邀请！您可以接受此请求。</translation>
+        <translation type="unfinished">您收到了一个好友邀请！您可以接受此请求。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>You got an invite to make friend! You may accept this request and send your own Certificate back</source>
-        <translation>您收到了一个好友邀请！您可以接受此请求并回发您自己的证书</translation>
+        <translation type="unfinished">您收到了一个好友邀请！您可以接受此请求并回发您自己的证书</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>more</source>
-        <translation>更多</translation>
+        <translation type="unfinished">更多</translation>
     </message>
     <message>
         <location line="+295"/>
         <source>Document source</source>
-        <translation>文档源代码</translation>
+        <translation type="unfinished">文档源代码</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation>%1 (%2) </translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show less</source>
-        <translation>显示更少</translation>
+        <translation type="unfinished">显示更少</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show more</source>
-        <translation>显示更多</translation>
+        <translation type="unfinished">显示更多</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.ui" line="-67"/>
@@ -15119,7 +15119,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Search To</source>
-        <translation>搜索收件人</translation>
+        <translation type="unfinished">搜索收件人</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15149,12 +15149,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+65"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people&apos;s Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel&apos;s owner.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;消息&lt;/h1&gt;&lt;p&gt;Retroshare 拥有自己的内部邮件系统。您可以向已连接的好友节点发送邮件，也可以接收来自它们的邮件。&lt;/p&gt;&lt;p&gt;还可以使用全局路由系统向其他人的身份发送消息。这些消息   总是经过加密和签名，并由中间节点中继，直到到达最终目的地。 &lt;/p&gt;&lt;p&gt;远程消息会一直保留在您的发件箱中，直到收到回执。&lt;/p&gt;&lt;p&gt;通常，您可以使用消息粘贴文件链接向好友推荐文件，   或者向其他好友节点推荐好友节点以增强您的网络，或者向频道所有者   发送反馈。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;消息&lt;/h1&gt;&lt;p&gt;Retroshare 拥有自己的内部邮件系统。您可以向已连接的好友节点发送邮件，也可以接收来自它们的邮件。&lt;/p&gt;&lt;p&gt;还可以使用全局路由系统向其他人的身份发送消息。这些消息   总是经过加密和签名，并由中间节点中继，直到到达最终目的地。 &lt;/p&gt;&lt;p&gt;远程消息会一直保留在您的发件箱中，直到收到回执。&lt;/p&gt;&lt;p&gt;通常，您可以使用消息粘贴文件链接向好友推荐文件，   或者向其他好友节点推荐好友节点以增强您的网络，或者向频道所有者   发送反馈。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+268"/>
         <source>Starred</source>
-        <translation>已加星标</translation>
+        <translation type="unfinished">已加星标</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15164,12 +15164,12 @@ Do you want to save message ?</source>
     <message>
         <location line="+10"/>
         <source>Spam</source>
-        <translation>垃圾邮件</translation>
+        <translation type="unfinished">垃圾邮件</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Attachment</source>
-        <translation>附件</translation>
+        <translation type="unfinished">附件</translation>
     </message>
     <message>
         <location line="+136"/>
@@ -15199,7 +15199,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+5"/>
         <source>Mark as Junk</source>
-        <translation>标为垃圾邮件</translation>
+        <translation type="unfinished">标为垃圾邮件</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -15229,7 +15229,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+20"/>
         <source>Show in People</source>
-        <translation>在人物中显示</translation>
+        <translation type="unfinished">在人物中显示</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -15239,32 +15239,32 @@ Do you want to save message ?</source>
     <message>
         <location line="+94"/>
         <source>No message available in your %1.</source>
-        <translation>您的 %1 中没有消息。</translation>
+        <translation type="unfinished">您的 %1 中没有消息。</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation>没有使用 %1 标签的消息。</translation>
+        <translation type="unfinished">没有使用 %1 标签的消息。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No %1 message available.</source>
-        <translation>没有 %1 消息。</translation>
+        <translation type="unfinished">没有 %1 消息。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No starred message available. Stars let you give messages a special status to make them easier to find. To star a message, click on the light gray star beside any message.</source>
-        <translation>没有加星标的消息。星标可以让消息拥有特殊状态，更易于查找。要为消息加星标，请点击任意消息旁边的浅灰色星形。</translation>
+        <translation type="unfinished">没有加星标的消息。星标可以让消息拥有特殊状态，更易于查找。要为消息加星标，请点击任意消息旁边的浅灰色星形。</translation>
     </message>
     <message>
         <location line="+206"/>
         <source>Deletion is not recommended</source>
-        <translation>不建议删除</translation>
+        <translation type="unfinished">不建议删除</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Messages in this box are automatically deleted when received. Manually deleting a message does not guaranty that the message will not be delivered. Messages that cannot be delivered will however stay here indefinitly. Do you want to proceed and delete?</source>
-        <translation>此信箱中的消息在被接收后会自动删除。手动删除消息并不能保证该消息不会被投递。不过，无法投递的消息将无限期保留在这里。您要继续删除吗？</translation>
+        <translation type="unfinished">此信箱中的消息在被接收后会自动删除。手动删除消息并不能保证该消息不会被投递。不过，无法投递的消息将无限期保留在这里。您要继续删除吗？</translation>
     </message>
     <message>
         <location line="+239"/>
@@ -15275,7 +15275,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+223"/>
         <source>No Box selected.</source>
-        <translation>未选择信箱。</translation>
+        <translation type="unfinished">未选择信箱。</translation>
     </message>
     <message>
         <location line="-1484"/>
@@ -15320,12 +15320,12 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/common/MimeTextEdit.cpp" line="+253"/>
         <source>Save image</source>
-        <translation>保存图像</translation>
+        <translation type="unfinished">保存图像</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>复制图像</translation>
+        <translation type="unfinished">复制图像</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15404,7 +15404,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+9"/>
         <source>This message invites you to make friend! You may accept this request.</source>
-        <translation>此消息邀请您成为好友！您可以接受此请求。</translation>
+        <translation type="unfinished">此消息邀请您成为好友！您可以接受此请求。</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15490,7 +15490,7 @@ Do you want to save message ?</source>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-310"/>
         <source>N/A</source>
-        <translation>不适用</translation>
+        <translation type="unfinished">不适用</translation>
     </message>
 </context>
 <context>
@@ -15573,7 +15573,7 @@ Do you want to save message ?</source>
     <message>
         <location line="+1"/>
         <source>Remove this key</source>
-        <translation>移除此密钥</translation>
+        <translation type="unfinished">移除此密钥</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -15597,7 +15597,7 @@ Notes: Your old keyring will be backed up.
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation>您选择了 %1 个已接受的节点，
+        <translation type="unfinished">您选择了 %1 个已接受的节点，
  您确定要与它们解除好友关系吗？</translation>
     </message>
     <message>
@@ -15684,237 +15684,237 @@ Reported error:</source>
     <message>
         <location filename="../gui/common/NewFriendList.ui" line="+78"/>
         <source>Offline Friends</source>
-        <translation>离线好友</translation>
+        <translation type="unfinished">离线好友</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Offline Friends</source>
-        <translation>显示离线好友</translation>
+        <translation type="unfinished">显示离线好友</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status</source>
-        <translation>显示状态</translation>
+        <translation type="unfinished">显示状态</translation>
     </message>
     <message>
         <location line="+8"/>
         <location filename="../gui/common/NewFriendList.cpp" line="+722"/>
         <source>Groups</source>
-        <translation>分组</translation>
+        <translation type="unfinished">分组</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show groups</source>
-        <translation>显示分组</translation>
+        <translation type="unfinished">显示分组</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>export friendlist</source>
-        <translation>导出好友列表</translation>
+        <translation type="unfinished">导出好友列表</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>export your friendlist including groups</source>
-        <translation>导出您的好友列表 (包括分组)</translation>
+        <translation type="unfinished">导出您的好友列表 (包括分组)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>import friendlist</source>
-        <translation>导入好友列表</translation>
+        <translation type="unfinished">导入好友列表</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>import your friendlist including groups</source>
-        <translation>导入您的好友列表 (包括分组)</translation>
+        <translation type="unfinished">导入您的好友列表 (包括分组)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status icons</source>
-        <translation>状态图标</translation>
+        <translation type="unfinished">状态图标</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status icons</source>
-        <translation>显示状态图标</translation>
+        <translation type="unfinished">显示状态图标</translation>
     </message>
     <message>
         <location filename="../gui/common/NewFriendList.cpp" line="-500"/>
         <source>Search</source>
-        <translation>搜索</translation>
+        <translation type="unfinished">搜索</translation>
     </message>
     <message>
         <location line="+173"/>
         <source>ID</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="-145"/>
         <source>Online friends on top</source>
-        <translation>在线好友置顶</translation>
+        <translation type="unfinished">在线好友置顶</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>Show Items</source>
-        <translation>显示项目</translation>
+        <translation type="unfinished">显示项目</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Last contact</source>
-        <translation>最后联系</translation>
+        <translation type="unfinished">最后联系</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+255"/>
         <source>Group</source>
-        <translation>分组</translation>
+        <translation type="unfinished">分组</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend</source>
-        <translation>好友</translation>
+        <translation type="unfinished">好友</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node</source>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>UNKNOWN TYPE</source>
-        <translation>未知类型</translation>
+        <translation type="unfinished">未知类型</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Edit Group</source>
-        <translation>编辑分组</translation>
+        <translation type="unfinished">编辑分组</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Group</source>
-        <translation>删除分组</translation>
+        <translation type="unfinished">删除分组</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile details</source>
-        <translation>档案详情</translation>
+        <translation type="unfinished">档案详情</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Deny connections</source>
-        <translation>拒绝连接</translation>
+        <translation type="unfinished">拒绝连接</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add to group</source>
-        <translation>添加至分组</translation>
+        <translation type="unfinished">添加至分组</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Move to group</source>
-        <translation>移动至分组</translation>
+        <translation type="unfinished">移动至分组</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Create new group</source>
-        <translation>创建新分组</translation>
+        <translation type="unfinished">创建新分组</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation>从分组中移除 </translation>
+        <translation type="unfinished">从分组中移除 </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove from all groups</source>
-        <translation>从所有分组中移除</translation>
+        <translation type="unfinished">从所有分组中移除</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chat</source>
-        <translation>聊天</translation>
+        <translation type="unfinished">聊天</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send message to this node</source>
-        <translation>发送消息给此节点</translation>
+        <translation type="unfinished">发送消息给此节点</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node details</source>
-        <translation>节点详情</translation>
+        <translation type="unfinished">节点详情</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Recommend this node to...</source>
-        <translation>推荐此节点给...</translation>
+        <translation type="unfinished">推荐此节点给...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Attempt to connect</source>
-        <translation>尝试连接</translation>
+        <translation type="unfinished">尝试连接</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy certificate link</source>
-        <translation>复制证书链接</translation>
+        <translation type="unfinished">复制证书链接</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove Friend Node</source>
-        <translation>移除好友节点</translation>
+        <translation type="unfinished">移除好友节点</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Paste certificate link</source>
-        <translation>粘贴证书链接</translation>
+        <translation type="unfinished">粘贴证书链接</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Expand all</source>
-        <translation>全部展开</translation>
+        <translation type="unfinished">全部展开</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collapse all</source>
-        <translation>全部折叠</translation>
+        <translation type="unfinished">全部折叠</translation>
     </message>
     <message>
         <location line="+236"/>
         <source>Do you want to remove this node?</source>
-        <translation>您要移除此节点吗？</translation>
+        <translation type="unfinished">您要移除此节点吗？</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Do you want to remove this Friend?</source>
-        <translation>您是否要删除此好友?</translation>
+        <translation type="unfinished">您是否要删除此好友?</translation>
     </message>
     <message>
         <location line="+229"/>
         <location line="+18"/>
         <source>Done!</source>
-        <translation>完成！</translation>
+        <translation type="unfinished">完成！</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation>您的好友列表保存在:
+        <translation type="unfinished">您的好友列表保存在:
 </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation>
+        <translation type="unfinished">
 (请注意，该文件未加密！)</translation>
     </message>
     <message>
@@ -15922,62 +15922,62 @@ Reported error:</source>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation>您的好友列表导入自:
+        <translation type="unfinished">您的好友列表导入自:
 </translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Done - but errors happened!</source>
-        <translation>完成 - 但是发生了错误！</translation>
+        <translation type="unfinished">完成 - 但是发生了错误！</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation>
+        <translation type="unfinished">
 至少有一个节点未被添加</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation>
+        <translation type="unfinished">
 至少有一个节点未被添加到分组</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Select file for importing your friendlist from</source>
-        <translation>选择要从中导入好友列表的文件</translation>
+        <translation type="unfinished">选择要从中导入好友列表的文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+7"/>
         <source>XML File (*.xml);;All Files (*)</source>
-        <translation>XML 文件 (*.xml);;所有文件 (*)</translation>
+        <translation type="unfinished">XML 文件 (*.xml);;所有文件 (*)</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Select a file for exporting your friendlist to</source>
-        <translation>选择要将好友列表导出到的文件</translation>
+        <translation type="unfinished">选择要将好友列表导出到的文件</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+120"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="unfinished">错误</translation>
     </message>
     <message>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation>无法写入文件！
+        <translation type="unfinished">无法写入文件！
 </translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation>无法读取文件！
+        <translation type="unfinished">无法读取文件！
 </translation>
     </message>
 </context>
@@ -16014,7 +16014,7 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/NewsFeed.ui" line="+79"/>
         <source>Activity Stream</source>
-        <translation>活动流</translation>
+        <translation type="unfinished">活动流</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16039,12 +16039,12 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+11"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;活动动态&lt;/h1&gt;&lt;p&gt;活动动态显示您网络中的最新事件，按您收到它们的时间排序。   它为您提供好友活动的概览。   您可以点击&lt;b&gt;选项&lt;/b&gt;来配置要显示的事件。 &lt;/p&gt;&lt;p&gt;显示的各类事件包括：   &lt;ul&gt;    &lt;li&gt;连接尝试 (有助于结识新朋友，并控制谁在尝试联系您)&lt;/li&gt;    &lt;li&gt;频道、论坛和版块帖子&lt;/li&gt;    &lt;li&gt;圈子成员资格请求和邀请&lt;/li&gt;    &lt;li&gt;您可以订阅的新频道、论坛和版块&lt;/li&gt;    &lt;li&gt;频道和版块评论&lt;/li&gt;    &lt;li&gt;新邮件&lt;/li&gt;    &lt;li&gt;好友发来的私信&lt;/li&gt;    &lt;li&gt;新的 Wire 脉冲和提及&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;活动动态&lt;/h1&gt;&lt;p&gt;活动动态显示您网络中的最新事件，按您收到它们的时间排序。   它为您提供好友活动的概览。   您可以点击&lt;b&gt;选项&lt;/b&gt;来配置要显示的事件。 &lt;/p&gt;&lt;p&gt;显示的各类事件包括：   &lt;ul&gt;    &lt;li&gt;连接尝试 (有助于结识新朋友，并控制谁在尝试联系您)&lt;/li&gt;    &lt;li&gt;频道、论坛和版块帖子&lt;/li&gt;    &lt;li&gt;圈子成员资格请求和邀请&lt;/li&gt;    &lt;li&gt;您可以订阅的新频道、论坛和版块&lt;/li&gt;    &lt;li&gt;频道和版块评论&lt;/li&gt;    &lt;li&gt;新邮件&lt;/li&gt;    &lt;li&gt;好友发来的私信&lt;/li&gt;    &lt;li&gt;新的 Wire 脉冲和提及&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"/>
         <source>Activity</source>
-        <translation>活动</translation>
+        <translation type="unfinished">活动</translation>
     </message>
 </context>
 <context>
@@ -16052,22 +16052,22 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/feeds/NewsFeedUserNotify.cpp" line="+52"/>
         <source>You have %1 logged events</source>
-        <translation>您有 %1 个已记录事件</translation>
+        <translation type="unfinished">您有 %1 个已记录事件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 logged event</source>
-        <translation>您有 %1 个已记录事件</translation>
+        <translation type="unfinished">您有 %1 个已记录事件</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 logged events</source>
-        <translation>%1 个已记录事件</translation>
+        <translation type="unfinished">%1 个已记录事件</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 logged event</source>
-        <translation>%1 个已记录事件</translation>
+        <translation type="unfinished">%1 个已记录事件</translation>
     </message>
 </context>
 <context>
@@ -16090,7 +16090,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"/>
         <source>Boards</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16142,17 +16142,17 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+7"/>
         <source>Circles</source>
-        <translation>圈子</translation>
+        <translation type="unfinished">圈子</translation>
     </message>
     <message>
         <location line="-36"/>
         <source>Activity</source>
-        <translation>活动</translation>
+        <translation type="unfinished">活动</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16169,12 +16169,12 @@ at least one peer was not added to a group</source>
         <location line="+59"/>
         <location line="+101"/>
         <source>Friend Requests</source>
-        <translation>好友请求</translation>
+        <translation type="unfinished">好友请求</translation>
     </message>
     <message>
         <location line="-146"/>
         <source>Non-Retroshare connections</source>
-        <translation>非 Retroshare 连接</translation>
+        <translation type="unfinished">非 Retroshare 连接</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -16199,7 +16199,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+45"/>
         <source>Toaster position</source>
-        <translation>弹出通知位置</translation>
+        <translation type="unfinished">弹出通知位置</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -16331,13 +16331,13 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation>&lt;p&gt;警告：此运行模式会禁用隧道服务。这意味着您将无法使用远程聊天，也无法匿名下载文件，并且邮件服务会变慢。&lt;/p&gt;&lt;p&gt;此状态在重启后仍会保留，所以请不要忘记您更改过它！&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;警告：此运行模式会禁用隧道服务。这意味着您将无法使用远程聊天，也无法匿名下载文件，并且邮件服务会变慢。&lt;/p&gt;&lt;p&gt;此状态在重启后仍会保留，所以请不要忘记您更改过它！&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+5"/>
         <source>Turtle routing disabled!</source>
-        <translation>Turtle 路由已禁用！</translation>
+        <translation type="unfinished">Turtle 路由已禁用！</translation>
     </message>
 </context>
 <context>
@@ -16345,17 +16345,17 @@ at least one peer was not added to a group</source>
     <message>
         <location filename="../gui/statistics/OutQueueStatistics.cpp" line="+89"/>
         <source>Outqueue statistics</source>
-        <translation>出站队列统计</translation>
+        <translation type="unfinished">出站队列统计</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By priority:</source>
-        <translation>按优先级:</translation>
+        <translation type="unfinished">按优先级:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By service :</source>
-        <translation>按服务 :</translation>
+        <translation type="unfinished">按服务 :</translation>
     </message>
 </context>
 <context>
@@ -16456,7 +16456,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Friend options</source>
-        <translation>好友选项</translation>
+        <translation type="unfinished">好友选项</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16466,7 +16466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-223"/>
         <source>Keysigning:</source>
-        <translation>密钥签名:</translation>
+        <translation type="unfinished">密钥签名:</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -16491,7 +16491,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>Below is the node&apos;s profile key in PGP ASCII format. It identifies all nodes of the same profile. A &quot;Retroshare certificate&quot; that you can exchange in order to make friends, is in the the &quot;details&quot; of each separate node.</source>
-        <translation>下面是该节点 PGP ASCII 格式的档案密钥。它标识同一档案的所有节点。可用于交换以添加好友的&quot;Retroshare 证书&quot;位于每个节点的&quot;详情&quot;中。</translation>
+        <translation type="unfinished">下面是该节点 PGP ASCII 格式的档案密钥。它标识同一档案的所有节点。可用于交换以添加好友的&quot;Retroshare 证书&quot;位于每个节点的&quot;详情&quot;中。</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -16516,7 +16516,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此选项允许您自动下载来自此档案的消息中推荐的文件 (例如当消息作者是属于此档案的已签名身份时)。例如，可用于在您自己的节点之间发送文件。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此选项允许您自动下载来自此档案的消息中推荐的文件 (例如当消息作者是属于此档案的已签名身份时)。例如，可用于在您自己的节点之间发送文件。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16632,17 +16632,17 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+67"/>
         <source>Profile password needed.</source>
-        <translation>需要档案密码。</translation>
+        <translation type="unfinished">需要档案密码。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>身份创建失败</translation>
+        <translation type="unfinished">身份创建失败</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>没有档案密码，无法创建与您档案关联的身份。</translation>
+        <translation type="unfinished">没有档案密码，无法创建与您档案关联的身份。</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16652,7 +16652,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+0"/>
         <source>Check the password!</source>
-        <translation>请检查密码！</translation>
+        <translation type="unfinished">请检查密码！</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -16750,7 +16750,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+20"/>
         <source>Time offset:</source>
-        <translation>时间偏差:</translation>
+        <translation type="unfinished">时间偏差:</translation>
     </message>
     <message>
         <location line="+119"/>
@@ -16770,7 +16770,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+3"/>
         <source>Connection refused by peer</source>
-        <translation>连接被节点拒绝</translation>
+        <translation type="unfinished">连接被节点拒绝</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16780,7 +16780,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+3"/>
         <source>Friend Time Offset</source>
-        <translation>好友时间偏差</translation>
+        <translation type="unfinished">好友时间偏差</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16791,7 +16791,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation>未知节点</translation>
+        <translation type="unfinished">未知节点</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16803,7 +16803,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+1"/>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+90"/>
@@ -16866,22 +16866,22 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="-28"/>
         <source>Invite to Circle</source>
-        <translation>邀请加入圈子</translation>
+        <translation type="unfinished">邀请加入圈子</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Send message</source>
-        <translation>发送消息</translation>
+        <translation type="unfinished">发送消息</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Send invite</source>
-        <translation>发送邀请</translation>
+        <translation type="unfinished">发送邀请</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Add to Contacts</source>
-        <translation>添加到联系人</translation>
+        <translation type="unfinished">添加到联系人</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16924,12 +16924,12 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+3"/>
         <source>use &quot;positive&quot; as the default opinion for contacts (instead of neutral)</source>
-        <translation>将&quot;正面&quot;作为联系人的默认意见 (而非中立)</translation>
+        <translation type="unfinished">将&quot;正面&quot;作为联系人的默认意见 (而非中立)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Automatically add identities owned by friend nodes to my contacts</source>
-        <translation>自动将好友节点拥有的身份添加到我的联系人</translation>
+        <translation type="unfinished">自动将好友节点拥有的身份添加到我的联系人</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -16954,7 +16954,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+13"/>
         <source>Delete banned identities after (0 means never):</source>
-        <translation>在此时间后删除被禁止的身份 (0 表示从不):</translation>
+        <translation type="unfinished">在此时间后删除被禁止的身份 (0 表示从不):</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16993,37 +16993,37 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="-52"/>
         <source>Album / Photo Name</source>
-        <translation>相册 / 照片名称</translation>
+        <translation type="unfinished">相册 / 照片名称</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Details</source>
-        <translation>详情</translation>
+        <translation type="unfinished">详情</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>50 %</source>
-        <translation>50 %</translation>
+        <translation type="unfinished">50 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>75 %</source>
-        <translation>75 %</translation>
+        <translation type="unfinished">75 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>100 %</source>
-        <translation>100 %</translation>
+        <translation type="unfinished">100 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>200 %</source>
-        <translation>200 %</translation>
+        <translation type="unfinished">200 %</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -17053,7 +17053,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"/>
         <source>Album</source>
-        <translation>相册</translation>
+        <translation type="unfinished">相册</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"/>
@@ -17061,7 +17061,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;照片查看&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -17069,136 +17069,136 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>Peer</source>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Slideshow</source>
-        <translation>幻灯片</translation>
+        <translation type="unfinished">幻灯片</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Photo</source>
-        <translation>照片</translation>
+        <translation type="unfinished">照片</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Thumb Image</source>
-        <translation>缩略图</translation>
+        <translation type="unfinished">缩略图</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image Name</source>
-        <translation>图片名称</translation>
+        <translation type="unfinished">图片名称</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+138"/>
         <source>Comment</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="-133"/>
         <location line="+103"/>
         <source>Date</source>
-        <translation>日期</translation>
+        <translation type="unfinished">日期</translation>
     </message>
     <message>
         <location line="-98"/>
         <location line="+108"/>
         <source>Location</source>
-        <translation>位置</translation>
+        <translation type="unfinished">位置</translation>
     </message>
     <message>
         <location line="-103"/>
         <source>Size</source>
-        <translation>大小</translation>
+        <translation type="unfinished">大小</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PeerId</source>
-        <translation>节点 ID</translation>
+        <translation type="unfinished">节点 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PhotoId</source>
-        <translation>照片 ID</translation>
+        <translation type="unfinished">照片 ID</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+3"/>
         <source>Add Photo(s)</source>
-        <translation>添加照片</translation>
+        <translation type="unfinished">添加照片</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add Photo SlideShow</source>
-        <translation>添加照片幻灯片</translation>
+        <translation type="unfinished">添加照片幻灯片</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Update Details</source>
-        <translation>更新详情</translation>
+        <translation type="unfinished">更新详情</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation>照片 </translation>
+        <translation type="unfinished">照片 </translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Description</source>
-        <translation>描述</translation>
+        <translation type="unfinished">描述</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.cpp" line="+137"/>
         <source>Insert Show Lists</source>
-        <translation>插入放映列表</translation>
+        <translation type="unfinished">插入放映列表</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Open</source>
-        <translation>打开</translation>
+        <translation type="unfinished">打开</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Excellent</source>
-        <translation>优秀</translation>
+        <translation type="unfinished">优秀</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Good</source>
-        <translation>良好</translation>
+        <translation type="unfinished">良好</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Average</source>
-        <translation>一般</translation>
+        <translation type="unfinished">一般</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Below avarage</source>
-        <translation>低于平均</translation>
+        <translation type="unfinished">低于平均</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Bad</source>
-        <translation>差</translation>
+        <translation type="unfinished">差</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unrated</source>
-        <translation>未评分</translation>
+        <translation type="unfinished">未评分</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Rating</source>
-        <translation>评分</translation>
+        <translation type="unfinished">评分</translation>
     </message>
 </context>
 <context>
@@ -17268,12 +17268,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Edit Album Details</source>
-        <translation>编辑相册详情</translation>
+        <translation type="unfinished">编辑相册详情</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Edit Album Photos</source>
-        <translation>编辑相册照片</translation>
+        <translation type="unfinished">编辑相册照片</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17319,7 +17319,7 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/PhotoShare/PhotoShare.h" line="+56"/>
         <source>Photo Albums</source>
-        <translation>相册</translation>
+        <translation type="unfinished">相册</translation>
     </message>
 </context>
 <context>
@@ -17327,117 +17327,117 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/unfinished/PhotoShow.ui" line="+14"/>
         <source>Photo Show</source>
-        <translation>照片放映</translation>
+        <translation type="unfinished">照片放映</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Date:</source>
-        <translation>日期:</translation>
+        <translation type="unfinished">日期:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Location:</source>
-        <translation>位置:</translation>
+        <translation type="unfinished">位置:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Comment:</source>
-        <translation>评论:</translation>
+        <translation type="unfinished">评论:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Display Size:</source>
-        <translation>显示尺寸:</translation>
+        <translation type="unfinished">显示尺寸:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>320 x 320</source>
-        <translation>320 x 320</translation>
+        <translation type="unfinished">320 x 320</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>640 x 640</source>
-        <translation>640 x 640</translation>
+        <translation type="unfinished">640 x 640</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full Size</source>
-        <translation>原始大小</translation>
+        <translation type="unfinished">原始大小</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Play Rate:</source>
-        <translation>播放速度:</translation>
+        <translation type="unfinished">播放速度:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>1 Sec</source>
-        <translation>1 秒</translation>
+        <translation type="unfinished">1 秒</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>2 Sec</source>
-        <translation>2 秒</translation>
+        <translation type="unfinished">2 秒</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>5 Sec</source>
-        <translation>5 秒</translation>
+        <translation type="unfinished">5 秒</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>10 Sec</source>
-        <translation>10 秒</translation>
+        <translation type="unfinished">10 秒</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>20 Sec</source>
-        <translation>20 秒</translation>
+        <translation type="unfinished">20 秒</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1 Min</source>
-        <translation>1 分钟</translation>
+        <translation type="unfinished">1 分钟</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Edit Photo Details</source>
-        <translation>编辑照片详情</translation>
+        <translation type="unfinished">编辑照片详情</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Save Photo</source>
-        <translation>保存照片</translation>
+        <translation type="unfinished">保存照片</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No Photo Selected</source>
-        <translation>未选择照片</translation>
+        <translation type="unfinished">未选择照片</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Back</source>
-        <translation>后退</translation>
+        <translation type="unfinished">后退</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Start</source>
-        <translation>开始</translation>
+        <translation type="unfinished">开始</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation>播放 </translation>
+        <translation type="unfinished">播放 </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Pause</source>
-        <translation>暂停</translation>
+        <translation type="unfinished">暂停</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forward</source>
-        <translation>转发</translation>
+        <translation type="unfinished">转发</translation>
     </message>
 </context>
 <context>
@@ -17499,59 +17499,59 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/Posted/PhotoView.ui" line="+14"/>
         <source>Photo View</source>
-        <translation>照片查看</translation>
+        <translation type="unfinished">照片查看</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+121"/>
         <location line="+12"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;上一张&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;上一张&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Posted by</source>
-        <translation>发布者</translation>
+        <translation type="unfinished">发布者</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>ago</source>
-        <translation>前</translation>
+        <translation type="unfinished">前</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy RetroShare link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Share</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;下一张&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;下一张&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
         <source>information</source>
-        <translation>信息</translation>
+        <translation type="unfinished">信息</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>Retroshare 链接已复制到剪贴板。</translation>
+        <translation type="unfinished">Retroshare 链接已复制到剪贴板。</translation>
     </message>
 </context>
 <context>
@@ -17653,22 +17653,22 @@ p, li { white-space：pre-wrap；}
     <message>
         <location line="+141"/>
         <source>Error: instance &apos;%1&apos; can&apos;t create a widget</source>
-        <translation>错误：实例 &apos;%1&apos; 无法创建窗口部件</translation>
+        <translation type="unfinished">错误：实例 &apos;%1&apos; 无法创建窗口部件</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Error: failed to remove file %1 (uninstalling plugin &apos;%2&apos;)</source>
-        <translation>错误：无法删除文件 %1 (正在卸载插件 &apos;%2&apos;)</translation>
+        <translation type="unfinished">错误：无法删除文件 %1 (正在卸载插件 &apos;%2&apos;)</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Error (uninstall): no plugin with name &apos;%1&apos; found</source>
-        <translation>错误 (卸载)：未找到名为 &apos;%1&apos; 的插件</translation>
+        <translation type="unfinished">错误 (卸载)：未找到名为 &apos;%1&apos; 的插件</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Error (installation): plugin file %1 doesn&apos;t exist</source>
-        <translation>错误 (安装)：插件文件 %1 不存在</translation>
+        <translation type="unfinished">错误 (安装)：插件文件 %1 不存在</translation>
     </message>
     <message>
         <location line="-99"/>
@@ -17787,28 +17787,28 @@ p, li { white-space：pre-wrap；}
     <message>
         <location filename="../gui/chat/PopupChatWindow.cpp" line="+107"/>
         <source>Ban this person (Sets negative opinion)</source>
-        <translation>禁止此人 (设为负面意见)</translation>
+        <translation type="unfinished">禁止此人 (设为负面意见)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give neutral opinion</source>
-        <translation>给出中立意见</translation>
+        <translation type="unfinished">给出中立意见</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give positive opinion</source>
-        <translation>给出正面意见</translation>
+        <translation type="unfinished">给出正面意见</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Choose window color...</source>
-        <translation>选择窗口颜色...</translation>
+        <translation type="unfinished">选择窗口颜色...</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+2"/>
         <source>Dock window</source>
-        <translation>停靠窗口</translation>
+        <translation type="unfinished">停靠窗口</translation>
     </message>
 </context>
 <context>
@@ -17817,64 +17817,64 @@ p, li { white-space：pre-wrap；}
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="+123"/>
         <location line="+46"/>
         <source>Remote status unknown.</source>
-        <translation>远程状态未知。</translation>
+        <translation type="unfinished">远程状态未知。</translation>
     </message>
     <message>
         <location line="-55"/>
         <location line="+13"/>
         <location line="+45"/>
         <source>Can&apos;t send message immediately, because there is no tunnel available.</source>
-        <translation>由于没有可用的隧道，无法立即发送消息。</translation>
+        <translation type="unfinished">由于没有可用的隧道，无法立即发送消息。</translation>
     </message>
     <message>
         <location line="-74"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>已建立端到端加密会话</translation>
+        <translation type="unfinished">已建立端到端加密会话</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Tunnel is being established. Please wait...</source>
-        <translation>正在建立隧道。请稍候...</translation>
+        <translation type="unfinished">正在建立隧道。请稍候...</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Connexion refused.</source>
-        <translation>连接被拒绝。</translation>
+        <translation type="unfinished">连接被拒绝。</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+2"/>
         <source>The distant peer refuses distant chat.</source>
-        <translation>远程节点拒绝远程聊天。</translation>
+        <translation type="unfinished">远程节点拒绝远程聊天。</translation>
     </message>
     <message>
         <location line="-1"/>
         <location line="+24"/>
         <location line="+30"/>
         <source>Chat status</source>
-        <translation>聊天状态</translation>
+        <translation type="unfinished">聊天状态</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+1"/>
         <location line="+3"/>
         <source>Your partner closed the conversation.</source>
-        <translation>对方已关闭会话。</translation>
+        <translation type="unfinished">对方已关闭会话。</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tunnel is secured. You can talk!</source>
-        <translation>隧道已加密。您可以交谈了！</translation>
+        <translation type="unfinished">隧道已加密。您可以交谈了！</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Closing this window will end the conversation. Unsent messages will be dropped.</source>
-        <translation>关闭此窗口将结束会话。未发送的消息将被丢弃。</translation>
+        <translation type="unfinished">关闭此窗口将结束会话。未发送的消息将被丢弃。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Close conversation?</source>
-        <translation>关闭会话？</translation>
+        <translation type="unfinished">关闭会话？</translation>
     </message>
 </context>
 <context>
@@ -17882,94 +17882,94 @@ p, li { white-space：pre-wrap；}
     <message>
         <location filename="../gui/Posted/PostedCardView.ui" line="+146"/>
         <source>Posted by</source>
-        <translation>发布者</translation>
+        <translation type="unfinished">发布者</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Vote up</source>
-        <translation>赞</translation>
+        <translation type="unfinished">赞</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>踩</translation>
+        <translation type="unfinished">踩</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/Posted/PostedCardView.cpp" line="+323"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Set as read and remove item</source>
-        <translation>标为已读并移除条目</translation>
+        <translation type="unfinished">标为已读并移除条目</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCardView.cpp" line="-261"/>
         <location line="+266"/>
         <source>Comment</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation>评论 </translation>
+        <translation type="unfinished">评论 </translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Loading</source>
-        <translation>正在载入</translation>
+        <translation type="unfinished">正在载入</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>在&quot;人物&quot;选项卡中显示作者</translation>
+        <translation type="unfinished">在&quot;人物&quot;选项卡中显示作者</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -17977,7 +17977,7 @@ p, li { white-space：pre-wrap；}
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+73"/>
         <source>Create a new Post</source>
-        <translation>创建新帖子</translation>
+        <translation type="unfinished">创建新帖子</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -17992,92 +17992,92 @@ p, li { white-space：pre-wrap；}
     <message>
         <location line="+26"/>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation>消息过大。&lt;br /&gt;实际大小: %1 字节，最大大小: %2 字节。</translation>
+        <translation type="unfinished">消息过大。&lt;br /&gt;实际大小: %1 字节，最大大小: %2 字节。</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Error while creating post</source>
-        <translation>创建帖子时出错</translation>
+        <translation type="unfinished">创建帖子时出错</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>An error occurred while creating the post.</source>
-        <translation>创建帖子时发生错误。</translation>
+        <translation type="unfinished">创建帖子时发生错误。</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Load Picture File</source>
-        <translation>载入图片文件</translation>
+        <translation type="unfinished">载入图片文件</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Image Too Large</source>
-        <translation>图片过大</translation>
+        <translation type="unfinished">图片过大</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Animated images must be under 194KB. This image is %1KB.
 
 Please use a smaller animated image or a static image instead.</source>
-        <translation>动图必须小于 194KB。此图片为 %1KB。
+        <translation type="unfinished">动图必须小于 194KB。此图片为 %1KB。
 
 请使用更小的动图或静态图片。</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invalid Image</source>
-        <translation>无效的图片</translation>
+        <translation type="unfinished">无效的图片</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The selected animated image is corrupted or invalid.</source>
-        <translation>所选动图已损坏或无效。</translation>
+        <translation type="unfinished">所选动图已损坏或无效。</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="unfinished">错误</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not read animated image file.</source>
-        <translation>无法读取动图文件。</translation>
+        <translation type="unfinished">无法读取动图文件。</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+3"/>
         <source>Post image</source>
-        <translation>帖子图片</translation>
+        <translation type="unfinished">帖子图片</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation>您要分享并链接原始图片吗？</translation>
+        <translation type="unfinished">您要分享并链接原始图片吗？</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation>您已添加了一个链接。&lt;br /&gt;要替换它吗？</translation>
+        <translation type="unfinished">您已添加了一个链接。&lt;br /&gt;要替换它吗？</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>No clipboard image found.</source>
-        <translation>未找到剪贴板图片。</translation>
+        <translation type="unfinished">未找到剪贴板图片。</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no image data in the clipboard to paste</source>
-        <translation>剪贴板中没有可粘贴的图片数据</translation>
+        <translation type="unfinished">剪贴板中没有可粘贴的图片数据</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Close this window?</source>
-        <translation>关闭此窗口？</translation>
+        <translation type="unfinished">关闭此窗口？</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>您确定要放弃您的帖子吗？</translation>
+        <translation type="unfinished">您确定要放弃您的帖子吗？</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -18087,63 +18087,63 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.ui" line="+14"/>
         <source>Create a Post</source>
-        <translation>创建帖子</translation>
+        <translation type="unfinished">创建帖子</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Preview</source>
-        <translation>预览</translation>
+        <translation type="unfinished">预览</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Add Picture</source>
-        <translation>添加图片</translation>
+        <translation type="unfinished">添加图片</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Post size is limited to 32 KB, pictures will be downscaled.</source>
-        <translation>帖子大小限制为 32 KB，图片将被缩小。</translation>
+        <translation type="unfinished">帖子大小限制为 32 KB，图片将被缩小。</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste image from clipboard</source>
-        <translation>从剪贴板粘贴图片</translation>
+        <translation type="unfinished">从剪贴板粘贴图片</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste Picture</source>
-        <translation>粘贴图片</translation>
+        <translation type="unfinished">粘贴图片</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Remove image</source>
-        <translation>移除图片</translation>
+        <translation type="unfinished">移除图片</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Url</source>
-        <translation>URL</translation>
+        <translation type="unfinished">URL</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Post as</source>
-        <translation>发布身份</translation>
+        <translation type="unfinished">发布身份</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+28"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Image</source>
-        <translation>图像</translation>
+        <translation type="unfinished">图像</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>You are submitting a post. The key to a successful submission is interesting content and a descriptive title.</source>
-        <translation>您正在提交帖子。成功提交的关键在于有趣的内容和描述性的标题。</translation>
+        <translation type="unfinished">您正在提交帖子。成功提交的关键在于有趣的内容和描述性的标题。</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -18161,38 +18161,38 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;版块&lt;/h1&gt;&lt;p&gt;版块服务允许您分享图片、博客文章和网络链接，它们会像论坛和   频道一样在 Retroshare 节点之间传播&lt;/p&gt;&lt;p&gt;已订阅的用户可以评论帖子。推广系统也让您有机会   突出显示重要的链接。&lt;/p&gt;&lt;p&gt;对分享的链接没有任何限制。点击它们时请小心。&lt;/p&gt;&lt;p&gt;版块会保留 %2 天，并同步最近 %3 天的内容，除非您更改此设置。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;版块&lt;/h1&gt;&lt;p&gt;版块服务允许您分享图片、博客文章和网络链接，它们会像论坛和   频道一样在 Retroshare 节点之间传播&lt;/p&gt;&lt;p&gt;已订阅的用户可以评论帖子。推广系统也让您有机会   突出显示重要的链接。&lt;/p&gt;&lt;p&gt;对分享的链接没有任何限制。点击它们时请小心。&lt;/p&gt;&lt;p&gt;版块会保留 %2 天，并同步最近 %3 天的内容，除非您更改此设置。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"/>
         <source>Boards</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Create Board</source>
-        <translation>创建版块</translation>
+        <translation type="unfinished">创建版块</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Boards</source>
-        <translation>我的版块</translation>
+        <translation type="unfinished">我的版块</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribed Boards</source>
-        <translation>已订阅的版块</translation>
+        <translation type="unfinished">已订阅的版块</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Popular Boards</source>
-        <translation>热门版块</translation>
+        <translation type="unfinished">热门版块</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other Boards</source>
-        <translation>其他版块</translation>
+        <translation type="unfinished">其他版块</translation>
     </message>
 </context>
 <context>
@@ -18200,7 +18200,7 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+75"/>
         <source>Create New Board</source>
-        <translation>创建新版块</translation>
+        <translation type="unfinished">创建新版块</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18210,27 +18210,27 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+3"/>
         <source>Board</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Board</source>
-        <translation>编辑版块</translation>
+        <translation type="unfinished">编辑版块</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Board</source>
-        <translation>更新版块</translation>
+        <translation type="unfinished">更新版块</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Board Admins</source>
-        <translation>添加版块管理员</translation>
+        <translation type="unfinished">添加版块管理员</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Board Admins</source>
-        <translation>选择版块管理员</translation>
+        <translation type="unfinished">选择版块管理员</translation>
     </message>
 </context>
 <context>
@@ -18238,12 +18238,12 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/feeds/PostedGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>最近活动</translation>
+        <translation type="unfinished">最近活动</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -18253,16 +18253,16 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>订阅</translation>
+        <translation type="unfinished">订阅</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+243"/>
         <source>Expand</source>
         <translation>展开</translation>
     </message>
@@ -18274,22 +18274,22 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+71"/>
         <source>Board Description</source>
-        <translation>版块描述</translation>
+        <translation type="unfinished">版块描述</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>New Board</source>
-        <translation>新版块</translation>
+        <translation type="unfinished">新版块</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -18306,19 +18306,19 @@ Please use a smaller animated image or a static image instead.</source>
     </message>
     <message>
         <location line="+370"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+638"/>
         <source>Comments</source>
         <translation>注释</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-213"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>在&quot;人物&quot;选项卡中显示作者</translation>
+        <translation type="unfinished">在&quot;人物&quot;选项卡中显示作者</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -18329,22 +18329,22 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation>评论 </translation>
+        <translation type="unfinished">评论 </translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;此消息的作者(ID为%1)被禁止。&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Click to view Picture</source>
-        <translation>点击查看图片</translation>
+        <translation type="unfinished">点击查看图片</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="-395"/>
@@ -18379,18 +18379,18 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+38"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Posted by</source>
-        <translation>发布者</translation>
+        <translation type="unfinished">发布者</translation>
     </message>
     <message>
         <location line="+87"/>
         <location filename="../gui/Posted/PostedItem.cpp" line="+6"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -18400,12 +18400,12 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+56"/>
         <source>Share</source>
-        <translation>分享</translation>
+        <translation type="unfinished">分享</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Notes</source>
-        <translation>备注</translation>
+        <translation type="unfinished">备注</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -18415,7 +18415,7 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location line="+49"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-340"/>
@@ -18428,159 +18428,159 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedListWidget.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Create Post</source>
-        <translation>创建帖子</translation>
+        <translation type="unfinished">创建帖子</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;选择排序&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;选择排序&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Hot</source>
-        <translation>热门</translation>
+        <translation type="unfinished">热门</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>最佳</translation>
+        <translation type="unfinished">最佳</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Classic view</source>
-        <translation>经典视图</translation>
+        <translation type="unfinished">经典视图</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Card View</source>
-        <translation>卡片视图</translation>
+        <translation type="unfinished">卡片视图</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>上一页</translation>
+        <translation type="unfinished">上一页</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>下一页</translation>
+        <translation type="unfinished">下一页</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;投票时使用的默认身份&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;投票时使用的默认身份&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Board Details</source>
-        <translation>版块详情</translation>
+        <translation type="unfinished">版块详情</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Popularity</source>
-        <translation>活跃度</translation>
+        <translation type="unfinished">活跃度</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Posts</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Created</source>
-        <translation>已创建</translation>
+        <translation type="unfinished">已创建</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+20"/>
         <location line="+23"/>
         <source>unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="-30"/>
         <source>Administrator:</source>
-        <translation>管理员：</translation>
+        <translation type="unfinished">管理员：</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Distribution:</source>
-        <translation>传播范围:</translation>
+        <translation type="unfinished">传播范围:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Last Post:</source>
-        <translation>最新帖子:</translation>
+        <translation type="unfinished">最新帖子:</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"/>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;订阅这些链接将从您已订阅的好友处 	                                        收集可用的帖子，并使这些 	                                        链接对所有其他好友可见。&lt;/p&gt;&lt;p&gt;之后，您可以通过左侧链接列表的右键菜单取消订阅。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;订阅这些链接将从您已订阅的好友处 	                                        收集可用的帖子，并使这些 	                                        链接对所有其他好友可见。&lt;/p&gt;&lt;p&gt;之后，您可以通过左侧链接列表的右键菜单取消订阅。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please create or choose a default identity to use for voting</source>
-        <translation>请创建或选择一个用于投票的默认身份</translation>
+        <translation type="unfinished">请创建或选择一个用于投票的默认身份</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Public</source>
-        <translation>公开</translation>
+        <translation type="unfinished">公开</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>仅限于以下圈子的成员 &quot;</translation>
+        <translation type="unfinished">仅限于以下圈子的成员 &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>仅限于圈子的成员 </translation>
+        <translation type="unfinished">仅限于圈子的成员 </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>仅您可见</translation>
+        <translation type="unfinished">仅您可见</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>您和您的好友节点</translation>
+        <translation type="unfinished">您和您的好友节点</translation>
     </message>
 </context>
 <context>
@@ -18588,37 +18588,37 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Details</source>
-        <translation>详情</translation>
+        <translation type="unfinished">详情</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Board Details</source>
-        <translation>版块详情</translation>
+        <translation type="unfinished">版块详情</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;所有好友节点上的最大数据条目数 (包括帖子、评论、投票)。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;所有好友节点上的最大数据条目数 (包括帖子、评论、投票)。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Items (at friends):</source>
-        <translation>条目 (好友处):</translation>
+        <translation type="unfinished">条目 (好友处):</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>管理员：</translation>
+        <translation type="unfinished">管理员：</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -18626,276 +18626,276 @@ Please use a smaller animated image or a static image instead.</source>
         <location line="+88"/>
         <location line="+46"/>
         <source>unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Distribution:</source>
-        <translation>传播范围:</translation>
+        <translation type="unfinished">传播范围:</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>Last activity:</source>
-        <translation>最近活动:</translation>
+        <translation type="unfinished">最近活动:</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Created</source>
-        <translation>已创建</translation>
+        <translation type="unfinished">已创建</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Popularity:</source>
-        <translation>活跃度:</translation>
+        <translation type="unfinished">活跃度:</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>Sync period:</source>
-        <translation>同步周期:</translation>
+        <translation type="unfinished">同步周期:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Number of subscribed friend nodes</source>
-        <translation>已订阅的好友节点数</translation>
+        <translation type="unfinished">已订阅的好友节点数</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>Posts</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Create Post</source>
-        <translation>创建帖子</translation>
+        <translation type="unfinished">创建帖子</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;选择排序&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;选择排序&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>最佳</translation>
+        <translation type="unfinished">最佳</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Hot</source>
-        <translation>热门</translation>
+        <translation type="unfinished">热门</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Search</source>
-        <translation>搜索</translation>
+        <translation type="unfinished">搜索</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Classic view</source>
-        <translation>经典视图</translation>
+        <translation type="unfinished">经典视图</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>上一页</translation>
+        <translation type="unfinished">上一页</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>下一页</translation>
+        <translation type="unfinished">下一页</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;投票时使用的默认身份&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;投票时使用的默认身份&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"/>
         <source>No files in this post, or no post selected</source>
-        <translation>此帖子中没有文件，或未选择帖子</translation>
+        <translation type="unfinished">此帖子中没有文件，或未选择帖子</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>No posts available in this board</source>
-        <translation>此版块中没有可用的帖子</translation>
+        <translation type="unfinished">此版块中没有可用的帖子</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Click to switch to card view</source>
-        <translation>点击切换到卡片视图</translation>
+        <translation type="unfinished">点击切换到卡片视图</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Click to switch to compact view</source>
-        <translation>点击切换到紧凑视图</translation>
+        <translation type="unfinished">点击切换到紧凑视图</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Empty</source>
-        <translation>空</translation>
+        <translation type="unfinished">空</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Copy http Link</source>
-        <translation>复制 http 链接</translation>
+        <translation type="unfinished">复制 http 链接</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show author in People tab</source>
-        <translation>在&quot;人物&quot;选项卡中显示作者</translation>
+        <translation type="unfinished">在&quot;人物&quot;选项卡中显示作者</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Edit</source>
-        <translation>编辑</translation>
+        <translation type="unfinished">编辑</translation>
     </message>
     <message>
         <location line="+127"/>
         <location line="+32"/>
         <source>information</source>
-        <translation>信息</translation>
+        <translation type="unfinished">信息</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>Retroshare 链接已复制到剪贴板。</translation>
+        <translation type="unfinished">Retroshare 链接已复制到剪贴板。</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+32"/>
         <source>Link creation error</source>
-        <translation>链接创建错误</translation>
+        <translation type="unfinished">链接创建错误</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation>无法创建链接: </translation>
+        <translation type="unfinished">无法创建链接: </translation>
     </message>
     <message>
         <location line="+318"/>
         <source>[No name]</source>
-        <translation>[无名称]</translation>
+        <translation type="unfinished">[无名称]</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Subscribed</source>
-        <translation>已订阅</translation>
+        <translation type="unfinished">已订阅</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribe</source>
-        <translation>订阅</translation>
+        <translation type="unfinished">订阅</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 天</translation>
+        <translation type="unfinished">5 天</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 周</translation>
+        <translation type="unfinished">2 周</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 个月</translation>
+        <translation type="unfinished">1 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 个月</translation>
+        <translation type="unfinished">3 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 个月</translation>
+        <translation type="unfinished">6 个月</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 年</translation>
+        <translation type="unfinished">1 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 年</translation>
+        <translation type="unfinished">3 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 年</translation>
+        <translation type="unfinished">5 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>无限期</translation>
+        <translation type="unfinished">无限期</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Public</source>
-        <translation>公开</translation>
+        <translation type="unfinished">公开</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>仅限于以下圈子的成员 &quot;</translation>
+        <translation type="unfinished">仅限于以下圈子的成员 &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>仅限于圈子的成员 </translation>
+        <translation type="unfinished">仅限于圈子的成员 </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>仅您可见</translation>
+        <translation type="unfinished">仅您可见</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>您和您的好友节点</translation>
+        <translation type="unfinished">您和您的好友节点</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Could not vote</source>
-        <translation>无法投票</translation>
+        <translation type="unfinished">无法投票</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation>投票时出错: </translation>
+        <translation type="unfinished">投票时出错: </translation>
     </message>
 </context>
 <context>
@@ -18908,12 +18908,12 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/settings/PostedPage.cpp" line="+33"/>
         <source>Open each board in a new tab</source>
-        <translation>在新标签页中打开每个版块</translation>
+        <translation type="unfinished">在新标签页中打开每个版块</translation>
     </message>
     <message>
         <location filename="../gui/settings/PostedPage.h" line="+43"/>
         <source>Boards</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
 </context>
 <context>
@@ -18921,22 +18921,22 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"/>
         <source>Board Post</source>
-        <translation>版块帖子</translation>
+        <translation type="unfinished">版块帖子</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>You have %1 new board posts</source>
-        <translation>您有 %1 篇新的版块帖子</translation>
+        <translation type="unfinished">您有 %1 篇新的版块帖子</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new board post</source>
-        <translation>您有 %1 篇新的版块帖子</translation>
+        <translation type="unfinished">您有 %1 篇新的版块帖子</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new board post</source>
-        <translation>%1 篇新的版块帖子</translation>
+        <translation type="unfinished">%1 篇新的版块帖子</translation>
     </message>
 </context>
 <context>
@@ -18982,98 +18982,98 @@ Please use a smaller animated image or a static image instead.</source>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.ui" line="+14"/>
         <source>Profile Edit</source>
-        <translation>编辑档案</translation>
+        <translation type="unfinished">编辑档案</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Profile</source>
-        <translation>档案</translation>
+        <translation type="unfinished">档案</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Category</source>
-        <translation>类别</translation>
+        <translation type="unfinished">类别</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>想法</translation>
+        <translation type="unfinished">想法</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Edit Profile Category</source>
-        <translation>编辑档案类别</translation>
+        <translation type="unfinished">编辑档案类别</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Birthday</source>
-        <translation>生日</translation>
+        <translation type="unfinished">生日</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>School</source>
-        <translation>学校</translation>
+        <translation type="unfinished">学校</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>University</source>
-        <translation>大学</translation>
+        <translation type="unfinished">大学</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Phone Number</source>
-        <translation>电话号码</translation>
+        <translation type="unfinished">电话号码</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Books</source>
-        <translation>喜爱的书籍</translation>
+        <translation type="unfinished">喜爱的书籍</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Music</source>
-        <translation>喜爱的音乐</translation>
+        <translation type="unfinished">喜爱的音乐</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Films</source>
-        <translation>喜爱的电影</translation>
+        <translation type="unfinished">喜爱的电影</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>or Custom Entry</source>
-        <translation>或自定义条目</translation>
+        <translation type="unfinished">或自定义条目</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Add Entry</source>
-        <translation>添加条目</translation>
+        <translation type="unfinished">添加条目</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+11"/>
         <source>Move</source>
-        <translation>移动</translation>
+        <translation type="unfinished">移动</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Close Editor</source>
-        <translation>关闭编辑器</translation>
+        <translation type="unfinished">关闭编辑器</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.cpp" line="+49"/>
         <source>Remove Profile Entry</source>
-        <translation>移除档案条目</translation>
+        <translation type="unfinished">移除档案条目</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Up</source>
-        <translation>上移档案条目</translation>
+        <translation type="unfinished">上移档案条目</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Down</source>
-        <translation>下移档案条目</translation>
+        <translation type="unfinished">下移档案条目</translation>
     </message>
 </context>
 <context>
@@ -19095,7 +19095,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -19216,23 +19216,23 @@ and use the import button to load it</source>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.ui" line="+14"/>
         <source>Profile View</source>
-        <translation>档案查看</translation>
+        <translation type="unfinished">档案查看</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+183"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="-165"/>
         <source>Peer ID</source>
-        <translation>节点 ID</translation>
+        <translation type="unfinished">节点 ID</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Last Post:</source>
-        <translation>最新帖子:</translation>
+        <translation type="unfinished">最新帖子:</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -19241,7 +19241,7 @@ and use the import button to load it</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
@@ -19251,77 +19251,77 @@ p, li { white-space: pre-wrap; }
         <location line="+24"/>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"/>
         <source>Edit Profile</source>
-        <translation>编辑档案</translation>
+        <translation type="unfinished">编辑档案</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Category</source>
-        <translation>类别</translation>
+        <translation type="unfinished">类别</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>想法</translation>
+        <translation type="unfinished">想法</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Favourite Files</source>
-        <translation>喜爱的文件</translation>
+        <translation type="unfinished">喜爱的文件</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Size</source>
-        <translation>大小</translation>
+        <translation type="unfinished">大小</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>散列值</translation>
+        <translation type="unfinished">散列值</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Close Profile</source>
-        <translation>关闭档案</translation>
+        <translation type="unfinished">关闭档案</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="-22"/>
         <source>Clear Photo</source>
-        <translation>清除照片</translation>
+        <translation type="unfinished">清除照片</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Change Photo</source>
-        <translation>更换照片</translation>
+        <translation type="unfinished">更换照片</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Remove Favourite</source>
-        <translation>移除收藏</translation>
+        <translation type="unfinished">移除收藏</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Clear Favourites</source>
-        <translation>清空收藏</translation>
+        <translation type="unfinished">清空收藏</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download File</source>
-        <translation>下载文件</translation>
+        <translation type="unfinished">下载文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download All</source>
-        <translation>全部下载</translation>
+        <translation type="unfinished">全部下载</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error : cannot get peer details.</source>
-        <translation>错误：无法获取节点详情。</translation>
+        <translation type="unfinished">错误：无法获取节点详情。</translation>
     </message>
 </context>
 <context>
@@ -19444,58 +19444,58 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-308"/>
         <source>GroupLabel</source>
-        <translation>GroupLabel</translation>
+        <translation type="unfinished">GroupLabel</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>IDLabel</source>
-        <translation>IDLabel</translation>
+        <translation type="unfinished">IDLabel</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>From:</source>
-        <translation>来自:</translation>
+        <translation type="unfinished">来自:</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Head</source>
-        <translation>头部</translation>
+        <translation type="unfinished">头部</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Head Shot</source>
-        <translation>头像照</translation>
+        <translation type="unfinished">头像照</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation>回复情绪: </translation>
+        <translation type="unfinished">回复情绪: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No Sentiment</source>
-        <translation>无情绪</translation>
+        <translation type="unfinished">无情绪</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation>正面</translation>
+        <translation type="unfinished">正面</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Neutral</source>
-        <translation>中立</translation>
+        <translation type="unfinished">中立</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation>负面</translation>
+        <translation type="unfinished">负面</translation>
     </message>
     <message>
         <location line="+35"/>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+178"/>
         <source>Whats happening?</source>
-        <translation>有什么新鲜事？</translation>
+        <translation type="unfinished">有什么新鲜事？</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -19507,27 +19507,27 @@ p, li { white-space: pre-wrap; }
         <location line="+4"/>
         <location line="+4"/>
         <source>Drag and Drop Image</source>
-        <translation>拖放图片</translation>
+        <translation type="unfinished">拖放图片</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove all images</source>
-        <translation>移除所有图片</translation>
+        <translation type="unfinished">移除所有图片</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Clear Display As</source>
-        <translation>清除显示为</translation>
+        <translation type="unfinished">清除显示为</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Add Picture</source>
-        <translation>添加图片</translation>
+        <translation type="unfinished">添加图片</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation>发布 </translation>
+        <translation type="unfinished">发布 </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19537,47 +19537,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation>帖子</translation>
+        <translation type="unfinished">帖子</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Reply to Pulse</source>
-        <translation>回复脉冲</translation>
+        <translation type="unfinished">回复脉冲</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pulse your reply</source>
-        <translation>脉冲回复</translation>
+        <translation type="unfinished">脉冲回复</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Republish Pulse</source>
-        <translation>转发脉冲</translation>
+        <translation type="unfinished">转发脉冲</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Like Pulse</source>
-        <translation>点赞脉冲</translation>
+        <translation type="unfinished">点赞脉冲</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+371"/>
         <source>Hide Pictures</source>
-        <translation>隐藏图片</translation>
+        <translation type="unfinished">隐藏图片</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Pictures</source>
-        <translation>添加图片</translation>
+        <translation type="unfinished">添加图片</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Load Picture File</source>
-        <translation>载入图片文件</translation>
+        <translation type="unfinished">载入图片文件</translation>
     </message>
 </context>
 <context>
@@ -19585,7 +19585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseMessage.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -19593,7 +19593,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Click to view picture</source>
-        <translation>点击查看图片</translation>
+        <translation type="unfinished">点击查看图片</translation>
     </message>
     <message>
         <location line="-54"/>
@@ -19601,7 +19601,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Image</source>
-        <translation>图像</translation>
+        <translation type="unfinished">图像</translation>
     </message>
 </context>
 <context>
@@ -19609,84 +19609,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"/>
         <source>icn</source>
-        <translation>icn</translation>
+        <translation type="unfinished">icn</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>retweeted</source>
-        <translation>已转发</translation>
+        <translation type="unfinished">已转发</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>REPLY</source>
-        <translation>回复</translation>
+        <translation type="unfinished">回复</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>转发</translation>
+        <translation type="unfinished">转发</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>点赞</translation>
+        <translation type="unfinished">点赞</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>显示</translation>
+        <translation type="unfinished">显示</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>关注</translation>
+        <translation type="unfinished">关注</translation>
     </message>
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation> 查看回复统计 </translation>
+        <translation type="unfinished"> 查看回复统计 </translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  4月13日 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  4月13日 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;头像&lt;/p&gt;&lt;p&gt;照片&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;头像&lt;/p&gt;&lt;p&gt;照片&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;回复 @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;回复 @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -19694,130 +19694,130 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseTopLevel.ui" line="+123"/>
         <source>retweeted</source>
-        <translation>已转发</translation>
+        <translation type="unfinished">已转发</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>open Parent Pulse</source>
-        <translation>打开上级脉冲</translation>
+        <translation type="unfinished">打开上级脉冲</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW PARENT</source>
-        <translation>显示上级</translation>
+        <translation type="unfinished">显示上级</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>follow Parent Group</source>
-        <translation>关注上级群组</translation>
+        <translation type="unfinished">关注上级群组</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+96"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;头像&lt;/p&gt;&lt;p&gt;照片&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;头像&lt;/p&gt;&lt;p&gt;照片&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-106"/>
         <source>open Group</source>
-        <translation>打开群组</translation>
+        <translation type="unfinished">打开群组</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW GROUP</source>
-        <translation>显示群组</translation>
+        <translation type="unfinished">显示群组</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;2020年4月13日 上午3:58 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;2020年4月13日 上午3:58 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;回复&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;回复&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;转发&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;转发&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;点赞&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;点赞&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>REPLY</source>
-        <translation>回复</translation>
+        <translation type="unfinished">回复</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>转发</translation>
+        <translation type="unfinished">转发</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>点赞</translation>
+        <translation type="unfinished">点赞</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>显示</translation>
+        <translation type="unfinished">显示</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>COPY LINK</source>
-        <translation>复制链接</translation>
+        <translation type="unfinished">复制链接</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>关注</translation>
+        <translation type="unfinished">关注</translation>
     </message>
 </context>
 <context>
@@ -19825,95 +19825,95 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseViewGroup.ui" line="+116"/>
         <source>headshot</source>
-        <translation>头像照</translation>
+        <translation type="unfinished">头像照</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;2020年4月13日 上午3:58 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;2020年4月13日 上午3:58 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation>位置</translation>
+        <translation type="unfinished">位置</translation>
     </message>
     <message>
         <location line="-64"/>
         <source>Edit profile</source>
-        <translation>编辑档案</translation>
+        <translation type="unfinished">编辑档案</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>COPY LINK</source>
-        <translation>复制链接</translation>
+        <translation type="unfinished">复制链接</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Tag Line</source>
-        <translation>标语</translation>
+        <translation type="unfinished">标语</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+34"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;脉冲&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;脉冲&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;回复&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;回复&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;转发&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;转发&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;点赞&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;点赞&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;关注中&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;关注中&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;关注者&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;关注者&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>FOLLOW</source>
-        <translation>关注</translation>
+        <translation type="unfinished">关注</translation>
     </message>
 </context>
 <context>
@@ -19949,22 +19949,22 @@ and open the Make Friend Wizard.
     <message>
         <location line="+79"/>
         <source>Identity added to People</source>
-        <translation>身份已添加到人物</translation>
+        <translation type="unfinished">身份已添加到人物</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The identity was added to people. You can now chat with it, send messages to it, etc.</source>
-        <translation>该身份已添加到人物。您现在可以与其聊天、向其发送消息等。</translation>
+        <translation type="unfinished">该身份已添加到人物。您现在可以与其聊天、向其发送消息等。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity cannot be added to People</source>
-        <translation>无法将身份添加到人物</translation>
+        <translation type="unfinished">无法将身份添加到人物</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The identity was not added to people. Some error occured. The link is probably corrupted.</source>
-        <translation>该身份未被添加到人物。发生了一些错误。链接可能已损坏。</translation>
+        <translation type="unfinished">该身份未被添加到人物。发生了一些错误。链接可能已损坏。</translation>
     </message>
     <message>
         <location line="+101"/>
@@ -20079,22 +20079,22 @@ and open the Make Friend Wizard.
     <message>
         <location line="+7"/>
         <source>Wire not found</source>
-        <translation>未找到 Wire</translation>
+        <translation type="unfinished">未找到 Wire</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wires not found</source>
-        <translation>未找到 Wire</translation>
+        <translation type="unfinished">未找到 Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire message not found</source>
-        <translation>未找到 Wire 消息</translation>
+        <translation type="unfinished">未找到 Wire 消息</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wire messages not found</source>
-        <translation>未找到 Wire 消息</translation>
+        <translation type="unfinished">未找到 Wire 消息</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -20119,22 +20119,22 @@ and open the Make Friend Wizard.
     <message>
         <location line="-1032"/>
         <source>Click to browse/download this file collection</source>
-        <translation>点击浏览/下载此文件集合</translation>
+        <translation type="unfinished">点击浏览/下载此文件集合</translation>
     </message>
     <message>
         <location line="+185"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2)</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Identity link (name=%1, ID=%2)</source>
-        <translation>身份链接 (名称=%1, ID=%2)</translation>
+        <translation type="unfinished">身份链接 (名称=%1, ID=%2)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>%1 (%2 files, %3)</source>
-        <translation>%1 (%2 个文件, %3)</translation>
+        <translation type="unfinished">%1 (%2 个文件, %3)</translation>
     </message>
     <message>
         <location line="+821"/>
@@ -20154,7 +20154,7 @@ and open the Make Friend Wizard.
     <message>
         <location line="+17"/>
         <source>Chat room not found</source>
-        <translation>未找到聊天室</translation>
+        <translation type="unfinished">未找到聊天室</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -20202,12 +20202,12 @@ Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replace
     <message>
         <location filename="../main.cpp" line="+137"/>
         <source>Retroshare commandline arguments</source>
-        <translation>Retroshare 命令行参数</translation>
+        <translation type="unfinished">Retroshare 命令行参数</translation>
     </message>
     <message>
         <location line="+258"/>
         <source>Display this help</source>
-        <translation>显示此帮助</translation>
+        <translation type="unfinished">显示此帮助</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -20247,40 +20247,40 @@ Characters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; will be replace
     <message>
         <location line="+35"/>
         <source>Cannot start Tor Manager!</source>
-        <translation>无法启动 Tor 管理器！</translation>
+        <translation type="unfinished">无法启动 Tor 管理器！</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation>无法在您的系统上启动 Tor: 
+        <translation type="unfinished">无法在您的系统上启动 Tor: 
 
 </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Cannot start Tor</source>
-        <translation>无法启动 Tor</translation>
+        <translation type="unfinished">无法启动 Tor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Sorry but Tor cannot be started on your system!
 
 The error reported is:&quot;</source>
-        <translation>抱歉，无法在您的系统上启动 Tor！
+        <translation type="unfinished">抱歉，无法在您的系统上启动 Tor！
 
 报告的错误为:&quot;</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cannot start a hidden tor service!</source>
-        <translation>无法启动 Tor 隐藏服务！</translation>
+        <translation type="unfinished">无法启动 Tor 隐藏服务！</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>It was not possible to start a hidden service.</source>
-        <translation>无法启动隐藏服务。</translation>
+        <translation type="unfinished">无法启动隐藏服务。</translation>
     </message>
     <message>
         <location filename="../rshare.cpp" line="+632"/>
@@ -20309,22 +20309,22 @@ The error reported is:&quot;</source>
     <message>
         <location line="+5"/>
         <source>Old certificate</source>
-        <translation>旧证书</translation>
+        <translation type="unfinished">旧证书</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This node uses old certificate settings that are considered too weak by your current OpenSSL library version. You need to create a new node possibly using the same profile.</source>
-        <translation>此节点使用的旧证书设置被您当前版本的 OpenSSL 库认为过于薄弱。您需要创建一个新节点，可以使用相同的档案。</translation>
+        <translation type="unfinished">此节点使用的旧证书设置被您当前版本的 OpenSSL 库认为过于薄弱。您需要创建一个新节点，可以使用相同的档案。</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor error</source>
-        <translation>Tor 错误</translation>
+        <translation type="unfinished">Tor 错误</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot run/configure Tor. Make sure it is installed on your system.</source>
-        <translation>无法运行/配置 Tor。请确保您的系统上已安装 Tor。</translation>
+        <translation type="unfinished">无法运行/配置 Tor。请确保您的系统上已安装 Tor。</translation>
     </message>
     <message>
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
@@ -20334,17 +20334,17 @@ The error reported is:&quot;</source>
     <message>
         <location line="+13"/>
         <source>Tunnel is pending</source>
-        <translation>隧道等待中</translation>
+        <translation type="unfinished">隧道等待中</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>(some undelivered messages)</source>
-        <translation>(部分消息未送达)</translation>
+        <translation type="unfinished">(部分消息未送达)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>已建立端到端加密会话</translation>
+        <translation type="unfinished">已建立端到端加密会话</translation>
     </message>
     <message>
         <location filename="../gui/RetroShareLink.cpp" line="-1078"/>
@@ -20567,12 +20567,12 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 年</translation>
+        <translation type="unfinished">3 年</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 年</translation>
+        <translation type="unfinished">5 年</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -20582,229 +20582,229 @@ Security: no anonymous IDs</source>
     <message>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="-101"/>
         <source>Processing</source>
-        <translation>正在处理</translation>
+        <translation type="unfinished">正在处理</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Choosing group</source>
-        <translation>正在选择群组</translation>
+        <translation type="unfinished">正在选择群组</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creating receipt</source>
-        <translation>正在创建回执</translation>
+        <translation type="unfinished">正在创建回执</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Signing receipt</source>
-        <translation>正在签名回执</translation>
+        <translation type="unfinished">正在签名回执</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Serializing</source>
-        <translation>正在序列化</translation>
+        <translation type="unfinished">正在序列化</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creating payload</source>
-        <translation>正在创建负载</translation>
+        <translation type="unfinished">正在创建负载</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Encrypting payload</source>
-        <translation>正在加密负载</translation>
+        <translation type="unfinished">正在加密负载</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Publishing</source>
-        <translation>正在发布</translation>
+        <translation type="unfinished">正在发布</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting for receipt</source>
-        <translation>正在等待回执</translation>
+        <translation type="unfinished">正在等待回执</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Receipt received</source>
-        <translation>已收到回执</translation>
+        <translation type="unfinished">已收到回执</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Receipt signature failed</source>
-        <translation>回执签名失败</translation>
+        <translation type="unfinished">回执签名失败</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Encryption failed</source>
-        <translation>加密失败</translation>
+        <translation type="unfinished">加密失败</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="-418"/>
         <source>Discovery</source>
-        <translation>发现</translation>
+        <translation type="unfinished">发现</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat</source>
-        <translation>聊天</translation>
+        <translation type="unfinished">聊天</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages</source>
-        <translation>消息</translation>
+        <translation type="unfinished">消息</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Turtle</source>
-        <translation>Turtle</translation>
+        <translation type="unfinished">Turtle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heartbeat</source>
-        <translation>心跳</translation>
+        <translation type="unfinished">心跳</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer</source>
-        <translation>文件传输</translation>
+        <translation type="unfinished">文件传输</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router</source>
-        <translation>全局路由</translation>
+        <translation type="unfinished">全局路由</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File database</source>
-        <translation>文件数据库</translation>
+        <translation type="unfinished">文件数据库</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service info</source>
-        <translation>服务信息</translation>
+        <translation type="unfinished">服务信息</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bandwidth control</source>
-        <translation>带宽控制</translation>
+        <translation type="unfinished">带宽控制</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Mail</source>
-        <translation>邮件</translation>
+        <translation type="unfinished">邮件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant mail</source>
-        <translation>远程邮件</translation>
+        <translation type="unfinished">远程邮件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service control</source>
-        <translation>服务控制</translation>
+        <translation type="unfinished">服务控制</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant chat</source>
-        <translation>远程聊天</translation>
+        <translation type="unfinished">远程聊天</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Tunnel</source>
-        <translation>GXS 隧道</translation>
+        <translation type="unfinished">GXS 隧道</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ban list</source>
-        <translation>禁止列表</translation>
+        <translation type="unfinished">禁止列表</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+17"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node</source>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Address</source>
-        <translation>地址</translation>
+        <translation type="unfinished">地址</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>NXS</source>
-        <translation>NXS</translation>
+        <translation type="unfinished">NXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identities</source>
-        <translation>身份</translation>
+        <translation type="unfinished">身份</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Photo</source>
-        <translation>GXS 照片</translation>
+        <translation type="unfinished">GXS 照片</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Wiki</source>
-        <translation>GXS 维基</translation>
+        <translation type="unfinished">GXS 维基</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS TheWire</source>
-        <translation>GXS TheWire</translation>
+        <translation type="unfinished">GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forums</source>
-        <translation>论坛</translation>
+        <translation type="unfinished">论坛</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Boards</source>
-        <translation>版块</translation>
+        <translation type="unfinished">版块</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Channels</source>
-        <translation>频道</translation>
+        <translation type="unfinished">频道</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circles</source>
-        <translation>圈子</translation>
+        <translation type="unfinished">圈子</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reputation</source>
-        <translation>信誉</translation>
+        <translation type="unfinished">信誉</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Recogn</source>
-        <translation>Recogn</translation>
+        <translation type="unfinished">Recogn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Transport</source>
-        <translation>GXS 传输</translation>
+        <translation type="unfinished">GXS 传输</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>JSon API</source>
-        <translation>JSON API</translation>
+        <translation type="unfinished">JSON API</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -20813,228 +20813,228 @@ Security: no anonymous IDs</source>
         <location line="+33"/>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+2"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature creation</source>
-        <translation>群组管理员签名创建</translation>
+        <translation type="unfinished">群组管理员签名创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature validation</source>
-        <translation>群组管理员签名验证</translation>
+        <translation type="unfinished">群组管理员签名验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature creation</source>
-        <translation>群组作者签名创建</translation>
+        <translation type="unfinished">群组作者签名创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature validation</source>
-        <translation>群组作者签名验证</translation>
+        <translation type="unfinished">群组作者签名验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature creation</source>
-        <translation>消息作者签名创建</translation>
+        <translation type="unfinished">消息作者签名创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature validation</source>
-        <translation>消息作者签名验证</translation>
+        <translation type="unfinished">消息作者签名验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine group author signature check.</source>
-        <translation>例行群组作者签名检查。</translation>
+        <translation type="unfinished">例行群组作者签名检查。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine message author signature check</source>
-        <translation>例行消息作者签名检查</translation>
+        <translation type="unfinished">例行消息作者签名检查</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat room signature validation</source>
-        <translation>聊天室签名验证</translation>
+        <translation type="unfinished">聊天室签名验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message validation</source>
-        <translation>全局路由消息验证</translation>
+        <translation type="unfinished">全局路由消息验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message creation</source>
-        <translation>全局路由消息创建</translation>
+        <translation type="unfinished">全局路由消息创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange validation for GXS tunnel</source>
-        <translation>GXS 隧道的 DH 密钥交换验证</translation>
+        <translation type="unfinished">GXS 隧道的 DH 密钥交换验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange creation for GXS tunnel</source>
-        <translation>GXS 隧道的 DH 密钥交换创建</translation>
+        <translation type="unfinished">GXS 隧道的 DH 密钥交换创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity from GXS sync</source>
-        <translation>来自 GXS 同步的新身份</translation>
+        <translation type="unfinished">来自 GXS 同步的新身份</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New friend identity from discovery</source>
-        <translation>通过发现获得的新好友身份</translation>
+        <translation type="unfinished">通过发现获得的新好友身份</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity requested from friend node</source>
-        <translation>向好友节点请求的新身份</translation>
+        <translation type="unfinished">向好友节点请求的新身份</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature validation</source>
-        <translation>通用签名验证</translation>
+        <translation type="unfinished">通用签名验证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature creation</source>
-        <translation>通用签名创建</translation>
+        <translation type="unfinished">通用签名创建</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data decryption</source>
-        <translation>通用数据解密</translation>
+        <translation type="unfinished">通用数据解密</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data encryption</source>
-        <translation>通用数据加密</translation>
+        <translation type="unfinished">通用数据加密</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circle membership checking</source>
-        <translation>圈子成员资格检查</translation>
+        <translation type="unfinished">圈子成员资格检查</translation>
     </message>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="-14"/>
         <source>Click to pause the hashing process</source>
-        <translation>点击暂停散列计算</translation>
+        <translation type="unfinished">点击暂停散列计算</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>[Hashing is paused]</source>
-        <translation>[散列计算已暂停]</translation>
+        <translation type="unfinished">[散列计算已暂停]</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to resume the hashing process</source>
-        <translation>点击继续散列计算</translation>
+        <translation type="unfinished">点击继续散列计算</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"/>
         <source>Idle</source>
-        <translation>空闲</translation>
+        <translation type="unfinished">空闲</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Virtual peers available</source>
-        <translation>可用的虚拟节点</translation>
+        <translation type="unfinished">可用的虚拟节点</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Passive</source>
-        <translation>被动</translation>
+        <translation type="unfinished">被动</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active</source>
-        <translation>活跃</translation>
+        <translation type="unfinished">活跃</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation>正在请求节点</translation>
+        <translation type="unfinished">正在请求节点</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tunnel OK</source>
-        <translation>隧道正常</translation>
+        <translation type="unfinished">隧道正常</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel active</source>
-        <translation>隧道活动</translation>
+        <translation type="unfinished">隧道活动</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Client</source>
-        <translation>客户端</translation>
+        <translation type="unfinished">客户端</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Server</source>
-        <translation>服务器</translation>
+        <translation type="unfinished">服务器</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-69"/>
         <source>Missing channel post</source>
-        <translation>缺失的频道帖子</translation>
+        <translation type="unfinished">缺失的频道帖子</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"/>
         <location line="+17"/>
         <source>[System]</source>
-        <translation>[系统]</translation>
+        <translation type="unfinished">[系统]</translation>
     </message>
     <message>
         <location filename="../gui/common/RsCollection.cpp" line="+166"/>
         <source>Unknown error</source>
-        <translation>未知错误</translation>
+        <translation type="unfinished">未知错误</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No error</source>
-        <translation>无错误</translation>
+        <translation type="unfinished">无错误</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error while openning file</source>
-        <translation>打开文件时出错</translation>
+        <translation type="unfinished">打开文件时出错</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collection file contains potentially harmful code</source>
-        <translation>集合文件包含潜在有害代码</translation>
+        <translation type="unfinished">集合文件包含潜在有害代码</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invalid root node. RsCollection node was expected.</source>
-        <translation>无效的根节点。应为 RsCollection 节点。</translation>
+        <translation type="unfinished">无效的根节点。应为 RsCollection 节点。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>XML parsing error in collection file</source>
-        <translation>集合文件中的 XML 解析错误</translation>
+        <translation type="unfinished">集合文件中的 XML 解析错误</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleItem.cpp" line="+154"/>
         <source>Group details</source>
-        <translation>群组详情</translation>
+        <translation type="unfinished">群组详情</translation>
     </message>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation>与此节点聊天</translation>
+        <translation type="unfinished">与此节点聊天</translation>
     </message>
 </context>
 <context>
@@ -21402,7 +21402,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21460,7 +21460,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21490,12 +21490,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Add Friend</source>
-        <translation>添加好友</translation>
+        <translation type="unfinished">添加好友</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Launch Invite Email</source>
-        <translation>发送邀请邮件</translation>
+        <translation type="unfinished">发送邀请邮件</translation>
     </message>
     <message>
         <location line="+113"/>
@@ -21513,7 +21513,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anonymously shared&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21559,7 +21559,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21666,122 +21666,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"/>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation>好友之间交换位置信息。有助于在动态 IP 情况下找到实际地址&lt;br&gt;没有它，您将只能依靠 DHT 获取最新地址</translation>
+        <translation type="unfinished">好友之间交换位置信息。有助于在动态 IP 情况下找到实际地址&lt;br&gt;没有它，您将只能依靠 DHT 获取最新地址</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
-        <translation>用于直接 F2F 聊天、远程聊天和聊天室</translation>
+        <translation type="unfinished">用于直接 F2F 聊天、远程聊天和聊天室</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mailing service. Also required for direct f2f chat</source>
-        <translation>邮件服务。直接 f2f 聊天也需要它</translation>
+        <translation type="unfinished">邮件服务。直接 f2f 聊天也需要它</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation>匿名路由。用于文件传输和文件搜索、&lt;br&gt; 远程聊天、远程邮件以及远程频道等的同步</translation>
+        <translation type="unfinished">匿名路由。用于文件传输和文件搜索、&lt;br&gt; 远程聊天、远程邮件以及远程频道等的同步</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation>检查节点是否在线</translation>
+        <translation type="unfinished">检查节点是否在线</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer. If you kill it - you won&apos;t be able to dl files from friend shares. Anonymous access unnaffected</source>
-        <translation>文件传输。如果关闭它，您将无法从好友的分享中下载文件。匿名访问不受影响</translation>
+        <translation type="unfinished">文件传输。如果关闭它，您将无法从好友的分享中下载文件。匿名访问不受影响</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for immediate delivery using anonymous tunnels (turtle router)</source>
-        <translation>远程邮件用它通过匿名隧道 (turtle 路由) 即时投递</translation>
+        <translation type="unfinished">远程邮件用它通过匿名隧道 (turtle 路由) 即时投递</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Exchange shared directories info, aka browsable(visible) files</source>
-        <translation>交换共享目录信息，即可浏览 (可见) 的文件</translation>
+        <translation type="unfinished">交换共享目录信息，即可浏览 (可见) 的文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows your node to tell to your friends which service are ON on your side, and vice-versa</source>
-        <translation>允许您的节点告诉好友您这边开启了哪些服务，反之亦然</translation>
+        <translation type="unfinished">允许您的节点告诉好友您这边开启了哪些服务，反之亦然</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed management</source>
-        <translation>速度管理</translation>
+        <translation type="unfinished">速度管理</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant chat, distant mail, and distant channels sync for transfer data using anonymous tunnels</source>
-        <translation>远程聊天、远程邮件和远程频道同步使用它通过匿名隧道传输数据</translation>
+        <translation type="unfinished">远程聊天、远程邮件和远程频道同步使用它通过匿名隧道传输数据</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP filter lists exchange</source>
-        <translation>交换 IP 过滤列表</translation>
+        <translation type="unfinished">交换 IP 过滤列表</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share user status like online, away, busy with friends</source>
-        <translation>与好友分享在线、离开、忙碌等用户状态</translation>
+        <translation type="unfinished">与好友分享在线、离开、忙碌等用户状态</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identity data exchange. Required by all identities-related functions like chats, forums, mail, etc</source>
-        <translation>交换身份数据。所有与身份相关的功能 (如聊天、论坛、邮件等) 都需要它</translation>
+        <translation type="unfinished">交换身份数据。所有与身份相关的功能 (如聊天、论坛、邮件等) 都需要它</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Forums</source>
-        <translation>传输论坛</translation>
+        <translation type="unfinished">传输论坛</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Posted</source>
-        <translation>传输版块</translation>
+        <translation type="unfinished">传输版块</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Channels</source>
-        <translation>传输频道</translation>
+        <translation type="unfinished">传输频道</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Circles</source>
-        <translation>传输圈子</translation>
+        <translation type="unfinished">传输圈子</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Votes exchange - bans/upvotes for Identities</source>
-        <translation>交换投票 - 对身份的禁止/赞成</translation>
+        <translation type="unfinished">交换投票 - 对身份的禁止/赞成</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for deferred delivery - stored at friends when target offline</source>
-        <translation>远程邮件用于延迟投递 - 目标离线时存储在好友处</translation>
+        <translation type="unfinished">远程邮件用于延迟投递 - 目标离线时存储在好友处</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measures the Round Trip Time between you and your friends</source>
-        <translation>测量您与好友之间的往返时间</translation>
+        <translation type="unfinished">测量您与好友之间的往返时间</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="-222"/>
@@ -21804,22 +21804,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RSTextBrowser.cpp" line="+294"/>
         <source>View &amp;Source</source>
-        <translation>查看源代码(&amp;S)</translation>
+        <translation type="unfinished">查看源代码(&amp;S)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Save image</source>
-        <translation>保存图像</translation>
+        <translation type="unfinished">保存图像</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>复制图像</translation>
+        <translation type="unfinished">复制图像</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Document source</source>
-        <translation>文档源代码</translation>
+        <translation type="unfinished">文档源代码</translation>
     </message>
 </context>
 <context>
@@ -21832,33 +21832,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Show Header</source>
-        <translation>显示表头</translation>
+        <translation type="unfinished">显示表头</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Sort by column …</source>
-        <translation>按列排序 …</translation>
+        <translation type="unfinished">按列排序 …</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sort Descending Order</source>
-        <translation>按降序排列</translation>
+        <translation type="unfinished">按降序排列</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sort Ascending Order</source>
-        <translation>按升序排列</translation>
+        <translation type="unfinished">按升序排列</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation> [无标题]</translation>
+        <translation type="unfinished"> [无标题]</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Show column …</source>
-        <translation>显示列 …</translation>
+        <translation type="unfinished">显示列 …</translation>
     </message>
 </context>
 <context>
@@ -21884,7 +21884,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/SharedFilesDialog.cpp" line="-840"/>
         <source>Download...</source>
-        <translation>下载...</translation>
+        <translation type="unfinished">下载...</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -21894,7 +21894,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"/>
         <source>Recommend in a message to...</source>
-        <translation>在消息中推荐给...</translation>
+        <translation type="unfinished">在消息中推荐给...</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -21930,234 +21930,234 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/RichTextEdit.ui" line="+56"/>
         <source>Paragraph formatting</source>
-        <translation>段落格式</translation>
+        <translation type="unfinished">段落格式</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Font size</source>
-        <translation>字体大小</translation>
+        <translation type="unfinished">字体大小</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Text foreground color</source>
-        <translation>文本前景色</translation>
+        <translation type="unfinished">文本前景色</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+19"/>
         <source>.</source>
-        <translation>.</translation>
+        <translation type="unfinished">.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Text background color</source>
-        <translation>文本背景色</translation>
+        <translation type="unfinished">文本背景色</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Undo (CTRL+Z)</source>
-        <translation>撤销 (CTRL+Z)</translation>
+        <translation type="unfinished">撤销 (CTRL+Z)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>撤销</translation>
+        <translation type="unfinished">撤销</translation>
     </message>
     <message>
         <location line="+23"/>
         <location line="+3"/>
         <source>Redo</source>
-        <translation>重做</translation>
+        <translation type="unfinished">重做</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Cut (CTRL+X)</source>
-        <translation>剪切 (CTRL+X)</translation>
+        <translation type="unfinished">剪切 (CTRL+X)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cut</source>
-        <translation>剪切</translation>
+        <translation type="unfinished">剪切</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy (CTRL+C)</source>
-        <translation>复制 (CTRL+C)</translation>
+        <translation type="unfinished">复制 (CTRL+C)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy</source>
-        <translation>复制</translation>
+        <translation type="unfinished">复制</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste (CTRL+V)</source>
-        <translation>粘贴 (CTRL+V)</translation>
+        <translation type="unfinished">粘贴 (CTRL+V)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>粘贴</translation>
+        <translation type="unfinished">粘贴</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Link (CTRL+L)</source>
-        <translation>链接 (CTRL+L)</translation>
+        <translation type="unfinished">链接 (CTRL+L)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Link</source>
-        <translation>链接</translation>
+        <translation type="unfinished">链接</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Bold</source>
-        <translation>粗体</translation>
+        <translation type="unfinished">粗体</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Italic (CTRL+I)</source>
-        <translation>斜体 (CTRL+I)</translation>
+        <translation type="unfinished">斜体 (CTRL+I)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Italic</source>
-        <translation>斜体</translation>
+        <translation type="unfinished">斜体</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Underline (CTRL+U)</source>
-        <translation>下划线 (CTRL+U)</translation>
+        <translation type="unfinished">下划线 (CTRL+U)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Underline</source>
-        <translation>下划线</translation>
+        <translation type="unfinished">下划线</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Bullet list (CTRL+-)</source>
-        <translation>项目符号列表 (CTRL+-)</translation>
+        <translation type="unfinished">项目符号列表 (CTRL+-)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Bullet list</source>
-        <translation>项目符号列表</translation>
+        <translation type="unfinished">项目符号列表</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Ordered list (CTRL+=)</source>
-        <translation>编号列表 (CTRL+=)</translation>
+        <translation type="unfinished">编号列表 (CTRL+=)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ordered list</source>
-        <translation>编号列表</translation>
+        <translation type="unfinished">编号列表</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Decrease indentation (CTRL+,)</source>
-        <translation>减少缩进 (CTRL+,)</translation>
+        <translation type="unfinished">减少缩进 (CTRL+,)</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Increase indentation (CTRL+.)</source>
-        <translation>增加缩进 (CTRL+.)</translation>
+        <translation type="unfinished">增加缩进 (CTRL+.)</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Attach a Picture</source>
-        <translation>附加图片</translation>
+        <translation type="unfinished">附加图片</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Text</source>
-        <translation>文本</translation>
+        <translation type="unfinished">文本</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location filename="../util/RichTextEdit.cpp" line="+69"/>
         <source>Standard</source>
-        <translation>标准</translation>
+        <translation type="unfinished">标准</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 1</source>
-        <translation>一级标题</translation>
+        <translation type="unfinished">一级标题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 2</source>
-        <translation>二级标题</translation>
+        <translation type="unfinished">二级标题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 3</source>
-        <translation>三级标题</translation>
+        <translation type="unfinished">三级标题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 4</source>
-        <translation>四级标题</translation>
+        <translation type="unfinished">四级标题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Monospace</source>
-        <translation>等宽</translation>
+        <translation type="unfinished">等宽</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Remove character formatting</source>
-        <translation>清除字符格式</translation>
+        <translation type="unfinished">清除字符格式</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove all formatting</source>
-        <translation>清除所有格式</translation>
+        <translation type="unfinished">清除所有格式</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit document source</source>
-        <translation>编辑文档源代码</translation>
+        <translation type="unfinished">编辑文档源代码</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Document source</source>
-        <translation>文档源代码</translation>
+        <translation type="unfinished">文档源代码</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Create a link</source>
-        <translation>创建链接</translation>
+        <translation type="unfinished">创建链接</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Link URL:</source>
-        <translation>链接 URL:</translation>
+        <translation type="unfinished">链接 URL:</translation>
     </message>
     <message>
         <location line="+287"/>
         <source>Load Picture File</source>
-        <translation>载入图片文件</translation>
+        <translation type="unfinished">载入图片文件</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML 转换后还剩 %1 个字符。</translation>
+        <translation type="unfinished">HTML 转换后还剩 %1 个字符。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>警告：HTML 转换后此消息超出了 %1 个字符。</translation>
+        <translation type="unfinished">警告：HTML 转换后此消息超出了 %1 个字符。</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Text (optional)</source>
-        <translation>文本 (可选)</translation>
+        <translation type="unfinished">文本 (可选)</translation>
     </message>
 </context>
 <context>
@@ -22165,7 +22165,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../rshare.cpp" line="-143"/>
         <source>built-in</source>
-        <translation>内建</translation>
+        <translation type="unfinished">内建</translation>
     </message>
 </context>
 <context>
@@ -22250,12 +22250,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+289"/>
         <source>Destination:</source>
-        <translation>目标:</translation>
+        <translation type="unfinished">目标:</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Right click to change download directory</source>
-        <translation>右键单击以更改下载目录</translation>
+        <translation type="unfinished">右键单击以更改下载目录</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -22308,22 +22308,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-13"/>
         <source>Download files</source>
-        <translation>下载文件</translation>
+        <translation type="unfinished">下载文件</translation>
     </message>
     <message>
         <location line="+107"/>
         <source>Specify...</source>
-        <translation>指定...</translation>
+        <translation type="unfinished">指定...</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Choose directory</source>
-        <translation>选择目录</translation>
+        <translation type="unfinished">选择目录</translation>
     </message>
     <message>
         <location line="-156"/>
         <source>Could not load collection file</source>
-        <translation>无法载入集合文件</translation>
+        <translation type="unfinished">无法载入集合文件</translation>
     </message>
     <message>
         <location line="+335"/>
@@ -22352,68 +22352,68 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Please wait for all files to be properly processed before saving.</source>
-        <translation>请等待所有文件处理完毕后再保存。</translation>
+        <translation type="unfinished">请等待所有文件处理完毕后再保存。</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Too many places selected</source>
-        <translation>选择的位置过多</translation>
+        <translation type="unfinished">选择的位置过多</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+13"/>
         <source>Please select at most one directory where to create the new folder</source>
-        <translation>请最多选择一个用于创建新文件夹的目录</translation>
+        <translation type="unfinished">请最多选择一个用于创建新文件夹的目录</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selected place cannot be a file</source>
-        <translation>所选位置不能是文件</translation>
+        <translation type="unfinished">所选位置不能是文件</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Unable to make path</source>
-        <translation>无法创建路径</translation>
+        <translation type="unfinished">无法创建路径</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Unable to make path:</source>
-        <translation>无法创建路径:</translation>
+        <translation type="unfinished">无法创建路径:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Incompatible filename.</source>
-        <translation>文件名不兼容。</translation>
+        <translation type="unfinished">文件名不兼容。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This filename is not usable on your system.</source>
-        <translation>此文件名在您的系统上不可用。</translation>
+        <translation type="unfinished">此文件名在您的系统上不可用。</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Retroshare can replace every problematic chars by &apos;_&apos;.</source>
-        <translation>Retroshare 可以将所有有问题的字符替换为 &apos;_&apos;。</translation>
+        <translation type="unfinished">Retroshare 可以将所有有问题的字符替换为 &apos;_&apos;。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Correct filename</source>
-        <translation>修正文件名</translation>
+        <translation type="unfinished">修正文件名</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Correct all</source>
-        <translation>全部修正</translation>
+        <translation type="unfinished">全部修正</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip this file</source>
-        <translation>跳过此文件</translation>
+        <translation type="unfinished">跳过此文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip all</source>
-        <translation>全部跳过</translation>
+        <translation type="unfinished">全部跳过</translation>
     </message>
     <message>
         <location line="-114"/>
@@ -22472,27 +22472,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionModel.cpp" line="+118"/>
         <source>File</source>
-        <translation>文件</translation>
+        <translation type="unfinished">文件</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
-        <translation>大小</translation>
+        <translation type="unfinished">大小</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>散列值</translation>
+        <translation type="unfinished">散列值</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Count</source>
-        <translation>数量</translation>
+        <translation type="unfinished">数量</translation>
     </message>
     <message>
         <location line="+297"/>
         <source>[File is being hashed]</source>
-        <translation>[文件正在计算散列值]</translation>
+        <translation type="unfinished">[文件正在计算散列值]</translation>
     </message>
 </context>
 <context>
@@ -22501,119 +22501,119 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/FileTransfer/TransfersDialog.cpp" line="-2297"/>
         <source>Name</source>
         <comment>i.e: file name</comment>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
         <comment>i.e: file size</comment>
-        <translation>大小</translation>
+        <translation type="unfinished">大小</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Completed</source>
-        <translation>已完成</translation>
+        <translation type="unfinished">已完成</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed</source>
         <comment>i.e: Download speed</comment>
-        <translation>速度</translation>
+        <translation type="unfinished">速度</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Progress / Availability</source>
         <comment>i.e: % downloaded</comment>
-        <translation>进度/可用块</translation>
+        <translation type="unfinished">进度/可用块</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Sources</source>
         <comment>i.e: Sources</comment>
-        <translation>来源</translation>
+        <translation type="unfinished">来源</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed / Queue position</source>
-        <translation>速度/队列位置</translation>
+        <translation type="unfinished">速度/队列位置</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remaining</source>
-        <translation>剩余</translation>
+        <translation type="unfinished">剩余</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download time</source>
         <comment>i.e: Estimated Time of Arrival / Time left</comment>
-        <translation>下载时间</translation>
+        <translation type="unfinished">下载时间</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>散列值</translation>
+        <translation type="unfinished">散列值</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last Time Seen</source>
         <comment>i.e: Last Time Receiced Data</comment>
-        <translation>上次发现</translation>
+        <translation type="unfinished">上次发现</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Path</source>
         <comment>i.e: Where file is saved</comment>
-        <translation>路径</translation>
+        <translation type="unfinished">路径</translation>
     </message>
     <message>
         <location line="+113"/>
         <source>Failed</source>
-        <translation>失败</translation>
+        <translation type="unfinished">失败</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Okay</source>
-        <translation>正常</translation>
+        <translation type="unfinished">正常</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Waiting</source>
-        <translation>等待中</translation>
+        <translation type="unfinished">等待中</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Downloading</source>
-        <translation>正在下载</translation>
+        <translation type="unfinished">正在下载</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Complete</source>
-        <translation>完成</translation>
+        <translation type="unfinished">完成</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Queued</source>
-        <translation>排队中</translation>
+        <translation type="unfinished">排队中</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Paused</source>
-        <translation>已暂停</translation>
+        <translation type="unfinished">已暂停</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checking...</source>
-        <translation>正在校验...</translation>
+        <translation type="unfinished">正在校验...</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
 </context>
 <context>
@@ -22621,32 +22621,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendListModel.cpp" line="+377"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last contact</source>
-        <translation>最后联系</translation>
+        <translation type="unfinished">最后联系</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation>档案 ID </translation>
+        <translation type="unfinished">档案 ID </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation> (尚未验证)</translation>
+        <translation type="unfinished"> (尚未验证)</translation>
     </message>
 </context>
 <context>
@@ -22654,87 +22654,87 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/RsGUIEventManager.cpp" line="+128"/>
         <source>Passphrase required</source>
-        <translation>需要密码</translation>
+        <translation type="unfinished">需要密码</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your node&apos;s certificate.</source>
-        <translation>您需要为您的节点证书签名。</translation>
+        <translation type="unfinished">您需要为您的节点证书签名。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your forum/chatrooms identity.</source>
-        <translation>您需要为您的论坛/聊天室身份签名。</translation>
+        <translation type="unfinished">您需要为您的论坛/聊天室身份签名。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Wrong password !</source>
-        <translation>密码错误!</translation>
+        <translation type="unfinished">密码错误!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation>请输入您的 RetroShare 密码</translation>
+        <translation type="unfinished">请输入您的 RetroShare 密码</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Unregistered plugin/executable</source>
-        <translation>未注册插件/可执行程序</translation>
+        <translation type="unfinished">未注册插件/可执行程序</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation>RetroShare 检测到未注册插件。这可能有两种情况:&lt;UL&gt;&lt;LI&gt;您的 RetroShare 可执行文件发生变更。&lt;/LI&gt;&lt;LI&gt;插件发生变更&lt;/LI&gt;&lt;/UL&gt;点击“是”确认使用此插件，“否”拒绝使用。您可以稍候在 选项&gt;插件修改您的决定，并重启。</translation>
+        <translation type="unfinished">RetroShare 检测到未注册插件。这可能有两种情况:&lt;UL&gt;&lt;LI&gt;您的 RetroShare 可执行文件发生变更。&lt;/LI&gt;&lt;LI&gt;插件发生变更&lt;/LI&gt;&lt;/UL&gt;点击“是”确认使用此插件，“否”拒绝使用。您可以稍候在 选项&gt;插件修改您的决定，并重启。</translation>
     </message>
     <message>
         <location line="+182"/>
         <source>System time mismatch</source>
-        <translation>系统时间不匹配</translation>
+        <translation type="unfinished">系统时间不匹配</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
-        <translation>时间偏差问题通知。请确保您的机器时间准确，否则聊天室将无法正常工作。</translation>
+        <translation type="unfinished">时间偏差问题通知。请确保您的机器时间准确，否则聊天室将无法正常工作。</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Internal error</source>
-        <translation>内部错误</translation>
+        <translation type="unfinished">内部错误</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Test</source>
-        <translation>测试</translation>
+        <translation type="unfinished">测试</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a test.</source>
-        <translation>这是一个测试。</translation>
+        <translation type="unfinished">这是一个测试。</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Unknown title</source>
-        <translation>未知标题</translation>
+        <translation type="unfinished">未知标题</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Encrypted message</source>
-        <translation>加密消息</translation>
+        <translation type="unfinished">加密消息</translation>
     </message>
     <message>
         <location line="+313"/>
         <source>Low disk space warning</source>
-        <translation>低磁盘空间预警</translation>
+        <translation type="unfinished">低磁盘空间预警</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The disk space in your</source>
-        <translation>磁盘空间在您的</translation>
+        <translation type="unfinished">磁盘空间在您的</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>directory is running low (current limit is</source>
-        <translation>目录中即将不足 (当前限制为</translation>
+        <translation type="unfinished">目录中即将不足 (当前限制为</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -22743,7 +22743,7 @@ p, li { white-space: pre-wrap; }
  RetroShare will now safely suspend any disk access to this directory. 
 
  Please make some free space and click Ok.</source>
-        <translation>MB)。
+        <translation type="unfinished">MB)。
 
  RetroShare 现在将安全地暂停对此目录的所有磁盘访问。
 
@@ -22755,33 +22755,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+341"/>
         <source>Title</source>
-        <translation>标题</translation>
+        <translation type="unfinished">标题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>UnRead</source>
-        <translation>未读</translation>
+        <translation type="unfinished">未读</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Date</source>
-        <translation>日期</translation>
+        <translation type="unfinished">日期</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Author</source>
-        <translation>作者</translation>
+        <translation type="unfinished">作者</translation>
     </message>
     <message>
         <location line="+215"/>
         <source>Information for this identity is currently missing.</source>
-        <translation>此身份的信息目前缺失。</translation>
+        <translation type="unfinished">此身份的信息目前缺失。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You have banned this ID. The message will not be
 displayed nor forwarded to your friends.</source>
-        <translation>您已禁止此 ID。该消息不会
+        <translation type="unfinished">您已禁止此 ID。该消息不会
 显示，也不会转发给您的好友。</translation>
     </message>
     <message>
@@ -22789,29 +22789,29 @@ displayed nor forwarded to your friends.</source>
         <source>You have not set an opinion for this person,
  and your friends do not vote positively: Spam regulation 
 prevents the message to be forwarded to your friends.</source>
-        <translation>您尚未对此人设置意见，
+        <translation type="unfinished">您尚未对此人设置意见，
  而您的好友也未投赞成票：垃圾信息规则
 阻止了将该消息转发给您的好友。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message will be forwarded to your friends.</source>
-        <translation>消息将被转发给您的好友。</translation>
+        <translation type="unfinished">消息将被转发给您的好友。</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>[ ... Redacted message ... ]</source>
-        <translation>[ ... 已隐藏的消息 ... ]</translation>
+        <translation type="unfinished">[ ... 已隐藏的消息 ... ]</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>[Notification]</source>
-        <translation>[通知]</translation>
+        <translation type="unfinished">[通知]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[未知]</translation>
+        <translation type="unfinished">[未知]</translation>
     </message>
 </context>
 <context>
@@ -22819,28 +22819,28 @@ prevents the message to be forwarded to your friends.</source>
     <message>
         <location filename="../gui/Identity/IdentityListModel.cpp" line="+404"/>
         <source>Name</source>
-        <translation>名称</translation>
+        <translation type="unfinished">名称</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owner Id</source>
-        <translation>所有者 ID</translation>
+        <translation type="unfinished">所有者 ID</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>所有者</translation>
+        <translation type="unfinished">所有者</translation>
     </message>
     <message>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation>
+        <translation type="unfinished">
 此身份的指纹不安全，已不再受支持 (它可能相当旧了)。</translation>
     </message>
     <message>
@@ -22848,7 +22848,7 @@ This identity has a insecure fingerprint is not supported anymore (It&apos;s pro
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation>
+        <translation type="unfinished">
 您应停止使用它并创建一个新身份。
 .</translation>
     </message>
@@ -22857,44 +22857,44 @@ You should stop using it and create a new one.
         <source>This identity is owned by you but was created in a format
 that is now deprecated. Just select &quot;edit&quot; from the context menu
 and press &quot;update&quot; in order to fix this.</source>
-        <translation>此身份属于您，但它以现已弃用的格式创建。
+        <translation type="unfinished">此身份属于您，但它以现已弃用的格式创建。
 只需在右键菜单中选择&quot;编辑&quot;，
 然后点击&quot;更新&quot;即可修复。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>This identity is owned by you</source>
-        <translation>此身份属于您</translation>
+        <translation type="unfinished">此身份属于您</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Identity owned by profile</source>
-        <translation>属于档案的身份</translation>
+        <translation type="unfinished">属于档案的身份</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity possibly owned by unknown profile</source>
-        <translation>可能属于未知档案的身份</translation>
+        <translation type="unfinished">可能属于未知档案的身份</translation>
     </message>
     <message>
         <location line="+209"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+140"/>
         <source>My own identities</source>
-        <translation>我自己的身份</translation>
+        <translation type="unfinished">我自己的身份</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My contacts</source>
-        <translation>我的联系人</translation>
+        <translation type="unfinished">我的联系人</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>All</source>
-        <translation>全部</translation>
+        <translation type="unfinished">全部</translation>
     </message>
 </context>
 <context>
@@ -22902,84 +22902,84 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location filename="../gui/msgs/MessageModel.cpp" line="+171"/>
         <source>Date</source>
-        <translation>日期</translation>
+        <translation type="unfinished">日期</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>From</source>
-        <translation>发件人</translation>
+        <translation type="unfinished">发件人</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To</source>
-        <translation>收件人</translation>
+        <translation type="unfinished">收件人</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subject</source>
-        <translation>主题</translation>
+        <translation type="unfinished">主题</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation>标签</translation>
+        <translation type="unfinished">标签</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Click to sort by attachments</source>
-        <translation>点击按附件排序</translation>
+        <translation type="unfinished">点击按附件排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by subject</source>
-        <translation>点击按主题排序</translation>
+        <translation type="unfinished">点击按主题排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by read status</source>
-        <translation>点击按阅读状态排序</translation>
+        <translation type="unfinished">点击按阅读状态排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by author</source>
-        <translation>点击按作者排序</translation>
+        <translation type="unfinished">点击按作者排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by destination</source>
-        <translation>点击按收件人排序</translation>
+        <translation type="unfinished">点击按收件人排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by date</source>
-        <translation>点击按日期排序</translation>
+        <translation type="unfinished">点击按日期排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation>点击按标签排序</translation>
+        <translation type="unfinished">点击按标签排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by star</source>
-        <translation>点击按星标排序</translation>
+        <translation type="unfinished">点击按星标排序</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by junk status</source>
-        <translation>点击按垃圾邮件状态排序</translation>
+        <translation type="unfinished">点击按垃圾邮件状态排序</translation>
     </message>
     <message>
         <location line="+351"/>
         <location line="+14"/>
         <location line="+17"/>
         <source>[Notification]</source>
-        <translation>[通知]</translation>
+        <translation type="unfinished">[通知]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[未知]</translation>
+        <translation type="unfinished">[未知]</translation>
     </message>
 </context>
 <context>
@@ -23009,32 +23009,55 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+11"/>
         <source>Graph View</source>
-        <translation>图表视图</translation>
+        <translation type="unfinished">图表视图</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Table View</source>
-        <translation>表格视图</translation>
+        <translation type="unfinished">表格视图</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Peer Name</source>
-        <translation>节点名称</translation>
+        <translation type="unfinished">节点名称</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RTT (ms)</source>
-        <translation>RTT (毫秒)</translation>
+        <translation type="unfinished">RTT (毫秒)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>节点 ID</translation>
+        <translation type="unfinished">节点 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>IP Address</source>
-        <translation>IP 地址</translation>
+        <translation type="unfinished">IP 地址</translation>
+    </message>
+</context>
+<context>
+    <name>SFListDelegate</name>
+    <message>
+        <location filename="../Unused/SFListDelegate.cpp" line="+42"/>
+        <source>B</source>
+        <translation type="unfinished">B</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>KB</source>
+        <translation type="unfinished">KB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB</source>
+        <translation type="unfinished">MB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>GB</source>
+        <translation type="unfinished">GB</translation>
     </message>
 </context>
 <context>
@@ -23245,7 +23268,7 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+3"/>
         <source>Mark as bad</source>
-        <translation>标为不良</translation>
+        <translation type="unfinished">标为不良</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -23260,7 +23283,7 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+164"/>
         <source>Error open RsCollection file</source>
-        <translation>打开 RsCollection 文件出错</translation>
+        <translation type="unfinished">打开 RsCollection 文件出错</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -23298,7 +23321,7 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation>获取途径: </translation>
+        <translation type="unfinished">获取途径: </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23525,13 +23548,13 @@ and press &quot;update&quot; in order to fix this.</source>
         <location line="+16"/>
         <location line="+9"/>
         <source>Connection attempt from</source>
-        <translation>连接尝试来自</translation>
+        <translation type="unfinished">连接尝试来自</translation>
     </message>
     <message>
         <location line="-9"/>
         <location line="+9"/>
         <source>Not a Retroshare user.</source>
-        <translation>不是 Retroshare 用户。</translation>
+        <translation type="unfinished">不是 Retroshare 用户。</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -23541,22 +23564,22 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="+68"/>
         <source>SSL request</source>
-        <translation>SSL 请求</translation>
+        <translation type="unfinished">SSL 请求</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation>一个未知节点</translation>
+        <translation type="unfinished">一个未知节点</translation>
     </message>
     <message>
         <location line="-31"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation>档案 ID: </translation>
+        <translation type="unfinished">档案 ID: </translation>
     </message>
     <message>
         <location line="+129"/>
@@ -23640,7 +23663,7 @@ and press &quot;update&quot; in order to fix this.</source>
     <message>
         <location line="-962"/>
         <source>NAT</source>
-        <translation>NAT</translation>
+        <translation type="unfinished">NAT</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -23722,22 +23745,22 @@ behind a firewall or a VPN.</source>
         <location line="-1036"/>
         <location line="+1"/>
         <source>Tor has been automatically configured by Retroshare. You shouldn&apos;t need to change anything here.</source>
-        <translation>Tor 已由 Retroshare 自动配置。您无需在此更改任何内容。</translation>
+        <translation type="unfinished">Tor 已由 Retroshare 自动配置。您无需在此更改任何内容。</translation>
     </message>
     <message>
         <location line="+829"/>
         <source>sec</source>
-        <translation>秒</translation>
+        <translation type="unfinished">秒</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>local</source>
-        <translation>本地</translation>
+        <translation type="unfinished">本地</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>external</source>
-        <translation>外部</translation>
+        <translation type="unfinished">外部</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -23745,7 +23768,7 @@ behind a firewall or a VPN.</source>
 
 List of found external IP:
 </source>
-        <translation>
+        <translation type="unfinished">
 
 已找到的外部 IP 列表:
 </translation>
@@ -23801,23 +23824,23 @@ List of found external IP:
     <message>
         <location line="+8"/>
         <source>SAMv3 is running and accessible</source>
-        <translation>SAMv3 正在运行且可访问</translation>
+        <translation type="unfinished">SAMv3 正在运行且可访问</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>SAMv3 is not accessible! Is i2p running and SAM enabled?</source>
-        <translation>无法访问 SAMv3！i2p 是否正在运行并已启用 SAM？</translation>
+        <translation type="unfinished">无法访问 SAMv3！i2p 是否正在运行并已启用 SAM？</translation>
     </message>
     <message>
         <location line="+311"/>
         <source>Your key uses the following algorithms: %1 and %2</source>
-        <translation>您的密钥使用以下算法: %1 和 %2</translation>
+        <translation type="unfinished">您的密钥使用以下算法: %1 和 %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+118"/>
         <source>unkown key type</source>
-        <translation>未知的密钥类型</translation>
+        <translation type="unfinished">未知的密钥类型</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -23827,7 +23850,7 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation>RetroShare 使用 SAMv3 在 %2:%3 上建立 %1 隧道
+        <translation type="unfinished">RetroShare 使用 SAMv3 在 %2:%3 上建立 %1 隧道
 (id: %4)
 
 更改选项时，请使用底部的按钮重启 SAMv3。
@@ -23838,49 +23861,49 @@ When changing options use the buttons at the bottom to restart SAMv3.
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation>离线，尚未建立 SAM 会话。
+        <translation type="unfinished">离线，尚未建立 SAM 会话。
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation>SAM 正在尝试建立会话... 这可能需要一些时间。
+        <translation type="unfinished">SAM 正在尝试建立会话... 这可能需要一些时间。
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation>SAM 会话已建立！正在设置转发会话...
+        <translation type="unfinished">SAM 会话已建立！正在设置转发会话...
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation>在线，SAM 正常工作
+        <translation type="unfinished">在线，SAM 正常工作
 </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation>您的密钥使用 %1 进行签名，使用 %2 进行加密</translation>
+        <translation type="unfinished">您的密钥使用 %1 进行签名，使用 %2 进行加密</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>stop SAM tunnel first to generate a new key</source>
-        <translation>请先停止 SAM 隧道再生成新密钥</translation>
+        <translation type="unfinished">请先停止 SAM 隧道再生成新密钥</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to load a key</source>
-        <translation>请先停止 SAM 隧道再载入密钥</translation>
+        <translation type="unfinished">请先停止 SAM 隧道再载入密钥</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to disable SAM</source>
-        <translation>请先停止 SAM 隧道再禁用 SAM</translation>
+        <translation type="unfinished">请先停止 SAM 隧道再禁用 SAM</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -23900,12 +23923,12 @@ When changing options use the buttons at the bottom to restart SAMv3.
     <message>
         <location line="+118"/>
         <source>request a new server key</source>
-        <translation>请求新的服务器密钥</translation>
+        <translation type="unfinished">请求新的服务器密钥</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>load server key from base64</source>
-        <translation>从 base64 载入服务器密钥</translation>
+        <translation type="unfinished">从 base64 载入服务器密钥</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -23960,13 +23983,13 @@ Also check your ports!</source>
         <location line="+336"/>
         <source>WARNING:
 These values don&apos;t take into account the Relays.</source>
-        <translation>警告:
+        <translation type="unfinished">警告:
 这些数值不包括中继。</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在此配置您的 Tor 和 I2P SOCKS 代理。它也将允许您连接到&lt;/p&gt;&lt;p&gt;隐藏节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;在此配置您的 Tor 和 I2P SOCKS 代理。它也将允许您连接到&lt;/p&gt;&lt;p&gt;隐藏节点。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -23977,7 +24000,7 @@ Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; le
 Now enter the address (e.g. 127.0.0.1) and the port you&apos;ve picked before for the I2P Proxy.
 
 You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</source>
-        <translation>Tor Socks 代理默认值: 127.0.0.1:9050。请在 torrc 配置中设置并在此更新。
+        <translation type="unfinished">Tor Socks 代理默认值: 127.0.0.1:9050。请在 torrc 配置中设置并在此更新。
 
 I2P Socks 代理: 请访问 http://127.0.0.1:7657/i2ptunnelmgr 设置客户端隧道:
 隧道向导 -&gt; 客户端隧道 -&gt; SOCKS 4/4a/5 -&gt; 输入名称 -&gt; &apos;Outproxies&apos; 留空 -&gt; 输入端口 (请记住！) [您可能还需要将可访问性设为 127.0.0.1] -&gt; 下一步 -&gt; 勾选 &apos;Auto Start&apos; -&gt; 完成！
@@ -23998,12 +24021,12 @@ I2P Socks 代理: 请访问 http://127.0.0.1:7657/i2ptunnelmgr 设置客户端�
     <message>
         <location line="+23"/>
         <source>I2P Instance address</source>
-        <translation>I2P 实例地址</translation>
+        <translation type="unfinished">I2P 实例地址</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+54"/>
@@ -24013,37 +24036,37 @@ I2P Socks 代理: 请访问 http://127.0.0.1:7657/i2ptunnelmgr 设置客户端�
     <message>
         <location line="+13"/>
         <source>.b32.i2p</source>
-        <translation>.b32.i2p</translation>
+        <translation type="unfinished">.b32.i2p</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>generate new</source>
-        <translation>生成新的</translation>
+        <translation type="unfinished">生成新的</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Tunnel length (in/out)</source>
-        <translation>隧道长度 (入/出)</translation>
+        <translation type="unfinished">隧道长度 (入/出)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Tunnel quantity (in/out)</source>
-        <translation>隧道数量 (入/出)</translation>
+        <translation type="unfinished">隧道数量 (入/出)</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Tunnel variance (in/out)</source>
-        <translation>隧道差异 (入/出)</translation>
+        <translation type="unfinished">隧道差异 (入/出)</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;服务器密钥 - 设置密钥后，它将用于为 I2P 建立隐藏&lt;br/&gt;服务。否则只会创建客户端隧道。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;服务器密钥 - 设置密钥后，它将用于为 I2P 建立隐藏&lt;br/&gt;服务。否则只会创建客户端隧道。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>load key</source>
-        <translation>载入密钥</translation>
+        <translation type="unfinished">载入密钥</translation>
     </message>
     <message>
         <location line="+53"/>
@@ -24053,7 +24076,7 @@ I2P Socks 代理: 请访问 http://127.0.0.1:7657/i2ptunnelmgr 设置客户端�
     <message>
         <location line="+7"/>
         <source>Restart</source>
-        <translation>重启</translation>
+        <translation type="unfinished">重启</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -24063,12 +24086,12 @@ I2P Socks 代理: 请访问 http://127.0.0.1:7657/i2ptunnelmgr 设置客户端�
     <message>
         <location line="-633"/>
         <source>Incoming</source>
-        <translation>接收</translation>
+        <translation type="unfinished">接收</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设置您的隐藏地址 (如需要，还有端口)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;设置您的隐藏地址 (如需要，还有端口)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -24094,7 +24117,7 @@ This is your external address on the Tor/I2P network.
 Finally make sure that the Ports match the configuration.
 
 If you have issues connecting over Tor check the Tor logs too.</source>
-        <translation>要接收连接，您必须先设置 Tor/I2P 隐藏服务。
+        <translation type="unfinished">要接收连接，您必须先设置 Tor/I2P 隐藏服务。
 
 对于 Tor: 请参阅 torrc 和文档了解详细操作方法。
 
@@ -24110,114 +24133,114 @@ If you have issues connecting over Tor check the Tor logs too.</source>
     <message>
         <location line="+32"/>
         <source>Automatic I2P</source>
-        <translation>自动 I2P</translation>
+        <translation type="unfinished">自动 I2P</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable I2P SAMv3 - changing this requires a restart to fully take effect</source>
-        <translation>启用 I2P SAMv3 - 更改后需重启才能完全生效</translation>
+        <translation type="unfinished">启用 I2P SAMv3 - 更改后需重启才能完全生效</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>I2P Simple Anonymous Messaging</source>
-        <translation>I2P 简单匿名消息</translation>
+        <translation type="unfinished">I2P 简单匿名消息</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>SAM accessible</source>
-        <translation>SAM 可访问</translation>
+        <translation type="unfinished">SAM 可访问</translation>
     </message>
     <message>
         <location line="+350"/>
         <source>SAM status</source>
-        <translation>SAM 状态</translation>
+        <translation type="unfinished">SAM 状态</translation>
     </message>
     <message>
         <location line="+301"/>
         <source>Relay</source>
-        <translation>中继</translation>
+        <translation type="unfinished">中继</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable Relay Connections</source>
-        <translation>启用中继连接</translation>
+        <translation type="unfinished">启用中继连接</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Use Relay Servers</source>
-        <translation>使用中继服务器</translation>
+        <translation type="unfinished">使用中继服务器</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Relay options</source>
-        <translation>中继选项</translation>
+        <translation type="unfinished">中继选项</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Number</source>
-        <translation>数量</translation>
+        <translation type="unfinished">数量</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Bandwidth per link</source>
-        <translation>每个链接的带宽</translation>
+        <translation type="unfinished">每个链接的带宽</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Total Bandwidth</source>
-        <translation>总带宽</translation>
+        <translation type="unfinished">总带宽</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Friends</source>
-        <translation>好友</translation>
+        <translation type="unfinished">好友</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Friends of Friends</source>
-        <translation>好友的好友</translation>
+        <translation type="unfinished">好友的好友</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>General</source>
-        <translation>常规</translation>
+        <translation type="unfinished">常规</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Total:</source>
-        <translation>总计:</translation>
+        <translation type="unfinished">总计:</translation>
     </message>
     <message>
         <location line="+270"/>
         <source>Warning: This bandwidth adds up to the max bandwidth.</source>
-        <translation>警告: 此带宽会计入最大带宽。</translation>
+        <translation type="unfinished">警告: 此带宽会计入最大带宽。</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Relay Server Setup</source>
-        <translation>中继服务器设置</translation>
+        <translation type="unfinished">中继服务器设置</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Add Server</source>
-        <translation>添加服务器</translation>
+        <translation type="unfinished">添加服务器</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Server DHT Key</source>
-        <translation>服务器 DHT 密钥</translation>
+        <translation type="unfinished">服务器 DHT 密钥</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Remove Server</source>
-        <translation>移除服务器</translation>
+        <translation type="unfinished">移除服务器</translation>
     </message>
     <message>
         <location line="+240"/>
         <source>&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they&apos;re firewalled.&lt;/p&gt;
 &lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
 &lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;启用中继后，您的 Retroshare 节点可以充当无法直接连接 (例如因为位于防火墙之后) 的 Retroshare  用户之间的桥梁。&lt;/p&gt;
+        <translation type="unfinished">&lt;p&gt;启用中继后，您的 Retroshare 节点可以充当无法直接连接 (例如因为位于防火墙之后) 的 Retroshare  用户之间的桥梁。&lt;/p&gt;
 &lt;p&gt;您可以勾选&lt;i&gt;启用中继连接&lt;/i&gt;来充当中继，或者只勾选&lt;i&gt;使用中继服务器&lt;/i&gt;，  利用其他充当中继的节点。对于前者，  您可以指定为您的好友、好友的好友或 Retroshare 网络中任何人充当中继时分配的带宽。&lt;/p&gt;
 &lt;p&gt;无论如何，充当中继的 Retroshare 节点都无法看到中继的流量，因为流量已由两个被中继的节点加密和认证。&lt;/p&gt;</translation>
     </message>
@@ -24234,7 +24257,7 @@ If you have issues connecting over Tor check the Tor logs too.</source>
     <message>
         <location line="+6"/>
         <source>Activate IP filtering</source>
-        <translation>启用 IP 过滤</translation>
+        <translation type="unfinished">启用 IP 过滤</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -24317,13 +24340,13 @@ If you have issues connecting over Tor check the Tor logs too.</source>
     <message>
         <location line="-43"/>
         <source>Allow RetroShare to ask my ip to these DNS servers:</source>
-        <translation>允许 RetroShare 向这些 DNS 服务器询问我的 IP:</translation>
+        <translation type="unfinished">允许 RetroShare 向这些 DNS 服务器询问我的 IP:</translation>
     </message>
     <message>
         <location line="+16"/>
         <location filename="../gui/settings/ServerPage.cpp" line="+819"/>
         <source>List of OpenDns servers used.</source>
-        <translation>使用的 OpenDns 服务器列表。</translation>
+        <translation type="unfinished">使用的 OpenDns 服务器列表。</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -24473,7 +24496,7 @@ If you have issues connecting over Tor check the Tor logs too.</source>
     <message>
         <location line="-938"/>
         <source>Outgoing Manual Tor/I2P</source>
-        <translation>出站手动 Tor/I2P</translation>
+        <translation type="unfinished">出站手动 Tor/I2P</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -24557,7 +24580,7 @@ If you have issues connecting over Tor check the Tor logs too.</source>
     <message>
         <location filename="../gui/settings/settings.ui" line="+14"/>
         <source>Options</source>
-        <translation>选项</translation>
+        <translation type="unfinished">选项</translation>
     </message>
 </context>
 <context>
@@ -24776,12 +24799,12 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+8"/>
         <source>Show only files and folders that have been successfully uploaded to other peers</source>
-        <translation>仅显示已成功上传给其他节点的文件和文件夹</translation>
+        <translation type="unfinished">仅显示已成功上传给其他节点的文件和文件夹</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popular files</source>
-        <translation>热门文件</translation>
+        <translation type="unfinished">热门文件</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -24806,7 +24829,7 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;强制重新检查所有共享目录。出于效率考虑，自动文件检查只关注新增/删除的文件，而此按钮会强制重新扫描所有文件，并可能重新计算可能已更改的现有文件的散列值。 &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;强制重新检查所有共享目录。出于效率考虑，自动文件检查只关注新增/删除的文件，而此按钮会强制重新扫描所有文件，并可能重新计算可能已更改的现有文件的散列值。 &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24862,7 +24885,7 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="-3"/>
         <source>Stop sharing this file</source>
-        <translation>停止分享此文件</translation>
+        <translation type="unfinished">停止分享此文件</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -24882,37 +24905,37 @@ Select the Friends with which you want to Share your Channel.</source>
     <message>
         <location line="+454"/>
         <source>Some files have been omitted because they have not been indexed yet.</source>
-        <translation>部分文件因尚未建立索引而被省略。</translation>
+        <translation type="unfinished">部分文件因尚未建立索引而被省略。</translation>
     </message>
     <message>
         <location line="+516"/>
         <source>More than %1 results...</source>
-        <translation>超过 %1 个结果...</translation>
+        <translation type="unfinished">超过 %1 个结果...</translation>
     </message>
     <message>
         <location line="+265"/>
         <source>Search string should be at least 3 characters long.</source>
-        <translation>搜索字符串应至少包含 3 个字符。</translation>
+        <translation type="unfinished">搜索字符串应至少包含 3 个字符。</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>More than 3000 results. Add more/longer search words to select less.</source>
-        <translation>超过 3000 个结果。请添加更多/更长的搜索词以缩小范围。</translation>
+        <translation type="unfinished">超过 3000 个结果。请添加更多/更长的搜索词以缩小范围。</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Warning: You reach max (%1) files in flat list. No more will be added.</source>
-        <translation>警告: 平铺列表中的文件已达到上限 (%1)。不会再添加更多文件。</translation>
+        <translation type="unfinished">警告: 平铺列表中的文件已达到上限 (%1)。不会再添加更多文件。</translation>
     </message>
     <message>
         <location line="-384"/>
         <source>No result.</source>
-        <translation>无结果。</translation>
+        <translation type="unfinished">无结果。</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>找到 %1 个结果。</translation>
+        <translation type="unfinished">找到 %1 个结果。</translation>
     </message>
 </context>
 <context>
@@ -25072,7 +25095,7 @@ The current identities/locations will not be affected.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -25107,7 +25130,7 @@ p, li { white-space: pre-wrap; }
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>您的 SSL 证书 (您的节点) 密码将以加密形式存储在桌面的钥匙环中。
+        <translation type="unfinished">您的 SSL 证书 (您的节点) 密码将以加密形式存储在桌面的钥匙环中。
 
  您的 PGP 密码不会被存储。
 
@@ -25146,84 +25169,84 @@ This choice can be reverted in settings.</source>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.ui" line="+521"/>
         <source>Statistics</source>
-        <translation>统计</translation>
+        <translation type="unfinished">统计</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Now</source>
-        <translation>当前</translation>
+        <translation type="unfinished">当前</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Transfer</source>
-        <translation>传输</translation>
+        <translation type="unfinished">传输</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session UL:DL Ratio:</source>
-        <translation>本次会话上传:下载比:</translation>
+        <translation type="unfinished">本次会话上传:下载比:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Cumulative UL:DL Ratio</source>
-        <translation>累计上传:下载比</translation>
+        <translation type="unfinished">累计上传:下载比</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download</source>
-        <translation>下载</translation>
+        <translation type="unfinished">下载</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session:</source>
-        <translation>本次会话:</translation>
+        <translation type="unfinished">本次会话:</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+28"/>
         <source>Downloaded:</source>
-        <translation>已下载:</translation>
+        <translation type="unfinished">已下载:</translation>
     </message>
     <message>
         <location line="-20"/>
         <location line="+28"/>
         <source>Count of Downloads:</source>
-        <translation>下载次数:</translation>
+        <translation type="unfinished">下载次数:</translation>
     </message>
     <message>
         <location line="-19"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Overall</source>
-        <translation>总计</translation>
+        <translation type="unfinished">总计</translation>
     </message>
     <message>
         <location line="-107"/>
         <source>Upload</source>
-        <translation>上传</translation>
+        <translation type="unfinished">上传</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Session</source>
-        <translation>本次会话</translation>
+        <translation type="unfinished">本次会话</translation>
     </message>
     <message>
         <location line="-125"/>
         <source>Uploaded:</source>
-        <translation>已上传:</translation>
+        <translation type="unfinished">已上传:</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+28"/>
         <source>Count of Uploads:</source>
-        <translation>上传次数:</translation>
+        <translation type="unfinished">上传次数:</translation>
     </message>
     <message>
         <location line="-8"/>
         <source>Uploaded</source>
-        <translation>已上传</translation>
+        <translation type="unfinished">已上传</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -25231,116 +25254,116 @@ This choice can be reverted in settings.</source>
         <location line="+28"/>
         <location line="+105"/>
         <source>Connections:</source>
-        <translation>连接:</translation>
+        <translation type="unfinished">连接:</translation>
     </message>
     <message>
         <location line="-125"/>
         <location line="+28"/>
         <location line="+105"/>
         <source>Peers:</source>
-        <translation>节点:</translation>
+        <translation type="unfinished">节点:</translation>
     </message>
     <message>
         <location line="-95"/>
         <source>Time Statistics</source>
-        <translation>时间统计</translation>
+        <translation type="unfinished">时间统计</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+28"/>
         <source>Uptime</source>
-        <translation>运行时间</translation>
+        <translation type="unfinished">运行时间</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Since:</source>
-        <translation>自从:</translation>
+        <translation type="unfinished">自从:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cumulative</source>
-        <translation>累计</translation>
+        <translation type="unfinished">累计</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Records</source>
-        <translation>记录</translation>
+        <translation type="unfinished">记录</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Uploadspeed:</source>
-        <translation>上传速度:</translation>
+        <translation type="unfinished">上传速度:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Downloadspeed:</source>
-        <translation>下载速度:</translation>
+        <translation type="unfinished">下载速度:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Uptime:</source>
-        <translation>运行时间:</translation>
+        <translation type="unfinished">运行时间:</translation>
     </message>
     <message>
         <location line="+70"/>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="+252"/>
         <source>Show Settings</source>
-        <translation>显示设置</translation>
+        <translation type="unfinished">显示设置</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Reset</source>
-        <translation>重置</translation>
+        <translation type="unfinished">重置</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Receive Rate</source>
-        <translation>接收速率</translation>
+        <translation type="unfinished">接收速率</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Send Rate</source>
-        <translation>发送速率</translation>
+        <translation type="unfinished">发送速率</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Always On Top</source>
-        <translation>总在最前</translation>
+        <translation type="unfinished">总在最前</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>100</source>
-        <translation>100</translation>
+        <translation type="unfinished">100</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>% Opaque</source>
-        <translation>% 不透明</translation>
+        <translation type="unfinished">% 不透明</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Changes the transparency of the Bandwidth Graph</source>
-        <translation>调整带宽图表的透明度</translation>
+        <translation type="unfinished">调整带宽图表的透明度</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Save</source>
-        <translation>保存</translation>
+        <translation type="unfinished">保存</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>取消</translation>
+        <translation type="unfinished">取消</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="-135"/>
         <source>%1 days</source>
-        <translation>%1 天</translation>
+        <translation type="unfinished">%1 天</translation>
     </message>
     <message>
         <location line="+131"/>
         <source>Hide Settings</source>
-        <translation>隐藏设置</translation>
+        <translation type="unfinished">隐藏设置</translation>
     </message>
 </context>
 <context>
@@ -25419,7 +25442,7 @@ This choice can be reverted in settings.</source>
     <message>
         <location line="+3"/>
         <source>Identities</source>
-        <translation>身份</translation>
+        <translation type="unfinished">身份</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25429,7 +25452,7 @@ This choice can be reverted in settings.</source>
     <message>
         <location line="+3"/>
         <source>Gxs Transport</source>
-        <translation>GXS 传输</translation>
+        <translation type="unfinished">GXS 传输</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25732,7 +25755,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Remove this item</source>
-        <translation>移除此条目</translation>
+        <translation type="unfinished">移除此条目</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SubFileItem.cpp" line="-374"/>
@@ -25833,53 +25856,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/TLSItem.ui" line="+136"/>
         <source>Incoming IP:</source>
-        <translation>入站 IP:</translation>
+        <translation type="unfinished">入站 IP:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>iplabel</source>
-        <translation>iplabel</translation>
+        <translation type="unfinished">iplabel</translation>
     </message>
     <message>
         <location line="+45"/>
         <location filename="../gui/feeds/TLSItem.cpp" line="+119"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此条目记录非 Retroshare 实例发起的连接尝试。大多数情况下，这些是在互联网上爬取开放 TLS 端口的机器人。由于它们无法提供正确的证书，Retroshare 会尽早拒绝它们。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此条目记录非 Retroshare 实例发起的连接尝试。大多数情况下，这些是在互联网上爬取开放 TLS 端口的机器人。由于它们无法提供正确的证书，Retroshare 会尽早拒绝它们。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Non-Retroshare connection attempt (TLS)</source>
-        <translation>非 Retroshare 连接尝试 (TLS)</translation>
+        <translation type="unfinished">非 Retroshare 连接尝试 (TLS)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Origin IP Address</source>
-        <translation>来源 IP 地址</translation>
+        <translation type="unfinished">来源 IP 地址</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Time</source>
-        <translation>时间</translation>
+        <translation type="unfinished">时间</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Write Message</source>
-        <translation>写消息</translation>
+        <translation type="unfinished">写消息</translation>
     </message>
     <message>
         <location filename="../gui/feeds/TLSItem.cpp" line="-6"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
 </context>
 <context>
@@ -25942,13 +25965,13 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+20"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+20"/>
         <source>Dialog</source>
-        <translation>对话框</translation>
+        <translation type="unfinished">对话框</translation>
     </message>
     <message>
         <location line="+12"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+12"/>
         <source>Setting up Tor...</source>
-        <translation>正在设置 Tor...</translation>
+        <translation type="unfinished">正在设置 Tor...</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -25963,28 +25986,28 @@ p, li { white-space: pre-wrap; }
         <location filename="../TorControl/TorControlWindow.cpp" line="+89"/>
         <location line="+6"/>
         <source>Unknown</source>
-        <translation>未知</translation>
+        <translation type="unfinished">未知</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+7"/>
         <source>Not started</source>
-        <translation>未启动</translation>
+        <translation type="unfinished">未启动</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hidden service address:</source>
-        <translation>隐藏服务地址:</translation>
+        <translation type="unfinished">隐藏服务地址:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tor bootstrap status:</source>
-        <translation>Tor 引导状态:</translation>
+        <translation type="unfinished">Tor 引导状态:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.ui" line="+13"/>
         <source>Hidden address:</source>
-        <translation>隐藏地址:</translation>
+        <translation type="unfinished">隐藏地址:</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+10"/>
@@ -25992,7 +26015,7 @@ p, li { white-space: pre-wrap; }
         <location filename="../TorControl/TorControlWindow.ui" line="+26"/>
         <location line="+23"/>
         <source>Not set</source>
-        <translation>未设置</translation>
+        <translation type="unfinished">未设置</translation>
     </message>
     <message>
         <location line="-10"/>
@@ -26003,53 +26026,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../TorControl/TorControlWindow.cpp" line="-13"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="unfinished">错误</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not connected</source>
-        <translation>未连接</translation>
+        <translation type="unfinished">未连接</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Connecting</source>
-        <translation>正在连接</translation>
+        <translation type="unfinished">正在连接</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Socket connected</source>
-        <translation>套接字已连接</translation>
+        <translation type="unfinished">套接字已连接</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticating</source>
-        <translation>正在认证</translation>
+        <translation type="unfinished">正在认证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticated</source>
-        <translation>已认证</translation>
+        <translation type="unfinished">已认证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hidden service ready</source>
-        <translation>隐藏服务就绪</translation>
+        <translation type="unfinished">隐藏服务就绪</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation>Tor 离线</translation>
+        <translation type="unfinished">Tor 离线</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tor ready</source>
-        <translation>Tor 就绪</translation>
+        <translation type="unfinished">Tor 就绪</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+6"/>
         <source>Check that Tor is accessible in your executable path</source>
-        <translation>请检查 Tor 是否位于您的可执行文件路径中</translation>
+        <translation type="unfinished">请检查 Tor 是否位于您的可执行文件路径中</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -26068,7 +26091,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;此版本的 Retroshare 使用 Tor 连接到您信任的节点。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;此版本的 Retroshare 使用 Tor 连接到您信任的节点。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
@@ -26084,32 +26107,32 @@ p, li { white-space: pre-wrap; }
         <location line="+6"/>
         <location line="+55"/>
         <source>No tor configuration</source>
-        <translation>无 Tor 配置</translation>
+        <translation type="unfinished">无 Tor 配置</translation>
     </message>
     <message>
         <location line="-28"/>
         <source>Tor proxy is OK</source>
-        <translation>Tor 代理正常</translation>
+        <translation type="unfinished">Tor 代理正常</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor proxy is not available</source>
-        <translation>Tor 代理不可用</translation>
+        <translation type="unfinished">Tor 代理不可用</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished">I2P</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>i2p proxy is OK</source>
-        <translation>i2p 代理正常</translation>
+        <translation type="unfinished">i2p 代理正常</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>i2p proxy is not available</source>
-        <translation>i2p 代理不可用</translation>
+        <translation type="unfinished">i2p 代理不可用</translation>
     </message>
 </context>
 <context>
@@ -26138,12 +26161,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-35"/>
         <source>Directories</source>
-        <translation>目录</translation>
+        <translation type="unfinished">目录</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Configure shared directories</source>
-        <translation>配置共享目录</translation>
+        <translation type="unfinished">配置共享目录</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -26153,7 +26176,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare 会快速扫描共享目录中新增/删除的文件。出于效率考虑，它不会检测现有文件的变化。不过，可以使用共享文件选项卡中的 &amp;quot;检查文件&amp;quot; 按钮，强制对整个目录层级 (包括可能已修改的文件) 进行完整的重新扫描。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare 会快速扫描共享目录中新增/删除的文件。出于效率考虑，它不会检测现有文件的变化。不过，可以使用共享文件选项卡中的 &amp;quot;检查文件&amp;quot; 按钮，强制对整个目录层级 (包括可能已修改的文件) 进行完整的重新扫描。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26173,42 +26196,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;跟随符号链接时，Retroshare 可能会多次遇到同一个目录/文件。如果勾选，此选项会让 Retroshare 静默忽略该文件。此选项可防止 Retroshare 索引陷入目录循环。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;跟随符号链接时，Retroshare 可能会多次遇到同一个目录/文件。如果勾选，此选项会让 Retroshare 静默忽略该文件。此选项可防止 Retroshare 索引陷入目录循环。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ignore duplicate files/directories</source>
-        <translation>忽略重复的文件/目录</translation>
+        <translation type="unfinished">忽略重复的文件/目录</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Maximum depth (0=unlimited):</source>
-        <translation>最大深度 (0=无限制):</translation>
+        <translation type="unfinished">最大深度 (0=无限制):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此值允许您从基础目录开始，限制所索引的目录层级深度。如果您允许 Retroshare 跟随符号链接并取消勾选了 &amp;quot;忽略重复的文件/目录&amp;quot;，此选项可避免 Retroshare 在解析目录时无限循环。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;此值允许您从基础目录开始，限制所索引的目录层级深度。如果您允许 Retroshare 跟随符号链接并取消勾选了 &amp;quot;忽略重复的文件/目录&amp;quot;，此选项可避免 Retroshare 在解析目录时无限循环。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Ignore files ending with:</source>
-        <translation>忽略以下列结尾的文件:</translation>
+        <translation type="unfinished">忽略以下列结尾的文件:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加任意后缀组合，以 &amp;quot;;&amp;quot; 分隔，例如 &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加任意后缀组合，以 &amp;quot;;&amp;quot; 分隔，例如 &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>ignore files starting with:</source>
-        <translation>忽略以下列开头的文件:</translation>
+        <translation type="unfinished">忽略以下列开头的文件:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加任意前缀组合，以 &amp;quot;;&amp;quot; 分隔，例如 &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;添加任意前缀组合，以 &amp;quot;;&amp;quot; 分隔，例如 &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26224,12 +26247,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;警告&lt;/span&gt;：某些集合可能包含大量文件。&lt;/p&gt;&lt;p&gt;使用此选项时，您无法在下载前检查集合内容。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;警告&lt;/span&gt;：某些集合可能包含大量文件。&lt;/p&gt;&lt;p&gt;使用此选项时，您无法在下载前检查集合内容。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
-        <translation>自动下载 RsCollection 文件内容 (不推荐)</translation>
+        <translation type="unfinished">自动下载 RsCollection 文件内容 (不推荐)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26239,27 +26262,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>Upload Statistics</source>
-        <translation>上传统计</translation>
+        <translation type="unfinished">上传统计</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Keep upload statistics for:</source>
-        <translation>上传统计保留时间:</translation>
+        <translation type="unfinished">上传统计保留时间:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation> 天 (0 = 永久)</translation>
+        <translation type="unfinished"> 天 (0 = 永久)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;早于此天数的上传统计将被删除。设为 0 可永久保留。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;早于此天数的上传统计将被删除。设为 0 可永久保留。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Clear upload statistics</source>
-        <translation>清除上传统计</translation>
+        <translation type="unfinished">清除上传统计</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -26272,7 +26295,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -26285,12 +26308,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Minimum font size for Shared Files</source>
-        <translation>共享文件的最小字体大小</translation>
+        <translation type="unfinished">共享文件的最小字体大小</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Maximum uploads per friend (0 = no limit)</source>
-        <translation>每位好友的最大上传数 (0 = 无限制)</translation>
+        <translation type="unfinished">每位好友的最大上传数 (0 = 无限制)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -26310,7 +26333,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=&quot; font-weight:600;&quot;&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;流式 &lt;/span&gt;会让传输按顺序请求 1MB 的文件块，便于边下载边预览。&lt;span style=&quot; font-weight:600;&quot;&gt;随机&lt;/span&gt;是完全随机的，有利于集群下载 (但不建议在 Windows 系统上使用)。&lt;span style=&quot; font-weight:600;&quot;&gt;渐进&lt;/span&gt;是一个很好的折中方案，它在部分文件末尾之后不超过 50MB 的范围内随机选择下一个块。这既保留了一定的随机性，又避免了初始化大型空文件所需的长时间等待。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;流式 &lt;/span&gt;会让传输按顺序请求 1MB 的文件块，便于边下载边预览。&lt;span style=&quot; font-weight:600;&quot;&gt;随机&lt;/span&gt;是完全随机的，有利于集群下载 (但不建议在 Windows 系统上使用)。&lt;span style=&quot; font-weight:600;&quot;&gt;渐进&lt;/span&gt;是一个很好的折中方案，它在部分文件末尾之后不超过 50MB 的范围内随机选择下一个块。这既保留了一定的随机性，又避免了初始化大型空文件所需的长时间等待。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26335,7 +26358,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RS 如何管理直接下载设置。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RS 如何管理直接下载设置。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26350,12 +26373,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Per user</source>
-        <translation>按用户</translation>
+        <translation type="unfinished">按用户</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation>信任好友节点的屏蔽文件</translation>
+        <translation type="unfinished">信任好友节点的屏蔽文件</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -26375,12 +26398,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"/>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="unfinished">警告</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation>在 Windows 系统上，在大型空文件中间随机写入可能会使软件卡住数秒。您仍要使用此选项吗 (否则请使用&quot;渐进&quot;)？</translation>
+        <translation type="unfinished">在 Windows 系统上，在大型空文件中间随机写入可能会使软件卡住数秒。您仍要使用此选项吗 (否则请使用&quot;渐进&quot;)？</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26390,7 +26413,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. Have you got the right to write on it?</source>
-        <translation>输入无效。您有权写入该位置吗？</translation>
+        <translation type="unfinished">输入无效。您有权写入该位置吗？</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -26400,7 +26423,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. It can&apos;t be an already shared directory.</source>
-        <translation>输入无效。不能是已共享的目录。</translation>
+        <translation type="unfinished">输入无效。不能是已共享的目录。</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.h" line="+42"/>
@@ -26418,22 +26441,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>You have %1 completed transfers</source>
-        <translation>您有 %1 个已完成的传输</translation>
+        <translation type="unfinished">您有 %1 个已完成的传输</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 completed transfer</source>
-        <translation>您有 %1 个已完成的传输</translation>
+        <translation type="unfinished">您有 %1 个已完成的传输</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 completed transfers</source>
-        <translation>%1 个已完成的传输</translation>
+        <translation type="unfinished">%1 个已完成的传输</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 completed transfer</source>
-        <translation>%1 个已完成的传输</translation>
+        <translation type="unfinished">%1 个已完成的传输</translation>
     </message>
 </context>
 <context>
@@ -26538,7 +26561,7 @@ p, li { white-space: pre-wrap; }
         <location line="-58"/>
         <source>Peer</source>
         <comment>i.e: user name / tunnel id</comment>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="+61"/>
@@ -26691,7 +26714,7 @@ p, li { white-space: pre-wrap; }
         <location line="+1"/>
         <location line="+5"/>
         <source>Tunnel</source>
-        <translation>隧道</translation>
+        <translation type="unfinished">隧道</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -26739,12 +26762,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+28"/>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="unfinished">警告</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway?</source>
-        <translation>在 Windows 系统上，在大型空文件中间写入可能会使软件卡住数秒。您仍要使用此选项吗？</translation>
+        <translation type="unfinished">在 Windows 系统上，在大型空文件中间写入可能会使软件卡住数秒。您仍要使用此选项吗？</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -26764,7 +26787,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+237"/>
         <source>Error openning collection file</source>
-        <translation>打开集合文件出错</translation>
+        <translation type="unfinished">打开集合文件出错</translation>
     </message>
     <message>
         <location line="-1574"/>
@@ -26870,18 +26893,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Peer</source>
-        <translation>节点</translation>
+        <translation type="unfinished">节点</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>Show Peer Column</source>
-        <translation>显示节点列</translation>
+        <translation type="unfinished">显示节点列</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Transferred Column</source>
-        <translation>显示已传输列</translation>
+        <translation type="unfinished">显示已传输列</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -26891,7 +26914,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Show Progress Column</source>
-        <translation>显示进度列</translation>
+        <translation type="unfinished">显示进度列</translation>
     </message>
     <message>
         <location line="+378"/>
@@ -26942,7 +26965,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+73"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    文件传输&lt;/h1&gt;&lt;p&gt;Retroshare 提供两种文件传输方式：来自好友的    直接传输，以及通过隧道的远程匿名    传输。此外，文件传输支持多源，    并允许集群下载 (您可以边下载边作为来源)&lt;/p&gt;&lt;p&gt;您可以使用左侧边栏中的    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   图标分享文件。这些文件会列在    &quot;我的文件&quot;选项卡中。您可以为每个好友分组决定   他们是否可以在&quot;好友文件&quot;选项卡中看到这些文件&lt;/p&gt;&lt;p&gt;&quot;搜索&quot;选项卡会报告您好友文件列表中的文件，   以及可通过多跳隧道系统    匿名访问的远程文件。&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    文件传输&lt;/h1&gt;&lt;p&gt;Retroshare 提供两种文件传输方式：来自好友的    直接传输，以及通过隧道的远程匿名    传输。此外，文件传输支持多源，    并允许集群下载 (您可以边下载边作为来源)&lt;/p&gt;&lt;p&gt;您可以使用左侧边栏中的    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   图标分享文件。这些文件会列在    &quot;我的文件&quot;选项卡中。您可以为每个好友分组决定   他们是否可以在&quot;好友文件&quot;选项卡中看到这些文件&lt;/p&gt;&lt;p&gt;&quot;搜索&quot;选项卡会报告您好友文件列表中的文件，   以及可通过多跳隧道系统    匿名访问的远程文件。&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+187"/>
@@ -26952,7 +26975,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+302"/>
         <source>%1 tunnels</source>
-        <translation>%1 条隧道</translation>
+        <translation type="unfinished">%1 条隧道</translation>
     </message>
     <message>
         <location line="+249"/>
@@ -26988,12 +27011,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1635"/>
         <source>Show Empty</source>
-        <translation>显示空项</translation>
+        <translation type="unfinished">显示空项</translation>
     </message>
     <message>
         <location line="+1523"/>
         <source>Temporary shared files</source>
-        <translation>临时共享文件</translation>
+        <translation type="unfinished">临时共享文件</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -27006,7 +27029,7 @@ p, li { white-space: pre-wrap; }
         <location line="-94"/>
         <location line="+5"/>
         <source>Empty</source>
-        <translation>空</translation>
+        <translation type="unfinished">空</translation>
     </message>
     <message>
         <location line="-860"/>
@@ -27036,7 +27059,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source># Files</source>
-        <translation>文件数</translation>
+        <translation type="unfinished">文件数</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27066,7 +27089,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>已上传</translation>
+        <translation type="unfinished">已上传</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27089,84 +27112,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TrustView.ui" line="+33"/>
         <source>Zoom :</source>
-        <translation>缩放 :</translation>
+        <translation type="unfinished">缩放 :</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Update</source>
-        <translation>更新</translation>
+        <translation type="unfinished">更新</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../gui/TrustView.cpp" line="+243"/>
         <source>Showing: whole network</source>
-        <translation>显示: 整个网络</translation>
+        <translation type="unfinished">显示: 整个网络</translation>
     </message>
     <message>
         <location filename="../gui/TrustView.cpp" line="-212"/>
         <source>This table normally auto-updates every 10 seconds.</source>
-        <translation>此表格通常每 10 秒自动更新一次。</translation>
+        <translation type="unfinished">此表格通常每 10 秒自动更新一次。</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>Self</source>
-        <translation>自身</translation>
+        <translation type="unfinished">自身</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Trust</source>
-        <translation>信任</translation>
+        <translation type="unfinished">信任</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>is authenticated (one way) by</source>
-        <translation>被以下认证 (单向)</translation>
+        <translation type="unfinished">被以下认证 (单向)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Half</source>
-        <translation>一半</translation>
+        <translation type="unfinished">一半</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>authenticated himself</source>
-        <translation>已认证自身</translation>
+        <translation type="unfinished">已认证自身</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>and</source>
-        <translation>与</translation>
+        <translation type="unfinished">与</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated each other</source>
-        <translation>已相互认证</translation>
+        <translation type="unfinished">已相互认证</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full</source>
-        <translation>完全</translation>
+        <translation type="unfinished">完全</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>is authenticated by</source>
-        <translation>被以下认证</translation>
+        <translation type="unfinished">被以下认证</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+3"/>
         <source>peers, including him(her)self.</source>
-        <translation>个节点，包括其本人。</translation>
+        <translation type="unfinished">个节点，包括其本人。</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated</source>
-        <translation>已认证</translation>
+        <translation type="unfinished">已认证</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Showing: peers connected to</source>
-        <translation>显示: 连接到以下的节点</translation>
+        <translation type="unfinished">显示: 连接到以下的节点</translation>
     </message>
 </context>
 <context>
@@ -27175,42 +27198,42 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/statistics/TunnelStatisticsDialog.cpp" line="+119"/>
         <location line="+19"/>
         <source>Unknown Peer</source>
-        <translation>未知节点</translation>
+        <translation type="unfinished">未知节点</translation>
     </message>
     <message>
         <location filename="../gui/statistics/TunnelStatisticsDialog.ui" line="+14"/>
         <source>Tunnel Statistics</source>
-        <translation>隧道统计</translation>
+        <translation type="unfinished">隧道统计</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Tunnel ID</source>
-        <translation>隧道 ID</translation>
+        <translation type="unfinished">隧道 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>From</source>
-        <translation>发件人</translation>
+        <translation type="unfinished">发件人</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>To</source>
-        <translation>收件人</translation>
+        <translation type="unfinished">收件人</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>状态</translation>
+        <translation type="unfinished">状态</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total sent</source>
-        <translation>发送总量</translation>
+        <translation type="unfinished">发送总量</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total received</source>
-        <translation>接收总量</translation>
+        <translation type="unfinished">接收总量</translation>
     </message>
 </context>
 <context>
@@ -27241,7 +27264,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-50"/>
         <source>last 50 received TRs out of %1</source>
-        <translation>在 %1 中最近收到的 50 个隧道请求</translation>
+        <translation type="unfinished">在 %1 中最近收到的 50 个隧道请求</translation>
     </message>
 </context>
 <context>
@@ -27254,53 +27277,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Requests</source>
-        <translation>请求</translation>
+        <translation type="unfinished">请求</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Request ID</source>
-        <translation>请求 ID</translation>
+        <translation type="unfinished">请求 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+56"/>
         <source>From</source>
-        <translation>发件人</translation>
+        <translation type="unfinished">发件人</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Time</source>
-        <translation>时间</translation>
+        <translation type="unfinished">时间</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>String</source>
-        <translation>字符串</translation>
+        <translation type="unfinished">字符串</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Tunnels</source>
-        <translation>隧道</translation>
+        <translation type="unfinished">隧道</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Hashes \ Tunnel ID</source>
-        <translation>散列值 \ 隧道 ID</translation>
+        <translation type="unfinished">散列值 \ 隧道 ID</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Speed</source>
-        <translation>速度</translation>
+        <translation type="unfinished">速度</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Transfer</source>
-        <translation>最后传输</translation>
+        <translation type="unfinished">最后传输</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>To</source>
-        <translation>收件人</translation>
+        <translation type="unfinished">收件人</translation>
     </message>
 </context>
 <context>
@@ -27328,7 +27351,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>File transfer tunnels</source>
-        <translation>文件传输隧道</translation>
+        <translation type="unfinished">文件传输隧道</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27338,7 +27361,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1"/>
         <source>GXS sync tunnels</source>
-        <translation>GXS 同步隧道</translation>
+        <translation type="unfinished">GXS 同步隧道</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -27530,7 +27553,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Status:</source>
-        <translation>状态:</translation>
+        <translation type="unfinished">状态:</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -27540,52 +27563,52 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation>密码:</translation>
+        <translation type="unfinished">密码:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Web interface directory:</source>
-        <translation>网页界面目录:</translation>
+        <translation type="unfinished">网页界面目录:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;选择网页界面文件所在目录 (高级)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;选择网页界面文件所在目录 (高级)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Apply settings</source>
-        <translation>应用设置</translation>
+        <translation type="unfinished">应用设置</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Start web browser</source>
-        <translation>启动网页浏览器</translation>
+        <translation type="unfinished">启动网页浏览器</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意：这些设置不影响 retroshare-service，后者有一个命令行开关，用于启用网页界面并选择监听端口。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;注意：这些设置不影响 retroshare-service，后者有一个命令行开关，用于启用网页界面并选择监听端口。&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-28"/>
         <source>Allow access from all IP addresses (Default: localhost only)</source>
-        <translation>允许所有 IP 地址访问 (默认: 仅 localhost)</translation>
+        <translation type="unfinished">允许所有 IP 地址访问 (默认: 仅 localhost)</translation>
     </message>
     <message>
         <location filename="../gui/settings/WebuiPage.cpp" line="+76"/>
         <source>Please select the directory were to find retroshare webinterface files</source>
-        <translation>请选择 retroshare 网页界面文件所在的目录</translation>
+        <translation type="unfinished">请选择 retroshare 网页界面文件所在的目录</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Missing passphrase</source>
-        <translation>缺少密码</translation>
+        <translation type="unfinished">缺少密码</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation>请设置一个密码来保护对网页界面的访问。</translation>
+        <translation type="unfinished">请设置一个密码来保护对网页界面的访问。</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -27784,12 +27807,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+84"/>
         <source>Page</source>
-        <translation>页面</translation>
+        <translation type="unfinished">页面</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Comments</source>
-        <translation>评论</translation>
+        <translation type="unfinished">评论</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -27819,27 +27842,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Create Group</source>
-        <translation>创建群组</translation>
+        <translation type="unfinished">创建群组</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>Mark as read</source>
-        <translation>标为已读</translation>
+        <translation type="unfinished">标为已读</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mark as unread</source>
-        <translation>标为未读</translation>
+        <translation type="unfinished">标为未读</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Show Page Id</source>
-        <translation>显示页面 ID</translation>
+        <translation type="unfinished">显示页面 ID</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Show Orig Id</source>
-        <translation>显示原始 ID</translation>
+        <translation type="unfinished">显示原始 ID</translation>
     </message>
     <message>
         <location line="+431"/>
@@ -27864,7 +27887,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"/>
         <source>Wiki</source>
-        <translation>维基</translation>
+        <translation type="unfinished">维基</translation>
     </message>
 </context>
 <context>
@@ -27887,7 +27910,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Merge for Republish</source>
-        <translation>合并以重新发布</translation>
+        <translation type="unfinished">合并以重新发布</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -27937,7 +27960,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+37"/>
         <source>History</source>
-        <translation>历史</translation>
+        <translation type="unfinished">历史</translation>
     </message>
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+437"/>
@@ -27975,24 +27998,24 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-978"/>
         <source>Merge Error</source>
-        <translation>合并错误</translation>
+        <translation type="unfinished">合并错误</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please select at least one edit to merge.</source>
-        <translation>请至少选择一个要合并的编辑。</translation>
+        <translation type="unfinished">请至少选择一个要合并的编辑。</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+923"/>
         <source>Merge Failed</source>
-        <translation>合并失败</translation>
+        <translation type="unfinished">合并失败</translation>
     </message>
     <message>
         <location line="-922"/>
         <location line="+923"/>
         <source>Could not fetch content from selected edits.</source>
-        <translation>无法获取所选编辑的内容。</translation>
+        <translation type="unfinished">无法获取所选编辑的内容。</translation>
     </message>
     <message>
         <location line="-642"/>
@@ -28024,47 +28047,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Error loading wiki group</source>
-        <translation>载入维基群组出错</translation>
+        <translation type="unfinished">载入维基群组出错</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki group data could not be loaded.
 Please try again later.</source>
-        <translation>无法载入维基群组数据。
+        <translation type="unfinished">无法载入维基群组数据。
 请稍后重试。</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Error loading wiki page</source>
-        <translation>载入维基页面出错</translation>
+        <translation type="unfinished">载入维基页面出错</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki page data could not be loaded.
 Please try again later.</source>
-        <translation>无法载入维基页面数据。
+        <translation type="unfinished">无法载入维基页面数据。
 请稍后重试。</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>History loading failed</source>
-        <translation>载入历史失败</translation>
+        <translation type="unfinished">载入历史失败</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unable to load the wiki page history. Please check your connection and try again.</source>
-        <translation>无法载入维基页面历史。请检查您的连接后重试。</translation>
+        <translation type="unfinished">无法载入维基页面历史。请检查您的连接后重试。</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>Error loading wiki history</source>
-        <translation>载入维基历史出错</translation>
+        <translation type="unfinished">载入维基历史出错</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki edit history could not be loaded.
 Please try again later.</source>
-        <translation>无法载入维基编辑历史。
+        <translation type="unfinished">无法载入维基编辑历史。
 请稍后重试。</translation>
     </message>
     <message>
@@ -28072,37 +28095,37 @@ Please try again later.</source>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation>&lt;!-- 由多个编辑合并的内容 --&gt;
+        <translation type="unfinished">&lt;!-- 由多个编辑合并的内容 --&gt;
 
 </translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Unknown date</source>
-        <translation>未知日期</translation>
+        <translation type="unfinished">未知日期</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation>&lt;!-- 由 %1 于 %2 编辑 --&gt;
+        <translation type="unfinished">&lt;!-- 由 %1 于 %2 编辑 --&gt;
 </translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Merge Complete</source>
-        <translation>合并完成</translation>
+        <translation type="unfinished">合并完成</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Content from %1 edit(s) has been merged. Review and submit.</source>
-        <translation>已合并 %1 个编辑的内容。请检查后提交。</translation>
+        <translation type="unfinished">已合并 %1 个编辑的内容。请检查后提交。</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+14"/>
         <source>Unknown author</source>
-        <translation>未知作者</translation>
+        <translation type="unfinished">未知作者</translation>
     </message>
 </context>
 <context>
@@ -28135,27 +28158,27 @@ Please try again later.</source>
     <message>
         <location line="+9"/>
         <source>Moderators</source>
-        <translation>版主</translation>
+        <translation type="unfinished">版主</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>List of users who can moderate this wiki</source>
-        <translation>可以管理此维基的用户列表</translation>
+        <translation type="unfinished">可以管理此维基的用户列表</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Moderator</source>
-        <translation>版主</translation>
+        <translation type="unfinished">版主</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Id</source>
-        <translation>ID</translation>
+        <translation type="unfinished">ID</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Moderator</source>
-        <translation>添加版主</translation>
+        <translation type="unfinished">添加版主</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -28163,109 +28186,109 @@ Please try again later.</source>
         <location line="+8"/>
         <location line="+6"/>
         <source>Remove Moderator</source>
-        <translation>移除版主</translation>
+        <translation type="unfinished">移除版主</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>[Unknown]</source>
-        <translation>[未知]</translation>
+        <translation type="unfinished">[未知]</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>[None]</source>
-        <translation>[无]</translation>
+        <translation type="unfinished">[无]</translation>
     </message>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation> (不活动)</translation>
+        <translation type="unfinished"> (不活动)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Moderators can be managed after the group is created.</source>
-        <translation>群组创建后才能管理版主。</translation>
+        <translation type="unfinished">群组创建后才能管理版主。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Only group administrators can manage moderators</source>
-        <translation>只有群组管理员才能管理版主</translation>
+        <translation type="unfinished">只有群组管理员才能管理版主</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Moderator management is not available</source>
-        <translation>版主管理不可用</translation>
+        <translation type="unfinished">版主管理不可用</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Select Moderators</source>
-        <translation>选择版主</translation>
+        <translation type="unfinished">选择版主</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show:</source>
-        <translation>显示:</translation>
+        <translation type="unfinished">显示:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>All People</source>
-        <translation>所有人</translation>
+        <translation type="unfinished">所有人</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>我的联系人</translation>
+        <translation type="unfinished">我的联系人</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Moderators:</source>
-        <translation>版主:</translation>
+        <translation type="unfinished">版主:</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Add Moderators</source>
-        <translation>添加版主</translation>
+        <translation type="unfinished">添加版主</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No new moderators selected.</source>
-        <translation>未选择新的版主。</translation>
+        <translation type="unfinished">未选择新的版主。</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+58"/>
         <source>Error</source>
-        <translation>错误</translation>
+        <translation type="unfinished">错误</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>Failed to submit moderator add requests.</source>
-        <translation>提交添加版主请求失败。</translation>
+        <translation type="unfinished">提交添加版主请求失败。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning</source>
-        <translation>警告</translation>
+        <translation type="unfinished">警告</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Some moderator requests could not be submitted.</source>
-        <translation>部分版主请求无法提交。</translation>
+        <translation type="unfinished">部分版主请求无法提交。</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+8"/>
         <source>Please select a moderator to remove.</source>
-        <translation>请选择要移除的版主。</translation>
+        <translation type="unfinished">请选择要移除的版主。</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Are you sure you want to remove this moderator?</source>
-        <translation>您确定要移除此版主吗？</translation>
+        <translation type="unfinished">您确定要移除此版主吗？</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Failed to submit moderator remove request.</source>
-        <translation>提交移除版主请求失败。</translation>
+        <translation type="unfinished">提交移除版主请求失败。</translation>
     </message>
     <message>
         <location line="-476"/>
@@ -28283,7 +28306,7 @@ Please try again later.</source>
     <message>
         <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"/>
         <source>Wiki</source>
-        <translation>维基</translation>
+        <translation type="unfinished">维基</translation>
     </message>
 </context>
 <context>
@@ -28291,22 +28314,22 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireDialog.ui" line="+65"/>
         <source>Create Account</source>
-        <translation>创建帐户</translation>
+        <translation type="unfinished">创建帐户</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Post Pulse</source>
-        <translation>发布脉冲</translation>
+        <translation type="unfinished">发布脉冲</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Home</source>
-        <translation>主页</translation>
+        <translation type="unfinished">主页</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation>设置</translation>
+        <translation type="unfinished">设置</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -28316,62 +28339,62 @@ Please try again later.</source>
     <message>
         <location line="+15"/>
         <source>Others</source>
-        <translation>其他</translation>
+        <translation type="unfinished">其他</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Search...</source>
-        <translation>搜索...</translation>
+        <translation type="unfinished">搜索...</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Who to Follow</source>
-        <translation>推荐关注</translation>
+        <translation type="unfinished">推荐关注</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>HomePage</source>
-        <translation>主页</translation>
+        <translation type="unfinished">主页</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="unfinished">&lt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Most Recent</source>
-        <translation>最新</translation>
+        <translation type="unfinished">最新</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation>显示帖子时间范围 </translation>
+        <translation type="unfinished">显示帖子时间范围 </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation> 全部时间</translation>
+        <translation type="unfinished"> 全部时间</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 24 hours</source>
-        <translation>最近 24 小时</translation>
+        <translation type="unfinished">最近 24 小时</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 7 days</source>
-        <translation>最近 7 天</translation>
+        <translation type="unfinished">最近 7 天</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 30 days</source>
-        <translation>最近 30 天</translation>
+        <translation type="unfinished">最近 30 天</translation>
     </message>
     <message>
         <location line="-227"/>
@@ -28386,59 +28409,59 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireDialog.cpp" line="+98"/>
         <source>Sort by Ascending</source>
-        <translation>升序排列</translation>
+        <translation type="unfinished">升序排列</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sort by Name</source>
-        <translation>按名称排序</translation>
+        <translation type="unfinished">按名称排序</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Sort by Activity</source>
-        <translation>按活跃度排序</translation>
+        <translation type="unfinished">按活跃度排序</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide inactive (&gt;30d)</source>
-        <translation>隐藏不活动的 (&gt;30 天)</translation>
+        <translation type="unfinished">隐藏不活动的 (&gt;30 天)</translation>
     </message>
     <message>
         <location line="+312"/>
         <location line="+94"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="-94"/>
         <location line="+94"/>
         <source>Please create or choose Wire Groupd first</source>
-        <translation>请先创建或选择 Wire 群组</translation>
+        <translation type="unfinished">请先创建或选择 Wire 群组</translation>
     </message>
     <message>
         <location line="+908"/>
         <source>All (%1)</source>
-        <translation>全部 (%1)</translation>
+        <translation type="unfinished">全部 (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Yourself (%1)</source>
-        <translation>自己 (%1)</translation>
+        <translation type="unfinished">自己 (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Following (%1)</source>
-        <translation>关注中 (%1)</translation>
+        <translation type="unfinished">关注中 (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Others (%1)</source>
-        <translation>其他 (%1)</translation>
+        <translation type="unfinished">其他 (%1)</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireDialog.h" line="+84"/>
         <source>The Wire</source>
-        <translation>The Wire</translation>
+        <translation type="unfinished">The Wire</translation>
     </message>
 </context>
 <context>
@@ -28446,37 +28469,37 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireGroupDialog.cpp" line="+78"/>
         <source>Create New Wire</source>
-        <translation>创建新 Wire</translation>
+        <translation type="unfinished">创建新 Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>创建</translation>
+        <translation type="unfinished">创建</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Wire</source>
-        <translation>编辑 Wire</translation>
+        <translation type="unfinished">编辑 Wire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Wire</source>
-        <translation>更新 Wire</translation>
+        <translation type="unfinished">更新 Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Wire Admins</source>
-        <translation>添加 Wire 管理员</translation>
+        <translation type="unfinished">添加 Wire 管理员</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Wire Admins</source>
-        <translation>选择 Wire 管理员</translation>
+        <translation type="unfinished">选择 Wire 管理员</translation>
     </message>
 </context>
 <context>
@@ -28484,44 +28507,44 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+36"/>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+71"/>
         <location line="+7"/>
         <source>MastHead background Image</source>
-        <translation>刊头背景图片</translation>
+        <translation type="unfinished">刊头背景图片</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Select Image</source>
-        <translation>选择图片</translation>
+        <translation type="unfinished">选择图片</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Tagline:</source>
-        <translation>标语:</translation>
+        <translation type="unfinished">标语:</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Remove</source>
-        <translation>删除</translation>
+        <translation type="unfinished">删除</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Location:</source>
-        <translation>位置:</translation>
+        <translation type="unfinished">位置:</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="-34"/>
         <source>Load Masthead</source>
-        <translation>载入刊头</translation>
+        <translation type="unfinished">载入刊头</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Use the mouse to zoom and adjust the image for your background.</source>
-        <translation>使用鼠标缩放和调整背景图片。</translation>
+        <translation type="unfinished">使用鼠标缩放和调整背景图片。</translation>
     </message>
 </context>
 <context>
@@ -28529,83 +28552,83 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.ui" line="+14"/>
         <source>Form</source>
-        <translation>表单</translation>
+        <translation type="unfinished">表单</translation>
     </message>
     <message>
         <location line="+53"/>
         <location line="+65"/>
         <source>Avatar</source>
-        <translation>头像</translation>
+        <translation type="unfinished">头像</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>WireGroupName</source>
-        <translation>WireGroupName</translation>
+        <translation type="unfinished">WireGroupName</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Type</source>
-        <translation>类型</translation>
+        <translation type="unfinished">类型</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation> GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mark all as read all</source>
-        <translation>全部标为已读</translation>
+        <translation type="unfinished">全部标为已读</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sub/Un</source>
-        <translation>订阅/退订</translation>
+        <translation type="unfinished">订阅/退订</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Edit Profile</source>
-        <translation>编辑档案</translation>
+        <translation type="unfinished">编辑档案</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation>自己的</translation>
+        <translation type="unfinished">自己的</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>N/A</source>
-        <translation>不适用</translation>
+        <translation type="unfinished">不适用</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Following</source>
-        <translation>关注中</translation>
+        <translation type="unfinished">关注中</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unfollow</source>
-        <translation>取消关注</translation>
+        <translation type="unfinished">取消关注</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Other</source>
-        <translation>其他</translation>
+        <translation type="unfinished">其他</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Follow</source>
-        <translation>关注</translation>
+        <translation type="unfinished">关注</translation>
     </message>
 </context>
 <context>
@@ -28613,73 +28636,73 @@ Please try again later.</source>
     <message>
         <location filename="../gui/feeds/WireNotifyGroupItem.ui" line="+225"/>
         <source>Last activity</source>
-        <translation>最近活动</translation>
+        <translation type="unfinished">最近活动</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;关注用户&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;关注用户&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Follow</source>
-        <translation>关注</translation>
+        <translation type="unfinished">关注</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+258"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Wire Description</source>
-        <translation>Wire 描述</translation>
+        <translation type="unfinished">Wire 描述</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-167"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Now Following</source>
-        <translation>正在关注</translation>
+        <translation type="unfinished">正在关注</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire Updated</source>
-        <translation>Wire 已更新</translation>
+        <translation type="unfinished">Wire 已更新</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>New Wire</source>
-        <translation>新 Wire</translation>
+        <translation type="unfinished">新 Wire</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
 </context>
 <context>
@@ -28689,103 +28712,103 @@ Please try again later.</source>
         <location line="+37"/>
         <location line="+74"/>
         <source>TextLabel</source>
-        <translation>文字标签</translation>
+        <translation type="unfinished">文字标签</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>New</source>
-        <translation>新</translation>
+        <translation type="unfinished">新</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Toggle Message Read Status</source>
-        <translation>切换消息阅读状态</translation>
+        <translation type="unfinished">切换消息阅读状态</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Unsubscribe From Wire</source>
-        <translation>退订 Wire</translation>
+        <translation type="unfinished">退订 Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>退订</translation>
+        <translation type="unfinished">退订</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>复制 RetroShare 链接</translation>
+        <translation type="unfinished">复制 RetroShare 链接</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+338"/>
         <source>Expand</source>
-        <translation>展开</translation>
+        <translation type="unfinished">展开</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Set as read and remove item</source>
-        <translation>标为已读并移除条目</translation>
+        <translation type="unfinished">标为已读并移除条目</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>移除条目</translation>
+        <translation type="unfinished">移除条目</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-207"/>
         <source>Loading...</source>
-        <translation>正在载入...</translation>
+        <translation type="unfinished">正在载入...</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>New Pulse</source>
-        <translation>新脉冲</translation>
+        <translation type="unfinished">新脉冲</translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+130"/>
         <source>Hide</source>
-        <translation>隐藏</translation>
+        <translation type="unfinished">隐藏</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Like</source>
-        <translation>点赞</translation>
+        <translation type="unfinished">点赞</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Republish</source>
-        <translation>转发</translation>
+        <translation type="unfinished">转发</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reply</source>
-        <translation>回复</translation>
+        <translation type="unfinished">回复</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pulse</source>
-        <translation>脉冲</translation>
+        <translation type="unfinished">脉冲</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>New Like</source>
-        <translation>新点赞</translation>
+        <translation type="unfinished">新点赞</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Republish</source>
-        <translation>新转发</translation>
+        <translation type="unfinished">新转发</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Reply</source>
-        <translation>新回复</translation>
+        <translation type="unfinished">新回复</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire Feed</source>
-        <translation>Wire 动态</translation>
+        <translation type="unfinished">Wire 动态</translation>
     </message>
 </context>
 <context>
@@ -28793,7 +28816,7 @@ Please try again later.</source>
     <message>
         <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"/>
         <source>Wire Post</source>
-        <translation>Wire 帖子</translation>
+        <translation type="unfinished">Wire 帖子</translation>
     </message>
 </context>
 <context>
@@ -28839,7 +28862,7 @@ Please try again later.</source>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation> PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28908,7 +28931,7 @@ Please try again later.</source>
     <message>
         <location line="+23"/>
         <source>Pictures (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</source>
-        <translation>图片 (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
+        <translation type="unfinished">图片 (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
     </message>
 </context>
 <context>
@@ -28916,32 +28939,32 @@ Please try again later.</source>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation> 您接受由此档案签名的连接吗？</translation>
+        <translation type="unfinished"> 您接受由此档案签名的连接吗？</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Name of the profile</source>
-        <translation>档案名称</translation>
+        <translation type="unfinished">档案名称</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation>此列显示您设置的信任级别，以及您是否已签署该档案的 PGP 密钥</translation>
+        <translation type="unfinished">此列显示您设置的信任级别，以及您是否已签署该档案的 PGP 密钥</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Did that peer sign your own profile PGP key</source>
-        <translation>该节点是否签署了您自己的档案 PGP 密钥</translation>
+        <translation type="unfinished">该节点是否签署了您自己的档案 PGP 密钥</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PGP Key Id of that profile</source>
-        <translation>该档案的 PGP 密钥 ID</translation>
+        <translation type="unfinished">该档案的 PGP 密钥 ID</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last time this key was used (received time, or to check connection)</source>
-        <translation>最后一次使用此密钥的时间 (接收时间或检查连接)</translation>
+        <translation type="unfinished">最后一次使用此密钥的时间 (接收时间或检查连接)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -28951,7 +28974,7 @@ Please try again later.</source>
     <message>
         <location line="+3"/>
         <source>Profile</source>
-        <translation>档案</translation>
+        <translation type="unfinished">档案</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28961,7 +28984,7 @@ Please try again later.</source>
     <message>
         <location line="+3"/>
         <source>Has signed your key?</source>
-        <translation>已签署您的密钥？</translation>
+        <translation type="unfinished">已签署您的密钥？</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28971,27 +28994,27 @@ Please try again later.</source>
     <message>
         <location line="+3"/>
         <source>Last used</source>
-        <translation>最后使用</translation>
+        <translation type="unfinished">最后使用</translation>
     </message>
     <message>
         <location line="+111"/>
         <source>Personal signature</source>
-        <translation>个人签名</translation>
+        <translation type="unfinished">个人签名</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Marginally trusted peer</source>
-        <translation>部分信任的节点</translation>
+        <translation type="unfinished">部分信任的节点</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Fully trusted peer</source>
-        <translation>完全信任的节点</translation>
+        <translation type="unfinished">完全信任的节点</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Untrusted peer</source>
-        <translation>不信任的节点</translation>
+        <translation type="unfinished">不信任的节点</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -29016,7 +29039,7 @@ Please try again later.</source>
     <message>
         <location line="+2"/>
         <source>Never</source>
-        <translation>从不</translation>
+        <translation type="unfinished">从不</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -29031,7 +29054,7 @@ Please try again later.</source>
     <message>
         <location line="+2"/>
         <source>Denied</source>
-        <translation>已拒绝</translation>
+        <translation type="unfinished">已拒绝</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -29042,7 +29065,7 @@ Please try again later.</source>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation> 已认证您。
+        <translation type="unfinished"> 已认证您。
 右键单击并选择&apos;添加好友&apos;即可连接。</translation>
     </message>
 </context>
@@ -29051,17 +29074,17 @@ Right-click and select &apos;make friend&apos; to be able to connect.</source>
     <message>
         <location filename="../gui/settings/PluginsPage.cpp" line="+62"/>
         <source>Plugin disabled. Click the enable button and restart Retroshare</source>
-        <translation>插件已禁用，点击启用按钮重启 RetroShare 后启用。</translation>
+        <translation type="unfinished">插件已禁用，点击启用按钮重启 RetroShare 后启用。</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>[disabled]</source>
-        <translation>[禁用]</translation>
+        <translation type="unfinished">[禁用]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No API number supplied. Please read plugin development manual.</source>
-        <translation>未提供 API 版本，请阅读插件开发手册。</translation>
+        <translation type="unfinished">未提供 API 版本，请阅读插件开发手册。</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -29070,37 +29093,37 @@ Right-click and select &apos;make friend&apos; to be able to connect.</source>
         <location line="+4"/>
         <location line="+4"/>
         <source>[loading problem]</source>
-        <translation>[加载问题]</translation>
+        <translation type="unfinished">[加载问题]</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>No SVN number supplied. Please read plugin development manual.</source>
-        <translation>未提供 SVN 版本。请阅读插件开发手册。</translation>
+        <translation type="unfinished">未提供 SVN 版本。请阅读插件开发手册。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Loading error.</source>
-        <translation>载入错误。</translation>
+        <translation type="unfinished">载入错误。</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Missing symbol. Wrong version?</source>
-        <translation>缺少符号,版本错误?</translation>
+        <translation type="unfinished">缺少符号,版本错误?</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No plugin object</source>
-        <translation>无插件对象</translation>
+        <translation type="unfinished">无插件对象</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Plugins is loaded.</source>
-        <translation>插件已载入。</translation>
+        <translation type="unfinished">插件已载入。</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unknown status.</source>
-        <translation>未知状态。</translation>
+        <translation type="unfinished">未知状态。</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -29108,19 +29131,19 @@ Right-click and select &apos;make friend&apos; to be able to connect.</source>
 be checked for the hash. However, in normal
 times, checking the hash protects you from
 malicious behavior of crafted plugins.</source>
-        <translation>开发插件可选此项。不再校验插件的散列值。
+        <translation type="unfinished">开发插件可选此项。不再校验插件的散列值。
 然而，通常情况下校验插件散列值可以保护您
 远离被修改的有害插件。</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               &quot;Enable&quot; button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;插件&lt;/h1&gt;                   &lt;p&gt;插件从下列列表中目录中加载。&lt;/p&gt;                       &lt;p&gt; 由于安全原因，接受的插件自动加载                              直到主RetroShare可执行文件或插件库更改。 在                                这种情况下，用户需要再次确认。                                               程序启动后，您可以通过单击“启用”按钮手动启用插件，               然后重新启动RetroShare。&lt;/p&gt;                                              &lt;p&gt;如果要开发自己的插件，请联系开发人员团队，                       他们将乐意帮助您!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;插件&lt;/h1&gt;                   &lt;p&gt;插件从下列列表中目录中加载。&lt;/p&gt;                       &lt;p&gt; 由于安全原因，接受的插件自动加载                              直到主RetroShare可执行文件或插件库更改。 在                                这种情况下，用户需要再次确认。                                               程序启动后，您可以通过单击“启用”按钮手动启用插件，               然后重新启动RetroShare。&lt;/p&gt;                                              &lt;p&gt;如果要开发自己的插件，请联系开发人员团队，                       他们将乐意帮助您!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"/>
         <source>Plugins</source>
-        <translation>插件</translation>
+        <translation type="unfinished">插件</translation>
     </message>
 </context>
 </TS>

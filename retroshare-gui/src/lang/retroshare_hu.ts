@@ -7,12 +7,12 @@
         <location filename="../gui/AboutWidget.cpp" line="+231"/>
         <location line="+2"/>
         <source>RetroShare version</source>
-        <translation>RetroShare verzió</translation>
+        <translation type="unfinished">RetroShare verzió</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>libretroshare version</source>
-        <translation>libretroshare verzió</translation>
+        <translation type="unfinished">libretroshare verzió</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -224,57 +224,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Quality:</source>
-        <translation>Minőség:</translation>
+        <translation type="unfinished">Minőség:</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Embedded Only (&lt;50Kb)</source>
-        <translation>Csak beágyazott (&lt;50Kb)</translation>
+        <translation type="unfinished">Csak beágyazott (&lt;50Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Share Original Images</source>
-        <translation>Eredeti képek megosztása</translation>
+        <translation type="unfinished">Eredeti képek megosztása</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Copy Original Images (extra disk space)</source>
-        <translation>Eredeti képek másolása (extra lemezterület)</translation>
+        <translation type="unfinished">Eredeti képek másolása (extra lemezterület)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 200Kb)</source>
-        <translation>Képek átméretezése (&lt; 200Kb)</translation>
+        <translation type="unfinished">Képek átméretezése (&lt; 200Kb)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Resize Images (&lt; 1Mb)</source>
-        <translation>Képek átméretezése (&lt; 1Mb)</translation>
+        <translation type="unfinished">Képek átméretezése (&lt; 1Mb)</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Caption:</source>
-        <translation>Képaláírás:</translation>
+        <translation type="unfinished">Képaláírás:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Photographer:</source>
-        <translation>Fényképezte:</translation>
+        <translation type="unfinished">Fényképezte:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Where:</source>
-        <translation>Helyszín:</translation>
+        <translation type="unfinished">Helyszín:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>When:</source>
-        <translation>Mikor:</translation>
+        <translation type="unfinished">Mikor:</translation>
     </message>
 </context>
 <context>
@@ -282,37 +282,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PhotoShare/AlbumGroupDialog.cpp" line="+81"/>
         <source>Create New Album</source>
-        <translation>Új album létrehozása</translation>
+        <translation type="unfinished">Új album létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Létrehozás</translation>
+        <translation type="unfinished">Létrehozás</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Album</source>
-        <translation>Album</translation>
+        <translation type="unfinished">Album</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit ALbum</source>
-        <translation>Album szerkesztése</translation>
+        <translation type="unfinished">Album szerkesztése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Album</source>
-        <translation>Album frissítése</translation>
+        <translation type="unfinished">Album frissítése</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Album Admins</source>
-        <translation>Album adminisztrátorainak hozzáadása</translation>
+        <translation type="unfinished">Album adminisztrátorainak hozzáadása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Album Admins</source>
-        <translation>Album adminisztrátorainak kiválasztása</translation>
+        <translation type="unfinished">Album adminisztrátorainak kiválasztása</translation>
     </message>
 </context>
 <context>
@@ -376,12 +376,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Date Format</source>
-        <translation>Dátumformátum</translation>
+        <translation type="unfinished">Dátumformátum</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Choose the date display format</source>
-        <translation>Válaszd ki a dátum megjelenítési formátumát</translation>
+        <translation type="unfinished">Válaszd ki a dátum megjelenítési formátumát</translation>
     </message>
     <message>
         <location line="+385"/>
@@ -461,12 +461,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Fonts</source>
-        <translation>Betűtípusok</translation>
+        <translation type="unfinished">Betűtípusok</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation>Minimális betűméret </translation>
+        <translation type="unfinished">Minimális betűméret </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -566,17 +566,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/AppearancePage.cpp" line="+100"/>
         <source>System Default</source>
-        <translation>Rendszer alapértelmezése</translation>
+        <translation type="unfinished">Rendszer alapértelmezése</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>ISO 8601</source>
-        <translation>ISO 8601</translation>
+        <translation type="unfinished">ISO 8601</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Text</source>
-        <translation>Szöveg</translation>
+        <translation type="unfinished">Szöveg</translation>
     </message>
 </context>
 <context>
@@ -620,12 +620,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/AspectRatioPixmapLabel.cpp" line="+78"/>
         <source>Save image</source>
-        <translation>Kép mentése</translation>
+        <translation type="unfinished">Kép mentése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Copy image</source>
-        <translation>Kép másolása</translation>
+        <translation type="unfinished">Kép másolása</translation>
     </message>
 </context>
 <context>
@@ -656,7 +656,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+52"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -666,7 +666,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Browse...</source>
-        <translation>Tallózás...</translation>
+        <translation type="unfinished">Tallózás...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -681,17 +681,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+25"/>
         <source>Import image</source>
-        <translation>Kép importálása</translation>
+        <translation type="unfinished">Kép importálása</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Képfájlok (*.jpg *.png);;Minden fájl (*)</translation>
+        <translation type="unfinished">Képfájlok (*.jpg *.png);;Minden fájl (*)</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Use the mouse to zoom and adjust the image for your avatar.</source>
-        <translation>Az egérrel nagyíthatod és igazíthatod az avatárod képét.</translation>
+        <translation type="unfinished">Az egérrel nagyíthatod és igazíthatod az avatárod képét.</translation>
     </message>
 </context>
 <context>
@@ -728,22 +728,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+47"/>
         <source>PushButton</source>
-        <translation>PushButton</translation>
+        <translation type="unfinished">PushButton</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Up</source>
-        <translation>Fel</translation>
+        <translation type="unfinished">Fel</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Down</source>
-        <translation>Le</translation>
+        <translation type="unfinished">Le</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Clears the graph</source>
-        <translation>Grafikon törlése</translation>
+        <translation type="unfinished">Grafikon törlése</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -753,7 +753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -826,32 +826,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.ui" line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Collaborative file control&lt;/span&gt;: the list below contains files you choose to ban from your &lt;span style=&quot; font-weight:600;&quot;&gt;local&lt;/span&gt; network: you will not forward search results nor data from these files to your friends. This list is securely shared with your friends, unless they uncheck option &amp;quot;Trust my friends for banning unwanted content&amp;quot;. This feature cannot globally hide a file unless a signficant proportion of users in the same network decide to ban it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Közös fájlszabályozás&lt;/span&gt;: az alábbi lista azokat a fájlokat tartalmazza, amelyeket a &lt;span style=&quot; font-weight:600;&quot;&gt;helyi&lt;/span&gt; hálózatodban tiltani szeretnél: ezekről a fájlokról nem továbbítasz keresési találatokat és adatokat a barátaidnak. A lista biztonságosan megosztásra kerül a barátaiddal, hacsak ki nem kapcsolják a &amp;quot;Megbízom a barátaimban a nem kívánt tartalmak tiltásában&amp;quot; beállítást. Ez a funkció nem tud egy fájlt globálisan elrejteni, hacsak az ugyanazon hálózatban lévő felhasználók jelentős része nem dönt a tiltásáról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Közös fájlszabályozás&lt;/span&gt;: az alábbi lista azokat a fájlokat tartalmazza, amelyeket a &lt;span style=&quot; font-weight:600;&quot;&gt;helyi&lt;/span&gt; hálózatodban tiltani szeretnél: ezekről a fájlokról nem továbbítasz keresési találatokat és adatokat a barátaidnak. A lista biztonságosan megosztásra kerül a barátaiddal, hacsak ki nem kapcsolják a &amp;quot;Megbízom a barátaimban a nem kívánt tartalmak tiltásában&amp;quot; beállítást. Ez a funkció nem tud egy fájlt globálisan elrejteni, hacsak az ugyanazon hálózatban lévő felhasználók jelentős része nem dönt a tiltásáról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Filename</source>
-        <translation>Fájlnév</translation>
+        <translation type="unfinished">Fájlnév</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Size</source>
-        <translation>Méret</translation>
+        <translation type="unfinished">Méret</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Banned since...</source>
-        <translation>Tiltva ekkortól...</translation>
+        <translation type="unfinished">Tiltva ekkortól...</translation>
     </message>
     <message>
         <location filename="../gui/FileTransfer/BannedFilesDialog.cpp" line="+65"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
 </context>
 <context>
@@ -859,42 +859,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget.cpp" line="+69"/>
         <source>Comment</source>
-        <translation>Hozzászólás</translation>
+        <translation type="unfinished">Hozzászólás</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>1 comment</source>
-        <translation>1 hozzászólás</translation>
+        <translation type="unfinished">1 hozzászólás</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>%1 comments</source>
-        <translation>%1 hozzászólás</translation>
+        <translation type="unfinished">%1 hozzászólás</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No comments yet. Click to add one.</source>
-        <translation>Még nincs hozzászólás. Kattints egy új írásához.</translation>
+        <translation type="unfinished">Még nincs hozzászólás. Kattints egy új írásához.</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Loading</source>
-        <translation>Betöltés</translation>
+        <translation type="unfinished">Betöltés</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>ago</source>
-        <translation>ezelőtt</translation>
+        <translation type="unfinished">ezelőtt</translation>
     </message>
 </context>
 <context>
@@ -902,57 +902,57 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_card.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Fel szavazás</translation>
+        <translation type="unfinished">Fel szavazás</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Le szavazás</translation>
+        <translation type="unfinished">Le szavazás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Posted by</source>
-        <translation>Beküldte:</translation>
+        <translation type="unfinished">Beküldte:</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Megosztás</translation>
+        <translation type="unfinished">Megosztás</translation>
     </message>
 </context>
 <context>
@@ -960,67 +960,67 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/BoardPostDisplayWidget_compact.ui" line="+118"/>
         <source>Vote up</source>
-        <translation>Fel szavazás</translation>
+        <translation type="unfinished">Fel szavazás</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Le szavazás</translation>
+        <translation type="unfinished">Le szavazás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Click to view picture</source>
-        <translation>Kattints a kép megtekintéséhez</translation>
+        <translation type="unfinished">Kattints a kép megtekintéséhez</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>PictureLabel_compact</source>
-        <translation>PictureLabel_compact</translation>
+        <translation type="unfinished">PictureLabel_compact</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Posted by</source>
-        <translation>Beküldte:</translation>
+        <translation type="unfinished">Beküldte:</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Share</source>
-        <translation>Megosztás</translation>
+        <translation type="unfinished">Megosztás</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
 </context>
 <context>
@@ -1028,78 +1028,78 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.ui" line="+67"/>
         <source>I like this</source>
-        <translation>Tetszik</translation>
+        <translation type="unfinished">Tetszik</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Nem tetszik</translation>
+        <translation type="unfinished">Nem tetszik</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatár</translation>
+        <translation type="unfinished">Avatár</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Új hozzászólás</translation>
+        <translation type="unfinished">Új hozzászólás</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+570"/>
+        <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="+575"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Megjelölés olvasottként és eltávolítás</translation>
+        <translation type="unfinished">Megjelölés olvasottként és eltávolítás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location line="+198"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Comm value</source>
-        <translation>Hozzász. érték</translation>
+        <translation type="unfinished">Hozzász. érték</translation>
     </message>
     <message>
         <location filename="../gui/feeds/BoardsCommentsItem.cpp" line="-116"/>
         <source>Comment</source>
-        <translation>Hozzászólás</translation>
+        <translation type="unfinished">Hozzászólás</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation>Hozzászólások </translation>
+        <translation type="unfinished">Hozzászólások </translation>
     </message>
     <message>
         <location line="+106"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
 </context>
 <context>
@@ -1107,48 +1107,48 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/BoardsPostItem.ui" line="+122"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+536"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="+533"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Megjelölés olvasottként és eltávolítás</translation>
+        <translation type="unfinished">Megjelölés olvasottként és eltávolítás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-384"/>
+        <location filename="../gui/feeds/BoardsPostItem.cpp" line="-390"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+193"/>
+        <location line="+199"/>
         <source>Board</source>
-        <translation>Tábla</translation>
+        <translation type="unfinished">Tábla</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+178"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
 </context>
 <context>
@@ -1166,122 +1166,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>In (kB/s)</source>
-        <translation>Be (kB/s)</translation>
+        <translation type="unfinished">Be (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total In</source>
-        <translation>Összes be</translation>
+        <translation type="unfinished">Összes be</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InMax (kB/s)</source>
-        <translation>Max. be (kB/s)</translation>
+        <translation type="unfinished">Max. be (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>InQueue items</source>
-        <translation>Bejövő sor elemei</translation>
+        <translation type="unfinished">Bejövő sor elemei</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Out (kB/s)</source>
-        <translation>Ki (kB/s)</translation>
+        <translation type="unfinished">Ki (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total Out</source>
-        <translation>Összes ki</translation>
+        <translation type="unfinished">Összes ki</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutMax (kB/s)</source>
-        <translation>Max. ki (kB/s)</translation>
+        <translation type="unfinished">Max. ki (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutAllowed (kB/s)</source>
-        <translation>Engedélyezett ki (kB/s)</translation>
+        <translation type="unfinished">Engedélyezett ki (kB/s)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue items</source>
-        <translation>Kimenő sor elemei</translation>
+        <translation type="unfinished">Kimenő sor elemei</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>OutQueue bytes</source>
-        <translation>Kimenő sor bájtjai</translation>
+        <translation type="unfinished">Kimenő sor bájtjai</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Drain (s)</source>
-        <translation>Kiürülés (s)</translation>
+        <translation type="unfinished">Kiürülés (s)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
         <source>The name of this peer.</source>
-        <translation>A partner neve.</translation>
+        <translation type="unfinished">A partner neve.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The unique RetroShare Peer ID for this peer.</source>
-        <translation>A partner egyedi RetroShare partner-azonosítója.</translation>
+        <translation type="unfinished">A partner egyedi RetroShare partner-azonosítója.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time download speed from this peer.</source>
-        <translation>Aktuális valós idejű letöltési sebesség ettől a partnertől.</translation>
+        <translation type="unfinished">Aktuális valós idejű letöltési sebesség ettől a partnertől.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum download speed currently allocated to this peer. This value is passed to the peer.</source>
-        <translation>A partnernek jelenleg kiosztott maximális letöltési sebesség. Ezt az értéket a partner is megkapja.</translation>
+        <translation type="unfinished">A partnernek jelenleg kiosztott maximális letöltési sebesség. Ezt az értéket a partner is megkapja.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of incoming data packets waiting to be processed.</source>
-        <translation>Feldolgozásra váró bejövő adatcsomagok száma.</translation>
+        <translation type="unfinished">Feldolgozásra váró bejövő adatcsomagok száma.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Current real-time upload speed to this peer.</source>
-        <translation>Aktuális valós idejű feltöltési sebesség ennek a partnernek.</translation>
+        <translation type="unfinished">Aktuális valós idejű feltöltési sebesség ennek a partnernek.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Maximum upload speed currently allocated to this peer.</source>
-        <translation>A partnernek jelenleg kiosztott maximális feltöltési sebesség.</translation>
+        <translation type="unfinished">A partnernek jelenleg kiosztott maximális feltöltési sebesség.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Upload limit requested by the remote peer (their own InMax).</source>
-        <translation>A távoli partner által kért feltöltési korlát (a saját max. be értéke).</translation>
+        <translation type="unfinished">A távoli partner által kért feltöltési korlát (a saját max. be értéke).</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Number of data packets waiting to be sent to this peer.</source>
-        <translation>A partnernek küldésre váró adatcsomagok száma.</translation>
+        <translation type="unfinished">A partnernek küldésre váró adatcsomagok száma.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total size of data currently buffered in the output queue.</source>
-        <translation>A kimenő sorban jelenleg pufferelt adatok teljes mérete.</translation>
+        <translation type="unfinished">A kimenő sorban jelenleg pufferelt adatok teljes mérete.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Estimated time to empty the current output queue at the current speed.</source>
-        <translation>A jelenlegi kimenő sor kiürüléséhez szükséges becsült idő az aktuális sebességgel.</translation>
+        <translation type="unfinished">A jelenlegi kimenő sor kiürüléséhez szükséges becsült idő az aktuális sebességgel.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data received during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Ebben a munkamenetben fogadott összes adat. Az összesítő sorban a lecsatlakozott partnerek forgalmát is tartalmazza.</translation>
+        <translation type="unfinished">Ebben a munkamenetben fogadott összes adat. Az összesítő sorban a lecsatlakozott partnerek forgalmát is tartalmazza.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Total data sent during this session. For the Totals row, this includes traffic from disconnected peers.</source>
-        <translation>Ebben a munkamenetben küldött összes adat. Az összesítő sorban a lecsatlakozott partnerek forgalmát is tartalmazza.</translation>
+        <translation type="unfinished">Ebben a munkamenetben küldött összes adat. Az összesítő sorban a lecsatlakozott partnerek forgalmát is tartalmazza.</translation>
     </message>
     <message>
         <location line="+73"/>
@@ -1291,7 +1291,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
-        <translation>Az aktív partnerek összesített adatai. Megjegyzés: az Összes be/ki a korábbi partnerek forgalmát is tartalmazza.</translation>
+        <translation type="unfinished">Az aktív partnerek összesített adatai. Megjegyzés: az Összes be/ki a korábbi partnerek forgalmát is tartalmazza.</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
@@ -1359,12 +1359,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation>Alapértelmezett</translation>
+        <translation type="unfinished">Alapértelmezett</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Dark</source>
-        <translation>Sötét</translation>
+        <translation type="unfinished">Sötét</translation>
     </message>
 </context>
 <context>
@@ -1372,77 +1372,77 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/CalDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Local Calendars</source>
-        <translation>Helyi naptárak</translation>
+        <translation type="unfinished">Helyi naptárak</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Shared Calendar List</source>
-        <translation>Megosztott naptárak listája</translation>
+        <translation type="unfinished">Megosztott naptárak listája</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Share Details</source>
-        <translation>Megosztás részletei</translation>
+        <translation type="unfinished">Megosztás részletei</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Name:</source>
-        <translation>Név:</translation>
+        <translation type="unfinished">Név:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Location:</source>
-        <translation>Hely:</translation>
+        <translation type="unfinished">Hely:</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Status:</source>
-        <translation>Állapot:</translation>
+        <translation type="unfinished">Állapot:</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Private</source>
-        <translation>Privát</translation>
+        <translation type="unfinished">Privát</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Public</source>
-        <translation>Nyilvános</translation>
+        <translation type="unfinished">Nyilvános</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Allow List:</source>
-        <translation>Engedélyezési lista:</translation>
+        <translation type="unfinished">Engedélyezési lista:</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&lt;Disabled&gt;</source>
-        <translation>&lt;Letiltva&gt;</translation>
+        <translation type="unfinished">&lt;Letiltva&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Add</source>
-        <translation>Hozzáadás</translation>
+        <translation type="unfinished">Hozzáadás</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Peer Calendars</source>
-        <translation>Partnerek naptárai</translation>
+        <translation type="unfinished">Partnerek naptárai</translation>
     </message>
 </context>
 <context>
@@ -1465,17 +1465,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"/>
         <source>Load Emoticons</source>
-        <translation>Hangulatjelek betöltése</translation>
+        <translation type="unfinished">Hangulatjelek betöltése</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Downloads</source>
-        <translation>Letöltések</translation>
+        <translation type="unfinished">Letöltések</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Maximum Auto Download Size (in GBs)</source>
-        <translation>Automatikus letöltés maximális mérete (GB)</translation>
+        <translation type="unfinished">Automatikus letöltés maximális mérete (GB)</translation>
     </message>
     <message>
         <location filename="../gui/settings/ChannelPage.cpp" line="+33"/>
@@ -1488,12 +1488,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+282"/>
         <source>files</source>
-        <translation>fájl</translation>
+        <translation type="unfinished">fájl</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>file</source>
-        <translation>fájl</translation>
+        <translation type="unfinished">fájl</translation>
     </message>
 </context>
 <context>
@@ -1503,7 +1503,7 @@ p, li { white-space: pre-wrap; }
         <source>Use mouse to center and zoom
 into the image, so as to
  crop it for your post.</source>
-        <translation>Az egérrel középre igazíthatod és nagyíthatod
+        <translation type="unfinished">Az egérrel középre igazíthatod és nagyíthatod
 a képet, hogy
  kivághasd a bejegyzésedhez.</translation>
     </message>
@@ -1513,73 +1513,73 @@ a képet, hogy
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+204"/>
         <source>I like this</source>
-        <translation>Tetszik</translation>
+        <translation type="unfinished">Tetszik</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>I dislike this</source>
-        <translation>Nem tetszik</translation>
+        <translation type="unfinished">Nem tetszik</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Avatar</source>
-        <translation>Avatár</translation>
+        <translation type="unfinished">Avatár</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New Comment</source>
-        <translation>Új hozzászólás</translation>
+        <translation type="unfinished">Új hozzászólás</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+19"/>
-        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+429"/>
+        <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="+428"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Set as read and remove item</source>
-        <translation>Megjelölés olvasottként és eltávolítás</translation>
+        <translation type="unfinished">Megjelölés olvasottként és eltávolítás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation>Új hozzászólás tőle: </translation>
+        <translation type="unfinished">Új hozzászólás tőle: </translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Comm value</source>
-        <translation>Hozzász. érték</translation>
+        <translation type="unfinished">Hozzász. érték</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-8"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
 </context>
 <context>
@@ -1765,12 +1765,12 @@ a képet, hogy
     <message>
         <location line="+75"/>
         <source>Redock to Main window</source>
-        <translation>Visszadokkolás a főablakba</translation>
+        <translation type="unfinished">Visszadokkolás a főablakba</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Undock to a new window</source>
-        <translation>Leválasztás új ablakba</translation>
+        <translation type="unfinished">Leválasztás új ablakba</translation>
     </message>
 </context>
 <context>
@@ -1791,22 +1791,22 @@ a képet, hogy
     <message>
         <location line="+97"/>
         <source>You have %1 mentions</source>
-        <translation>%1 említésed van</translation>
+        <translation type="unfinished">%1 említésed van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>%1 említésed van</translation>
+        <translation type="unfinished">%1 említésed van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 említés</translation>
+        <translation type="unfinished">%1 említés</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 említés</translation>
+        <translation type="unfinished">%1 említés</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -1882,7 +1882,7 @@ a képet, hogy
     <message>
         <location line="+46"/>
         <source>You&apos;re subscribed to this chat room; Double click to show window and chat.</source>
-        <translation>Feliratkoztál erre a társalgószobára; dupla kattintással megjelenítheted az ablakot és cseveghetsz.</translation>
+        <translation type="unfinished">Feliratkoztál erre a társalgószobára; dupla kattintással megjelenítheted az ablakot és cseveghetsz.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -1945,7 +1945,7 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="-708"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Chat Rooms&lt;/h1&gt;&lt;p&gt;Chat rooms work pretty much like IRC.   They allow you to talk anonymously with tons of people without the need to make friends.&lt;/p&gt;&lt;p&gt;A chat room can be public (your friends see it) or private (your friends can&apos;t see it, unless you   invite them with &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt;).   Once you have been invited to a private room, you will be able to see it when your friends   are using it.&lt;/p&gt;&lt;p&gt;The list at left shows   chat lobbies your friends are participating in. You can either   &lt;ul&gt;     &lt;li&gt;Right click to create a new chat room&lt;/li&gt;     &lt;li&gt;Double click a chat room to enter, chat, and show it to your friends&lt;/li&gt;   &lt;/ul&gt;   Note: For the chat rooms to work properly, your computer needs be on time.  So check your system clock!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Társalgószobák&lt;/h1&gt;&lt;p&gt;A társalgószobák nagyjából úgy működnek, mint az IRC. Lehetővé teszik, hogy névtelenül beszélgess rengeteg emberrel anélkül, hogy barátokat kellene szerezned.&lt;/p&gt;&lt;p&gt;Egy társalgószoba lehet nyilvános (a barátaid látják) vagy privát (a barátaid nem látják, hacsak   meg nem hívod őket a &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; gombbal).   Ha meghívtak egy privát szobába, látni fogod azt, amikor a barátaid   használják.&lt;/p&gt;&lt;p&gt;A bal oldali lista azokat   a társalgószobákat mutatja, amelyekben a barátaid részt vesznek. Lehetőségeid:   &lt;ul&gt;     &lt;li&gt;Jobb kattintás új társalgószoba létrehozásához&lt;/li&gt;     &lt;li&gt;Dupla kattintás egy társalgószobára a belépéshez, csevegéshez és a barátaidnak való megmutatáshoz&lt;/li&gt;   &lt;/ul&gt;   Megjegyzés: a társalgószobák megfelelő működéséhez a számítógéped órájának pontosnak kell lennie. Ellenőrizd tehát a rendszerórát!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Társalgószobák&lt;/h1&gt;&lt;p&gt;A társalgószobák nagyjából úgy működnek, mint az IRC. Lehetővé teszik, hogy névtelenül beszélgess rengeteg emberrel anélkül, hogy barátokat kellene szerezned.&lt;/p&gt;&lt;p&gt;Egy társalgószoba lehet nyilvános (a barátaid látják) vagy privát (a barátaid nem látják, hacsak   meg nem hívod őket a &lt;img src=&quot;:/icons/png/add.png&quot; width=%2/&gt; gombbal).   Ha meghívtak egy privát szobába, látni fogod azt, amikor a barátaid   használják.&lt;/p&gt;&lt;p&gt;A bal oldali lista azokat   a társalgószobákat mutatja, amelyekben a barátaid részt vesznek. Lehetőségeid:   &lt;ul&gt;     &lt;li&gt;Jobb kattintás új társalgószoba létrehozásához&lt;/li&gt;     &lt;li&gt;Dupla kattintás egy társalgószobára a belépéshez, csevegéshez és a barátaidnak való megmutatáshoz&lt;/li&gt;   &lt;/ul&gt;   Megjegyzés: a társalgószobák megfelelő működéséhez a számítógéped órájának pontosnak kell lennie. Ellenőrizd tehát a rendszerórát!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+709"/>
@@ -1985,12 +1985,12 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+87"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Create new chat room&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Új társalgószoba létrehozása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Új társalgószoba létrehozása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Chat Room info</source>
-        <translation>Társalgószoba adatai</translation>
+        <translation type="unfinished">Társalgószoba adatai</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -2051,13 +2051,13 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="-50"/>
         <source>Private Subscribed</source>
-        <translation>Feliratkozott privát</translation>
+        <translation type="unfinished">Feliratkozott privát</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+581"/>
         <source>Public Subscribed</source>
-        <translation>Feliratkozott nyilvános</translation>
+        <translation type="unfinished">Feliratkozott nyilvános</translation>
     </message>
     <message>
         <location line="-541"/>
@@ -2156,7 +2156,7 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="-294"/>
         <source>General settings</source>
-        <translation>Általános beállítások</translation>
+        <translation type="unfinished">Általános beállítások</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -2315,124 +2315,124 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="-879"/>
         <source>Search</source>
-        <translation>Keresés</translation>
+        <translation type="unfinished">Keresés</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>When focus on text browser after showing chat room</source>
-        <translation>Amikor a szövegnézet kap fókuszt a társalgószoba megjelenítése után</translation>
+        <translation type="unfinished">Amikor a szövegnézet kap fókuszt a társalgószoba megjelenítése után</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Shrink text edit field when not needed</source>
-        <translation>Szövegbeviteli mező összezsugorítása, ha nincs rá szükség</translation>
+        <translation type="unfinished">Szövegbeviteli mező összezsugorítása, ha nincs rá szükség</translation>
     </message>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation>Betűtípusok</translation>
+        <translation type="unfinished">Betűtípusok</translation>
     </message>
     <message>
         <location line="+92"/>
         <source>Enable custom font color</source>
-        <translation>Egyéni betűszín engedélyezése</translation>
+        <translation type="unfinished">Egyéni betűszín engedélyezése</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Minimum displayed font size</source>
-        <translation>Legkisebb megjelenített betűméret</translation>
+        <translation type="unfinished">Legkisebb megjelenített betűméret</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>If your system is set up correctly, this next square should measure 1 cm.</source>
-        <translation>Ha a rendszered helyesen van beállítva, a következő négyzetnek 1 cm-esnek kell lennie.</translation>
+        <translation type="unfinished">Ha a rendszered helyesen van beállítva, a következő négyzetnek 1 cm-esnek kell lennie.</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>This next square is scaled accordingly to your system font size.</source>
-        <translation>A következő négyzet a rendszer betűméretének megfelelően van méretezve.</translation>
+        <translation type="unfinished">A következő négyzet a rendszer betűméretének megfelelően van méretezve.</translation>
     </message>
     <message>
         <location line="+65"/>
         <location line="+485"/>
         <source>Chat rooms</source>
-        <translation>Társalgószobák</translation>
+        <translation type="unfinished">Társalgószobák</translation>
     </message>
     <message>
         <location line="-477"/>
         <source>Checked, if the identity and the text above occurrences must be in the same case to trigger count.</source>
-        <translation>Bejelölve a fenti személyazonosság és szövegek előfordulásainak a kis- és nagybetűk szempontjából is egyezniük kell a számláláshoz.</translation>
+        <translation type="unfinished">Bejelölve a fenti személyazonosság és szövegek előfordulásainak a kis- és nagybetűk szempontjából is egyezniük kell a számláláshoz.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Case sensitive search</source>
-        <translation>Kis- és nagybetűk megkülönböztetése</translation>
+        <translation type="unfinished">Kis- és nagybetűk megkülönböztetése</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Default identity for chat rooms:</source>
-        <translation>Alapértelmezett személyazonosság a társalgószobákhoz:</translation>
+        <translation type="unfinished">Alapértelmezett személyazonosság a társalgószobákhoz:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Hide join/leave messages</source>
-        <translation>Belépési/kilépési üzenetek elrejtése</translation>
+        <translation type="unfinished">Belépési/kilépési üzenetek elrejtése</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Count all unread messages</source>
-        <translation>Összes olvasatlan üzenet számlálása</translation>
+        <translation type="unfinished">Összes olvasatlan üzenet számlálása</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Count occurrences of my current identity</source>
-        <translation>Jelenlegi személyazonosságom előfordulásainak számlálása</translation>
+        <translation type="unfinished">Jelenlegi személyazonosságom előfordulásainak számlálása</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Count occurrences of any of the following texts (separate by newlines):</source>
-        <translation>A következő szövegek bármelyikének előfordulásainak számlálása (soronként egy):</translation>
+        <translation type="unfinished">A következő szövegek bármelyikének előfordulásainak számlálása (soronként egy):</translation>
     </message>
     <message>
         <location line="+66"/>
         <location line="+202"/>
         <location line="+451"/>
         <source>Author:</source>
-        <translation>Szerző:</translation>
+        <translation type="unfinished">Szerző:</translation>
     </message>
     <message>
         <location line="-629"/>
         <location line="+208"/>
         <location line="+451"/>
         <source>Description:</source>
-        <translation>Leírás:</translation>
+        <translation type="unfinished">Leírás:</translation>
     </message>
     <message>
         <location line="-605"/>
         <source>Accept chat from:</source>
-        <translation>Csevegés elfogadása tőlük:</translation>
+        <translation type="unfinished">Csevegés elfogadása tőlük:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Contacts only</source>
-        <translation>Csak a névjegyek</translation>
+        <translation type="unfinished">Csak a névjegyek</translation>
     </message>
     <message>
         <location line="+43"/>
         <location line="+137"/>
         <source>Enable Emoticons</source>
-        <translation>Hangulatjelek engedélyezése</translation>
+        <translation type="unfinished">Hangulatjelek engedélyezése</translation>
     </message>
     <message>
         <location line="-6"/>
         <location line="+107"/>
         <source>Broadcast</source>
-        <translation>Üzenőfal</translation>
+        <translation type="unfinished">Üzenőfal</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Node-to-node chat</source>
-        <translation>Csomópontok közötti csevegés</translation>
+        <translation type="unfinished">Csomópontok közötti csevegés</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -2447,7 +2447,7 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+74"/>
         <source>Distant chat</source>
-        <translation>Távoli csevegés</translation>
+        <translation type="unfinished">Távoli csevegés</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -2576,22 +2576,22 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+28"/>
         <source>You have %1 mentions</source>
-        <translation>%1 említésed van</translation>
+        <translation type="unfinished">%1 említésed van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 mention</source>
-        <translation>%1 említésed van</translation>
+        <translation type="unfinished">%1 említésed van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 mentions</source>
-        <translation>%1 említés</translation>
+        <translation type="unfinished">%1 említés</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 mention</source>
-        <translation>%1 említés</translation>
+        <translation type="unfinished">%1 említés</translation>
     </message>
 </context>
 <context>
@@ -2604,12 +2604,12 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+207"/>
         <source>Insert sticker</source>
-        <translation>Matrica beszúrása</translation>
+        <translation type="unfinished">Matrica beszúrása</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Set font &amp; color</source>
-        <translation>Betűtípus és szín beállítása</translation>
+        <translation type="unfinished">Betűtípus és szín beállítása</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -2634,7 +2634,7 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="-616"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Chat menu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Csevegés menü&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Csevegés menü&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+412"/>
@@ -2720,7 +2720,7 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+9"/>
         <source>Import sticker</source>
-        <translation>Matrica importálása</translation>
+        <translation type="unfinished">Matrica importálása</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -2746,12 +2746,12 @@ Kattints duplán egy társalgószobára a belépéshez.</translation>
     <message>
         <location line="+12"/>
         <source>Send as CommonMark</source>
-        <translation>Küldés CommonMark formátumban</translation>
+        <translation type="unfinished">Küldés CommonMark formátumban</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Text will be formatted using CommonMark.</source>
-        <translation>A szöveg CommonMark segítségével lesz formázva.</translation>
+        <translation type="unfinished">A szöveg CommonMark segítségével lesz formázva.</translation>
     </message>
     <message>
         <location filename="../gui/chat/ChatWidget.cpp" line="+1263"/>
@@ -3144,38 +3144,38 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="-102"/>
         <source>Retroshare ID</source>
-        <translation>Retroshare azonosító</translation>
+        <translation type="unfinished">Retroshare azonosító</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>&lt;p&gt;This Retroshare ID contains:</source>
-        <translation>&lt;p&gt;Ez a Retroshare azonosító tartalmazza:</translation>
+        <translation type="unfinished">&lt;p&gt;Ez a Retroshare azonosító tartalmazza:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;li&gt; &lt;b&gt;onion address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;</source>
-        <translation>&lt;li&gt; &lt;b&gt;onion címet&lt;/b&gt; és &lt;b&gt;portot&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;li&gt; &lt;b&gt;onion címet&lt;/b&gt; és &lt;b&gt;portot&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;li&gt;&lt;b&gt;IP-címet&lt;/b&gt; és &lt;b&gt;portot&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP-címet&lt;/b&gt; és &lt;b&gt;portot&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation>&lt;b&gt;IP-cím&lt;/b&gt; és &lt;b&gt;port&lt;/b&gt;: </translation>
+        <translation type="unfinished">&lt;b&gt;IP-cím&lt;/b&gt; és &lt;b&gt;port&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation>&lt;b&gt;DNS:&lt;/b&gt; : </translation>
+        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt; : </translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;p&gt;You can use this Retroshare ID to make new friends. Send it by email, or give it hand to hand.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ezzel a Retroshare azonosítóval új barátokat szerezhetsz. Küldd el e-mailben, vagy add át személyesen.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Ezzel a Retroshare azonosítóval új barátokat szerezhetsz. Küldd el e-mailben, vagy add át személyesen.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -3230,7 +3230,7 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="+59"/>
         <source>Connectivity</source>
-        <translation>Kapcsolódás</translation>
+        <translation type="unfinished">Kapcsolódás</translation>
     </message>
     <message>
         <location line="+95"/>
@@ -3246,12 +3246,12 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="+18"/>
         <source>short format</source>
-        <translation>rövid formátum</translation>
+        <translation type="unfinished">rövid formátum</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Include IP history</source>
-        <translation>IP-előzmények belefoglalása</translation>
+        <translation type="unfinished">IP-előzmények belefoglalása</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.cpp" line="-104"/>
@@ -3411,37 +3411,37 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="-694"/>
         <source>Please paste below your friend&apos;s Retroshare ID</source>
-        <translation>Illeszd be alább a barátod Retroshare azonosítóját</translation>
+        <translation type="unfinished">Illeszd be alább a barátod Retroshare azonosítóját</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Paste ID of your friend from Clipboard</source>
-        <translation>Barát azonosítójának beillesztése a vágólapról</translation>
+        <translation type="unfinished">Barát azonosítójának beillesztése a vágólapról</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Beillesztés</translation>
+        <translation type="unfinished">Beillesztés</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Open</source>
-        <translation>Megnyitás</translation>
+        <translation type="unfinished">Megnyitás</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Please, paste your friend&apos;s Retroshare ID into the box below</source>
-        <translation>Kérjük, illeszd be a barátod Retroshare azonosítóját az alábbi mezőbe</translation>
+        <translation type="unfinished">Kérjük, illeszd be a barátod Retroshare azonosítóját az alábbi mezőbe</translation>
     </message>
     <message>
         <location line="+501"/>
         <source>Signers:</source>
-        <translation>Aláírók:</translation>
+        <translation type="unfinished">Aláírók:</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Known IP:</source>
-        <translation>Ismert IP:</translation>
+        <translation type="unfinished">Ismert IP:</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -3476,7 +3476,7 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="+60"/>
         <source>Profile ID:</source>
-        <translation>Profilazonosító:</translation>
+        <translation type="unfinished">Profilazonosító:</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -3491,7 +3491,7 @@ A nevet kettős kattintással hozzáadhatod a szövegszerkesztőhöz.</translati
     <message>
         <location line="+432"/>
         <source>To accept the Friend Request, click the Accept button.</source>
-        <translation>A barátkérés elfogadásához kattints az Elfogadás gombra.</translation>
+        <translation type="unfinished">A barátkérés elfogadásához kattints az Elfogadás gombra.</translation>
     </message>
     <message>
         <location filename="../gui/connect/ConnectFriendWizard.cpp" line="-123"/>
@@ -3577,7 +3577,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
         <location line="+38"/>
         <location line="+16"/>
         <source>Accept</source>
-        <translation>Elfogadás</translation>
+        <translation type="unfinished">Elfogadás</translation>
     </message>
     <message>
         <location line="+107"/>
@@ -3622,37 +3622,37 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+233"/>
         <source>Profile password needed.</source>
-        <translation>Profiljelszó szükséges.</translation>
+        <translation type="unfinished">Profiljelszó szükséges.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Az személyazonosság létrehozása sikertelen</translation>
+        <translation type="unfinished">Az személyazonosság létrehozása sikertelen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
+        <translation type="unfinished">A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Signature failed</source>
-        <translation>Az aláírás sikertelen</translation>
+        <translation type="unfinished">Az aláírás sikertelen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation>Az aláírás sikertelen. Töröld a kulcsaláírás jelölőnégyzetét, ha a barátaid tanúsítványának aláírása nélkül szeretnél barátkozni</translation>
+        <translation type="unfinished">Az aláírás sikertelen. Töröld a kulcsaláírás jelölőnégyzetét, ha a barátaid tanúsítványának aláírása nélkül szeretnél barátkozni</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Valid Retroshare ID</source>
-        <translation>Érvényes Retroshare azonosító</translation>
+        <translation type="unfinished">Érvényes Retroshare azonosító</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Valid certificate</source>
-        <translation>Érvényes tanúsítvány</translation>
+        <translation type="unfinished">Érvényes tanúsítvány</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -3738,7 +3738,7 @@ távoli üzeneteket szeretnél küldeni ennek a partnernek,
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;Retroshare periodically checks your friend lists for browsable files matching your transfers, to establish a direct transfer. In this case, your friend knows you&apos;re downloading the file.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;To prevent this behavior for this friend only, uncheck this box. You can still perform a direct transfer if you explicitly ask for it, by e.g. downloading from your friend&apos;s file list. This setting is applied to all nodes with the same profile key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;A Retroshare rendszeresen átnézi a barátaid listáit az átviteleidnek megfelelő böngészhető fájlok után, hogy közvetlen átvitelt hozzon létre. Ilyenkor a barátod tudja, hogy letöltöd a fájlt.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Ha csak ennél a barátnál szeretnéd ezt megakadályozni, töröld ezt a jelölőnégyzetet. Közvetlen átvitelt továbbra is végezhetsz, ha kifejezetten kéred, például a barátod fájllistájából letöltve. Ez a beállítás minden azonos profilkulccsal rendelkező csomópontra vonatkozik.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;A Retroshare rendszeresen átnézi a barátaid listáit az átviteleidnek megfelelő böngészhető fájlok után, hogy közvetlen átvitelt hozzon létre. Ilyenkor a barátod tudja, hogy letöltöd a fájlt.&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;Ha csak ennél a barátnál szeretnéd ezt megakadályozni, töröld ezt a jelölőnégyzetet. Közvetlen átvitelt továbbra is végezhetsz, ha kifejezetten kéred, például a barátod fájllistájából letöltve. Ez a beállítás minden azonos profilkulccsal rendelkező csomópontra vonatkozik.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -3838,7 +3838,7 @@ távoli üzeneteket szeretnél küldeni ennek a partnernek,
     <message>
         <location line="+132"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -3851,7 +3851,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;If you are an expert RS user, or trust that RS will do the right thing&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt;&quot;&gt;you can close it.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4297,7 +4297,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The creator of a circle is purely optional. It is however useful for public circles so that people know with whom to discuss membership aspects.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kör létrehozójának megadása teljesen opcionális. Nyilvános köröknél azonban hasznos, hogy az emberek tudják, kivel egyeztethetnek a tagságról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kör létrehozójának megadása teljesen opcionális. Nyilvános köröknél azonban hasznos, hogy az emberek tudják, kivel egyeztethetnek a tagságról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+70"/>
@@ -4307,7 +4307,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Only &amp;visible to members of:</source>
-        <translation>Csak a következő tagjainak &amp;látható:</translation>
+        <translation type="unfinished">Csak a következő tagjainak &amp;látható:</translation>
     </message>
     <message>
         <location line="+62"/>
@@ -4317,12 +4317,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Signed by friend node</source>
-        <translation>Baráti csomópont által aláírva</translation>
+        <translation type="unfinished">Baráti csomópont által aláírva</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -4332,7 +4332,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+44"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="-107"/>
@@ -4348,7 +4348,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Members of this list will be automatically proposed to join the circle (by accepting membership). They will&lt;/p&gt;&lt;p&gt;not receive data that is restricted to this circle until they do so.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A lista tagjai automatikusan meghívást kapnak a körbe (a tagság elfogadásával). Addig&lt;/p&gt;&lt;p&gt;nem kapják meg a körre korlátozott adatokat, amíg ezt meg nem teszik.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A lista tagjai automatikusan meghívást kapnak a körbe (a tagság elfogadásával). Addig&lt;/p&gt;&lt;p&gt;nem kapják meg a körre korlátozott adatokat, amíg ezt meg nem teszik.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+81"/>
@@ -4378,12 +4378,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Publicly distributed circles are visible to your friends, which will get to know the circle data (Creator, members, etc)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A nyilvánosan terjesztett körök láthatók a barátaid számára, akik így megismerik a kör adatait (létrehozó, tagok stb.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A nyilvánosan terjesztett körök láthatók a barátaid számára, akik így megismerik a kör adatait (létrehozó, tagok stb.)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Private (a.k.a. self-restricted) circles  are only visible to the invited members of these circles. In practice the circle uses its own list of invited members to limit its own distribution. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A privát (más néven önkorlátozó) körök csak a meghívott tagjaik számára láthatók. A gyakorlatban a kör a saját meghívott tagjainak listáját használja a saját terjesztésének korlátozására. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A privát (más néven önkorlátozó) körök csak a meghívott tagjaik számára láthatók. A gyakorlatban a kör a saját meghívott tagjainak listáját használja a saját terjesztésének korlátozására. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -4393,7 +4393,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Circles can be restricted to the members of another circle. Only the members of that second circle will be allowed to see the new circle and its content (list of members, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A körök egy másik kör tagjaira korlátozhatók. Csak a második kör tagjai láthatják az új kört és annak tartalmát (taglista stb.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A körök egy másik kör tagjaira korlátozhatók. Csak a második kör tagjai láthatják az új kört és annak tartalmát (taglista stb.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-522"/>
@@ -4420,21 +4420,21 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Circle created</source>
-        <translation>Kör létrehozva</translation>
+        <translation type="unfinished">Kör létrehozva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Your new circle has been created:
    Name: %1
    Id: %2.</source>
-        <translation>Az új köröd létrejött:
+        <translation type="unfinished">Az új köröd létrejött:
    Név: %1
    Azonosító: %2.</translation>
     </message>
     <message>
         <location line="+247"/>
         <source>[Unknown]</source>
-        <translation>[Ismeretlen]</translation>
+        <translation type="unfinished">[Ismeretlen]</translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.ui" line="+91"/>
@@ -4471,7 +4471,7 @@ p, li { white-space: pre-wrap; }
         <location line="+145"/>
         <location line="+61"/>
         <source>[Anonymous Id]</source>
-        <translation>[Névtelen azonosító]</translation>
+        <translation type="unfinished">[Névtelen azonosító]</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -4572,12 +4572,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -4588,7 +4588,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:10pt; font-weight:600;&quot;&gt;Attachments:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Use Drag and Drop / Add Files button, to Hash new files.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/images/feedback_arrow.png&quot; /&gt;&lt;span style=&quot; font-family:&apos;&apos;; font-size:;&quot;&gt; Copy/Paste RetroShare links from your shares&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -4599,32 +4599,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Choose aspect ratio policy. In &apos;Auto&apos; mode, the most suitable aspect ratio is chosen for you.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válaszd ki a méretarány-szabályt. &apos;Auto&apos; módban a legmegfelelőbb méretarányt választja ki a program.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válaszd ki a méretarány-szabályt. &apos;Auto&apos; módban a legmegfelelőbb méretarányt választja ki a program.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation type="unfinished">Auto</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1:1</source>
-        <translation>1:1</translation>
+        <translation type="unfinished">1:1</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>3:4</source>
-        <translation>3:4</translation>
+        <translation type="unfinished">3:4</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>16:9</source>
-        <translation>16:9</translation>
+        <translation type="unfinished">16:9</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove Thumbnail&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bélyegkép eltávolítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Bélyegkép eltávolítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -4651,27 +4651,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-116"/>
         <source>Title</source>
-        <translation>Cím</translation>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hide&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elrejtés&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elrejtés&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fájl hozzáadása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fájl hozzáadása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Paste retroshare link(s) from clipboard.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare link(ek) beillesztése a vágólapról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare link(ek) beillesztése a vágólapról.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Remove File&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fájl eltávolítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fájl eltávolítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4712,7 +4712,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+128"/>
         <source>Attachments (%1)</source>
-        <translation>Mellékletek (%1)</translation>
+        <translation type="unfinished">Mellékletek (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -4728,27 +4728,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-242"/>
         <source>This file already in this post:</source>
-        <translation>Ez a fájl már szerepel ebben a bejegyzésben:</translation>
+        <translation type="unfinished">Ez a fájl már szerepel ebben a bejegyzésben:</translation>
     </message>
     <message>
         <location line="+218"/>
         <source>Post refers to non shared files</source>
-        <translation>A bejegyzés nem megosztott fájlokra hivatkozik</translation>
+        <translation type="unfinished">A bejegyzés nem megosztott fájlokra hivatkozik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This post contains files that you are currently not sharing. Do you still want to post?</source>
-        <translation>Ez a bejegyzés olyan fájlokat tartalmaz, amelyeket jelenleg nem osztasz meg. Mégis közzéteszed?</translation>
+        <translation type="unfinished">Ez a bejegyzés olyan fájlokat tartalmaz, amelyeket jelenleg nem osztasz meg. Mégis közzéteszed?</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Post refers to temporary shared files</source>
-        <translation>A bejegyzés ideiglenesen megosztott fájlokra hivatkozik</translation>
+        <translation type="unfinished">A bejegyzés ideiglenesen megosztott fájlokra hivatkozik</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The following files will only be shared for 30 days. Think about adding them to a shared directory.</source>
-        <translation>A következő fájlok csak 30 napig lesznek megosztva. Fontold meg, hogy hozzáadod őket egy megosztott mappához.</translation>
+        <translation type="unfinished">A következő fájlok csak 30 napig lesznek megosztva. Fontold meg, hogy hozzáadod őket egy megosztott mappához.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4758,7 +4758,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Cannot publish post</source>
-        <translation>A bejegyzés nem tehető közzé</translation>
+        <translation type="unfinished">A bejegyzés nem tehető közzé</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -4768,12 +4768,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+123"/>
         <source>Show</source>
-        <translation>Megjelenítés</translation>
+        <translation type="unfinished">Megjelenítés</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/CreateGxsChannelMsg.ui" line="-469"/>
@@ -4793,17 +4793,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Frissítés</translation>
+        <translation type="unfinished">Frissítés</translation>
     </message>
     <message>
         <location line="+110"/>
         <source>Close this window?</source>
-        <translation>Bezárja ezt az ablakot?</translation>
+        <translation type="unfinished">Bezárja ezt az ablakot?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>Biztosan elveted a bejegyzésedet?</translation>
+        <translation type="unfinished">Biztosan elveted a bejegyzésedet?</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4831,7 +4831,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;&apos;; font-size:; font-weight:400; font-style:normal;&quot;&gt;
@@ -4855,7 +4855,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+109"/>
         <source>Attach a Picture</source>
-        <translation>Kép csatolása</translation>
+        <translation type="unfinished">Kép csatolása</translation>
     </message>
     <message>
         <location line="+65"/>
@@ -4870,12 +4870,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+55"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location filename="../gui/gxsforums/CreateGxsForumMsg.cpp" line="+0"/>
@@ -4890,12 +4890,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Update</source>
-        <translation>Frissítés</translation>
+        <translation type="unfinished">Frissítés</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Text</source>
-        <translation>Szöveg</translation>
+        <translation type="unfinished">Szöveg</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -4910,17 +4910,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Title</source>
-        <translation>Cím</translation>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML-átalakítás után %1 karakter maradt.</translation>
+        <translation type="unfinished">HTML-átalakítás után %1 karakter maradt.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
+        <translation type="unfinished">Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -4959,7 +4959,7 @@ Törölni szeretnéd?</translation>
     <message>
         <location line="+9"/>
         <source>Load Picture File</source>
-        <translation>Képfájl betöltése</translation>
+        <translation type="unfinished">Képfájl betöltése</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -4998,17 +4998,17 @@ Törölni szeretnéd?</translation>
     <message>
         <location filename="../gui/chat/CreateLobbyDialog.ui" line="+50"/>
         <source>A chat room is a decentralized and anonymous chat group. All participants receive all messages. Once the room is created you can invite other friend nodes with invite button on top right.</source>
-        <translation>A társalgószoba egy decentralizált és névtelen csevegőcsoport. Minden résztvevő megkapja az összes üzenetet. A szoba létrehozása után a jobb felső sarokban lévő meghívás gombbal hívhatsz meg más baráti csomópontokat.</translation>
+        <translation type="unfinished">A társalgószoba egy decentralizált és névtelen csevegőcsoport. Minden résztvevő megkapja az összes üzenetet. A szoba létrehozása után a jobb felső sarokban lévő meghívás gombbal hívhatsz meg más baráti csomópontokat.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Room name:</source>
-        <translation>Szoba neve:</translation>
+        <translation type="unfinished">Szoba neve:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Room topic:</source>
-        <translation>Szoba témája:</translation>
+        <translation type="unfinished">Szoba témája:</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -5028,17 +5028,17 @@ Törölni szeretnéd?</translation>
     <message>
         <location line="+11"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If you check this, only PGP-signed ids can be used to join and talk in this room. This limitation prevents anonymous spamming as it becomes possible for at least some people in the room to locate the spammer&apos;s node.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha bejelölöd, csak PGP-vel aláírt azonosítók léphetnek be és beszélgethetnek ebben a szobában. Ez a korlátozás megakadályozza a névtelen kéretlen üzeneteket, mivel így a szobában legalább néhányan meg tudják határozni a spammer csomópontját.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha bejelölöd, csak PGP-vel aláírt azonosítók léphetnek be és beszélgethetnek ebben a szobában. Ez a korlátozás megakadályozza a névtelen kéretlen üzeneteket, mivel így a szobában legalább néhányan meg tudják határozni a spammer csomópontját.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Create</source>
-        <translation>Létrehozás</translation>
+        <translation type="unfinished">Létrehozás</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="-120"/>
@@ -5117,22 +5117,22 @@ Törölni szeretnéd?</translation>
     <message>
         <location line="-248"/>
         <source>Retroshare ID:</source>
-        <translation>Retroshare azonosító:</translation>
+        <translation type="unfinished">Retroshare azonosító:</translation>
     </message>
     <message>
         <location line="+210"/>
         <source>Statistics:</source>
-        <translation>Statisztika:</translation>
+        <translation type="unfinished">Statisztika:</translation>
     </message>
     <message>
         <location line="-96"/>
         <source>Export Profile:</source>
-        <translation>Profil exportálása:</translation>
+        <translation type="unfinished">Profil exportálása:</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>Show statistics</source>
-        <translation>Statisztika megjelenítése</translation>
+        <translation type="unfinished">Statisztika megjelenítése</translation>
     </message>
     <message>
         <location line="-9"/>
@@ -5142,17 +5142,17 @@ Törölni szeretnéd?</translation>
     <message>
         <location line="+157"/>
         <source>Profile path:</source>
-        <translation>Profil elérési útja:</translation>
+        <translation type="unfinished">Profil elérési útja:</translation>
     </message>
     <message>
         <location line="-220"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+468"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option includes all signatures of your profile key. Signatures are not mandatory, but only a way to express your trust in some particular profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás a profilkulcsod összes aláírását tartalmazza. Az aláírások nem kötelezőek, csupán egy módja annak, hogy kifejezd bizalmadat egy adott profil iránt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás a profilkulcsod összes aláírását tartalmazza. Az aláírások nem kötelezőek, csupán egy módja annak, hogy kifejezd bizalmadat egy adott profil iránt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5162,17 +5162,17 @@ Törölni szeretnéd?</translation>
     <message>
         <location filename="../gui/settings/CryptoPage.cpp" line="+85"/>
         <source>Export Identity</source>
-        <translation>Személyazonosság exportálása</translation>
+        <translation type="unfinished">Személyazonosság exportálása</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>RetroShare Identity files (*.asc)</source>
-        <translation>RetroShare személyazonosságfájlok (*.asc)</translation>
+        <translation type="unfinished">RetroShare személyazonosságfájlok (*.asc)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Identity saved</source>
-        <translation>Személyazonosság elmentve</translation>
+        <translation type="unfinished">Személyazonosság elmentve</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -5181,7 +5181,7 @@ It is encrypted
 
 You can now copy it to another computer
 and use the import button to load it</source>
-        <translation>Az személyazonosságod sikeresen el lett mentve
+        <translation type="unfinished">Az személyazonosságod sikeresen el lett mentve
 Titkosítva van
 
 Most átmásolhatod egy másik számítógépre,
@@ -5190,22 +5190,22 @@ Most átmásolhatod egy másik számítógépre,
     <message>
         <location line="+2"/>
         <source>Identity not saved</source>
-        <translation>Az személyazonosság nincs elmentve</translation>
+        <translation type="unfinished">Az személyazonosság nincs elmentve</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your identity was not saved. An error occurred.</source>
-        <translation>Az személyazonosságod nem lett elmentve. Hiba történt.</translation>
+        <translation type="unfinished">Az személyazonosságod nem lett elmentve. Hiba történt.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>RetroShare version:</source>
-        <translation>RetroShare verzió:</translation>
+        <translation type="unfinished">RetroShare verzió:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>libretroshare version:</source>
-        <translation>libretroshare verzió:</translation>
+        <translation type="unfinished">libretroshare verzió:</translation>
     </message>
     <message>
         <location line="+74"/>
@@ -5262,47 +5262,47 @@ Most átmásolhatod egy másik számítógépre,
     <message>
         <location line="+38"/>
         <source>PGP Id:</source>
-        <translation>PGP azonosító:</translation>
+        <translation type="unfinished">PGP azonosító:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Use this button to export your profile key. You can then import it in a different computer and make a new node with the same profile. Doing so, existing friends that you also add to the new node will automatically recognise that new node as friend.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel a gombbal exportálhatod a profilkulcsodat. Ezután importálhatod egy másik számítógépen, és létrehozhatsz egy új csomópontot ugyanazzal a profillal. Így a meglévő barátaid, akiket az új csomóponthoz is hozzáadsz, automatikusan barátként ismerik fel az új csomópontot.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel a gombbal exportálhatod a profilkulcsodat. Ezután importálhatod egy másik számítógépen, és létrehozhatsz egy új csomópontot ugyanazzal a profillal. Így a meglévő barátaid, akiket az új csomóponthoz is hozzáadsz, automatikusan barátként ismerik fel az új csomópontot.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Export profile</source>
-        <translation>Profil exportálása</translation>
+        <translation type="unfinished">Profil exportálása</translation>
     </message>
     <message>
         <location line="+221"/>
         <source>Export Friendslist:</source>
-        <translation>Baráti lista exportálása:</translation>
+        <translation type="unfinished">Baráti lista exportálása:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Export friends list</source>
-        <translation>Baráti lista exportálása</translation>
+        <translation type="unfinished">Baráti lista exportálása</translation>
     </message>
     <message>
         <location line="+82"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The short format only contains the profile fingerprint, and authentication is based on the node ID (ID of the SSL key). If you choose the old (long) format, the certificate includes the full profile public key. There is no fundamental difference between making friends with either method, because the public profile keys will be exchanged and checked w.r.t. the fingerprint after connection.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A rövid formátum csak a profil ujjlenyomatát tartalmazza, a hitelesítés pedig a csomópont-azonosítón (az SSL-kulcs azonosítóján) alapul. Ha a régi (hosszú) formátumot választod, a tanúsítvány a teljes nyilvános profilkulcsot tartalmazza. A két módszer között nincs alapvető különbség a barátkozás szempontjából, mert a nyilvános profilkulcsok a kapcsolódás után kicserélődnek és az ujjlenyomat alapján ellenőrzésre kerülnek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A rövid formátum csak a profil ujjlenyomatát tartalmazza, a hitelesítés pedig a csomópont-azonosítón (az SSL-kulcs azonosítóján) alapul. Ha a régi (hosszú) formátumot választod, a tanúsítvány a teljes nyilvános profilkulcsot tartalmazza. A két módszer között nincs alapvető különbség a barátkozás szempontjából, mert a nyilvános profilkulcsok a kapcsolódás után kicserélődnek és az ujjlenyomat alapján ellenőrzésre kerülnek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Short format</source>
-        <translation>Rövid formátum</translation>
+        <translation type="unfinished">Rövid formátum</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;IP history is the list of IP you used accross time. Including this might help your friends reach you. This is optional for privacy reasons.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az IP-előzmények az idők során használt IP-címeid listája. Ennek belefoglalása segíthet a barátaidnak elérni téged. Adatvédelmi okokból opcionális.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az IP-előzmények az idők során használt IP-címeid listája. Ennek belefoglalása segíthet a barátaidnak elérni téged. Adatvédelmi okokból opcionális.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Include IP history</source>
-        <translation>IP-előzmények belefoglalása</translation>
+        <translation type="unfinished">IP-előzmények belefoglalása</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -5312,7 +5312,7 @@ Most átmásolhatod egy másik számítógépre,
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Saves your profile key pair into a file. This allows you to create a new node for the same profile, by importing this key pair on a different computer. Friends who already accept connections from you will automatically accept connections from that new node after you add them yourself. Your key is exported encrypted and you will need your login password to create a new profile.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elmenti a profilod kulcspárját egy fájlba. Így ugyanahhoz a profilhoz új csomópontot hozhatsz létre, ha egy másik számítógépen importálod ezt a kulcspárt. Azok a barátok, akik már elfogadják a kapcsolataidat, automatikusan elfogadják majd az új csomópont kapcsolatait is, miután hozzáadtad őket. A kulcs titkosítva kerül exportálásra, és új profil létrehozásához szükséged lesz a bejelentkezési jelszavadra.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Elmenti a profilod kulcspárját egy fájlba. Így ugyanahhoz a profilhoz új csomópontot hozhatsz létre, ha egy másik számítógépen importálod ezt a kulcspárt. Azok a barátok, akik már elfogadják a kapcsolataidat, automatikusan elfogadják majd az új csomópont kapcsolatait is, miután hozzáadtad őket. A kulcs titkosítva kerül exportálásra, és új profil létrehozásához szükséged lesz a bejelentkezési jelszavadra.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5343,7 +5343,7 @@ Most átmásolhatod egy másik számítógépre,
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;Retroshare uses Bittorrent&apos;s DHT as a proxy for connexions. It does not &quot;store&quot; your IP in the DHT. 				                        Instead the DHT is used by your trusted nodes to reach you while processing standard DHT requests. 												The status bullet will turn green as soon as Retroshare gets a DHT response from one of your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A Retroshare a Bittorrent DHT-t használja proxyként a kapcsolatokhoz. Nem &quot;tárolja&quot; az IP-címedet a DHT-ban. 				                        Ehelyett a DHT-t a megbízható csomópontjaid használják arra, hogy elérjenek téged a szabványos DHT-kérések feldolgozása közben. 												Az állapotjelző zöldre vált, amint a Retroshare DHT-választ kap valamelyik megbízható csomópontodtól.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A Retroshare a Bittorrent DHT-t használja proxyként a kapcsolatokhoz. Nem &quot;tárolja&quot; az IP-címedet a DHT-ban. 				                        Ehelyett a DHT-t a megbízható csomópontjaid használják arra, hogy elérjenek téged a szabványos DHT-kérések feldolgozása közben. 												Az állapotjelző zöldre vált, amint a Retroshare DHT-választ kap valamelyik megbízható csomópontodtól.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
@@ -5649,7 +5649,7 @@ Most átmásolhatod egy másik számítógépre,
     <message>
         <location line="+3"/>
         <source>Restarting</source>
-        <translation>Újraindítás</translation>
+        <translation type="unfinished">Újraindítás</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6056,7 +6056,7 @@ Most átmásolhatod egy másik számítógépre,
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Friends&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-size:8pt; font-weight:400; font-style:normal; text-decoration:none;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:9pt; font-weight:600;&quot;&gt;Barátok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -6064,72 +6064,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+31"/>
         <source>#</source>
-        <translation>#</translation>
+        <translation type="unfinished">#</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person</source>
-        <translation>Személy</translation>
+        <translation type="unfinished">Személy</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auto Connect</source>
-        <translation>Automatikus csatlakozás</translation>
+        <translation type="unfinished">Automatikus csatlakozás</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Trust Level</source>
-        <translation>Bizalmi szint</translation>
+        <translation type="unfinished">Bizalmi szint</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Peer Address</source>
-        <translation>Partner címe</translation>
+        <translation type="unfinished">Partner címe</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Contact</source>
-        <translation>Utolsó kapcsolat</translation>
+        <translation type="unfinished">Utolsó kapcsolat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Organization</source>
-        <translation>Szervezet</translation>
+        <translation type="unfinished">Szervezet</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Location</source>
-        <translation>Hely</translation>
+        <translation type="unfinished">Hely</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Country</source>
-        <translation>Ország</translation>
+        <translation type="unfinished">Ország</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Person Id</source>
-        <translation>Személyazonosító</translation>
+        <translation type="unfinished">Személyazonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Auth Code</source>
-        <translation>Hitelesítő kód</translation>
+        <translation type="unfinished">Hitelesítő kód</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ExampleDialog.cpp" line="+95"/>
         <source>Vote Up</source>
-        <translation>Szavazás mellette</translation>
+        <translation type="unfinished">Szavazás mellette</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Vote Down</source>
-        <translation>Szavazás ellene</translation>
+        <translation type="unfinished">Szavazás ellene</translation>
     </message>
 </context>
 <context>
@@ -6150,7 +6150,7 @@ p, li { white-space: pre-wrap; }
         <location line="+20"/>
         <location line="+70"/>
         <source>yyyy-MM-dd</source>
-        <translation>yyyy.MM.dd</translation>
+        <translation type="unfinished">yyyy.MM.dd</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -6189,7 +6189,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/TurtleRouterDialog.cpp" line="+71"/>
         <source>N/A</source>
-        <translation>N/A</translation>
+        <translation type="unfinished">N/A</translation>
     </message>
 </context>
 <context>
@@ -6422,12 +6422,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation>APK </translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation>DLL </translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6475,7 +6475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Feltöltve</translation>
+        <translation type="unfinished">Feltöltve</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -6493,151 +6493,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/unfinished/LibraryDialog.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Manage the physical folders in your library.</source>
-        <translation>A könyvtárad fizikai mappáinak kezelése.</translation>
+        <translation type="unfinished">A könyvtárad fizikai mappáinak kezelése.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Share Files</source>
-        <translation>Fájlok megosztása</translation>
+        <translation type="unfinished">Fájlok megosztása</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Shares</source>
-        <translation>Megosztások</translation>
+        <translation type="unfinished">Megosztások</translation>
     </message>
     <message>
         <location line="+50"/>
         <location line="+24"/>
         <source>Organiser</source>
-        <translation>Rendező</translation>
+        <translation type="unfinished">Rendező</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>All Files</source>
-        <translation>Minden fájl</translation>
+        <translation type="unfinished">Minden fájl</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Favorites</source>
-        <translation>Kedvencek</translation>
+        <translation type="unfinished">Kedvencek</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Ghost Files</source>
-        <translation>Szellemfájlok</translation>
+        <translation type="unfinished">Szellemfájlok</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Applications</source>
-        <translation>Alkalmazásaim</translation>
+        <translation type="unfinished">Alkalmazásaim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Applications</source>
-        <translation>Minden alkalmazás</translation>
+        <translation type="unfinished">Minden alkalmazás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My eBooks</source>
-        <translation>E-könyveim</translation>
+        <translation type="unfinished">E-könyveim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All eBooks</source>
-        <translation>Minden e-könyv</translation>
+        <translation type="unfinished">Minden e-könyv</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Documents</source>
-        <translation>Dokumentumaim</translation>
+        <translation type="unfinished">Dokumentumaim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Documents</source>
-        <translation>Minden dokumentum</translation>
+        <translation type="unfinished">Minden dokumentum</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Images</source>
-        <translation>Képeim</translation>
+        <translation type="unfinished">Képeim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Images</source>
-        <translation>Minden kép</translation>
+        <translation type="unfinished">Minden kép</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Music</source>
-        <translation>Zenéim</translation>
+        <translation type="unfinished">Zenéim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Music</source>
-        <translation>Minden zene</translation>
+        <translation type="unfinished">Minden zene</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Album</source>
-        <translation>Album szerint</translation>
+        <translation type="unfinished">Album szerint</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Artist</source>
-        <translation>Előadó szerint</translation>
+        <translation type="unfinished">Előadó szerint</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>By Genre</source>
-        <translation>Műfaj szerint</translation>
+        <translation type="unfinished">Műfaj szerint</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>My Video</source>
-        <translation>Videóim</translation>
+        <translation type="unfinished">Videóim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>All Video</source>
-        <translation>Minden videó</translation>
+        <translation type="unfinished">Minden videó</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Films</source>
-        <translation>Filmek</translation>
+        <translation type="unfinished">Filmek</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Music Videos</source>
-        <translation>Zenei videók</translation>
+        <translation type="unfinished">Zenei videók</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>TV Shows</source>
-        <translation>Tévéműsorok</translation>
+        <translation type="unfinished">Tévéműsorok</translation>
     </message>
     <message>
         <location line="+78"/>
         <location line="+344"/>
         <source>Search</source>
-        <translation>Keresés</translation>
+        <translation type="unfinished">Keresés</translation>
     </message>
     <message>
         <location line="-294"/>
         <location line="+147"/>
         <source>Tile View</source>
-        <translation>Csempe nézet</translation>
+        <translation type="unfinished">Csempe nézet</translation>
     </message>
     <message>
         <location line="-124"/>
         <location line="+144"/>
         <source>Show Details</source>
-        <translation>Részletek megjelenítése</translation>
+        <translation type="unfinished">Részletek megjelenítése</translation>
     </message>
     <message>
         <location line="-118"/>
@@ -6646,7 +6646,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Actions/Graphics/Actions/OpenDownloadFolder.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring My Shared Folders&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6659,7 +6659,7 @@ p, li { white-space: pre-wrap; }
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;img src=&quot;:/Icons/Resource/Folder Libary_32.png&quot; /&gt;&lt;span style=&quot; font-size:8pt;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-size:10pt; font-weight:600;&quot;&gt;Exploring With The Organiser&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -6668,12 +6668,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+105"/>
         <source>Create Album</source>
-        <translation>Album létrehozása</translation>
+        <translation type="unfinished">Album létrehozása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete Album</source>
-        <translation>Album törlése</translation>
+        <translation type="unfinished">Album törlése</translation>
     </message>
 </context>
 <context>
@@ -6701,7 +6701,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-24"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option is costly and it&apos;s in the dev&apos;s plans to improve it. In the mean time it&apos;s disabled by default. If you enable it and long forum posts take a while to display, then disable it again. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás erőforrás-igényes, és a fejlesztők tervezik a javítását. Addig alapértelmezetten ki van kapcsolva. Ha bekapcsolod, és a hosszú fórumbejegyzések lassan jelennek meg, kapcsold ki újra. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás erőforrás-igényes, és a fejlesztők tervezik a javítását. Addig alapértelmezetten ki van kapcsolva. Ha bekapcsolod, és a hosszú fórumbejegyzések lassan jelennek meg, kapcsold ki újra. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -6711,12 +6711,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+30"/>
         <source>Minimum font size</source>
-        <translation>Legkisebb betűméret</translation>
+        <translation type="unfinished">Legkisebb betűméret</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Minimum text contrast</source>
-        <translation>Legkisebb szövegkontraszt</translation>
+        <translation type="unfinished">Legkisebb szövegkontraszt</translation>
     </message>
     <message>
         <location line="+25"/>
@@ -6739,7 +6739,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendList.ui" line="+84"/>
         <source>Friends</source>
-        <translation>Barátok</translation>
+        <translation type="unfinished">Barátok</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -7140,116 +7140,116 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location filename="../gui/FriendServerControl.ui" line="+19"/>
         <source>Server onion address:</source>
-        <translation>Kiszolgáló onion címe:</translation>
+        <translation type="unfinished">Kiszolgáló onion címe:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enter here the onion address of the Friend Server that was given to you. The address will be automatically checked after you enter it and a green bullet will appear if the server is online.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg itt a kapott Barátkiszolgáló onion címét. A cím a megadása után automatikusan ellenőrzésre kerül, és zöld jelzés jelenik meg, ha a kiszolgáló elérhető.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg itt a kapott Barátkiszolgáló onion címét. A cím a megadása után automatikusan ellenőrzésre kerül, és zöld jelzés jelenik meg, ha a kiszolgáló elérhető.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Onion address of the friend server</source>
-        <translation>A barátkiszolgáló onion címe</translation>
+        <translation type="unfinished">A barátkiszolgáló onion címe</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Communication port of the server. You usually get a server address as somestring.onion:port. The port is the number right after &amp;quot;:&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kiszolgáló kommunikációs portja. A kiszolgáló címét általában valami.onion:port formában kapod meg. A port a &amp;quot;:&amp;quot; után következő szám.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kiszolgáló kommunikációs portja. A kiszolgáló címét általában valami.onion:port formában kapod meg. A port a &amp;quot;:&amp;quot; után következő szám.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Retroshare passphrase:</source>
-        <translation>Retroshare jelmondat:</translation>
+        <translation type="unfinished">Retroshare jelmondat:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your Retroshare login passphrase is needed to ensure the security of data exchange with the friend server.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare bejelentkezési jelmondatodra a barátkiszolgálóval folytatott adatcsere biztonsága miatt van szükség.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare bejelentkezési jelmondatodra a barátkiszolgálóval folytatott adatcsere biztonsága miatt van szükség.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Your retroshare passphrase</source>
-        <translation>A retroshare jelmondatod</translation>
+        <translation type="unfinished">A retroshare jelmondatod</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>On/Off</source>
-        <translation>Be/Ki</translation>
+        <translation type="unfinished">Be/Ki</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation>Kérendő barátok: </translation>
+        <translation type="unfinished">Kérendő barátok: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Auto accept received certificates as friends</source>
-        <translation>Kapott tanúsítványok automatikus elfogadása barátként</translation>
+        <translation type="unfinished">Kapott tanúsítványok automatikus elfogadása barátként</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Auto-accept</source>
-        <translation>Automatikus elfogadás</translation>
+        <translation type="unfinished">Automatikus elfogadás</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>Csomópont-azonosító</translation>
+        <translation type="unfinished">Csomópont-azonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Address</source>
-        <translation>Cím</translation>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Barátkiszolgáló&lt;/h1&gt;                                                     &lt;p&gt;Ezen a beállítópanelen megadhatod egy                                                               barátkiszolgáló onion címét. A Retroshare névtelenül, Toron keresztül kommunikál a kiszolgálóval,                                                           és arra használja, hogy meghatározott számú barátot szerezzen.&lt;/p&gt;                                                                               &lt;p&gt;A barátkiszolgáló addig ajánl új barátokat, amíg ezt a számot el nem éri;                                                  különösen ha saját barátokat adsz hozzá kézzel, a barátkiszolgáló feleslegessé válhat,                                             és a kikapcsolásával sávszélességet takaríthatsz meg. Kikapcsoláskor a meglévő barátaid megmaradnak.&lt;/p&gt;                                                                                      &lt;p&gt;A barátkiszolgáló csak a partnerazonosítódat és a nyilvános profilkulcsodat ismeri. Az IP-címedet nem ismeri.&lt;/p&gt;                            </translation>
+        <translation type="unfinished">                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Barátkiszolgáló&lt;/h1&gt;                                                     &lt;p&gt;Ezen a beállítópanelen megadhatod egy                                                               barátkiszolgáló onion címét. A Retroshare névtelenül, Toron keresztül kommunikál a kiszolgálóval,                                                           és arra használja, hogy meghatározott számú barátot szerezzen.&lt;/p&gt;                                                                               &lt;p&gt;A barátkiszolgáló addig ajánl új barátokat, amíg ezt a számot el nem éri;                                                  különösen ha saját barátokat adsz hozzá kézzel, a barátkiszolgáló feleslegessé válhat,                                             és a kikapcsolásával sávszélességet takaríthatsz meg. Kikapcsoláskor a meglévő barátaid megmaradnak.&lt;/p&gt;                                                                                      &lt;p&gt;A barátkiszolgáló csak a partnerazonosítódat és a nyilvános profilkulcsodat ismeri. Az IP-címedet nem ismeri.&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Make friend</source>
-        <translation>Barátság kezdeményezése</translation>
+        <translation type="unfinished">Barátság kezdeményezése</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Missing profile passphrase.</source>
-        <translation>Hiányzik a profil jelmondata.</translation>
+        <translation type="unfinished">Hiányzik a profil jelmondata.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation>Hiányzik a profilod jelmondata. Add meg az alábbi mezőben, mielőtt bekapcsolod a barátkiszolgálót.</translation>
+        <translation type="unfinished">Hiányzik a profilod jelmondata. Add meg az alábbi mezőben, mielőtt bekapcsolod a barátkiszolgálót.</translation>
     </message>
     <message>
         <location line="+50"/>
         <source>Trying to contact friend server
 This may take up to 1 min.</source>
-        <translation>Kapcsolódás a barátkiszolgálóhoz
+        <translation type="unfinished">Kapcsolódás a barátkiszolgálóhoz
 Ez akár 1 percig is eltarthat.</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Friend server is currently reachable.</source>
-        <translation>A barátkiszolgáló jelenleg elérhető.</translation>
+        <translation type="unfinished">A barátkiszolgáló jelenleg elérhető.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation>A proxy nincs bekapcsolva vagy hibás.
+        <translation type="unfinished">A proxy nincs bekapcsolva vagy hibás.
 Minden szolgáltatás rendben fut?
 Ellenőrizd a portokat is!</translation>
     </message>
@@ -7364,7 +7364,7 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location filename="../gui/FriendsDialog.cpp" line="+60"/>
         <source>Friend Server</source>
-        <translation>Barátkiszolgáló</translation>
+        <translation type="unfinished">Barátkiszolgáló</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -7374,7 +7374,7 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location line="+33"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Network&lt;/h1&gt;&lt;p&gt;The Network tab shows your friend Retroshare nodes: the neighbor Retroshare nodes that are connected to you.&lt;/p&gt;&lt;p&gt;You can group nodes together to allow a finer level of information access, for instance to only allow   some nodes to see some of your files.&lt;/p&gt;&lt;p&gt;On the right, you will find 3 useful tabs:   &lt;ul&gt;    &lt;li&gt;Broadcast sends messages to all connected nodes at once&lt;/li&gt;    &lt;li&gt;Local network graph shows the network around you, based on discovery information&lt;/li&gt;    &lt;li&gt;Keyring contains node keys you collected, mostly forwarded to you by your friend nodes&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Hálózat&lt;/h1&gt;&lt;p&gt;A Hálózat lap a baráti Retroshare csomópontjaidat mutatja: a hozzád kapcsolódó szomszédos Retroshare csomópontokat.&lt;/p&gt;&lt;p&gt;A csomópontokat csoportokba rendezheted, így finomabban szabályozhatod az információkhoz való hozzáférést, például csak   néhány csomópontnak engedheted meg, hogy lássák egyes fájljaidat.&lt;/p&gt;&lt;p&gt;Jobb oldalt 3 hasznos lapot találsz:   &lt;ul&gt;    &lt;li&gt;Az Üzenőfal egyszerre küld üzenetet az összes kapcsolódó csomópontnak&lt;/li&gt;    &lt;li&gt;A Helyi hálózati gráf a felfedezési információk alapján mutatja a körülötted lévő hálózatot&lt;/li&gt;    &lt;li&gt;A Kulcstartó az összegyűjtött csomópontkulcsokat tartalmazza, amelyeket főként a baráti csomópontjaid továbbítottak neked&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Hálózat&lt;/h1&gt;&lt;p&gt;A Hálózat lap a baráti Retroshare csomópontjaidat mutatja: a hozzád kapcsolódó szomszédos Retroshare csomópontokat.&lt;/p&gt;&lt;p&gt;A csomópontokat csoportokba rendezheted, így finomabban szabályozhatod az információkhoz való hozzáférést, például csak   néhány csomópontnak engedheted meg, hogy lássák egyes fájljaidat.&lt;/p&gt;&lt;p&gt;Jobb oldalt 3 hasznos lapot találsz:   &lt;ul&gt;    &lt;li&gt;Az Üzenőfal egyszerre küld üzenetet az összes kapcsolódó csomópontnak&lt;/li&gt;    &lt;li&gt;A Helyi hálózati gráf a felfedezési információk alapján mutatja a körülötted lévő hálózatot&lt;/li&gt;    &lt;li&gt;A Kulcstartó az összegyűjtött csomópontkulcsokat tartalmazza, amelyeket főként a baráti csomópontjaid továbbítottak neked&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+131"/>
@@ -7387,7 +7387,7 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location filename="../gui/unfinished/GamesDialog.ui" line="+13"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -7395,7 +7395,7 @@ Ellenőrizd a portokat is!</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Games Launcher&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Játékindító&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -7403,151 +7403,151 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Game:</source>
-        <translation>Játék:</translation>
+        <translation type="unfinished">Játék:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>GameType: 0. Want to Add your Game here?</source>
-        <translation>Játéktípus: 0. Szeretnéd ide felvenni a játékodat?</translation>
+        <translation type="unfinished">Játéktípus: 0. Szeretnéd ide felvenni a játékodat?</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 1. Get In Touch with the developers</source>
-        <translation>Játéktípus: 1. Lépj kapcsolatba a fejlesztőkkel</translation>
+        <translation type="unfinished">Játéktípus: 1. Lépj kapcsolatba a fejlesztőkkel</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameType: 2.</source>
-        <translation>Játéktípus: 2.</translation>
+        <translation type="unfinished">Játéktípus: 2.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Title / Comment</source>
-        <translation>Cím / megjegyzés</translation>
+        <translation type="unfinished">Cím / megjegyzés</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Create New Game</source>
-        <translation>Új játék létrehozása</translation>
+        <translation type="unfinished">Új játék létrehozása</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invite All Friends</source>
-        <translation>Minden barát meghívása</translation>
+        <translation type="unfinished">Minden barát meghívása</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Game Type</source>
-        <translation>Játéktípus</translation>
+        <translation type="unfinished">Játéktípus</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Server</source>
-        <translation>Kiszolgáló</translation>
+        <translation type="unfinished">Kiszolgáló</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Comment</source>
-        <translation>Hozzászólás</translation>
+        <translation type="unfinished">Hozzászólás</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>GameID</source>
-        <translation>Játékazonosító</translation>
+        <translation type="unfinished">Játékazonosító</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Player</source>
-        <translation>Játékos</translation>
+        <translation type="unfinished">Játékos</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+42"/>
         <source>Invite</source>
-        <translation>Meghívás</translation>
+        <translation type="unfinished">Meghívás</translation>
     </message>
     <message>
         <location line="-37"/>
         <source>Interested</source>
-        <translation>Érdeklődik</translation>
+        <translation type="unfinished">Érdeklődik</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Accept</source>
-        <translation>Elfogadás</translation>
+        <translation type="unfinished">Elfogadás</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Delete</source>
-        <translation>Törlés</translation>
+        <translation type="unfinished">Törlés</translation>
     </message>
     <message>
         <location line="+32"/>
         <location line="+16"/>
         <source>Move Player</source>
-        <translation>Játékos áthelyezése</translation>
+        <translation type="unfinished">Játékos áthelyezése</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Play Game</source>
-        <translation>Játék indítása</translation>
+        <translation type="unfinished">Játék indítása</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/GamesDialog.cpp" line="+329"/>
         <source>Cancel Game</source>
-        <translation>Játék visszavonása</translation>
+        <translation type="unfinished">Játék visszavonása</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Add to Invite List</source>
-        <translation>Hozzáadás a meghívottak listájához</translation>
+        <translation type="unfinished">Hozzáadás a meghívottak listájához</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove from Invite List</source>
-        <translation>Eltávolítás a meghívottak listájáról</translation>
+        <translation type="unfinished">Eltávolítás a meghívottak listájáról</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+15"/>
         <source>Interested in Playing</source>
-        <translation>Szeretne játszani</translation>
+        <translation type="unfinished">Szeretne játszani</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>Not Interested in Game</source>
-        <translation>Nem érdekli a játék</translation>
+        <translation type="unfinished">Nem érdekli a játék</translation>
     </message>
     <message>
         <location line="+15"/>
         <location line="+30"/>
         <source>Not Interested</source>
-        <translation>Nem érdekli</translation>
+        <translation type="unfinished">Nem érdekli</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Confirm Peer in Game</source>
-        <translation>Partner megerősítése a játékban</translation>
+        <translation type="unfinished">Partner megerősítése a játékban</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Peer from Game</source>
-        <translation>Partner eltávolítása a játékból</translation>
+        <translation type="unfinished">Partner eltávolítása a játékból</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Interested in Game</source>
-        <translation>Érdekli a játék</translation>
+        <translation type="unfinished">Érdekli a játék</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Quit Game</source>
-        <translation>Kilépés a játékból</translation>
+        <translation type="unfinished">Kilépés a játékból</translation>
     </message>
 </context>
 <context>
@@ -7565,12 +7565,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+163"/>
         <source>SAMv3 support is not available</source>
-        <translation>A SAMv3 támogatás nem érhető el</translation>
+        <translation type="unfinished">A SAMv3 támogatás nem érhető el</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>I2P instance address with SAMv3 enabled</source>
-        <translation>SAMv3-at engedélyező I2P példány címe</translation>
+        <translation type="unfinished">SAMv3-at engedélyező I2P példány címe</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -7617,12 +7617,12 @@ p, li { white-space: pre-wrap; }
         <location line="+57"/>
         <location line="+196"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Put a strong password here. This password protects your private node key!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Adj meg itt egy erős jelszót. Ez a jelszó védi a csomópontod privát kulcsát!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Adj meg itt egy erős jelszót. Ez a jelszó védi a csomópontod privát kulcsát!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-174"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please move your mouse around in order to collect as much randomness as possible. A minimum of 20% is needed to create your node keys.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mozgasd körbe az egeret, hogy minél több véletlenszerűség gyűljön össze. A csomópontkulcsok létrehozásához legalább 20% szükséges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Mozgasd körbe az egeret, hogy minél több véletlenszerűség gyűljön össze. A csomópontkulcsok létrehozásához legalább 20% szükséges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-154"/>
@@ -7632,7 +7632,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+196"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Your node name designates the Retroshare instance that&lt;/p&gt;&lt;p&gt;will run on this computer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A csomópont neve azt a Retroshare példányt jelöli, amely&lt;/p&gt;&lt;p&gt;ezen a számítógépen fog futni.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A csomópont neve azt a Retroshare példányt jelöli, amely&lt;/p&gt;&lt;p&gt;ezen a számítógépen fog futni.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-501"/>
@@ -7642,27 +7642,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-210"/>
         <source>Node type:</source>
-        <translation>Csomópont típusa:</translation>
+        <translation type="unfinished">Csomópont típusa:</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Hidden node (over Tor)</source>
-        <translation>Rejtett csomópont (Toron keresztül)</translation>
+        <translation type="unfinished">Rejtett csomópont (Toron keresztül)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hidden node (Tor/I2P - Manually configured)</source>
-        <translation>Rejtett csomópont (Tor/I2P - kézzel beállítva)</translation>
+        <translation type="unfinished">Rejtett csomópont (Tor/I2P - kézzel beállítva)</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>advanced options</source>
-        <translation>speciális beállítások</translation>
+        <translation type="unfinished">speciális beállítások</translation>
     </message>
     <message>
         <location line="+221"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The profile name identifies you over the network.&lt;/p&gt;&lt;p&gt;It is used by your friends to accept connections from you.&lt;/p&gt;&lt;p&gt;You can create multiple Retroshare nodes with the&lt;/p&gt;&lt;p&gt;same profile on different computers.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A profilnév azonosít téged a hálózaton.&lt;/p&gt;&lt;p&gt;A barátaid ez alapján fogadják el a kapcsolataidat.&lt;/p&gt;&lt;p&gt;Több Retroshare csomópontot is létrehozhatsz&lt;/p&gt;&lt;p&gt;ugyanazzal a profillal különböző számítógépeken.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A profilnév azonosít téged a hálózaton.&lt;/p&gt;&lt;p&gt;A barátaid ez alapján fogadják el a kapcsolataidat.&lt;/p&gt;&lt;p&gt;Több Retroshare csomópontot is létrehozhatsz&lt;/p&gt;&lt;p&gt;ugyanazzal a profillal különböző számítógépeken.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -7672,22 +7672,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Use existing profile...</source>
-        <translation>Meglévő profil használata...</translation>
+        <translation type="unfinished">Meglévő profil használata...</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This should be a Tor Onion address of the form: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;or an I2P address in the form: [52 characters].b32.i2p &lt;/p&gt;&lt;p&gt;In order to get one, you must configure either Tor or I2P to create a new hidden service / server tunnel. &lt;/p&gt;&lt;p&gt;You can also leave this blank now, but your node will only work if you correctly set the Tor/I2P service address in Options-&amp;gt;Network-&amp;gt;Hidden Service configuration panel.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez egy Tor Onion cím kell legyen a következő formában: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;vagy egy I2P cím ebben a formában: [52 karakter].b32.i2p &lt;/p&gt;&lt;p&gt;Ahhoz, hogy ilyet kapj, a Tort vagy az I2P-t be kell állítanod egy új rejtett szolgáltatás / kiszolgálóalagút létrehozására. &lt;/p&gt;&lt;p&gt;Most üresen is hagyhatod, de a csomópontod csak akkor fog működni, ha helyesen beállítod a Tor/I2P szolgáltatás címét a Beállítások-&amp;gt;Hálózat-&amp;gt;Rejtett szolgáltatás panelen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez egy Tor Onion cím kell legyen a következő formában: xa76giaf6ifda7ri63i263.onion &lt;br/&gt;vagy egy I2P cím ebben a formában: [52 karakter].b32.i2p &lt;/p&gt;&lt;p&gt;Ahhoz, hogy ilyet kapj, a Tort vagy az I2P-t be kell állítanod egy új rejtett szolgáltatás / kiszolgálóalagút létrehozására. &lt;/p&gt;&lt;p&gt;Most üresen is hagyhatod, de a csomópontod csak akkor fog működni, ha helyesen beállítod a Tor/I2P szolgáltatás címét a Beállítások-&amp;gt;Hálózat-&amp;gt;Rejtett szolgáltatás panelen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Use I2P</source>
-        <translation>I2P használata</translation>
+        <translation type="unfinished">I2P használata</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Identities are used when you write in chat rooms, forums and channel comments. &lt;/p&gt;&lt;p&gt;They also receive/send email over the Retroshare network. You can create&lt;/p&gt;&lt;p&gt;a signed identity now, or do it later on when you get to need it.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az személyazonosságokat akkor használod, amikor társalgószobákban, fórumokban és csatornák hozzászólásaiban írsz. &lt;/p&gt;&lt;p&gt;Ezekkel küldhetsz/fogadhatsz e-mailt is a Retroshare hálózaton. Létrehozhatsz&lt;/p&gt;&lt;p&gt;most egy aláírt személyazonosságot, vagy később is megteheted, amikor szükséged lesz rá.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az személyazonosságokat akkor használod, amikor társalgószobákban, fórumokban és csatornák hozzászólásaiban írsz. &lt;/p&gt;&lt;p&gt;Ezekkel küldhetsz/fogadhatsz e-mailt is a Retroshare hálózaton. Létrehozhatsz&lt;/p&gt;&lt;p&gt;most egy aláírt személyazonosságot, vagy később is megteheted, amikor szükséged lesz rá.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -7708,12 +7708,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.ui" line="-394"/>
         <source>Your profile is associated with a PGP key pair. RetroShare currently ignores DSA keys.</source>
-        <translation>A profilod egy PGP kulcspárhoz van társítva. A RetroShare jelenleg figyelmen kívül hagyja a DSA kulcsokat.</translation>
+        <translation type="unfinished">A profilod egy PGP kulcspárhoz van társítva. A RetroShare jelenleg figyelmen kívül hagyja a DSA kulcsokat.</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your connection port.&lt;/p&gt;&lt;p&gt;Any value between 1024 and 65535 &lt;/p&gt;&lt;p&gt;should be ok. You can change it later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a kapcsolódási portod.&lt;/p&gt;&lt;p&gt;Bármely érték 1024 és 65535 között &lt;/p&gt;&lt;p&gt;megfelelő. Később módosíthatod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a kapcsolódási portod.&lt;/p&gt;&lt;p&gt;Bármely érték 1024 és 65535 között &lt;/p&gt;&lt;p&gt;megfelelő. Később módosíthatod.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="-81"/>
@@ -7797,37 +7797,37 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+107"/>
         <source>&lt;b&gt;Your IP is visible to trusted nodes only. You can also connect to hidden nodes if running Tor on your machine. Best choice for sharing with trusted friends.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Az IP-címed csak a megbízható csomópontok számára látható. Rejtett csomópontokhoz is kapcsolódhatsz, ha a gépeden fut a Tor. A legjobb választás megbízható barátokkal való megosztáshoz.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Az IP-címed csak a megbízható csomópontok számára látható. Rejtett csomópontokhoz is kapcsolódhatsz, ha a gépeden fut a Tor. A legjobb választás megbízható barátokkal való megosztáshoz.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Your IP is hidden. All traffic happens over the Tor network. Best choice if you cannot trust friend nodes with your own IP.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Az IP-címed rejtve marad. Minden forgalom a Tor hálózaton keresztül zajlik. A legjobb választás, ha nem bízhatod rá a saját IP-címedet a baráti csomópontokra.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Az IP-címed rejtve marad. Minden forgalom a Tor hálózaton keresztül zajlik. A legjobb választás, ha nem bízhatod rá a saját IP-címedet a baráti csomópontokra.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;b&gt;Hidden node for advanced users only. Allows to use other proxy solutions such as I2P.&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Rejtett csomópont csak haladó felhasználóknak. Lehetővé teszi más proxymegoldások, például az I2P használatát.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Rejtett csomópont csak haladó felhasználóknak. Lehetővé teszi más proxymegoldások, például az I2P használatát.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>&lt;html&gt;&lt;p&gt;Put a strong password here. This password will be required to start your Retroshare node and protects all your data.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Adj meg itt egy erős jelszót. Ez a jelszó szükséges a Retroshare csomópontod indításához, és védi az összes adatodat.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Adj meg itt egy erős jelszót. Ez a jelszó szükséges a Retroshare csomópontod indításához, és védi az összes adatodat.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;html&gt;&lt;p&gt;Please supply the existing password for the selected profile above.&lt;/p&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;Add meg a fent kiválasztott profil meglévő jelszavát.&lt;/p&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;p&gt;Add meg a fent kiválasztott profil meglévő jelszavát.&lt;/p&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;p&gt;Node creation is disabled until all fields correctly set.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A csomópont létrehozása le van tiltva, amíg minden mező helyesen ki nincs töltve.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A csomópont létrehozása le van tiltva, amíg minden mező helyesen ki nincs töltve.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;p&gt;Node creation is disabled until enough randomness is collected. Please mouve your mouse around until you reach at least 20%.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A csomópont létrehozása le van tiltva, amíg nem gyűlik össze elég véletlenszerűség. Mozgasd az egeret, amíg el nem éred legalább a 20%-ot.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A csomópont létrehozása le van tiltva, amíg nem gyűlik össze elég véletlenszerűség. Mozgasd az egeret, amíg el nem éred legalább a 20%-ot.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+87"/>
@@ -7842,7 +7842,7 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+10"/>
         <source>RetroShare profile files (*.asc);;All files (*)</source>
-        <translation>RetroShare profilfájlok (*.asc);;Minden fájl (*)</translation>
+        <translation type="unfinished">RetroShare profilfájlok (*.asc);;Minden fájl (*)</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -7877,12 +7877,12 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+11"/>
         <source>Tor is not available</source>
-        <translation>A Tor nem érhető el</translation>
+        <translation type="unfinished">A Tor nem érhető el</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>No Tor executable has been found on your system. You need to install Tor before creating a hidden identity.</source>
-        <translation>Nem található Tor futtatható fájl a rendszereden. Rejtett személyazonosság létrehozása előtt telepítened kell a Tort.</translation>
+        <translation type="unfinished">Nem található Tor futtatható fájl a rendszereden. Rejtett személyazonosság létrehozása előtt telepítened kell a Tort.</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -7963,27 +7963,27 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, this retroshare instance will accept calls by your operating system to open Retroshare collection files, and download links.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha be van jelölve, ez a RetroShare-példány fogadja az operációs rendszer kéréseit RetroShare-gyűjteményfájlok és letöltési hivatkozások megnyitására.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha be van jelölve, ez a RetroShare-példány fogadja az operációs rendszer kéréseit RetroShare-gyűjteményfájlok és letöltési hivatkozások megnyitására.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Accept operating systems calls</source>
-        <translation>Operációs rendszer kéréseinek fogadása</translation>
+        <translation type="unfinished">Operációs rendszer kéréseinek fogadása</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="-32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Install RetroShare with a package installer to get&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Telepítsd a RetroShare-t csomagtelepítővel, hogy létrejöjjön a&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Telepítsd a RetroShare-t csomagtelepítővel, hogy létrejöjjön a&lt;/p&gt;&lt;p&gt;/usr/share/applications/retroshare.desktop&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>!!!The RetroShare&apos;s desktop file is missing or wrong!!!</source>
-        <translation>!!!A RetroShare asztali fájlja hiányzik vagy hibás!!!</translation>
+        <translation type="unfinished">!!!A RetroShare asztali fájlja hiányzik vagy hibás!!!</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -7998,7 +7998,7 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+7"/>
         <source>Maximum time without keyboard or mouse activity before your status is set to &quot;Inactive&quot;. Set to 0 (Never) to disable this feature.</source>
-        <translation>A billentyűzet- és egértevékenység nélküli maximális idő, mielőtt az állapotod &quot;Inaktív&quot;-ra vált. 0 (Soha) értékkel kikapcsolhatod ezt a funkciót.</translation>
+        <translation type="unfinished">A billentyűzet- és egértevékenység nélküli maximális idő, mielőtt az állapotod &quot;Inaktív&quot;-ra vált. 0 (Soha) értékkel kikapcsolhatod ezt a funkciót.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8013,22 +8013,22 @@ Most már átmásolhatod egy másik számítógépre
     <message>
         <location line="+8"/>
         <source>You don&apos;t have sufficient rights. Run RetroShare as Admin to change this setting.</source>
-        <translation>Nincs elegendő jogosultságod. Futtasd a RetroShare-t rendszergazdaként a beállítás módosításához.</translation>
+        <translation type="unfinished">Nincs elegendő jogosultságod. Futtasd a RetroShare-t rendszergazdaként a beállítás módosításához.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>For security reasons the usage of auto-login is discouraged, you can enable it but you are on your own!</source>
-        <translation>Biztonsági okokból az automatikus bejelentkezés használata nem ajánlott; bekapcsolhatod, de saját felelősségedre!</translation>
+        <translation type="unfinished">Biztonsági okokból az automatikus bejelentkezés használata nem ajánlott; bekapcsolhatod, de saját felelősségedre!</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your RetroShare build has auto-login disabled.</source>
-        <translation>A RetroShare ezen buildjében az automatikus bejelentkezés le van tiltva.</translation>
+        <translation type="unfinished">A RetroShare ezen buildjében az automatikus bejelentkezés le van tiltva.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>No Qt-compatible system tray was found on this system.</source>
-        <translation>Nem található Qt-kompatibilis rendszertálca ezen a rendszeren.</translation>
+        <translation type="unfinished">Nem található Qt-kompatibilis rendszertálca ezen a rendszeren.</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8098,7 +8098,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Be sure to get their invitation back as well... &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;You can only connect with friends if you have both added each other.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8118,7 +8118,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;When your friends send you their invitations, click to open the Add Friends window.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Paste your Friends&apos; &amp;quot;ID Certificates&amp;quot; into the window and add them as friends.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8143,7 +8143,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If it remains Red, then you have a Nasty Firewall, that RetroShare struggles to connect through.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Look in the Further Help section for more advice about connecting.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8179,7 +8179,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;If none of this makes sense to you, don&apos;t worry about it Retroshare will still work.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8216,7 +8216,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;4) If you are still stuck. Email us.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt;&quot;&gt;Enjoy Retrosharing&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -8329,7 +8329,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>GroupBox</source>
-        <translation>GroupBox</translation>
+        <translation type="unfinished">GroupBox</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -8364,12 +8364,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Receive time</source>
-        <translation>Fogadási idő</translation>
+        <translation type="unfinished">Fogadási idő</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Küldési idő</translation>
+        <translation type="unfinished">Küldési idő</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -8389,7 +8389,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Branching factor</source>
-        <translation>Elágazási tényező</translation>
+        <translation type="unfinished">Elágazási tényező</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GlobalRouterStatistics.cpp" line="+136"/>
@@ -8484,72 +8484,72 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/GroupFlagsWidget.cpp" line="+121"/>
         <source>Directory content is visible to friend nodes (see list at right)</source>
-        <translation>A mappa tartalma látható a baráti csomópontok számára (lásd a jobb oldali listát)</translation>
+        <translation type="unfinished">A mappa tartalma látható a baráti csomópontok számára (lásd a jobb oldali listát)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Directory content is NOT visible to friend nodes</source>
-        <translation>A mappa tartalma NEM látható a baráti csomópontok számára</translation>
+        <translation type="unfinished">A mappa tartalma NEM látható a baráti csomópontok számára</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Directory can be searched anonymously</source>
-        <translation>A mappa névtelenül kereshető</translation>
+        <translation type="unfinished">A mappa névtelenül kereshető</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Directory cannot be searched anonymously</source>
-        <translation>A mappa névtelenül nem kereshető</translation>
+        <translation type="unfinished">A mappa névtelenül nem kereshető</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Files can be accessed using anonymous tunnels</source>
-        <translation>A fájlok névtelen alagutakon keresztül érhetők el</translation>
+        <translation type="unfinished">A fájlok névtelen alagutakon keresztül érhetők el</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Files can be accessed using anonymous &amp; end-to-end encrypted tunnels</source>
-        <translation>A fájlok névtelen és végponttól végpontig titkosított alagutakon keresztül érhetők el</translation>
+        <translation type="unfinished">A fájlok névtelen és végponttól végpontig titkosított alagutakon keresztül érhetők el</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Files cannot be downloaded anonymously</source>
-        <translation>A fájlok névtelenül nem tölthetők le</translation>
+        <translation type="unfinished">A fájlok névtelenül nem tölthetők le</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All friend nodes can see this directory</source>
-        <translation>Minden baráti csomópont látja ezt a mappát</translation>
+        <translation type="unfinished">Minden baráti csomópont látja ezt a mappát</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Only visible to friend nodes in groups: %1</source>
-        <translation>Csak a következő csoportokba tartozó baráti csomópontok látják: %1</translation>
+        <translation type="unfinished">Csak a következő csoportokba tartozó baráti csomópontok látják: %1</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Not visible to friend nodes</source>
-        <translation>Baráti csomópontok számára nem látható</translation>
+        <translation type="unfinished">Baráti csomópontok számára nem látható</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Files can be downloaded (but not searched) anonymously</source>
-        <translation>A fájlok névtelenül letölthetők (de nem kereshetők)</translation>
+        <translation type="unfinished">A fájlok névtelenül letölthetők (de nem kereshetők)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Files can be downloaded and searched anonymously</source>
-        <translation>A fájlok névtelenül letölthetők és kereshetők</translation>
+        <translation type="unfinished">A fájlok névtelenül letölthetők és kereshetők</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Files can be searched (but not downloaded) anonymously</source>
-        <translation>A fájlok névtelenül kereshetők (de nem tölthetők le)</translation>
+        <translation type="unfinished">A fájlok névtelenül kereshetők (de nem tölthetők le)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>No one can anonymously access/search these files.</source>
-        <translation>Senki sem érheti el/keresheti névtelenül ezeket a fájlokat.</translation>
+        <translation type="unfinished">Senki sem érheti el/keresheti névtelenül ezeket a fájlokat.</translation>
     </message>
 </context>
 <context>
@@ -8562,7 +8562,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+25"/>
         <source>Hide tabbar with one open tab</source>
-        <translation>Fülsáv elrejtése, ha csak egy fül van nyitva</translation>
+        <translation type="unfinished">Fülsáv elrejtése, ha csak egy fül van nyitva</translation>
     </message>
 </context>
 <context>
@@ -8570,7 +8570,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/People/GroupListView.cpp" line="+359"/>
         <source>Anonymous</source>
-        <translation>Névtelen</translation>
+        <translation type="unfinished">Névtelen</translation>
     </message>
 </context>
 <context>
@@ -8588,22 +8588,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Share channel publish permissions</source>
-        <translation>Csatorna közzétételi jogosultságainak megosztása</translation>
+        <translation type="unfinished">Csatorna közzétételi jogosultságainak megosztása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to publish in your channel, or send the publish permissions to another Retroshare instance of yours. Select the friends which you want to be allowed to publish in this channel. Note: it is currently not possible to revoke channel publish permissions.</source>
-        <translation>Engedélyezheted a barátaidnak, hogy közzétegyenek a csatornádon, vagy elküldheted a közzétételi jogosultságokat egy másik saját Retroshare példányodnak. Válaszd ki azokat a barátokat, akiknek engedélyezni szeretnéd a közzétételt ezen a csatornán. Megjegyzés: a csatorna közzétételi jogosultságai jelenleg nem vonhatók vissza.</translation>
+        <translation type="unfinished">Engedélyezheted a barátaidnak, hogy közzétegyenek a csatornádon, vagy elküldheted a közzétételi jogosultságokat egy másik saját Retroshare példányodnak. Válaszd ki azokat a barátokat, akiknek engedélyezni szeretnéd a közzétételt ezen a csatornán. Megjegyzés: a csatorna közzétételi jogosultságai jelenleg nem vonhatók vissza.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Share board admin permissions</source>
-        <translation>Tábla adminisztrátori jogosultságainak megosztása</translation>
+        <translation type="unfinished">Tábla adminisztrátori jogosultságainak megosztása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can allow your friends to edit the board. Select them in the list below. Note: it is not possible to revoke Board admin permissions.</source>
-        <translation>Engedélyezheted a barátaidnak a tábla szerkesztését. Válaszd ki őket az alábbi listában. Megjegyzés: a tábla adminisztrátori jogosultságai nem vonhatók vissza.</translation>
+        <translation type="unfinished">Engedélyezheted a barátaidnak a tábla szerkesztését. Válaszd ki őket az alábbi listában. Megjegyzés: a tábla adminisztrátori jogosultságai nem vonhatók vissza.</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -8613,12 +8613,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-29"/>
         <source>Share forum admin permissions</source>
-        <translation>Fórum adminisztrátori jogosultságainak megosztása</translation>
+        <translation type="unfinished">Fórum adminisztrátori jogosultságainak megosztása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can let your friends know about your forum by sharing it with them. Select the friends with which you want to share your forum.</source>
-        <translation>A fórumod megosztásával tudathatod a barátaiddal, hogy létezik. Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a fórumodat.</translation>
+        <translation type="unfinished">A fórumod megosztásával tudathatod a barátaiddal, hogy létezik. Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a fórumodat.</translation>
     </message>
 </context>
 <context>
@@ -8644,17 +8644,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-371"/>
         <source>Number of Unread message</source>
-        <translation>Olvasatlan üzenetek száma</translation>
+        <translation type="unfinished">Olvasatlan üzenetek száma</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Friend&apos;s Posts</source>
-        <translation>Barátok bejegyzései</translation>
+        <translation type="unfinished">Barátok bejegyzései</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Search Score</source>
-        <translation>Keresési pontszám</translation>
+        <translation type="unfinished">Keresési pontszám</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -8664,29 +8664,29 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Search entire network...</source>
-        <translation>Keresés a teljes hálózatban...</translation>
+        <translation type="unfinished">Keresés a teljes hálózatban...</translation>
     </message>
     <message>
         <location line="+311"/>
         <source>You are admin (modify names and description using Edit menu)</source>
-        <translation>Adminisztrátor vagy (a nevet és a leírást a Szerkesztés menüben módosíthatod)</translation>
+        <translation type="unfinished">Adminisztrátor vagy (a nevet és a leírást a Szerkesztés menüben módosíthatod)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You have been granted as publisher (you can post here!)</source>
-        <translation>Közzétételi jogot kaptál (itt bejegyzést írhatsz!)</translation>
+        <translation type="unfinished">Közzétételi jogot kaptál (itt bejegyzést írhatsz!)</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Id</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>This object has been created and stored 
 in a format that is no longer supported. Please &quot;edit&quot; it 
 and press &quot;Update&quot; to re-sign it in the new format.</source>
-        <translation>Ez az objektum olyan formátumban jött létre és lett tárolva, 
+        <translation type="unfinished">Ez az objektum olyan formátumban jött létre és lett tárolva, 
 amely már nem támogatott. &quot;Szerkeszd&quot; 
 és nyomd meg a &quot;Frissítés&quot; gombot, hogy az új formátumban újra aláírd.</translation>
     </message>
@@ -8701,12 +8701,12 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="-368"/>
         <location line="+7"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popularity</source>
-        <translation>Népszerűség</translation>
+        <translation type="unfinished">Népszerűség</translation>
     </message>
     <message>
         <location line="+322"/>
@@ -8717,7 +8717,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location filename="../gui/common/GroupTreeWidget.ui" line="+98"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Searches a single keyword into the reachable network.&lt;/p&gt;&lt;p&gt;Objects already provided by friend nodes are not reported.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Egyetlen kulcsszóra keres az elérhető hálózatban.&lt;/p&gt;&lt;p&gt;A baráti csomópontok által már szolgáltatott objektumok nem jelennek meg.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Egyetlen kulcsszóra keres az elérhető hálózatban.&lt;/p&gt;&lt;p&gt;A baráti csomópontok által már szolgáltatott objektumok nem jelennek meg.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/common/GroupTreeWidget.cpp" line="+4"/>
@@ -8849,7 +8849,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="-61"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Channels&lt;/h1&gt;&lt;p&gt;Channels allow you to post data (e.g. movies, music) that will spread in the network&lt;/p&gt;&lt;p&gt;You can see the channels your friends are subscribed to, and you automatically forward subscribed channels to   your friends. This promotes good channels in the network.&lt;/p&gt;&lt;p&gt;Only the channel&apos;s creator can post on that channel. Other peers   in the network can only read from it, unless the channel is private. You can however share   the posting rights or the reading rights with friend Retroshare nodes.&lt;/p&gt;&lt;p&gt;Channels can be made anonymous, or attached to a Retroshare identity so that readers can contact you if needed.   Enable &quot;Allow Comments&quot; if you want to let users comment on your posts.&lt;/p&gt;&lt;p&gt;Channel posts are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;&lt;p&gt;UI Tip: use Control + mouse wheel to control image size in the thumbnail view.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Csatornák&lt;/h1&gt;&lt;p&gt;A csatornákon olyan adatokat (pl. filmeket, zenét) tehetsz közzé, amelyek elterjednek a hálózaton&lt;/p&gt;&lt;p&gt;Láthatod, mely csatornákra iratkoztak fel a barátaid, és te is automatikusan továbbítod a feliratkozott csatornákat   a barátaidnak. Ez segíti a jó csatornák terjedését a hálózaton.&lt;/p&gt;&lt;p&gt;Csak a csatorna létrehozója tehet közzé a csatornán. A hálózat többi partnere   csak olvashatja, kivéve ha a csatorna privát. A közzétételi vagy olvasási jogokat azonban   megoszthatod baráti Retroshare csomópontokkal.&lt;/p&gt;&lt;p&gt;A csatornák lehetnek névtelenek, vagy egy Retroshare személyazonossághoz köthetők, hogy az olvasók szükség esetén kapcsolatba léphessenek veled.   Kapcsold be a &quot;Hozzászólások engedélyezése&quot; beállítást, ha szeretnéd, hogy a felhasználók hozzászólhassanak a bejegyzéseidhez.&lt;/p&gt;&lt;p&gt;A csatornabejegyzések %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak ezt meg nem változtatod.&lt;/p&gt;&lt;p&gt;Tipp: a Control + egérgörgővel szabályozhatod a képek méretét a bélyegképnézetben.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Csatornák&lt;/h1&gt;&lt;p&gt;A csatornákon olyan adatokat (pl. filmeket, zenét) tehetsz közzé, amelyek elterjednek a hálózaton&lt;/p&gt;&lt;p&gt;Láthatod, mely csatornákra iratkoztak fel a barátaid, és te is automatikusan továbbítod a feliratkozott csatornákat   a barátaidnak. Ez segíti a jó csatornák terjedését a hálózaton.&lt;/p&gt;&lt;p&gt;Csak a csatorna létrehozója tehet közzé a csatornán. A hálózat többi partnere   csak olvashatja, kivéve ha a csatorna privát. A közzétételi vagy olvasási jogokat azonban   megoszthatod baráti Retroshare csomópontokkal.&lt;/p&gt;&lt;p&gt;A csatornák lehetnek névtelenek, vagy egy Retroshare személyazonossághoz köthetők, hogy az olvasók szükség esetén kapcsolatba léphessenek veled.   Kapcsold be a &quot;Hozzászólások engedélyezése&quot; beállítást, ha szeretnéd, hogy a felhasználók hozzászólhassanak a bejegyzéseidhez.&lt;/p&gt;&lt;p&gt;A csatornabejegyzések %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak ezt meg nem változtatod.&lt;/p&gt;&lt;p&gt;Tipp: a Control + egérgörgővel szabályozhatod a képek méretét a bélyegképnézetben.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+63"/>
@@ -8885,12 +8885,12 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="+3"/>
         <location line="+2"/>
         <source>[Default directory]</source>
-        <translation>[Alapértelmezett mappa]</translation>
+        <translation type="unfinished">[Alapértelmezett mappa]</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Specify...</source>
-        <translation>Megadás...</translation>
+        <translation type="unfinished">Megadás...</translation>
     </message>
 </context>
 <context>
@@ -8914,7 +8914,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="+49"/>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="+102"/>
         <source>Play</source>
-        <translation>Lejátszás</translation>
+        <translation type="unfinished">Lejátszás</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelFilesStatusWidget.cpp" line="-47"/>
@@ -8924,7 +8924,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+45"/>
         <source>Open file</source>
-        <translation>Fájl megnyitása</translation>
+        <translation type="unfinished">Fájl megnyitása</translation>
     </message>
     <message>
         <location line="+55"/>
@@ -8949,7 +8949,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+82"/>
         <source>Are you sure that you want to cancel and delete the file?</source>
-        <translation>Biztosan meg szeretnéd szakítani és törölni a fájlt?</translation>
+        <translation type="unfinished">Biztosan meg szeretnéd szakítani és törölni a fájlt?</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -8959,12 +8959,12 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+49"/>
         <source>Play File</source>
-        <translation>Fájl lejátszása</translation>
+        <translation type="unfinished">Fájl lejátszása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File %1 does not exist at location.</source>
-        <translation>A(z) %1 fájl nem létezik a megadott helyen.</translation>
+        <translation type="unfinished">A(z) %1 fájl nem létezik a megadott helyen.</translation>
     </message>
 </context>
 <context>
@@ -9010,31 +9010,31 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location filename="../gui/feeds/GxsChannelGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Utolsó tevékenység</translation>
+        <translation type="unfinished">Utolsó tevékenység</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe this Channel</source>
-        <translation>Feliratkozás erre a csatornára</translation>
+        <translation type="unfinished">Feliratkozás erre a csatornára</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Feliratkozás</translation>
+        <translation type="unfinished">Feliratkozás</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+261"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="+260"/>
         <source>Expand</source>
         <translation>Lenyitás</translation>
     </message>
@@ -9049,24 +9049,24 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <translation>Csatorna leírása</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-138"/>
+        <location filename="../gui/feeds/GxsChannelGroupItem.cpp" line="-141"/>
         <source>Loading</source>
         <translation>Töltés</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation>Közzétételi jogosultság érkezett a csatornához: </translation>
+        <translation type="unfinished">Közzétételi jogosultság érkezett a csatornához: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation>Új csatorna: </translation>
+        <translation type="unfinished">Új csatorna: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9084,7 +9084,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+10"/>
         <source>Comment Value</source>
-        <translation>Hozzászólás értéke</translation>
+        <translation type="unfinished">Hozzászólás értéke</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -9098,7 +9098,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     </message>
     <message>
         <location line="+13"/>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+473"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="+470"/>
         <source>Play</source>
         <translation>Lejátszás</translation>
     </message>
@@ -9125,7 +9125,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Leiratkozás</translation>
+        <translation type="unfinished">Leiratkozás</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -9179,19 +9179,19 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <translation>Nem tetszik</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-458"/>
+        <location filename="../gui/feeds/GxsChannelPostItem.cpp" line="-464"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+196"/>
+        <location line="+202"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+97"/>
         <source>File</source>
-        <translation>Fájl</translation>
+        <translation type="unfinished">Fájl</translation>
     </message>
     <message>
         <location line="+27"/>
@@ -9214,34 +9214,34 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.ui" line="+97"/>
         <source>Post to Channel</source>
-        <translation>Bejegyzés a csatornára</translation>
+        <translation type="unfinished">Bejegyzés a csatornára</translation>
     </message>
     <message>
         <location line="+3"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+251"/>
         <source>Add new post</source>
-        <translation>Új bejegyzés hozzáadása</translation>
+        <translation type="unfinished">Új bejegyzés hozzáadása</translation>
     </message>
     <message>
         <location line="+39"/>
         <location line="+10"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Search channels</source>
-        <translation>Csatornák keresése</translation>
+        <translation type="unfinished">Csatornák keresése</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Channel details</source>
-        <translation>Csatorna részletei</translation>
+        <translation type="unfinished">Csatorna részletei</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Channel title</source>
-        <translation>Csatorna címe</translation>
+        <translation type="unfinished">Csatorna címe</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -9249,18 +9249,18 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="+16"/>
         <location line="+42"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-302"/>
         <source>Distribution:</source>
-        <translation>Terjesztés:</translation>
+        <translation type="unfinished">Terjesztés:</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+84"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Includes all posts, comments and votes. This number is progressively updated when new friend connect. The local vs. at friends difference may indicate that you would get older posts by increasing the synchronization period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tartalmazza az összes bejegyzést, hozzászólást és szavazatot. Ez a szám fokozatosan frissül, amikor új barátok kapcsolódnak. A helyi és a barátoknál lévő szám közötti különbség azt jelezheti, hogy a szinkronizálási időszak növelésével régebbi bejegyzéseket is megkapnál.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tartalmazza az összes bejegyzést, hozzászólást és szavazatot. Ez a szám fokozatosan frissül, amikor új barátok kapcsolódnak. A helyi és a barátoknál lévő szám közötti különbség azt jelezheti, hogy a szinkronizálási időszak növelésével régebbi bejegyzéseket is megkapnál.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-74"/>
@@ -9268,317 +9268,317 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="+64"/>
         <location line="+33"/>
         <source>unknown</source>
-        <translation>ismeretlen</translation>
+        <translation type="unfinished">ismeretlen</translation>
     </message>
     <message>
         <location line="-107"/>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This includes posts, comments to posts and votes to comments.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez tartalmazza a bejegyzéseket, a bejegyzésekhez írt hozzászólásokat és a hozzászólásokra leadott szavazatokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez tartalmazza a bejegyzéseket, a bejegyzésekhez írt hozzászólásokat és a hozzászólásokra leadott szavazatokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Last activity:</source>
-        <translation>Utolsó tevékenység:</translation>
+        <translation type="unfinished">Utolsó tevékenység:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Adminisztrátor:</translation>
+        <translation type="unfinished">Adminisztrátor:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Items (locally / at friends):</source>
-        <translation>Elemek (helyben / barátoknál):</translation>
+        <translation type="unfinished">Elemek (helyben / barátoknál):</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Created:</source>
-        <translation>Létrehozva:</translation>
+        <translation type="unfinished">Létrehozva:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Sync period:</source>
-        <translation>Szinkronizálási időszak:</translation>
+        <translation type="unfinished">Szinkronizálási időszak:</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>Posts</source>
-        <translation>Bejegyzések</translation>
+        <translation type="unfinished">Bejegyzések</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to view post. &lt;/p&gt;&lt;p&gt;Use Ctrl+mouse wheel &lt;/p&gt;&lt;p&gt;to zoom/unzoom.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints a bejegyzés megtekintéséhez. &lt;/p&gt;&lt;p&gt;A Ctrl+egérgörgővel &lt;/p&gt;&lt;p&gt;nagyíthatsz/kicsinyíthetsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints a bejegyzés megtekintéséhez. &lt;/p&gt;&lt;p&gt;A Ctrl+egérgörgővel &lt;/p&gt;&lt;p&gt;nagyíthatsz/kicsinyíthetsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Details</source>
-        <translation>Részletek</translation>
+        <translation type="unfinished">Részletek</translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+87"/>
         <source>Files</source>
-        <translation>Fájlok</translation>
+        <translation type="unfinished">Fájlok</translation>
     </message>
     <message>
         <location line="-61"/>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="+559"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>All files</source>
-        <translation>Minden fájl</translation>
+        <translation type="unfinished">Minden fájl</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Feeds</source>
-        <translation>Hírcsatornák</translation>
+        <translation type="unfinished">Hírcsatornák</translation>
     </message>
     <message>
         <location filename="../gui/gxschannels/GxsChannelPostsWidgetWithModel.cpp" line="-631"/>
         <location line="+280"/>
         <source>Click to switch to list view</source>
-        <translation>Kattints a listanézetre váltáshoz</translation>
+        <translation type="unfinished">Kattints a listanézetre váltáshoz</translation>
     </message>
     <message>
         <location line="-275"/>
         <source>Show unread posts only</source>
-        <translation>Csak az olvasatlan bejegyzések megjelenítése</translation>
+        <translation type="unfinished">Csak az olvasatlan bejegyzések megjelenítése</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>No files in this post, or no post selected</source>
-        <translation>Nincs fájl ebben a bejegyzésben, vagy nincs bejegyzés kiválasztva</translation>
+        <translation type="unfinished">Nincs fájl ebben a bejegyzésben, vagy nincs bejegyzés kiválasztva</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>No files in the channel, or no channel selected</source>
-        <translation>Nincs fájl a csatornán, vagy nincs csatorna kiválasztva</translation>
+        <translation type="unfinished">Nincs fájl a csatornán, vagy nincs csatorna kiválasztva</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>No text to display</source>
-        <translation>Nincs megjeleníthető szöveg</translation>
+        <translation type="unfinished">Nincs megjeleníthető szöveg</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Search...</source>
-        <translation>Keresés...</translation>
+        <translation type="unfinished">Keresés...</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No posts available in this channel</source>
-        <translation>Nincsenek elérhető bejegyzések ezen a csatornán</translation>
+        <translation type="unfinished">Nincsenek elérhető bejegyzések ezen a csatornán</translation>
     </message>
     <message>
         <location line="+132"/>
         <source>Switch to list view</source>
-        <translation>Váltás listanézetre</translation>
+        <translation type="unfinished">Váltás listanézetre</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Switch to grid view</source>
-        <translation>Váltás rácsnézetre</translation>
+        <translation type="unfinished">Váltás rácsnézetre</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Download files</source>
-        <translation>Fájlok letöltése</translation>
+        <translation type="unfinished">Fájlok letöltése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Mark as unread</source>
-        <translation>Megjelölés olvasatlanként</translation>
+        <translation type="unfinished">Megjelölés olvasatlanként</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit</source>
-        <translation>Szerkesztés</translation>
+        <translation type="unfinished">Szerkesztés</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Click to switch to grid view</source>
-        <translation>Kattints a rácsnézetre váltáshoz</translation>
+        <translation type="unfinished">Kattints a rácsnézetre váltáshoz</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Link creation error</source>
-        <translation>Hiba a link létrehozásakor</translation>
+        <translation type="unfinished">Hiba a link létrehozásakor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation>A link nem hozható létre: </translation>
+        <translation type="unfinished">A link nem hozható létre: </translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Download this file:</source>
-        <translation>Fájl letöltése:</translation>
+        <translation type="unfinished">Fájl letöltése:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Download All these %1 files:</source>
-        <translation>Mind a(z) %1 fájl letöltése:</translation>
+        <translation type="unfinished">Mind a(z) %1 fájl letöltése:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Totaling: %1</source>
-        <translation>Összesen: %1</translation>
+        <translation type="unfinished">Összesen: %1</translation>
     </message>
     <message>
         <location line="+249"/>
         <source>Comments (%1)</source>
-        <translation>Hozzászólások (%1)</translation>
+        <translation type="unfinished">Hozzászólások (%1)</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>No posts available in this channel.</source>
-        <translation>Nincsenek elérhető bejegyzések ezen a csatornán.</translation>
+        <translation type="unfinished">Nincsenek elérhető bejegyzések ezen a csatornán.</translation>
     </message>
     <message>
         <location line="+163"/>
         <source>[No name]</source>
-        <translation>[Nincs név]</translation>
+        <translation type="unfinished">[Nincs név]</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 nap</translation>
+        <translation type="unfinished">5 nap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 hét</translation>
+        <translation type="unfinished">2 hét</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 hónap</translation>
+        <translation type="unfinished">1 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 hónap</translation>
+        <translation type="unfinished">3 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 hónap</translation>
+        <translation type="unfinished">6 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 év</translation>
+        <translation type="unfinished">1 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 év</translation>
+        <translation type="unfinished">3 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 év</translation>
+        <translation type="unfinished">5 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>korlátlanul</translation>
+        <translation type="unfinished">korlátlanul</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Ismeretlen</translation>
+        <translation type="unfinished">Ismeretlen</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Public</source>
-        <translation>Nyilvános</translation>
+        <translation type="unfinished">Nyilvános</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Csak a következő kör tagjai számára: &quot;</translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Csak a következő kör tagjai számára: </translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Csak neked</translation>
+        <translation type="unfinished">Csak neked</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Te és a baráti csomópontjaid</translation>
+        <translation type="unfinished">Te és a baráti csomópontjaid</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+11"/>
         <source>Copy Retroshare link</source>
-        <translation>Retroshare link másolása</translation>
+        <translation type="unfinished">Retroshare link másolása</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Subscribed</source>
-        <translation>Feliratkozva</translation>
+        <translation type="unfinished">Feliratkozva</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Subscribe</source>
-        <translation>Feliratkozás</translation>
+        <translation type="unfinished">Feliratkozás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Channel info missing</source>
-        <translation>Hiányzik a csatorna adatai</translation>
+        <translation type="unfinished">Hiányzik a csatorna adatai</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To subscribe, first request the channel information by right-clicking Request Data in the search results.</source>
-        <translation>A feliratkozáshoz először kérd le a csatorna adatait jobb kattintással az Adatok kérése menüponttal a keresési találatok között.</translation>
+        <translation type="unfinished">A feliratkozáshoz először kérd le a csatorna adatait jobb kattintással az Adatok kérése menüponttal a keresési találatok között.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Channel info requested...</source>
-        <translation>Csatorna adatai lekérve...</translation>
+        <translation type="unfinished">Csatorna adatai lekérve...</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>No Channel Selected</source>
-        <translation>Nincs csatorna kiválasztva</translation>
+        <translation type="unfinished">Nincs csatorna kiválasztva</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Disable Auto-Download</source>
-        <translation>Automatikus letöltés kikapcsolása</translation>
+        <translation type="unfinished">Automatikus letöltés kikapcsolása</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Enable Auto-Download</source>
-        <translation>Automatikus letöltés bekapcsolása</translation>
+        <translation type="unfinished">Automatikus letöltés bekapcsolása</translation>
     </message>
 </context>
 <context>
@@ -9594,23 +9594,23 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location filename="../gui/feeds/GxsCircleItem.ui" line="+173"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Circle name:</source>
-        <translation>Kör neve:</translation>
+        <translation type="unfinished">Kör neve:</translation>
     </message>
     <message>
         <location line="+51"/>
         <location filename="../gui/feeds/GxsCircleItem.cpp" line="+113"/>
         <source>Accept</source>
-        <translation>Elfogadás</translation>
+        <translation type="unfinished">Elfogadás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Revoke</source>
-        <translation>Visszavonás</translation>
+        <translation type="unfinished">Visszavonás</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -9631,27 +9631,27 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
         <location line="+1"/>
         <location line="+54"/>
         <source>Revoke membership</source>
-        <translation>Tagság visszavonása</translation>
+        <translation type="unfinished">Tagság visszavonása</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>You received a membership request a circle you&apos;re administrating:</source>
-        <translation>Tagsági kérelmet kaptál egy általad adminisztrált körbe:</translation>
+        <translation type="unfinished">Tagsági kérelmet kaptál egy általad adminisztrált körbe:</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Grant membership</source>
-        <translation>Tagság megadása</translation>
+        <translation type="unfinished">Tagság megadása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Grant membership to this circle, for this identity</source>
-        <translation>Tagság megadása ennek az személyazonosságnak ebben a körben</translation>
+        <translation type="unfinished">Tagság megadása ennek az személyazonosságnak ebben a körben</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>You received an invitation to join this circle:</source>
-        <translation>Meghívást kaptál ebbe a körbe:</translation>
+        <translation type="unfinished">Meghívást kaptál ebbe a körbe:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9661,57 +9661,57 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation> kilépett ebből a körből.</translation>
+        <translation type="unfinished"> kilépett ebből a körből.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation> , akit meghívtál, csatlakozott ehhez az általad adminisztrált körhöz.</translation>
+        <translation type="unfinished"> , akit meghívtál, csatlakozott ehhez az általad adminisztrált körhöz.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Revoke membership for that identity</source>
-        <translation>Az személyazonosság tagságának visszavonása</translation>
+        <translation type="unfinished">Az személyazonosság tagságának visszavonása</translation>
     </message>
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation> csatlakozott ehhez a körhöz.</translation>
+        <translation type="unfinished"> csatlakozott ehhez a körhöz.</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Your identity %1 has been revoked from this circle.</source>
-        <translation>A(z) %1 személyazonosságod tagsága vissza lett vonva ebben a körben.</translation>
+        <translation type="unfinished">A(z) %1 személyazonosságod tagsága vissza lett vonva ebben a körben.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership request</source>
-        <translation>Tagsági kérelem visszavonása</translation>
+        <translation type="unfinished">Tagsági kérelem visszavonása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership request from that circle</source>
-        <translation>Tagsági kérelmed visszavonása ebből a körből</translation>
+        <translation type="unfinished">Tagsági kérelmed visszavonása ebből a körből</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your identity %1 as been accepted in this circle.</source>
-        <translation>A(z) %1 személyazonosságodat elfogadták ebben a körben.</translation>
+        <translation type="unfinished">A(z) %1 személyazonosságodat elfogadták ebben a körben.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Cancel membership</source>
-        <translation>Tagság megszüntetése</translation>
+        <translation type="unfinished">Tagság megszüntetése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cancel your membership from that circle</source>
-        <translation>Tagságod megszüntetése ebben a körben</translation>
+        <translation type="unfinished">Tagságod megszüntetése ebben a körben</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Received event from unknown Circle:</source>
-        <translation>Esemény érkezett egy ismeretlen körből:</translation>
+        <translation type="unfinished">Esemény érkezett egy ismeretlen körből:</translation>
     </message>
 </context>
 <context>
@@ -9732,7 +9732,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+88"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;sort by&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;rendezés&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14px; color:#24292e; background-color:#ffffff;&quot;&gt;rendezés&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -9826,17 +9826,17 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
     <message>
         <location line="+5"/>
         <source>Show Author</source>
-        <translation>Szerző megjelenítése</translation>
+        <translation type="unfinished">Szerző megjelenítése</translation>
     </message>
     <message>
         <location line="+73"/>
         <source>Cannot vote</source>
-        <translation>Nem lehet szavazni</translation>
+        <translation type="unfinished">Nem lehet szavazni</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation>Hiba a szavazás során: </translation>
+        <translation type="unfinished">Hiba a szavazás során: </translation>
     </message>
 </context>
 <context>
@@ -9853,7 +9853,7 @@ amely már nem támogatott. &quot;Szerkeszd&quot;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Compose new Comment&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -9862,42 +9862,42 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+80"/>
         <source>Type in your comment</source>
-        <translation>Írd be a hozzászólásodat</translation>
+        <translation type="unfinished">Írd be a hozzászólásodat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Post as:</source>
-        <translation>Közzététel mint:</translation>
+        <translation type="unfinished">Közzététel mint:</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsCreateCommentDialog.cpp" line="+47"/>
         <source>Reply to Comment</source>
-        <translation>Válasz a hozzászólásra</translation>
+        <translation type="unfinished">Válasz a hozzászólásra</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Replying to</source>
-        <translation>Válasz neki:</translation>
+        <translation type="unfinished">Válasz neki:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Type your reply</source>
-        <translation>Írd be a válaszodat</translation>
+        <translation type="unfinished">Írd be a válaszodat</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -9914,12 +9914,12 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+19"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML-átalakítás után %1 karakter maradt.</translation>
+        <translation type="unfinished">HTML-átalakítás után %1 karakter maradt.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
+        <translation type="unfinished">Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
     </message>
 </context>
 <context>
@@ -9927,7 +9927,7 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumGroupDialog.cpp" line="+66"/>
         <source>&lt;p&gt;Put one of your identities here to allow others to send feedback and also have moderator rights on the forum. You may as well leave that field blank and keep the forum anonymously administrated.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Adj meg itt egy személyazonosságodat, hogy mások visszajelzést küldhessenek neked, és moderátori jogaid is legyenek a fórumon. Ezt a mezőt üresen is hagyhatod, így a fórum névtelenül lesz adminisztrálva.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Adj meg itt egy személyazonosságodat, hogy mások visszajelzést küldhessenek neked, és moderátori jogaid is legyenek a fórumon. Ezt a mezőt üresen is hagyhatod, így a fórum névtelenül lesz adminisztrálva.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -9952,7 +9952,7 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+4"/>
         <source>Forum moderators can edit/delete/pinup others posts</source>
-        <translation>A fórum moderátorai szerkeszthetik/törölhetik/kitűzhetik mások bejegyzéseit</translation>
+        <translation type="unfinished">A fórum moderátorai szerkeszthetik/törölhetik/kitűzhetik mások bejegyzéseit</translation>
     </message>
     <message>
         <location line="-11"/>
@@ -9970,16 +9970,16 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Feliratkozás</translation>
+        <translation type="unfinished">Feliratkozás</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+315"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="+314"/>
         <source>Expand</source>
         <translation>Lenyitás</translation>
     </message>
@@ -9996,27 +9996,27 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+36"/>
         <source>Moderator list</source>
-        <translation>Moderátorok listája</translation>
+        <translation type="unfinished">Moderátorok listája</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-185"/>
+        <location filename="../gui/feeds/GxsForumGroupItem.cpp" line="-188"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+100"/>
+        <location line="+103"/>
         <source>Moderator list changed</source>
-        <translation>A moderátorok listája megváltozott</translation>
+        <translation type="unfinished">A moderátorok listája megváltozott</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>Forum updated</source>
-        <translation>Fórum frissítve</translation>
+        <translation type="unfinished">Fórum frissítve</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -10045,11 +10045,11 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Leiratkozás</translation>
+        <translation type="unfinished">Leiratkozás</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+368"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="+375"/>
         <source>Expand</source>
         <translation>Lenyitás</translation>
     </message>
@@ -10069,14 +10069,14 @@ mielőtt hozzászólhatsz</translation>
         <translation>Válasz címzettje:</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-248"/>
+        <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+165"/>
+        <location line="+180"/>
         <source>Forum Feed</source>
-        <translation>Fórum hírfolyam</translation>
+        <translation type="unfinished">Fórum hírfolyam</translation>
     </message>
     <message>
         <location line="+70"/>
@@ -10099,24 +10099,24 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+97"/>
         <source>Threaded</source>
-        <translation>Szálakba rendezve</translation>
+        <translation type="unfinished">Szálakba rendezve</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+20"/>
         <location line="+20"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="-23"/>
         <source>Flat</source>
-        <translation>Egyszerű</translation>
+        <translation type="unfinished">Egyszerű</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Latest post in thread</source>
-        <translation>Legutóbbi bejegyzés a szálban</translation>
+        <translation type="unfinished">Legutóbbi bejegyzés a szálban</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -10153,12 +10153,12 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="-29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here to clear current selected thread and display more information about this forum.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide a kiválasztott szál törléséhez a kijelölésből, és a fórumról szóló további információk megjelenítéséhez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide a kiválasztott szál törléséhez a kijelölésből, és a fórumról szóló további információk megjelenítéséhez.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forum Name</source>
-        <translation>Fórum neve</translation>
+        <translation type="unfinished">Fórum neve</translation>
     </message>
     <message>
         <location line="+171"/>
@@ -10178,7 +10178,7 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+23"/>
         <source>Next unread message</source>
-        <translation>Következő olvasatlan üzenet</translation>
+        <translation type="unfinished">Következő olvasatlan üzenet</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -10214,12 +10214,12 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="-286"/>
         <source>&lt;p&gt;Subscribing to the forum will gather                                             available posts from your subscribed friends, and make the                                             forum visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the forum list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A fórumra való feliratkozással összegyűjtöd                                             a feliratkozott barátaidtól elérhető bejegyzéseket, és a                                             fórum láthatóvá válik az összes többi barátod számára.&lt;/p&gt;&lt;p&gt;Később a bal oldali fórumlista helyi menüjéből leiratkozhatsz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A fórumra való feliratkozással összegyűjtöd                                             a feliratkozott barátaidtól elérhető bejegyzéseket, és a                                             fórum láthatóvá válik az összes többi barátod számára.&lt;/p&gt;&lt;p&gt;Később a bal oldali fórumlista helyi menüjéből leiratkozhatsz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+153"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+154"/>
@@ -10277,33 +10277,33 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Csak a következő kör tagjai számára: &quot;</translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Csak a következő kör tagjai számára: </translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Only friends nodes in group </source>
-        <translation>Csak a következő csoport baráti csomópontjai: </translation>
+        <translation type="unfinished">Csak a következő csoport baráti csomópontjai: </translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Your eyes only</source>
-        <translation>Csak neked</translation>
+        <translation type="unfinished">Csak neked</translation>
     </message>
     <message>
         <location line="-289"/>
         <location line="+295"/>
         <source>Distribution</source>
-        <translation>Terjesztés</translation>
+        <translation type="unfinished">Terjesztés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Tulajdonos</translation>
+        <translation type="unfinished">Tulajdonos</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10318,12 +10318,12 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+1"/>
         <source>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Messages from this author are not forwarded. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</source>
-        <translation>&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Ennek a szerzőnek az üzenetei nem kerülnek továbbításra. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation>
+        <translation type="unfinished">&lt;UL&gt;&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Ennek a szerzőnek az üzenetei nem kerülnek továbbításra. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Messages from this author are replaced by this text. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</source>
-        <translation>&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Ennek a szerzőnek az üzenetei helyett ez a szöveg jelenik meg. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;&lt;font color=&quot;#ff0000&quot;&gt;Ennek a szerzőnek az üzenetei helyett ez a szöveg jelenik meg. &lt;/font&gt;&lt;/b&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -10333,17 +10333,17 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+10"/>
         <source>The author of this message (with ID %1) is banned. And named by name ( %2 )</source>
-        <translation>Az üzenet szerzője (azonosító: %1) le van tiltva. Neve: ( %2 )</translation>
+        <translation type="unfinished">Az üzenet szerzője (azonosító: %1) le van tiltva. Neve: ( %2 )</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages from this author are not forwarded.</source>
-        <translation>Ennek a szerzőnek az üzenetei nem kerülnek továbbításra.</translation>
+        <translation type="unfinished">Ennek a szerzőnek az üzenetei nem kerülnek továbbításra.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You can force the visibility and forwarding of messages by setting a different opinion for that Id in People&apos;s tab.</source>
-        <translation>Az üzenetek láthatóságát és továbbítását kikényszerítheted, ha más véleményt állítasz be erre az azonosítóra az Személyek lapon.</translation>
+        <translation type="unfinished">Az üzenetek láthatóságát és továbbítását kikényszerítheted, ha más véleményt állítasz be erre az azonosítóra az Személyek lapon.</translation>
     </message>
     <message>
         <location line="+288"/>
@@ -10389,17 +10389,17 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+4"/>
         <source>Un-pin this post</source>
-        <translation>Bejegyzés kitűzésének megszüntetése</translation>
+        <translation type="unfinished">Bejegyzés kitűzésének megszüntetése</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pin this post up</source>
-        <translation>Bejegyzés kitűzése</translation>
+        <translation type="unfinished">Bejegyzés kitűzése</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Reply to author with private message</source>
-        <translation>Válasz a szerzőnek privát üzenetben</translation>
+        <translation type="unfinished">Válasz a szerzőnek privát üzenetben</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -10410,7 +10410,7 @@ mielőtt hozzászólhatsz</translation>
         <location line="+1"/>
         <location line="+10"/>
         <source>This will block/hide messages from this person, and notify friend nodes.</source>
-        <translation>Ezzel letiltod/elrejted ennek a személynek az üzeneteit, és értesíted a baráti csomópontokat.</translation>
+        <translation type="unfinished">Ezzel letiltod/elrejted ennek a személynek az üzeneteit, és értesíted a baráti csomópontokat.</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -10420,7 +10420,7 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+1"/>
         <source>Doing this, you trust your friends to decide to forward this message or not.</source>
-        <translation>Ezzel rábízod a barátaidra, hogy továbbítják-e ezt az üzenetet.</translation>
+        <translation type="unfinished">Ezzel rábízod a barátaidra, hogy továbbítják-e ezt az üzenetet.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10430,7 +10430,7 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+13"/>
         <source>Expand subtree</source>
-        <translation>Részfa kibontása</translation>
+        <translation type="unfinished">Részfa kibontása</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -10445,37 +10445,37 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+21"/>
         <source>Show column</source>
-        <translation>Oszlop megjelenítése</translation>
+        <translation type="unfinished">Oszlop megjelenítése</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Read</source>
-        <translation>Olvasott</translation>
+        <translation type="unfinished">Olvasott</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Show text from banned persons</source>
-        <translation>Tiltott személyek szövegének megjelenítése</translation>
+        <translation type="unfinished">Tiltott személyek szövegének megjelenítése</translation>
     </message>
     <message>
         <location line="+158"/>
         <source>&lt;b&gt;Loading...&lt;b&gt;</source>
-        <translation>&lt;b&gt;Betöltés...&lt;b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;Betöltés...&lt;b&gt;</translation>
     </message>
     <message>
         <location line="+65"/>
         <source>Anonymous/unknown posts forwarded if reputation is positive</source>
-        <translation>Névtelen/ismeretlen bejegyzések továbbítása, ha a hírnév pozitív</translation>
+        <translation type="unfinished">Névtelen/ismeretlen bejegyzések továbbítása, ha a hírnév pozitív</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous posts forwarded if reputation is positive</source>
-        <translation>Névtelen bejegyzések továbbítása, ha a hírnév pozitív</translation>
+        <translation type="unfinished">Névtelen bejegyzések továbbítása, ha a hírnév pozitív</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[None]&lt;br/&gt;</source>
-        <translation>[Nincs]&lt;br/&gt;</translation>
+        <translation type="unfinished">[Nincs]&lt;br/&gt;</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -10501,44 +10501,44 @@ mielőtt hozzászólhatsz</translation>
     <message>
         <location line="+5"/>
         <source>Last seen at friends:</source>
-        <translation>Utoljára látva a barátoknál:</translation>
+        <translation type="unfinished">Utoljára látva a barátoknál:</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Moderators</source>
-        <translation>Moderátorok</translation>
+        <translation type="unfinished">Moderátorok</translation>
     </message>
     <message>
         <location line="+116"/>
         <source>Missing Message:
 This message is missing. You should receive it later.</source>
-        <translation>Hiányzó üzenet:
+        <translation type="unfinished">Hiányzó üzenet:
 Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     </message>
     <message>
         <location line="+632"/>
         <source>No result.</source>
-        <translation>Nincs találat.</translation>
+        <translation type="unfinished">Nincs találat.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>%1 találat.</translation>
+        <translation type="unfinished">%1 találat.</translation>
     </message>
     <message>
         <location line="+180"/>
         <source>Failed to retrieve this message. Is the database currently overloaded?</source>
-        <translation>Nem sikerült lekérni ezt az üzenetet. Talán túlterhelt az adatbázis?</translation>
+        <translation type="unfinished">Nem sikerült lekérni ezt az üzenetet. Talán túlterhelt az adatbázis?</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No data for this message. Is the database corrupted?</source>
-        <translation>Nincs adat ehhez az üzenethez. Talán sérült az adatbázis?</translation>
+        <translation type="unfinished">Nincs adat ehhez az üzenethez. Talán sérült az adatbázis?</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>More than one entry for this message. Is the database corrupted?</source>
-        <translation>Több bejegyzés is van ehhez az üzenethez. Talán sérült az adatbázis?</translation>
+        <translation type="unfinished">Több bejegyzés is van ehhez az üzenethez. Talán sérült az adatbázis?</translation>
     </message>
     <message>
         <location line="-855"/>
@@ -10583,7 +10583,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+1"/>
         <source>Posts (at neighbor nodes)</source>
-        <translation>Bejegyzések (a szomszédos csomópontoknál)</translation>
+        <translation type="unfinished">Bejegyzések (a szomszédos csomópontoknál)</translation>
     </message>
     <message>
         <location line="-2"/>
@@ -10593,7 +10593,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.ui" line="+41"/>
         <source>By </source>
-        <translation>Szerző: </translation>
+        <translation type="unfinished">Szerző: </translation>
     </message>
 </context>
 <context>
@@ -10609,7 +10609,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumsDialog.cpp" line="+131"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Forums&lt;/h1&gt;&lt;p&gt;Retroshare Forums look like internet forums, but they work in a decentralized way&lt;/p&gt;&lt;p&gt;You see forums your friends are subscribed to, and you forward subscribed forums to   your friends. This automatically promotes interesting forums in the network.&lt;/p&gt;&lt;p&gt;Forum messages are kept for %2 days and sync-ed over the last %3 days, unless you configure it otherwise.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Fórumok&lt;/h1&gt;&lt;p&gt;A Retroshare fórumok úgy néznek ki, mint az internetes fórumok, de decentralizáltan működnek&lt;/p&gt;&lt;p&gt;Látod azokat a fórumokat, amelyekre a barátaid feliratkoztak, és te is továbbítod a feliratkozott fórumokat   a barátaidnak. Ez automatikusan népszerűsíti az érdekes fórumokat a hálózaton.&lt;/p&gt;&lt;p&gt;A fórumüzenetek %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak másként nem állítod be.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Fórumok&lt;/h1&gt;&lt;p&gt;A Retroshare fórumok úgy néznek ki, mint az internetes fórumok, de decentralizáltan működnek&lt;/p&gt;&lt;p&gt;Látod azokat a fórumokat, amelyekre a barátaid feliratkoztak, és te is továbbítod a feliratkozott fórumokat   a barátaidnak. Ez automatikusan népszerűsíti az érdekes fórumokat a hálózaton.&lt;/p&gt;&lt;p&gt;A fórumüzenetek %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak másként nem állítod be.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -10713,7 +10713,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+7"/>
         <source>If No Publish Signature</source>
-        <translation>Ha nincs közzétételi aláírás</translation>
+        <translation type="unfinished">Ha nincs közzétételi aláírás</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -10733,7 +10733,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+23"/>
         <source>Spam-protection</source>
-        <translation>Kéretlen üzenetek elleni védelem</translation>
+        <translation type="unfinished">Kéretlen üzenetek elleni védelem</translation>
     </message>
     <message>
         <location line="+287"/>
@@ -10756,17 +10756,17 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-93"/>
         <source>Anti Spam:</source>
-        <translation>Spamszűrés:</translation>
+        <translation type="unfinished">Spamszűrés:</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-395"/>
         <source>All People</source>
-        <translation>Mindenki</translation>
+        <translation type="unfinished">Mindenki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Névjegyeim</translation>
+        <translation type="unfinished">Névjegyeim</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10777,12 +10777,12 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
         <location line="+140"/>
         <location line="+256"/>
         <source>Restricted to circle:</source>
-        <translation>Körre korlátozva:</translation>
+        <translation type="unfinished">Körre korlátozva:</translation>
     </message>
     <message>
         <location line="-250"/>
         <source>Limited to your friends</source>
-        <translation>Csak a barátaidra korlátozva</translation>
+        <translation type="unfinished">Csak a barátaidra korlátozva</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -10815,13 +10815,13 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+39"/>
         <source>Only friends nodes in group </source>
-        <translation>Csak a következő csoport baráti csomópontjai: </translation>
+        <translation type="unfinished">Csak a következő csoport baráti csomópontjai: </translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation>Nem sikerült előkészíteni a csoport metaadatait: </translation>
+        <translation type="unfinished">Nem sikerült előkészíteni a csoport metaadatait: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10837,7 +10837,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
         <location line="+4"/>
         <location line="+169"/>
         <source>[None]</source>
-        <translation>[Nincs]</translation>
+        <translation type="unfinished">[Nincs]</translation>
     </message>
     <message>
         <location line="-65"/>
@@ -10847,7 +10847,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-611"/>
         <source>Submit Group Changes</source>
-        <translation>Csoportmódosítások elküldése</translation>
+        <translation type="unfinished">Csoportmódosítások elküldése</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.ui" line="-474"/>
@@ -10857,7 +10857,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-95"/>
         <source>Set a descriptive description here</source>
-        <translation>Adj meg itt egy kifejező leírást</translation>
+        <translation type="unfinished">Adj meg itt egy kifejező leírást</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsGroupDialog.ui" line="+421"/>
@@ -10877,27 +10877,27 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-140"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread way beyond your friend nodes, as long as people subscribe to the channel/forum/posted you&apos;re creating.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek jóval túl fognak terjedni a baráti csomópontjaidon, amíg az emberek feliratkoznak az általad létrehozott csatornára/fórumra/táblára.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek jóval túl fognak terjedni a baráti csomópontjaidon, amíg az emberek feliratkoznak az általad létrehozott csatornára/fórumra/táblára.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will spread among Retroshare nodes that host one of the identities listed as member of the circle and who also subscribe the media. Only these nodes will be able to see that this forum/channel/posted media exists. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek azok között a Retroshare csomópontok között terjednek, amelyek a kör tagjaként felsorolt személyazonosságok egyikét tárolják, és fel is iratkoztak a tartalomra. Csak ezek a csomópontok láthatják, hogy ez a fórum/csatorna/tábla létezik. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek azok között a Retroshare csomópontok között terjednek, amelyek a kör tagjaként felsorolt személyazonosságok egyikét tárolják, és fel is iratkoztak a tartalomra. Csak ezek a csomópontok láthatják, hogy ez a fórum/csatorna/tábla létezik. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Restricted to Circle</source>
-        <translation>Körre korlátozva</translation>
+        <translation type="unfinished">Körre korlátozva</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Messages will only be distributed to the selected subset of your friend nodes. They will not forward messages with each other, but only use your own node as a central hub to distribute them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek csak a baráti csomópontjaid kiválasztott részhalmazához jutnak el. Ezek nem továbbítják egymásnak az üzeneteket, hanem csak a te csomópontodat használják központi elosztóként.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az üzenetek csak a baráti csomópontjaid kiválasztott részhalmazához jutnak el. Ezek nem továbbítják egymásnak az üzeneteket, hanem csak a te csomópontodat használják központi elosztóként.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation>Korlátozott csomópontcsoport </translation>
+        <translation type="unfinished">Korlátozott csomópontcsoport </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -10907,32 +10907,32 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-272"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to add a Logo&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints logó hozzáadásához&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints logó hozzáadásához&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The identity here can be used to send feedback.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az itt megadott személyazonosság használható visszajelzés küldésére.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az itt megadott személyazonosság használható visszajelzés küldésére.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Add moderators</source>
-        <translation>Moderátorok hozzáadása</translation>
+        <translation type="unfinished">Moderátorok hozzáadása</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation>Kö&amp;telező</translation>
+        <translation type="unfinished">Kö&amp;telező</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Encrypted &amp;Msgs</source>
-        <translation>Titkosított &amp;üzenetek</translation>
+        <translation type="unfinished">Titkosított &amp;üzenetek</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This combo box allows you to choose how posts are handled depending on the node the poster belongs to.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;All allowed&lt;/span&gt;: all posts are treated equally.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Defavor posts from unsigned IDs&lt;/span&gt;: anonymous IDs will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Defavor posts from unsigned IDs and IDs from unknown nodes&lt;/span&gt;: anonymous IDs and IDs signed by unknown Retroshare nodes will require a reputation of 0.4 to be received/forwarded.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel a legördülő listával választhatod ki, hogyan legyenek kezelve a bejegyzések attól függően, melyik csomóponthoz tartozik a beküldő.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mind engedélyezett&lt;/span&gt;: minden bejegyzés egyformán kezelendő.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Aláíratlan azonosítók bejegyzéseinek hátrányban részesítése&lt;/span&gt;: a névtelen azonosítóknak 0,4-es hírnév szükséges a fogadáshoz/továbbításhoz.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Aláíratlan és ismeretlen csomópontokhoz tartozó azonosítók bejegyzéseinek hátrányban részesítése&lt;/span&gt;: a névtelen azonosítóknak és az ismeretlen Retroshare csomópontok által aláírt azonosítóknak 0,4-es hírnév szükséges a fogadáshoz/továbbításhoz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel a legördülő listával választhatod ki, hogyan legyenek kezelve a bejegyzések attól függően, melyik csomóponthoz tartozik a beküldő.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Mind engedélyezett&lt;/span&gt;: minden bejegyzés egyformán kezelendő.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Aláíratlan azonosítók bejegyzéseinek hátrányban részesítése&lt;/span&gt;: a névtelen azonosítóknak 0,4-es hírnév szükséges a fogadáshoz/továbbításhoz.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Aláíratlan és ismeretlen csomópontokhoz tartozó azonosítók bejegyzéseinek hátrányban részesítése&lt;/span&gt;: a névtelen azonosítóknak és az ismeretlen Retroshare csomópontok által aláírt azonosítóknak 0,4-es hírnév szükséges a fogadáshoz/továbbításhoz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -10952,7 +10952,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+201"/>
         <source>Author:</source>
-        <translation>Szerző:</translation>
+        <translation type="unfinished">Szerző:</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -10968,22 +10968,22 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
         <location line="+59"/>
         <location filename="../gui/gxs/GxsGroupDialog.cpp" line="-12"/>
         <source>Moderators:</source>
-        <translation>Moderátorok:</translation>
+        <translation type="unfinished">Moderátorok:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Created</source>
-        <translation>Létrehozva</translation>
+        <translation type="unfinished">Létrehozva</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Create</source>
-        <translation>Létrehozás</translation>
+        <translation type="unfinished">Létrehozás</translation>
     </message>
     <message>
         <location line="-173"/>
@@ -11031,17 +11031,17 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-24"/>
         <source>Remove this search</source>
-        <translation>Keresés eltávolítása</translation>
+        <translation type="unfinished">Keresés eltávolítása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Remove all searches</source>
-        <translation>Összes keresés eltávolítása</translation>
+        <translation type="unfinished">Összes keresés eltávolítása</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Request data</source>
-        <translation>Adatok kérése</translation>
+        <translation type="unfinished">Adatok kérése</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -11061,17 +11061,17 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+12"/>
         <source>Store posts for at most...</source>
-        <translation>Bejegyzések tárolása legfeljebb...</translation>
+        <translation type="unfinished">Bejegyzések tárolása legfeljebb...</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Share publish permissions...</source>
-        <translation>Közzétételi jogosultságok megosztása...</translation>
+        <translation type="unfinished">Közzétételi jogosultságok megosztása...</translation>
     </message>
     <message>
         <location line="+725"/>
         <source>Search for</source>
-        <translation>Keresés erre:</translation>
+        <translation type="unfinished">Keresés erre:</translation>
     </message>
     <message>
         <location line="-720"/>
@@ -11082,55 +11082,55 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
         <location line="-29"/>
         <location line="+12"/>
         <source>5 days</source>
-        <translation>5 nap</translation>
+        <translation type="unfinished">5 nap</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>2 weeks</source>
-        <translation>2 hét</translation>
+        <translation type="unfinished">2 hét</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 month</source>
-        <translation>1 hónap</translation>
+        <translation type="unfinished">1 hónap</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 months</source>
-        <translation>3 hónap</translation>
+        <translation type="unfinished">3 hónap</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>6 months</source>
-        <translation>6 hónap</translation>
+        <translation type="unfinished">6 hónap</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>1 year</source>
-        <translation>1 év</translation>
+        <translation type="unfinished">1 év</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>3 years</source>
-        <translation>3 év</translation>
+        <translation type="unfinished">3 év</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>5 years</source>
-        <translation>5 év</translation>
+        <translation type="unfinished">5 év</translation>
     </message>
     <message>
         <location line="-11"/>
         <location line="+12"/>
         <source>Indefinitly</source>
-        <translation>Határozatlan ideig</translation>
+        <translation type="unfinished">Határozatlan ideig</translation>
     </message>
     <message>
         <location line="+15"/>
@@ -11183,17 +11183,17 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="-130"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>[None]</source>
-        <translation>[Nincs]</translation>
+        <translation type="unfinished">[Nincs]</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>[Nobody]</source>
-        <translation>[Senki]</translation>
+        <translation type="unfinished">[Senki]</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -11208,7 +11208,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+5"/>
         <source>Node</source>
-        <translation>Csomópont</translation>
+        <translation type="unfinished">Csomópont</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11221,7 +11221,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdLabel.cpp" line="+64"/>
         <source>[Nobody]</source>
-        <translation>[Senki]</translation>
+        <translation type="unfinished">[Senki]</translation>
     </message>
 </context>
 <context>
@@ -11229,7 +11229,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Útválasztó statisztikái</translation>
+        <translation type="unfinished">Útválasztó statisztikái</translation>
     </message>
 </context>
 <context>
@@ -11237,47 +11237,47 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation>Összes személyazonosság: </translation>
+        <translation type="unfinished">Összes személyazonosság: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Usage types</source>
-        <translation>Használati típusok</translation>
+        <translation type="unfinished">Használati típusok</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Usage per service</source>
-        <translation>Használat szolgáltatásonként</translation>
+        <translation type="unfinished">Használat szolgáltatásonként</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Identity age (in weeks):</source>
-        <translation>Személyazonosság kora (hetekben):</translation>
+        <translation type="unfinished">Személyazonosság kora (hetekben):</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation>Utoljára használva (órája): </translation>
+        <translation type="unfinished">Utoljára használva (órája): </translation>
     </message>
     <message>
         <location line="+104"/>
         <source>Managed keys</source>
-        <translation>Kezelt kulcsok</translation>
+        <translation type="unfinished">Kezelt kulcsok</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation> : Szolgáltatásazonosító =</translation>
+        <translation type="unfinished"> : Szolgáltatásazonosító =</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Routing matrix  (</source>
-        <translation>Útválasztási mátrix (</translation>
+        <translation type="unfinished">Útválasztási mátrix (</translation>
     </message>
     <message>
         <location line="+57"/>
         <source>[Unknown identity]</source>
-        <translation>[Ismeretlen személyazonosság]</translation>
+        <translation type="unfinished">[Ismeretlen személyazonosság]</translation>
     </message>
 </context>
 <context>
@@ -11285,7 +11285,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.cpp" line="+218"/>
         <source>[Unknown]</source>
-        <translation>[Ismeretlen]</translation>
+        <translation type="unfinished">[Ismeretlen]</translation>
     </message>
 </context>
 <context>
@@ -11293,7 +11293,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/gxs/GxsMessageFramePostWidget.cpp" line="+54"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11306,52 +11306,52 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="+337"/>
         <source>Random Bias: %1</source>
-        <translation>Véletlen eltolás: %1</translation>
+        <translation type="unfinished">Véletlen eltolás: %1</translation>
     </message>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation> (Nincs elérhető partnerinformáció)</translation>
+        <translation type="unfinished"> (Nincs elérhető partnerinformáció)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Útválasztó statisztikái</translation>
+        <translation type="unfinished">Útválasztó statisztikái</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>GXS Groups</source>
-        <translation>GXS csoportok</translation>
+        <translation type="unfinished">GXS csoportok</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Service</source>
-        <translation>Szolgáltatás</translation>
+        <translation type="unfinished">Szolgáltatás</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Group ID / Master Key</source>
-        <translation>Csoportazonosító / mesterkulcs</translation>
+        <translation type="unfinished">Csoportazonosító / mesterkulcs</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Policy</source>
-        <translation>Házirend</translation>
+        <translation type="unfinished">Házirend</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last contact</source>
-        <translation>Utolsó kapcsolat</translation>
+        <translation type="unfinished">Utolsó kapcsolat</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
 </context>
 <context>
@@ -11359,22 +11359,22 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/statistics/GxsTransportStatistics.ui" line="+14"/>
         <source>Router Statistics</source>
-        <translation>Útválasztó statisztikái</translation>
+        <translation type="unfinished">Útválasztó statisztikái</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Refresh the transport statistics</source>
-        <translation>Átviteli statisztikák frissítése</translation>
+        <translation type="unfinished">Átviteli statisztikák frissítése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Refresh</source>
-        <translation>Frissítés</translation>
+        <translation type="unfinished">Frissítés</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>GroupBox</source>
-        <translation>GroupBox</translation>
+        <translation type="unfinished">GroupBox</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -11384,7 +11384,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+5"/>
         <source>Destination</source>
-        <translation>Cél</translation>
+        <translation type="unfinished">Cél</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -11394,7 +11394,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+5"/>
         <source>Data size</source>
-        <translation>Adatméret</translation>
+        <translation type="unfinished">Adatméret</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -11404,7 +11404,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+5"/>
         <source>Sending time</source>
-        <translation>Küldési idő</translation>
+        <translation type="unfinished">Küldési idő</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11414,12 +11414,12 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+41"/>
         <source>Publish TS</source>
-        <translation>Közzététel időbélyege</translation>
+        <translation type="unfinished">Közzététel időbélyege</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation>Üzenetek száma </translation>
+        <translation type="unfinished">Üzenetek száma </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11429,12 +11429,12 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location line="+10"/>
         <source>Destination ID</source>
-        <translation>Célazonosító</translation>
+        <translation type="unfinished">Célazonosító</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Gxs Transport Groups:</source>
-        <translation>GXS szállítási csoportok:</translation>
+        <translation type="unfinished">GXS szállítási csoportok:</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -11460,7 +11460,7 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
         <location filename="../gui/statistics/GxsTransportStatistics.cpp" line="+162"/>
         <location line="+13"/>
         <source>View details</source>
-        <translation>Részletek megtekintése</translation>
+        <translation type="unfinished">Részletek megtekintése</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -11512,12 +11512,12 @@ Ez az üzenet hiányzik. Később meg kell kapnod.</translation>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="+137"/>
         <source>Hashing file</source>
-        <translation>Fájl hashelése</translation>
+        <translation type="unfinished">Fájl hashelése</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Saving file index...</source>
-        <translation>Fájlindex mentése...</translation>
+        <translation type="unfinished">Fájlindex mentése...</translation>
     </message>
 </context>
 <context>
@@ -11713,7 +11713,7 @@ p, li { white-space: pre-wrap; }
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/RetroShare/RetroShare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;Retroshare Project Page&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://retroshareteam.wordpress.com/&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Team Blog&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:12pt; text-decoration: underline; color:#0000ff;&quot; align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://twitter.com/retroshare&quot;&gt;&lt;span style=&quot; color:#007af4;&quot;&gt;RetroShare Dev Twitter&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11761,7 +11761,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;Swedish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt; Daniel Wester&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;wester@speedmail.se&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt;German: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Jan&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:600;&quot;&gt; &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;Keller&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt; &amp;lt;&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt;&quot;&gt;trilarion@users.sourceforge.net&lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;&amp;gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-weight:600;&quot;&gt;Polish: &lt;/span&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;;&quot;&gt;Maciej Mrug&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -11843,41 +11843,41 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+121"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Copy your RetroShare ID to clipboard&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare azonosító másolása a vágólapra&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;RetroShare azonosító másolása a vágólapra&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+100"/>
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation>Nyílt forráskódú, platformfüggetlen, 
+        <translation type="unfinished">Nyílt forráskódú, platformfüggetlen, 
 privát és biztonságos decentralizált kommunikációs platform.
 </translation>
     </message>
     <message>
         <location line="+60"/>
         <source>Add friend</source>
-        <translation>Barát hozzáadása</translation>
+        <translation type="unfinished">Barát hozzáadása</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Did you receive a Retroshare ID from a friend?</source>
-        <translation>Kaptál Retroshare azonosítót egy barátodtól?</translation>
+        <translation type="unfinished">Kaptál Retroshare azonosítót egy barátodtól?</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Do you need help with Retroshare?</source>
-        <translation>Segítségre van szükséged a Retroshare használatához?</translation>
+        <translation type="unfinished">Segítségre van szükséged a Retroshare használatához?</translation>
     </message>
     <message>
         <location line="-239"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Share your RetroShare ID&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oszd meg a RetroShare azonosítódat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Oszd meg a RetroShare azonosítódat&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>This is your Retroshare ID. Copy and share with your friends!</source>
-        <translation>Ez a Retroshare azonosítód. Másold ki, és oszd meg a barátaiddal!</translation>
+        <translation type="unfinished">Ez a Retroshare azonosítód. Másold ki, és oszd meg a barátaiddal!</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -11891,9 +11891,9 @@ privát és biztonságos decentralizált kommunikációs platform.
         <translation>Nyisd meg a segítség honlapot</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.cpp" line="+205"/>
+        <location filename="../gui/HomePage.cpp" line="+179"/>
         <source>Copy your Cert to Clipboard</source>
-        <translation>Tanúsítványod másolása a vágólapra</translation>
+        <translation type="unfinished">Tanúsítványod másolása a vágólapra</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -11906,7 +11906,7 @@ privát és biztonságos decentralizált kommunikációs platform.
         <translation>Küld el emailben</translation>
     </message>
     <message>
-        <location line="+21"/>
+        <location line="-9"/>
         <source>Invite via WebMail</source>
         <translation>Küldj meghívót webmailben</translation>
     </message>
@@ -11918,71 +11918,71 @@ privát és biztonságos decentralizált kommunikációs platform.
     <message>
         <location line="+3"/>
         <source>Save to File</source>
-        <translation>Mentés fájlba</translation>
+        <translation type="unfinished">Mentés fájlba</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Copy your Retroshare ID to Clipboard</source>
-        <translation>Retroshare azonosító másolása a vágólapra</translation>
+        <translation type="unfinished">Retroshare azonosító másolása a vágólapra</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Include current local IP</source>
-        <translation>Jelenlegi helyi IP-cím belefoglalása</translation>
+        <translation type="unfinished">Jelenlegi helyi IP-cím belefoglalása</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include current external IP</source>
-        <translation>Jelenlegi külső IP-cím belefoglalása</translation>
+        <translation type="unfinished">Jelenlegi külső IP-cím belefoglalása</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include my DNS</source>
-        <translation>DNS-em belefoglalása</translation>
+        <translation type="unfinished">DNS-em belefoglalása</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Include all IPs history</source>
-        <translation>Összes IP-előzmény belefoglalása</translation>
+        <translation type="unfinished">Összes IP-előzmény belefoglalása</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Welcome to Retroshare!&lt;/h1&gt;&lt;p&gt;You need to &lt;b&gt;make friends&lt;/b&gt;! After you create a network of friends or join an existing network,   you&apos;ll be able to exchange files, chat, talk in forums, etc. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;To do so, copy your Retroshare ID on this page and send it to friends, and add your friends&apos; Retroshare ID.&lt;/p&gt;&lt;p&gt;Another option is to search the internet for &quot;Retroshare chat servers&quot; (independently administrated). These servers allow you to exchange   Retroshare ID with a dedicated Retroshare node, through which   you will be able to anonymously meet other people.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Üdvözöl a Retroshare!&lt;/h1&gt;&lt;p&gt;&lt;b&gt;Barátokat kell szerezned&lt;/b&gt;! Miután létrehoztál egy baráti hálózatot, vagy csatlakoztál egy meglévőhöz,   fájlokat cserélhetsz, cseveghetsz, fórumokon beszélgethetsz stb. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Ehhez másold ki a Retroshare azonosítódat erről az oldalról, küldd el a barátaidnak, és add hozzá a barátaid Retroshare azonosítóját.&lt;/p&gt;&lt;p&gt;Egy másik lehetőség, hogy rákeresel az interneten a &quot;Retroshare chat servers&quot; kifejezésre (függetlenül üzemeltetett kiszolgálók). Ezeken a kiszolgálókon   Retroshare azonosítót cserélhetsz egy erre szolgáló Retroshare csomóponttal, amelyen keresztül   névtelenül ismerkedhetsz meg más emberekkel.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Üdvözöl a Retroshare!&lt;/h1&gt;&lt;p&gt;&lt;b&gt;Barátokat kell szerezned&lt;/b&gt;! Miután létrehoztál egy baráti hálózatot, vagy csatlakoztál egy meglévőhöz,   fájlokat cserélhetsz, cseveghetsz, fórumokon beszélgethetsz stb. &lt;/p&gt;&lt;div align=&quot;center&quot;&gt;&lt;IMG width=&quot;%2&quot; height=&quot;%3&quot; src=&quot;:/images/network_map.png&quot; style=&quot;display: block; margin-left: auto; margin-right: auto; &quot;/&gt;&lt;/div&gt;&lt;p&gt;Ehhez másold ki a Retroshare azonosítódat erről az oldalról, küldd el a barátaidnak, és add hozzá a barátaid Retroshare azonosítóját.&lt;/p&gt;&lt;p&gt;Egy másik lehetőség, hogy rákeresel az interneten a &quot;Retroshare chat servers&quot; kifejezésre (függetlenül üzemeltetett kiszolgálók). Ezeken a kiszolgálókon   Retroshare azonosítót cserélhetsz egy erre szolgáló Retroshare csomóponttal, amelyen keresztül   névtelenül ismerkedhetsz meg más emberekkel.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Include all your known IPs</source>
-        <translation>Összes ismert IP-címed belefoglalása</translation>
+        <translation type="unfinished">Összes ismert IP-címed belefoglalása</translation>
     </message>
     <message>
         <location line="-111"/>
         <source>Use old certificate format</source>
-        <translation>Régi tanúsítványformátum használata</translation>
+        <translation type="unfinished">Régi tanúsítványformátum használata</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Displays the certificate format used up to version 0.6.5
 Old Retroshare nodes will not understand the
 new short format</source>
-        <translation>A 0.6.5-ös verzióig használt tanúsítványformátumot jeleníti meg
+        <translation type="unfinished">A 0.6.5-ös verzióig használt tanúsítványformátumot jeleníti meg
 A régi Retroshare csomópontok nem értik
 az új rövid formátumot</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Use new (short) certificate format</source>
-        <translation>Új (rövid) tanúsítványformátum használata</translation>
+        <translation type="unfinished">Új (rövid) tanúsítványformátum használata</translation>
     </message>
     <message>
         <location line="+143"/>
         <source>Your Retroshare certificate is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>A Retroshare tanúsítványod a vágólapra került; illeszd be, és küldd el a barátodnak e-mailben vagy más módon</translation>
+        <translation type="unfinished">A Retroshare tanúsítványod a vágólapra került; illeszd be, és küldd el a barátodnak e-mailben vagy más módon</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your Retroshare ID is copied to Clipboard, paste and send it to your friend via email or some other way</source>
-        <translation>A Retroshare azonosítód a vágólapra került; illeszd be, és küldd el a barátodnak e-mailben vagy más módon</translation>
+        <translation type="unfinished">A Retroshare azonosítód a vágólapra került; illeszd be, és küldd el a barátodnak e-mailben vagy más módon</translation>
     </message>
     <message>
         <location line="-14"/>
@@ -11997,10 +11997,10 @@ az új rövid formátumot</translation>
     <message>
         <location line="+0"/>
         <source>RetroShare Certificate (*.rsc );;All Files (*)</source>
-        <translation>RetroShare tanúsítvány (*.rsc );;Minden fájl (*)</translation>
+        <translation type="unfinished">RetroShare tanúsítvány (*.rsc );;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../gui/HomePage.h" line="+47"/>
+        <location filename="../gui/HomePage.h" line="+46"/>
         <source>Home</source>
         <translation>Kezdőlap</translation>
     </message>
@@ -12030,7 +12030,7 @@ p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the average of your friend&apos;s opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -0.6, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a higher reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 30 days). &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -12097,7 +12097,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -12107,12 +12107,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+150"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A szomszédos csomópontok átlagos véleménye erről az személyazonosságról. A negatív rossz,&lt;/p&gt;&lt;p&gt;a pozitív jó. A nulla semleges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A szomszédos csomópontok átlagos véleménye erről az személyazonosságról. A negatív rossz,&lt;/p&gt;&lt;p&gt;a pozitív jó. A nulla semleges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Created :</source>
-        <translation>Létrehozva :</translation>
+        <translation type="unfinished">Létrehozva :</translation>
     </message>
     <message>
         <location line="-24"/>
@@ -12139,7 +12139,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-314"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends&apos;.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Összesített hírnévpontszám, a te és a barátaid véleménye alapján.&lt;/p&gt;&lt;p&gt;A negatív rossz, a pozitív jó. A nulla semleges. Ha a pontszám túl alacsony,&lt;/p&gt;&lt;p&gt;az személyazonosság rossznak lesz jelölve, és ki lesz szűrve a fórumokban, társalgószobákban,&lt;/p&gt;&lt;p&gt;csatornákban stb.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Összesített hírnévpontszám, a te és a barátaid véleménye alapján.&lt;/p&gt;&lt;p&gt;A negatív rossz, a pozitív jó. A nulla semleges. Ha a pontszám túl alacsony,&lt;/p&gt;&lt;p&gt;az személyazonosság rossznak lesz jelölve, és ki lesz szűrve a fórumokban, társalgószobákban,&lt;/p&gt;&lt;p&gt;csatornákban stb.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -12174,17 +12174,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+6"/>
         <source>Owned by a friend Retroshare node</source>
-        <translation>Egy baráti Retroshare csomóponthoz tartozik</translation>
+        <translation type="unfinished">Egy baráti Retroshare csomóponthoz tartozik</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owned by 2-hops Retroshare node</source>
-        <translation>Két ugrásnyira lévő Retroshare csomóponthoz tartozik</translation>
+        <translation type="unfinished">Két ugrásnyira lévő Retroshare csomóponthoz tartozik</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owned by unknown Retroshare node</source>
-        <translation>Ismeretlen Retroshare csomóponthoz tartozik</translation>
+        <translation type="unfinished">Ismeretlen Retroshare csomóponthoz tartozik</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12209,37 +12209,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source> positive </source>
-        <translation> pozitív </translation>
+        <translation type="unfinished"> pozitív </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation> negatív </translation>
+        <translation type="unfinished"> negatív </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No votes from friends</source>
-        <translation>Nincs szavazat a barátoktól</translation>
+        <translation type="unfinished">Nincs szavazat a barátoktól</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Negative (Banned by you)</source>
-        <translation>Negatív (általad tiltva)</translation>
+        <translation type="unfinished">Negatív (általad tiltva)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Positive (according to your friends)</source>
-        <translation>Pozitív (a barátaid szerint)</translation>
+        <translation type="unfinished">Pozitív (a barátaid szerint)</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Negative (according to your friends)</source>
-        <translation>Negatív (a barátaid szerint)</translation>
+        <translation type="unfinished">Negatív (a barátaid szerint)</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation>Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
+        <translation type="unfinished">Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -12318,7 +12318,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -12328,27 +12328,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Created on :</source>
-        <translation>Létrehozva :</translation>
+        <translation type="unfinished">Létrehozva :</translation>
     </message>
     <message>
         <location line="-66"/>
         <source>Auto-Ban profile</source>
-        <translation>Profil automatikus tiltása</translation>
+        <translation type="unfinished">Profil automatikus tiltása</translation>
     </message>
     <message>
         <location line="+130"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Your own opinion about an identity rules the visibility of that identity for yourself and your friend nodes. Your own opinion is shared among friends and used to compute a reputation score: If your opinion about an identity is neutral, the reputation score is the difference between friend&apos;s positive and negative opinions. If not, your own opinion gives the score.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;The overall score is used in chat lobbies, forums and channels to decide on the actions to take for each specific identity. When the overall score is lower than -1, the identity is banned, which prevents all messages and forums/channels authored by this identity to be forwarded, both ways. Some forums also have special anti-spam flags that require a non negative reputation level, making them more sensitive to bad opinions. Banned identities gradually lose their activity and eventually disappear (after 5 days).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;You can change the thresholds and the time of inactivity to delete identities in preferences -&amp;gt; people. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Egy személyazonosságról alkotott saját véleményed határozza meg az személyazonosság láthatóságát számodra és a baráti csomópontjaid számára. A saját véleményed megosztásra kerül a barátaiddal, és a hírnévpontszám kiszámítására szolgál: ha a véleményed egy személyazonosságról semleges, a hírnévpontszám a barátaid pozitív és negatív véleményeinek különbsége. Ha nem, a pontszámot a saját véleményed adja.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Az összesített pontszám alapján döntik el a társalgószobákban, fórumokban és csatornákban, milyen lépések történjenek az egyes személyazonosságokkal. Ha az összesített pontszám -1 alatt van, az személyazonosság tiltásra kerül, ami megakadályozza az általa írt összes üzenet és fórum/csatorna továbbítását mindkét irányban. Egyes fórumoknak speciális spamellenes jelzőik is vannak, amelyek nem negatív hírnévszintet követelnek meg, így érzékenyebbek a rossz véleményekre. A tiltott személyazonosságok aktivitása fokozatosan csökken, és végül eltűnnek (5 nap után).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;A küszöbértékeket és az személyazonosságok törléséig tartó inaktivitási időt a Beállítások -&amp;gt; Személyek menüpontban módosíthatod. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Egy személyazonosságról alkotott saját véleményed határozza meg az személyazonosság láthatóságát számodra és a baráti csomópontjaid számára. A saját véleményed megosztásra kerül a barátaiddal, és a hírnévpontszám kiszámítására szolgál: ha a véleményed egy személyazonosságról semleges, a hírnévpontszám a barátaid pozitív és negatív véleményeinek különbsége. Ha nem, a pontszámot a saját véleményed adja.&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;Az összesített pontszám alapján döntik el a társalgószobákban, fórumokban és csatornákban, milyen lépések történjenek az egyes személyazonosságokkal. Ha az összesített pontszám -1 alatt van, az személyazonosság tiltásra kerül, ami megakadályozza az általa írt összes üzenet és fórum/csatorna továbbítását mindkét irányban. Egyes fórumoknak speciális spamellenes jelzőik is vannak, amelyek nem negatív hírnévszintet követelnek meg, így érzékenyebbek a rossz véleményekre. A tiltott személyazonosságok aktivitása fokozatosan csökken, és végül eltűnnek (5 nap után).&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:9pt;&quot;&gt;A küszöbértékeket és az személyazonosságok törléséig tartó inaktivitási időt a Beállítások -&amp;gt; Személyek menüpontban módosíthatod. &lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-291"/>
         <source>Edit Identity</source>
-        <translation>Személyazonosság szerkesztése</translation>
+        <translation type="unfinished">Személyazonosság szerkesztése</translation>
     </message>
     <message>
         <location line="-153"/>
         <source>Search...</source>
-        <translation>Keresés...</translation>
+        <translation type="unfinished">Keresés...</translation>
     </message>
     <message>
         <location line="+721"/>
@@ -12448,7 +12448,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+155"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Average opinion of neighbor nodes about this identity. Negative is bad,&lt;/p&gt;&lt;p&gt;positive is good. Zero is neutral.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A szomszédos csomópontok átlagos véleménye erről az személyazonosságról. A negatív rossz,&lt;/p&gt;&lt;p&gt;a pozitív jó. A nulla semleges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A szomszédos csomópontok átlagos véleménye erről az személyazonosságról. A negatív rossz,&lt;/p&gt;&lt;p&gt;a pozitív jó. A nulla semleges.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+93"/>
@@ -12475,7 +12475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Overall reputation score, accounting for yours and your friends&apos;.&lt;/p&gt;&lt;p&gt;Negative is bad, positive is good. Zero is neutral. If the score is too low,&lt;/p&gt;&lt;p&gt;the identity is flagged as bad, and will be filtered out in forums, chat lobbies,&lt;/p&gt;&lt;p&gt;channels, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Összesített hírnévpontszám, a te és a barátaid véleménye alapján.&lt;/p&gt;&lt;p&gt;A negatív rossz, a pozitív jó. A nulla semleges. Ha a pontszám túl alacsony,&lt;/p&gt;&lt;p&gt;az személyazonosság rossznak lesz jelölve, és ki lesz szűrve a fórumokban, társalgószobákban,&lt;/p&gt;&lt;p&gt;csatornákban stb.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Összesített hírnévpontszám, a te és a barátaid véleménye alapján.&lt;/p&gt;&lt;p&gt;A negatív rossz, a pozitív jó. A nulla semleges. Ha a pontszám túl alacsony,&lt;/p&gt;&lt;p&gt;az személyazonosság rossznak lesz jelölve, és ki lesz szűrve a fórumokban, társalgószobákban,&lt;/p&gt;&lt;p&gt;csatornákban stb.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -12500,17 +12500,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>Owned by myself</source>
-        <translation>Saját tulajdonú</translation>
+        <translation type="unfinished">Saját tulajdonú</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Linked to my node</source>
-        <translation>A csomópontomhoz kapcsolva</translation>
+        <translation type="unfinished">A csomópontomhoz kapcsolva</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Identities&lt;/h1&gt;&lt;p&gt;In this tab you can create/edit &lt;b&gt;pseudo-anonymous identities&lt;/b&gt;, and &lt;b&gt;circles&lt;/b&gt;.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Identities&lt;/b&gt; are used to securely identify your data: sign messages in chat lobbies, forum and channel posts,   receive feedback using the Retroshare built-in email system, post comments   after channel posts, chat using secured tunnels, etc.&lt;/p&gt;&lt;p&gt;Identities can optionally be &lt;b&gt;signed&lt;/b&gt; by your Retroshare node&apos;s certificate.   Signed identities are easier to trust but are easily linked to your node&apos;s IP address.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Anonymous identities&lt;/b&gt; allow you to anonymously interact with other users. They cannot be   spoofed, but noone can prove who really owns a given identity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Circles&lt;/b&gt; are groups of identities (anonymous or signed), that are shared at a distance over the network. They can be   used to restrict the visibility to forums, channels, etc. &lt;/p&gt;&lt;p&gt;An &lt;b&gt;circle&lt;/b&gt; can be restricted to another circle, thereby limiting its visibility to members of that circle   or even self-restricted, meaning that it is only visible to invited members.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Személyazonosságok&lt;/h1&gt;&lt;p&gt;Ezen a lapon &lt;b&gt;álnévvel ellátott személyazonosságokat&lt;/b&gt; és &lt;b&gt;köröket&lt;/b&gt; hozhatsz létre és szerkeszthetsz.&lt;/p&gt;&lt;p&gt;Az &lt;b&gt;személyazonosságok&lt;/b&gt; az adataid biztonságos azonosítására szolgálnak: üzenetek aláírására társalgószobákban, fórum- és csatornabejegyzésekben,   visszajelzések fogadására a Retroshare beépített levelezőrendszerén keresztül, hozzászólások írására   csatornabejegyzésekhez, csevegésre biztonságos alagutakon keresztül stb.&lt;/p&gt;&lt;p&gt;Az személyazonosságokat opcionálisan &lt;b&gt;aláírhatja&lt;/b&gt; a Retroshare csomópontod tanúsítványa.   Az aláírt személyazonosságokban könnyebb megbízni, de könnyen összekapcsolhatók a csomópontod IP-címével.&lt;/p&gt;&lt;p&gt;A &lt;b&gt;névtelen személyazonosságok&lt;/b&gt; lehetővé teszik, hogy névtelenül lépj kapcsolatba más felhasználókkal. Nem hamisíthatók   meg, de senki sem tudja bizonyítani, kié valójában egy adott személyazonosság.&lt;/p&gt;&lt;p&gt;A &lt;b&gt;körök&lt;/b&gt; személyazonosságok (névtelen vagy aláírt) csoportjai, amelyek a hálózaton keresztül távolról is megosztásra kerülnek. Használhatók   a fórumok, csatornák stb. láthatóságának korlátozására. &lt;/p&gt;&lt;p&gt;Egy &lt;b&gt;kör&lt;/b&gt; korlátozható egy másik körre, így láthatósága annak a körnek a tagjaira szűkül,   vagy akár önkorlátozó is lehet, ami azt jelenti, hogy csak a meghívott tagok láthatják.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Személyazonosságok&lt;/h1&gt;&lt;p&gt;Ezen a lapon &lt;b&gt;álnévvel ellátott személyazonosságokat&lt;/b&gt; és &lt;b&gt;köröket&lt;/b&gt; hozhatsz létre és szerkeszthetsz.&lt;/p&gt;&lt;p&gt;Az &lt;b&gt;személyazonosságok&lt;/b&gt; az adataid biztonságos azonosítására szolgálnak: üzenetek aláírására társalgószobákban, fórum- és csatornabejegyzésekben,   visszajelzések fogadására a Retroshare beépített levelezőrendszerén keresztül, hozzászólások írására   csatornabejegyzésekhez, csevegésre biztonságos alagutakon keresztül stb.&lt;/p&gt;&lt;p&gt;Az személyazonosságokat opcionálisan &lt;b&gt;aláírhatja&lt;/b&gt; a Retroshare csomópontod tanúsítványa.   Az aláírt személyazonosságokban könnyebb megbízni, de könnyen összekapcsolhatók a csomópontod IP-címével.&lt;/p&gt;&lt;p&gt;A &lt;b&gt;névtelen személyazonosságok&lt;/b&gt; lehetővé teszik, hogy névtelenül lépj kapcsolatba más felhasználókkal. Nem hamisíthatók   meg, de senki sem tudja bizonyítani, kié valójában egy adott személyazonosság.&lt;/p&gt;&lt;p&gt;A &lt;b&gt;körök&lt;/b&gt; személyazonosságok (névtelen vagy aláírt) csoportjai, amelyek a hálózaton keresztül távolról is megosztásra kerülnek. Használhatók   a fórumok, csatornák stb. láthatóságának korlátozására. &lt;/p&gt;&lt;p&gt;Egy &lt;b&gt;kör&lt;/b&gt; korlátozható egy másik körre, így láthatósága annak a körnek a tagjaira szűkül,   vagy akár önkorlátozó is lehet, ami azt jelenti, hogy csak a meghívott tagok láthatják.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+298"/>
@@ -12520,7 +12520,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Circles I belong to</source>
-        <translation>Körök, amelyeknek tagja vagyok</translation>
+        <translation type="unfinished">Körök, amelyeknek tagja vagyok</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -12540,7 +12540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only visible to full members of circle </source>
-        <translation>Csak a kör teljes jogú tagjai számára látható: </translation>
+        <translation type="unfinished">Csak a kör teljes jogú tagjai számára látható: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12565,22 +12565,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation>Terjesztés: </translation>
+        <translation type="unfinished">Terjesztés: </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>subscribed (Receive/forward membership requests from others and invite list).</source>
-        <translation>feliratkozva (tagsági kérelmeket és meghívólistát fogad/továbbít másoktól).</translation>
+        <translation type="unfinished">feliratkozva (tagsági kérelmeket és meghívólistát fogad/továbbít másoktól).</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>unsubscribed (Only receive invite list). Last seen: %1 days ago.</source>
-        <translation>nincs feliratkozva (csak a meghívólistát fogadja). Utoljára látva: %1 napja.</translation>
+        <translation type="unfinished">nincs feliratkozva (csak a meghívólistát fogadja). Utoljára látva: %1 napja.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>unsubscribed (Only receive invite list).</source>
-        <translation>nincs feliratkozva (csak a meghívólistát fogadja).</translation>
+        <translation type="unfinished">nincs feliratkozva (csak a meghívólistát fogadja).</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12655,7 +12655,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Copy retroshare link</source>
-        <translation>Retroshare-hivatkozás másolása</translation>
+        <translation type="unfinished">Retroshare-hivatkozás másolása</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -12752,73 +12752,73 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+117"/>
         <source>Boards</source>
-        <translation>Táblák</translation>
+        <translation type="unfinished">Táblák</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation>GxsMail szerző </translation>
+        <translation type="unfinished">GxsMail szerző </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>GxsCircles</source>
-        <translation>GxsCircles</translation>
+        <translation type="unfinished">GxsCircles</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unknown (service=</source>
-        <translation>Ismeretlen (szolgáltatás=</translation>
+        <translation type="unfinished">Ismeretlen (szolgáltatás=</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Message signature creation in group %1 of service %2</source>
-        <translation>Üzenetaláírás létrehozása a(z) %2 szolgáltatás %1 csoportjában</translation>
+        <translation type="unfinished">Üzenetaláírás létrehozása a(z) %2 szolgáltatás %1 csoportjában</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Group author for group %1 in service %2</source>
-        <translation>A(z) %1 csoport szerzője a(z) %2 szolgáltatásban</translation>
+        <translation type="unfinished">A(z) %1 csoport szerzője a(z) %2 szolgáltatásban</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Vote/comment</source>
-        <translation>Szavazat/hozzászólás</translation>
+        <translation type="unfinished">Szavazat/hozzászólás</translation>
     </message>
     <message>
         <location line="-12"/>
         <location line="+12"/>
         <source>Message</source>
-        <translation>Üzenet</translation>
+        <translation type="unfinished">Üzenet</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Message in chat room %1</source>
-        <translation>Üzenet a(z) %1 társalgószobában</translation>
+        <translation type="unfinished">Üzenet a(z) %1 társalgószobában</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Received from GXS sync.</source>
-        <translation>GXS szinkronizálásból érkezett.</translation>
+        <translation type="unfinished">GXS szinkronizálásból érkezett.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend node identity received through discovery.</source>
-        <translation>Baráti csomópont személyazonossága felfedezés útján érkezett.</translation>
+        <translation type="unfinished">Baráti csomópont személyazonossága felfedezés útján érkezett.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Generic signature creation (e.g. chat room message, global router,...).</source>
-        <translation>Általános aláírás létrehozása (pl. társalgószoba-üzenet, globális útválasztó,...).</translation>
+        <translation type="unfinished">Általános aláírás létrehozása (pl. társalgószoba-üzenet, globális útválasztó,...).</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Membership verification in circle (ID=%1).</source>
-        <translation>Tagság ellenőrzése a körben (azonosító=%1).</translation>
+        <translation type="unfinished">Tagság ellenőrzése a körben (azonosító=%1).</translation>
     </message>
     <message>
         <location line="+525"/>
@@ -12844,37 +12844,37 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+1440"/>
         <source> positive </source>
-        <translation> pozitív </translation>
+        <translation type="unfinished"> pozitív </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation> negatív </translation>
+        <translation type="unfinished"> negatív </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No votes from friends</source>
-        <translation>Nincs szavazat a barátoktól</translation>
+        <translation type="unfinished">Nincs szavazat a barátoktól</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Negative (Banned by you)</source>
-        <translation>Negatív (általad tiltva)</translation>
+        <translation type="unfinished">Negatív (általad tiltva)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Positive (according to your friends)</source>
-        <translation>Pozitív (a barátaid szerint)</translation>
+        <translation type="unfinished">Pozitív (a barátaid szerint)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Negative (according to your friends)</source>
-        <translation>Negatív (a barátaid szerint)</translation>
+        <translation type="unfinished">Negatív (a barátaid szerint)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;b&gt;[No record in current session]&lt;/b&gt;</source>
-        <translation>&lt;b&gt;[Nincs bejegyzés a jelenlegi munkamenetben]&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;b&gt;[Nincs bejegyzés a jelenlegi munkamenetben]&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12901,22 +12901,22 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+2"/>
         <source>Admin signature in service %1</source>
-        <translation>Adminisztrátori aláírás a(z) %1 szolgáltatásban</translation>
+        <translation type="unfinished">Adminisztrátori aláírás a(z) %1 szolgáltatásban</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Admin signature verification in service %1</source>
-        <translation>Adminisztrátori aláírás ellenőrzése a(z) %1 szolgáltatásban</translation>
+        <translation type="unfinished">Adminisztrátori aláírás ellenőrzése a(z) %1 szolgáltatásban</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Creation of author signature in service %1</source>
-        <translation>Szerzői aláírás létrehozása a(z) %1 szolgáltatásban</translation>
+        <translation type="unfinished">Szerzői aláírás létrehozása a(z) %1 szolgáltatásban</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>%2 in %3 service %1</source>
-        <translation>%2 itt: %3, %1 szolgáltatás</translation>
+        <translation type="unfinished">%2 itt: %3, %1 szolgáltatás</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12926,7 +12926,7 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+4"/>
         <source>Distant message signature creation.</source>
-        <translation>Távoli üzenet aláírásának létrehozása.</translation>
+        <translation type="unfinished">Távoli üzenet aláírásának létrehozása.</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12936,7 +12936,7 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+4"/>
         <source>Signature in distant tunnel system.</source>
-        <translation>Aláírás a távoli alagútrendszerben.</translation>
+        <translation type="unfinished">Aláírás a távoli alagútrendszerben.</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -12956,29 +12956,29 @@ Ezek a személyazonosságok hamarosan kikerülnek a támogatásból.</translatio
     <message>
         <location line="+22"/>
         <source>Membership verification in circle %1.</source>
-        <translation>Tagság ellenőrzése a(z) %1 körben.</translation>
+        <translation type="unfinished">Tagság ellenőrzése a(z) %1 körben.</translation>
     </message>
     <message>
         <location line="+259"/>
         <source>Do you really want to delete this identity?
 This cannot be undone.</source>
-        <translation>Biztosan törölni szeretnéd ezt a személyazonosságot?
+        <translation type="unfinished">Biztosan törölni szeretnéd ezt a személyazonosságot?
 Ez nem vonható vissza.</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Id</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Id</source>
-        <translation>Tulajdonos azonosítója</translation>
+        <translation type="unfinished">Tulajdonos azonosítója</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner Name</source>
-        <translation>Tulajdonos neve</translation>
+        <translation type="unfinished">Tulajdonos neve</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -13008,7 +13008,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+83"/>
         <source>This circle link was copied to your clipboard.</source>
-        <translation>A kör hivatkozása a vágólapra másolva.</translation>
+        <translation type="unfinished">A kör hivatkozása a vágólapra másolva.</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -13023,17 +13023,17 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+11"/>
         <source>Too many identities</source>
-        <translation>Túl sok személyazonosság</translation>
+        <translation type="unfinished">Túl sok személyazonosság</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>&lt;p&gt;It is not recommended to send a message to more than 20 persons at once. Large scale diffusion of data (including friend invitations) are much more efficiently handled by forums. Click ok to proceed anyway.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Nem ajánlott egyszerre 20-nál több személynek üzenetet küldeni. Az adatok nagy léptékű terjesztését (beleértve a barátmeghívásokat is) sokkal hatékonyabban kezelik a fórumok. Kattints az OK gombra, ha mégis folytatni szeretnéd.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Nem ajánlott egyszerre 20-nál több személynek üzenetet küldeni. Az adatok nagy léptékű terjesztését (beleértve a barátmeghívásokat is) sokkal hatékonyabban kezelik a fórumok. Kattints az OK gombra, ha mégis folytatni szeretnéd.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation>Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
+        <translation type="unfinished">Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Identity/IdDialog.ui" line="-602"/>
@@ -13052,27 +13052,27 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/Identity/IdDialog.cpp" line="-209"/>
         <source>Linked to neighbor nodes</source>
-        <translation>Szomszédos csomópontokhoz kapcsolva</translation>
+        <translation type="unfinished">Szomszédos csomópontokhoz kapcsolva</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Linked to distant nodes</source>
-        <translation>Távoli csomópontokhoz kapcsolva</translation>
+        <translation type="unfinished">Távoli csomópontokhoz kapcsolva</translation>
     </message>
     <message>
         <location line="+1396"/>
         <source>Linked to a friend Retroshare node</source>
-        <translation>Egy baráti Retroshare csomóponthoz kapcsolva</translation>
+        <translation type="unfinished">Egy baráti Retroshare csomóponthoz kapcsolva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Linked to a known Retroshare node</source>
-        <translation>Egy ismert Retroshare csomóponthoz kapcsolva</translation>
+        <translation type="unfinished">Egy ismert Retroshare csomóponthoz kapcsolva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Linked to unknown Retroshare node</source>
-        <translation>Ismeretlen Retroshare csomóponthoz kapcsolva</translation>
+        <translation type="unfinished">Ismeretlen Retroshare csomóponthoz kapcsolva</translation>
     </message>
     <message>
         <location line="+669"/>
@@ -13112,7 +13112,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="-222"/>
         <source>Node name:</source>
-        <translation>Csomópont neve:</translation>
+        <translation type="unfinished">Csomópont neve:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -13160,24 +13160,24 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/Identity/IdEditDialog.cpp" line="+132"/>
         <source>Import image</source>
-        <translation>Kép importálása</translation>
+        <translation type="unfinished">Kép importálása</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Image files (*.jpg *.png);;All files (*)</source>
-        <translation>Képfájlok (*.jpg *.png);;Minden fájl (*)</translation>
+        <translation type="unfinished">Képfájlok (*.jpg *.png);;Minden fájl (*)</translation>
     </message>
     <message>
         <location line="-34"/>
         <location line="+141"/>
         <source>No Avatar chosen. A default image will be automatically displayed from your new identity.</source>
-        <translation>Nincs avatár kiválasztva. Az új személyazonosságodhoz automatikusan egy alapértelmezett kép jelenik meg.</translation>
+        <translation type="unfinished">Nincs avatár kiválasztva. Az új személyazonosságodhoz automatikusan egy alapértelmezett kép jelenik meg.</translation>
     </message>
     <message>
         <location line="-100"/>
         <location line="+95"/>
         <source>Use the mouse to zoom and adjust the image for your avatar. Hit Del to remove it.</source>
-        <translation>Az egérrel nagyíthatod és igazíthatod az avatárod képét. A Del billentyűvel eltávolíthatod.</translation>
+        <translation type="unfinished">Az egérrel nagyíthatod és igazíthatod az avatárod képét. A Del billentyűvel eltávolíthatod.</translation>
     </message>
     <message>
         <location line="-84"/>
@@ -13206,7 +13206,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="-119"/>
         <source>No avatar chosen</source>
-        <translation>Nincs avatár kiválasztva</translation>
+        <translation type="unfinished">Nincs avatár kiválasztva</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13217,13 +13217,13 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+1"/>
         <source>Update</source>
-        <translation>Frissítés</translation>
+        <translation type="unfinished">Frissítés</translation>
     </message>
     <message>
         <location line="+353"/>
         <location line="+74"/>
         <source>Profile password needed.</source>
-        <translation>Profiljelszó szükséges.</translation>
+        <translation type="unfinished">Profiljelszó szükséges.</translation>
     </message>
     <message>
         <location line="-69"/>
@@ -13231,43 +13231,43 @@ Ez nem vonható vissza.</translation>
         <location line="+3"/>
         <location line="+55"/>
         <source>Identity creation failed</source>
-        <translation>Az személyazonosság létrehozása sikertelen</translation>
+        <translation type="unfinished">Az személyazonosság létrehozása sikertelen</translation>
     </message>
     <message>
         <location line="-74"/>
         <location line="+74"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
+        <translation type="unfinished">A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
     </message>
     <message>
         <location line="-62"/>
         <source>Identity creation success</source>
-        <translation>Személyazonosság sikeresen létrehozva</translation>
+        <translation type="unfinished">Személyazonosság sikeresen létrehozva</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Your new identity was successfuly created, its ID is %1.</source>
-        <translation>Az új személyazonosságod sikeresen létrejött, azonosítója: %1.</translation>
+        <translation type="unfinished">Az új személyazonosságod sikeresen létrejött, azonosítója: %1.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Cannot create identity. Something went wrong.</source>
-        <translation>Nem hozható létre az személyazonosság. Valami hiba történt.</translation>
+        <translation type="unfinished">Nem hozható létre az személyazonosság. Valami hiba történt.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cannot create identity. Something went wrong. Check your profile password.</source>
-        <translation>Nem hozható létre az személyazonosság. Valami hiba történt. Ellenőrizd a profiljelszavadat.</translation>
+        <translation type="unfinished">Nem hozható létre az személyazonosság. Valami hiba történt. Ellenőrizd a profiljelszavadat.</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Identity update failed</source>
-        <translation>Az személyazonosság frissítése sikertelen</translation>
+        <translation type="unfinished">Az személyazonosság frissítése sikertelen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot update identity. Something went wrong. Check your profile password.</source>
-        <translation>Nem frissíthető az személyazonosság. Valami hiba történt. Ellenőrizd a profiljelszavadat.</translation>
+        <translation type="unfinished">Nem frissíthető az személyazonosság. Valami hiba történt. Ellenőrizd a profiljelszavadat.</translation>
     </message>
     <message>
         <location line="-410"/>
@@ -13297,12 +13297,12 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+182"/>
         <source>Choose image...</source>
-        <translation>Kép kiválasztása...</translation>
+        <translation type="unfinished">Kép kiválasztása...</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
     <message>
         <location line="+36"/>
@@ -13331,12 +13331,12 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+61"/>
         <source>Create</source>
-        <translation>Létrehozás</translation>
+        <translation type="unfinished">Létrehozás</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location line="-210"/>
@@ -13347,7 +13347,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="-156"/>
         <source>Linked to your profile</source>
-        <translation>A profilodhoz kapcsolva</translation>
+        <translation type="unfinished">A profilodhoz kapcsolva</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -13357,12 +13357,12 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/Identity/IdEditDialog.cpp" line="+502"/>
         <source>The nickname is too short. Please input at least %1 characters.</source>
-        <translation>A becenév túl rövid. Adj meg legalább %1 karaktert.</translation>
+        <translation type="unfinished">A becenév túl rövid. Adj meg legalább %1 karaktert.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>The nickname is too long. Please reduce the length to %1 characters.</source>
-        <translation>A becenév túl hosszú. Rövidítsd le %1 karakterre.</translation>
+        <translation type="unfinished">A becenév túl hosszú. Rövidítsd le %1 karakterre.</translation>
     </message>
 </context>
 <context>
@@ -13385,18 +13385,18 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+75"/>
         <source>Positive votes</source>
-        <translation>Pozitív szavazatok</translation>
+        <translation type="unfinished">Pozitív szavazatok</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+41"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Negative votes</source>
-        <translation>Negatív szavazatok</translation>
+        <translation type="unfinished">Negatív szavazatok</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -13406,13 +13406,13 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/People/IdentityWidget.cpp" line="+137"/>
         <source>GXS name:</source>
-        <translation>GXS név:</translation>
+        <translation type="unfinished">GXS név:</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+2"/>
         <source>PGP name:</source>
-        <translation>PGP név:</translation>
+        <translation type="unfinished">PGP név:</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -13441,7 +13441,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/im_history/ImHistoryBrowser.cpp" line="-305"/>
         <source>%1 &apos;s Message History</source>
-        <translation>%1 üzenetelőzményei</translation>
+        <translation type="unfinished">%1 üzenetelőzményei</translation>
     </message>
     <message>
         <location line="+304"/>
@@ -13461,7 +13461,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+4"/>
         <source>Quote</source>
-        <translation>Idézet</translation>
+        <translation type="unfinished">Idézet</translation>
     </message>
 </context>
 <context>
@@ -13475,12 +13475,12 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="-7"/>
         <source>Save Picture File</source>
-        <translation>Képfájl mentése</translation>
+        <translation type="unfinished">Képfájl mentése</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Pictures (*.png *.xpm *.jpg)</source>
-        <translation>Képek (*.png *.xpm *.jpg)</translation>
+        <translation type="unfinished">Képek (*.png *.xpm *.jpg)</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -13490,7 +13490,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+33"/>
         <source>Copy image</source>
-        <translation>Kép másolása</translation>
+        <translation type="unfinished">Kép másolása</translation>
     </message>
     <message>
         <location line="-48"/>
@@ -13504,82 +13504,82 @@ Ez nem vonható vissza.</translation>
     <message>
         <location filename="../gui/settings/JsonApiPage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>JSON API Server</source>
-        <translation>JSON API kiszolgáló</translation>
+        <translation type="unfinished">JSON API kiszolgáló</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable RetroShare JSON API Server</source>
-        <translation>RetroShare JSON API kiszolgáló engedélyezése</translation>
+        <translation type="unfinished">RetroShare JSON API kiszolgáló engedélyezése</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Port:</source>
-        <translation>Port:</translation>
+        <translation type="unfinished">Port:</translation>
     </message>
     <message>
         <location line="-18"/>
         <source>Listen Address:</source>
-        <translation>Figyelési cím:</translation>
+        <translation type="unfinished">Figyelési cím:</translation>
     </message>
     <message>
         <location line="-21"/>
         <source>Status:</source>
-        <translation>Állapot:</translation>
+        <translation type="unfinished">Állapot:</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>127.0.0.1</source>
-        <translation>127.0.0.1</translation>
+        <translation type="unfinished">127.0.0.1</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Token:</source>
-        <translation>Token:</translation>
+        <translation type="unfinished">Token:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tokens should spell as &amp;quot;user:password&amp;quot; where both user and password are alphanumeric strings.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A tokeneket &amp;quot;felhasználó:jelszó&amp;quot; formában kell megadni, ahol a felhasználó és a jelszó is alfanumerikus karakterlánc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A tokeneket &amp;quot;felhasználó:jelszó&amp;quot; formában kell megadni, ahol a felhasználó és a jelszó is alfanumerikus karakterlánc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add</source>
-        <translation>Hozzáadás</translation>
+        <translation type="unfinished">Hozzáadás</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Authenticated Tokens:</source>
-        <translation>Hitelesített tokenek:</translation>
+        <translation type="unfinished">Hitelesített tokenek:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Registered services:</source>
-        <translation>Regisztrált szolgáltatások:</translation>
+        <translation type="unfinished">Regisztrált szolgáltatások:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Apply settings</source>
-        <translation>Beállítások alkalmazása</translation>
+        <translation type="unfinished">Beállítások alkalmazása</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.h" line="+44"/>
         <source>JSON API</source>
-        <translation>JSON API</translation>
+        <translation type="unfinished">JSON API</translation>
     </message>
     <message>
         <location filename="../gui/settings/JsonApiPage.cc" line="+93"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;Retroshare provides a JSON API allowing other softwares to communicate with its core using token-controlled HTTP requests to http://localhost:[port].         Please refer to the Retroshare documentation for how to use this feature. &lt;/p&gt;        &lt;p&gt;Unless you know what you&apos;re doing, you shouldn&apos;t need to change anything in this page.        The web interface for instance will automatically register its own token to the JSON API which will be visible         in the list of authenticated tokens after you enable it.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webes felület&lt;/h1&gt;       &lt;p&gt;A Retroshare egy JSON API-t biztosít, amelyen keresztül más programok tokennel vezérelt HTTP-kérésekkel kommunikálhatnak a magjával a http://localhost:[port] címen.         A funkció használatáról a Retroshare dokumentációjában olvashatsz. &lt;/p&gt;        &lt;p&gt;Hacsak nem tudod pontosan, mit csinálsz, ezen az oldalon semmit sem kell módosítanod.        A webes felület például automatikusan regisztrálja a saját tokenjét a JSON API-ban, amely a bekapcsolása után         megjelenik a hitelesített tokenek listájában.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webes felület&lt;/h1&gt;       &lt;p&gt;A Retroshare egy JSON API-t biztosít, amelyen keresztül más programok tokennel vezérelt HTTP-kérésekkel kommunikálhatnak a magjával a http://localhost:[port] címen.         A funkció használatáról a Retroshare dokumentációjában olvashatsz. &lt;/p&gt;        &lt;p&gt;Hacsak nem tudod pontosan, mit csinálsz, ezen az oldalon semmit sem kell módosítanod.        A webes felület például automatikusan regisztrálja a saját tokenjét a JSON API-ban, amely a bekapcsolása után         megjelenik a hitelesített tokenek listájában.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -13608,12 +13608,12 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+724"/>
         <source>Retroshare Collection</source>
-        <translation>RetroShare-gyűjtemény</translation>
+        <translation type="unfinished">RetroShare-gyűjtemény</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Recommend in a message to...</source>
-        <translation>Ajánlás üzenetben neki...</translation>
+        <translation type="unfinished">Ajánlás üzenetben neki...</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -13760,7 +13760,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+32"/>
         <source>Close window</source>
-        <translation>Ablak bezárása</translation>
+        <translation type="unfinished">Ablak bezárása</translation>
     </message>
     <message>
         <location line="+184"/>
@@ -13821,17 +13821,17 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+1"/>
         <source>Never ask me again</source>
-        <translation>Ne kérdezze többet</translation>
+        <translation type="unfinished">Ne kérdezze többet</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved only for this session.</source>
-        <translation>Ez csak erre a munkamenetre lesz elmentve.</translation>
+        <translation type="unfinished">Ez csak erre a munkamenetre lesz elmentve.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This will be saved permanently. You&apos;ll need to clean RetroShare.conf to revert.</source>
-        <translation>Ez véglegesen el lesz mentve. A visszaállításhoz ki kell takarítanod a RetroShare.conf fájlt.</translation>
+        <translation type="unfinished">Ez véglegesen el lesz mentve. A visszaállításhoz ki kell takarítanod a RetroShare.conf fájlt.</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -13988,7 +13988,7 @@ Ez nem vonható vissza.</translation>
     <message>
         <location line="+103"/>
         <source>Recommend this friend</source>
-        <translation>Barát ajánlása</translation>
+        <translation type="unfinished">Barát ajánlása</translation>
     </message>
     <message>
         <location line="+296"/>
@@ -14151,12 +14151,12 @@ Szeretnéd piszkozatként menteni az üzenetet?</translation>
     <message>
         <location line="+492"/>
         <source>Will not reply</source>
-        <translation>Nem válaszolható</translation>
+        <translation type="unfinished">Nem válaszolható</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no point in replying to a notification message!</source>
-        <translation>Értesítő üzenetre nincs értelme válaszolni!</translation>
+        <translation type="unfinished">Értesítő üzenetre nincs értelme válaszolni!</translation>
     </message>
     <message>
         <location line="+887"/>
@@ -14416,27 +14416,27 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+243"/>
         <source>Hi,&lt;br&gt;I want to be friends with you on RetroShare.&lt;br&gt;</source>
-        <translation>Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
+        <translation type="unfinished">Szia,&lt;br&gt;szeretnék a barátod lenni a RetroShare-en.&lt;br&gt;</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Invite message</source>
-        <translation>Meghívó üzenet</translation>
+        <translation type="unfinished">Meghívó üzenet</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Message Size: %1</source>
-        <translation>Üzenet mérete: %1</translation>
+        <translation type="unfinished">Üzenet mérete: %1</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML-átalakítás után %1 karakter maradt.</translation>
+        <translation type="unfinished">HTML-átalakítás után %1 karakter maradt.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
+        <translation type="unfinished">Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
     </message>
     <message>
         <location line="-37"/>
@@ -14462,42 +14462,42 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="-25"/>
         <source>Bullet list (disc)</source>
-        <translation>Felsorolás (teli kör)</translation>
+        <translation type="unfinished">Felsorolás (teli kör)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bullet list (circle)</source>
-        <translation>Felsorolás (üres kör)</translation>
+        <translation type="unfinished">Felsorolás (üres kör)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Bullet list (square)</source>
-        <translation>Felsorolás (négyzet)</translation>
+        <translation type="unfinished">Felsorolás (négyzet)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (decimal)</source>
-        <translation>Számozott lista (decimális)</translation>
+        <translation type="unfinished">Számozott lista (decimális)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (alpha lower)</source>
-        <translation>Számozott lista (kisbetűs)</translation>
+        <translation type="unfinished">Számozott lista (kisbetűs)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (alpha upper)</source>
-        <translation>Számozott lista (nagybetűs)</translation>
+        <translation type="unfinished">Számozott lista (nagybetűs)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (roman lower)</source>
-        <translation>Számozott lista (kis római)</translation>
+        <translation type="unfinished">Számozott lista (kis római)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Ordered list (roman upper)</source>
-        <translation>Számozott lista (nagy római)</translation>
+        <translation type="unfinished">Számozott lista (nagy római)</translation>
     </message>
     <message>
         <location line="+356"/>
@@ -14546,7 +14546,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+8"/>
         <source>Accept encrypted distant messages from</source>
-        <translation>Titkosított távoli üzenetek fogadása tőlük:</translation>
+        <translation type="unfinished">Titkosított távoli üzenetek fogadása tőlük:</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -14566,7 +14566,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="-9"/>
         <source>Load Emoticons</source>
-        <translation>Hangulatjelek betöltése</translation>
+        <translation type="unfinished">Hangulatjelek betöltése</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -14601,17 +14601,17 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+51"/>
         <source>Fonts</source>
-        <translation>Betűtípusok</translation>
+        <translation type="unfinished">Betűtípusok</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation>Minimális betűméret </translation>
+        <translation type="unfinished">Minimális betűméret </translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Font size</source>
-        <translation>Betűméret</translation>
+        <translation type="unfinished">Betűméret</translation>
     </message>
     <message>
         <location filename="../gui/settings/MessagePage.cpp" line="+55"/>
@@ -14662,22 +14662,22 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+27"/>
         <source>You have %1 new mails</source>
-        <translation>%1 új leveled van</translation>
+        <translation type="unfinished">%1 új leveled van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new mail</source>
-        <translation>%1 új leveled van</translation>
+        <translation type="unfinished">%1 új leveled van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new mails</source>
-        <translation>%1 új levél</translation>
+        <translation type="unfinished">%1 új levél</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 new mail</source>
-        <translation>%1 új levél</translation>
+        <translation type="unfinished">%1 új levél</translation>
     </message>
 </context>
 <context>
@@ -14725,42 +14725,42 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="-126"/>
         <source>Reply</source>
-        <translation>Válasz</translation>
+        <translation type="unfinished">Válasz</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Reply to All&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válasz mindenkinek&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válasz mindenkinek&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Reply all</source>
-        <translation>Válasz mindenkinek</translation>
+        <translation type="unfinished">Válasz mindenkinek</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forward selected Message&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kiválasztott üzenet továbbítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kiválasztott üzenet továbbítása&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Forward</source>
-        <translation>Továbbítás</translation>
+        <translation type="unfinished">Továbbítás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Delete</source>
-        <translation>Törlés</translation>
+        <translation type="unfinished">Törlés</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;More actions&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;További műveletek&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;További műveletek&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>More</source>
-        <translation>Több</translation>
+        <translation type="unfinished">Több</translation>
     </message>
     <message>
         <location line="+410"/>
@@ -14770,7 +14770,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+115"/>
         <source>Message Size:</source>
-        <translation>Üzenet mérete:</translation>
+        <translation type="unfinished">Üzenet mérete:</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -14801,18 +14801,18 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+5"/>
         <source>Save as</source>
-        <translation>Mentés másként</translation>
+        <translation type="unfinished">Mentés másként</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+3"/>
         <source>Buttons Text Beside Icon</source>
-        <translation>Szöveg az ikonok mellett</translation>
+        <translation type="unfinished">Szöveg az ikonok mellett</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Buttons Icon only</source>
-        <translation>Csak ikonok</translation>
+        <translation type="unfinished">Csak ikonok</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.cpp" line="+80"/>
@@ -14827,7 +14827,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+78"/>
         <source>View source</source>
-        <translation>Forrás megtekintése</translation>
+        <translation type="unfinished">Forrás megtekintése</translation>
     </message>
     <message>
         <location line="+193"/>
@@ -14842,37 +14842,37 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+222"/>
         <source>You got an invite to make friend! You may accept this request.</source>
-        <translation>Barátmeghívást kaptál! Elfogadhatod ezt a kérést.</translation>
+        <translation type="unfinished">Barátmeghívást kaptál! Elfogadhatod ezt a kérést.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>You got an invite to make friend! You may accept this request and send your own Certificate back</source>
-        <translation>Barátmeghívást kaptál! Elfogadhatod ezt a kérést, és visszaküldheted a saját tanúsítványodat</translation>
+        <translation type="unfinished">Barátmeghívást kaptál! Elfogadhatod ezt a kérést, és visszaküldheted a saját tanúsítványodat</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>more</source>
-        <translation>több</translation>
+        <translation type="unfinished">több</translation>
     </message>
     <message>
         <location line="+295"/>
         <source>Document source</source>
-        <translation>Dokumentum forrása</translation>
+        <translation type="unfinished">Dokumentum forrása</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation>%1 (%2) </translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Show less</source>
-        <translation>Kevesebb</translation>
+        <translation type="unfinished">Kevesebb</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show more</source>
-        <translation>Több</translation>
+        <translation type="unfinished">Több</translation>
     </message>
     <message>
         <location filename="../gui/msgs/MessageWidget.ui" line="-67"/>
@@ -15123,7 +15123,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+1"/>
         <source>Search To</source>
-        <translation>Keresés a címzettben</translation>
+        <translation type="unfinished">Keresés a címzettben</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15153,12 +15153,12 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+65"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Messages&lt;/h1&gt;&lt;p&gt;Retroshare has its own internal email system. You can send/receive emails to/from connected friend nodes.&lt;/p&gt;&lt;p&gt;It is also possible to send messages to other people&apos;s Identities using the global routing system. These messages   are always encrypted and signed, and are relayed by intermediate nodes until they reach their final destination. &lt;/p&gt;&lt;p&gt;Distant messages stay into your Outbox until an acknowledgement of receipt has been received.&lt;/p&gt;&lt;p&gt;Generally, you may use messages to recommend files to your friends by pasting file links,   or recommend friend nodes to other friend nodes, in order to strengthen your network, or send feedback   to a channel&apos;s owner.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Üzenetek&lt;/h1&gt;&lt;p&gt;A Retroshare saját belső levelezőrendszerrel rendelkezik. Leveleket küldhetsz a kapcsolódó baráti csomópontoknak, és fogadhatsz tőlük.&lt;/p&gt;&lt;p&gt;A globális útválasztó rendszer segítségével más emberek személyazonosságainak is küldhetsz üzenetet. Ezek az üzenetek   mindig titkosítottak és aláírtak, és köztes csomópontok továbbítják őket, amíg el nem érik a végső célt. &lt;/p&gt;&lt;p&gt;A távoli üzenetek a Kimenő mappában maradnak, amíg meg nem érkezik a kézbesítési visszaigazolás.&lt;/p&gt;&lt;p&gt;Az üzenetekkel általában fájlokat ajánlhatsz a barátaidnak fájllinkek beillesztésével,   vagy baráti csomópontokat ajánlhatsz más baráti csomópontoknak a hálózatod erősítése érdekében, vagy visszajelzést küldhetsz   egy csatorna tulajdonosának.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Üzenetek&lt;/h1&gt;&lt;p&gt;A Retroshare saját belső levelezőrendszerrel rendelkezik. Leveleket küldhetsz a kapcsolódó baráti csomópontoknak, és fogadhatsz tőlük.&lt;/p&gt;&lt;p&gt;A globális útválasztó rendszer segítségével más emberek személyazonosságainak is küldhetsz üzenetet. Ezek az üzenetek   mindig titkosítottak és aláírtak, és köztes csomópontok továbbítják őket, amíg el nem érik a végső célt. &lt;/p&gt;&lt;p&gt;A távoli üzenetek a Kimenő mappában maradnak, amíg meg nem érkezik a kézbesítési visszaigazolás.&lt;/p&gt;&lt;p&gt;Az üzenetekkel általában fájlokat ajánlhatsz a barátaidnak fájllinkek beillesztésével,   vagy baráti csomópontokat ajánlhatsz más baráti csomópontoknak a hálózatod erősítése érdekében, vagy visszajelzést küldhetsz   egy csatorna tulajdonosának.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+268"/>
         <source>Starred</source>
-        <translation>Csillagozott</translation>
+        <translation type="unfinished">Csillagozott</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -15168,12 +15168,12 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+10"/>
         <source>Spam</source>
-        <translation>Spam</translation>
+        <translation type="unfinished">Spam</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Attachment</source>
-        <translation>Melléklet</translation>
+        <translation type="unfinished">Melléklet</translation>
     </message>
     <message>
         <location line="+136"/>
@@ -15203,7 +15203,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+5"/>
         <source>Mark as Junk</source>
-        <translation>Megjelölés levélszemétként</translation>
+        <translation type="unfinished">Megjelölés levélszemétként</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -15233,7 +15233,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+20"/>
         <source>Show in People</source>
-        <translation>Megjelenítés az Személyek között</translation>
+        <translation type="unfinished">Megjelenítés az Személyek között</translation>
     </message>
     <message>
         <location line="+43"/>
@@ -15243,32 +15243,32 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+94"/>
         <source>No message available in your %1.</source>
-        <translation>Nincs üzenet itt: %1.</translation>
+        <translation type="unfinished">Nincs üzenet itt: %1.</translation>
     </message>
     <message>
         <location line="+68"/>
         <source>No message using %1 tag available.</source>
-        <translation>Nincs %1 címkéjű üzenet.</translation>
+        <translation type="unfinished">Nincs %1 címkéjű üzenet.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>No %1 message available.</source>
-        <translation>Nincs %1 üzenet.</translation>
+        <translation type="unfinished">Nincs %1 üzenet.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No starred message available. Stars let you give messages a special status to make them easier to find. To star a message, click on the light gray star beside any message.</source>
-        <translation>Nincs csillagozott üzenet. A csillagokkal különleges állapotot adhatsz az üzeneteknek, hogy könnyebben megtaláld őket. Üzenet csillagozásához kattints a világosszürke csillagra bármelyik üzenet mellett.</translation>
+        <translation type="unfinished">Nincs csillagozott üzenet. A csillagokkal különleges állapotot adhatsz az üzeneteknek, hogy könnyebben megtaláld őket. Üzenet csillagozásához kattints a világosszürke csillagra bármelyik üzenet mellett.</translation>
     </message>
     <message>
         <location line="+206"/>
         <source>Deletion is not recommended</source>
-        <translation>A törlés nem ajánlott</translation>
+        <translation type="unfinished">A törlés nem ajánlott</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Messages in this box are automatically deleted when received. Manually deleting a message does not guaranty that the message will not be delivered. Messages that cannot be delivered will however stay here indefinitly. Do you want to proceed and delete?</source>
-        <translation>Az ebben a mappában lévő üzenetek kézbesítéskor automatikusan törlődnek. Egy üzenet kézi törlése nem garantálja, hogy nem lesz kézbesítve. A nem kézbesíthető üzenetek viszont korlátlan ideig itt maradnak. Folytatod és törlöd?</translation>
+        <translation type="unfinished">Az ebben a mappában lévő üzenetek kézbesítéskor automatikusan törlődnek. Egy üzenet kézi törlése nem garantálja, hogy nem lesz kézbesítve. A nem kézbesíthető üzenetek viszont korlátlan ideig itt maradnak. Folytatod és törlöd?</translation>
     </message>
     <message>
         <location line="+239"/>
@@ -15279,7 +15279,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+223"/>
         <source>No Box selected.</source>
-        <translation>Nincs mappa kiválasztva.</translation>
+        <translation type="unfinished">Nincs mappa kiválasztva.</translation>
     </message>
     <message>
         <location line="-1484"/>
@@ -15324,12 +15324,12 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location filename="../gui/common/MimeTextEdit.cpp" line="+253"/>
         <source>Save image</source>
-        <translation>Kép mentése</translation>
+        <translation type="unfinished">Kép mentése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Kép másolása</translation>
+        <translation type="unfinished">Kép másolása</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -15339,7 +15339,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+1"/>
         <source>Spoiler</source>
-        <translation>Spoiler</translation>
+        <translation type="unfinished">Spoiler</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15398,7 +15398,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location filename="../gui/feeds/MsgItem.cpp" line="-136"/>
         <source>from</source>
-        <translation>feladó:</translation>
+        <translation type="unfinished">feladó:</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -15408,7 +15408,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+9"/>
         <source>This message invites you to make friend! You may accept this request.</source>
-        <translation>Ez az üzenet barátságra hív! Elfogadhatod ezt a kérést.</translation>
+        <translation type="unfinished">Ez az üzenet barátságra hív! Elfogadhatod ezt a kérést.</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -15494,7 +15494,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-310"/>
         <source>N/A</source>
-        <translation>N/A</translation>
+        <translation type="unfinished">N/A</translation>
     </message>
 </context>
 <context>
@@ -15577,7 +15577,7 @@ Szeretnéd menteni az üzenetet?</translation>
     <message>
         <location line="+1"/>
         <source>Remove this key</source>
-        <translation>Kulcs eltávolítása</translation>
+        <translation type="unfinished">Kulcs eltávolítása</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -15601,7 +15601,7 @@ Az eltávolítás sikertelenül végződhet, ha egyszerre több Retroshare klien
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation>Kijelöltél %1 elfogadott partnert más elemek között,
+        <translation type="unfinished">Kijelöltél %1 elfogadott partnert más elemek között,
  Biztosan törölni szeretnéd őket a barátaid közül?</translation>
     </message>
     <message>
@@ -15656,7 +15656,7 @@ A biztonság kedvéért a kulcstartód ezt megelőzően el lett mentve egy fájl
         <source>Key removal has failed. Your keyring remains intact.
 
 Reported error:</source>
-        <translation>A kulcs eltávolítása sikertelen. A kulcstartód érintetlen maradt.
+        <translation type="unfinished">A kulcs eltávolítása sikertelen. A kulcstartód érintetlen maradt.
 
 Jelentett hiba:</translation>
     </message>
@@ -15689,237 +15689,237 @@ Jelentett hiba:</translation>
     <message>
         <location filename="../gui/common/NewFriendList.ui" line="+78"/>
         <source>Offline Friends</source>
-        <translation>Offline barátok</translation>
+        <translation type="unfinished">Offline barátok</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Offline Friends</source>
-        <translation>Offline barátok megjelenítése</translation>
+        <translation type="unfinished">Offline barátok megjelenítése</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status</source>
-        <translation>Állapot megjelenítése</translation>
+        <translation type="unfinished">Állapot megjelenítése</translation>
     </message>
     <message>
         <location line="+8"/>
         <location filename="../gui/common/NewFriendList.cpp" line="+722"/>
         <source>Groups</source>
-        <translation>Csoportok</translation>
+        <translation type="unfinished">Csoportok</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show groups</source>
-        <translation>Csoportok megjelenítése</translation>
+        <translation type="unfinished">Csoportok megjelenítése</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>export friendlist</source>
-        <translation>barátlista exportálása</translation>
+        <translation type="unfinished">barátlista exportálása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>export your friendlist including groups</source>
-        <translation>barátlista exportálása a csoportokkal együtt</translation>
+        <translation type="unfinished">barátlista exportálása a csoportokkal együtt</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>import friendlist</source>
-        <translation>barátlista importálása</translation>
+        <translation type="unfinished">barátlista importálása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>import your friendlist including groups</source>
-        <translation>barátlista importálása a csoportokkal együtt</translation>
+        <translation type="unfinished">barátlista importálása a csoportokkal együtt</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Status icons</source>
-        <translation>Állapotikonok</translation>
+        <translation type="unfinished">Állapotikonok</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show status icons</source>
-        <translation>Állapotikonok megjelenítése</translation>
+        <translation type="unfinished">Állapotikonok megjelenítése</translation>
     </message>
     <message>
         <location filename="../gui/common/NewFriendList.cpp" line="-500"/>
         <source>Search</source>
-        <translation>Keresés</translation>
+        <translation type="unfinished">Keresés</translation>
     </message>
     <message>
         <location line="+173"/>
         <source>ID</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="-145"/>
         <source>Online friends on top</source>
-        <translation>Online barátok felül</translation>
+        <translation type="unfinished">Online barátok felül</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>Show Items</source>
-        <translation>Elemek megjelenítése</translation>
+        <translation type="unfinished">Elemek megjelenítése</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Last contact</source>
-        <translation>Utolsó kapcsolat</translation>
+        <translation type="unfinished">Utolsó kapcsolat</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+255"/>
         <source>Group</source>
-        <translation>Csoport</translation>
+        <translation type="unfinished">Csoport</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Friend</source>
-        <translation>Barát</translation>
+        <translation type="unfinished">Barát</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node</source>
-        <translation>Csomópont</translation>
+        <translation type="unfinished">Csomópont</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>UNKNOWN TYPE</source>
-        <translation>ISMERETLEN TÍPUS</translation>
+        <translation type="unfinished">ISMERETLEN TÍPUS</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Edit Group</source>
-        <translation>Csoport szerkesztése</translation>
+        <translation type="unfinished">Csoport szerkesztése</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Remove Group</source>
-        <translation>Csoport eltávolítása</translation>
+        <translation type="unfinished">Csoport eltávolítása</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Profile details</source>
-        <translation>Profil részletei</translation>
+        <translation type="unfinished">Profil részletei</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Deny connections</source>
-        <translation>Kapcsolatok elutasítása</translation>
+        <translation type="unfinished">Kapcsolatok elutasítása</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Add to group</source>
-        <translation>Hozzáadás a csoporthoz</translation>
+        <translation type="unfinished">Hozzáadás a csoporthoz</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Move to group</source>
-        <translation>Áthelyezés a csoportba</translation>
+        <translation type="unfinished">Áthelyezés a csoportba</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Create new group</source>
-        <translation>Új csoport létrehozása</translation>
+        <translation type="unfinished">Új csoport létrehozása</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation>Eltávolítás a csoportból </translation>
+        <translation type="unfinished">Eltávolítás a csoportból </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove from all groups</source>
-        <translation>Eltávolítás az összes csoportból</translation>
+        <translation type="unfinished">Eltávolítás az összes csoportból</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Chat</source>
-        <translation>Csevegés</translation>
+        <translation type="unfinished">Csevegés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Send message to this node</source>
-        <translation>Üzenet küldése ennek a csomópontnak</translation>
+        <translation type="unfinished">Üzenet küldése ennek a csomópontnak</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Node details</source>
-        <translation>Csomópont részletei</translation>
+        <translation type="unfinished">Csomópont részletei</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Recommend this node to...</source>
-        <translation>Csomópont ajánlása neki...</translation>
+        <translation type="unfinished">Csomópont ajánlása neki...</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Attempt to connect</source>
-        <translation>Kapcsolódási kísérlet</translation>
+        <translation type="unfinished">Kapcsolódási kísérlet</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Copy certificate link</source>
-        <translation>Tanúsítványlink másolása</translation>
+        <translation type="unfinished">Tanúsítványlink másolása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove Friend Node</source>
-        <translation>Baráti csomópont eltávolítása</translation>
+        <translation type="unfinished">Baráti csomópont eltávolítása</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Paste certificate link</source>
-        <translation>Tanúsítványlink beillesztése</translation>
+        <translation type="unfinished">Tanúsítványlink beillesztése</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Expand all</source>
-        <translation>Összes kibontása</translation>
+        <translation type="unfinished">Összes kibontása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collapse all</source>
-        <translation>Összes összecsukása</translation>
+        <translation type="unfinished">Összes összecsukása</translation>
     </message>
     <message>
         <location line="+236"/>
         <source>Do you want to remove this node?</source>
-        <translation>El szeretnéd távolítani ezt a csomópontot?</translation>
+        <translation type="unfinished">El szeretnéd távolítani ezt a csomópontot?</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Do you want to remove this Friend?</source>
-        <translation>El szeretnéd távolítani ezt a barátot?</translation>
+        <translation type="unfinished">El szeretnéd távolítani ezt a barátot?</translation>
     </message>
     <message>
         <location line="+229"/>
         <location line="+18"/>
         <source>Done!</source>
-        <translation>Kész!</translation>
+        <translation type="unfinished">Kész!</translation>
     </message>
     <message>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation>A barátlistád itt van tárolva:
+        <translation type="unfinished">A barátlistád itt van tárolva:
 </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation>
+        <translation type="unfinished">
 (tartsd észben, hogy a fájl titkosítatlan!)</translation>
     </message>
     <message>
@@ -15927,62 +15927,62 @@ Jelentett hiba:</translation>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation>A barátlistád innen lett importálva:
+        <translation type="unfinished">A barátlistád innen lett importálva:
 </translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Done - but errors happened!</source>
-        <translation>Kész - de hibák történtek!</translation>
+        <translation type="unfinished">Kész - de hibák történtek!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation>
+        <translation type="unfinished">
 legalább egy partner nem lett hozzáadva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation>
+        <translation type="unfinished">
 legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Select file for importing your friendlist from</source>
-        <translation>Válaszd ki a fájlt, ahonnan a barátlistát importálod</translation>
+        <translation type="unfinished">Válaszd ki a fájlt, ahonnan a barátlistát importálod</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+7"/>
         <source>XML File (*.xml);;All Files (*)</source>
-        <translation>XML fájl (*.xml);;Minden fájl (*)</translation>
+        <translation type="unfinished">XML fájl (*.xml);;Minden fájl (*)</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>Select a file for exporting your friendlist to</source>
-        <translation>Válassz egy fájlt, ahová a barátlistát exportálod</translation>
+        <translation type="unfinished">Válassz egy fájlt, ahová a barátlistát exportálod</translation>
     </message>
     <message>
         <location line="+30"/>
         <location line="+120"/>
         <source>Error</source>
-        <translation>Hiba</translation>
+        <translation type="unfinished">Hiba</translation>
     </message>
     <message>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation>A fájl nem írható!
+        <translation type="unfinished">A fájl nem írható!
 </translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation>A fájl nem olvasható!
+        <translation type="unfinished">A fájl nem olvasható!
 </translation>
     </message>
 </context>
@@ -16019,7 +16019,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location filename="../gui/NewsFeed.ui" line="+79"/>
         <source>Activity Stream</source>
-        <translation>Tevékenységfolyam</translation>
+        <translation type="unfinished">Tevékenységfolyam</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -16044,12 +16044,12 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+11"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Activity Feed&lt;/h1&gt;&lt;p&gt;The Activity Feed displays the last events on your network, sorted by the time you received them.   This gives you a summary of the activity of your friends.   You can configure which events to show by pressing on &lt;b&gt;Options&lt;/b&gt;. &lt;/p&gt;&lt;p&gt;The various events shown are:   &lt;ul&gt;    &lt;li&gt;Connection attempts (useful to make friends with new people and control who&apos;s trying to reach you)&lt;/li&gt;    &lt;li&gt;Channel, Forum and Board posts&lt;/li&gt;    &lt;li&gt;Circle membership requests and invites&lt;/li&gt;    &lt;li&gt;New Channels, Forums and Boards you can subscribe to&lt;/li&gt;    &lt;li&gt;Channel and Board comments&lt;/li&gt;    &lt;li&gt;New Mail messages&lt;/li&gt;    &lt;li&gt;Private messages from your friends&lt;/li&gt;    &lt;li&gt;New Wire pulses and mentions&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Tevékenységek&lt;/h1&gt;&lt;p&gt;A tevékenységfolyam a hálózatod legutóbbi eseményeit mutatja, a beérkezés ideje szerint rendezve.   Így áttekintést kapsz a barátaid tevékenységéről.   Hogy mely események jelenjenek meg, a &lt;b&gt;Beállítások&lt;/b&gt; gombra kattintva állíthatod be. &lt;/p&gt;&lt;p&gt;A megjelenített események:   &lt;ul&gt;    &lt;li&gt;Csatlakozási kísérletek (hasznos új emberekkel való barátkozáshoz és annak ellenőrzéséhez, ki próbál elérni)&lt;/li&gt;    &lt;li&gt;Csatorna-, fórum- és táblabejegyzések&lt;/li&gt;    &lt;li&gt;Körtagsági kérelmek és meghívások&lt;/li&gt;    &lt;li&gt;Új csatornák, fórumok és táblák, amelyekre feliratkozhatsz&lt;/li&gt;    &lt;li&gt;Csatorna- és táblahozzászólások&lt;/li&gt;    &lt;li&gt;Új levelek&lt;/li&gt;    &lt;li&gt;Privát üzenetek a barátaidtól&lt;/li&gt;    &lt;li&gt;Új Wire-pulzusok és említések&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Tevékenységek&lt;/h1&gt;&lt;p&gt;A tevékenységfolyam a hálózatod legutóbbi eseményeit mutatja, a beérkezés ideje szerint rendezve.   Így áttekintést kapsz a barátaid tevékenységéről.   Hogy mely események jelenjenek meg, a &lt;b&gt;Beállítások&lt;/b&gt; gombra kattintva állíthatod be. &lt;/p&gt;&lt;p&gt;A megjelenített események:   &lt;ul&gt;    &lt;li&gt;Csatlakozási kísérletek (hasznos új emberekkel való barátkozáshoz és annak ellenőrzéséhez, ki próbál elérni)&lt;/li&gt;    &lt;li&gt;Csatorna-, fórum- és táblabejegyzések&lt;/li&gt;    &lt;li&gt;Körtagsági kérelmek és meghívások&lt;/li&gt;    &lt;li&gt;Új csatornák, fórumok és táblák, amelyekre feliratkozhatsz&lt;/li&gt;    &lt;li&gt;Csatorna- és táblahozzászólások&lt;/li&gt;    &lt;li&gt;Új levelek&lt;/li&gt;    &lt;li&gt;Privát üzenetek a barátaidtól&lt;/li&gt;    &lt;li&gt;Új Wire-pulzusok és említések&lt;/li&gt;   &lt;/ul&gt; &lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/NewsFeed.h" line="+74"/>
         <source>Activity</source>
-        <translation>Tevékenység</translation>
+        <translation type="unfinished">Tevékenység</translation>
     </message>
 </context>
 <context>
@@ -16057,22 +16057,22 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location filename="../gui/feeds/NewsFeedUserNotify.cpp" line="+52"/>
         <source>You have %1 logged events</source>
-        <translation>%1 naplózott eseményed van</translation>
+        <translation type="unfinished">%1 naplózott eseményed van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 logged event</source>
-        <translation>%1 naplózott eseményed van</translation>
+        <translation type="unfinished">%1 naplózott eseményed van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 logged events</source>
-        <translation>%1 naplózott esemény</translation>
+        <translation type="unfinished">%1 naplózott esemény</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 logged event</source>
-        <translation>%1 naplózott esemény</translation>
+        <translation type="unfinished">%1 naplózott esemény</translation>
     </message>
 </context>
 <context>
@@ -16095,7 +16095,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+7"/>
         <source>Boards</source>
-        <translation>Táblák</translation>
+        <translation type="unfinished">Táblák</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16152,12 +16152,12 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="-36"/>
         <source>Activity</source>
-        <translation>Tevékenység</translation>
+        <translation type="unfinished">Tevékenység</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16174,12 +16174,12 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
         <location line="+59"/>
         <location line="+101"/>
         <source>Friend Requests</source>
-        <translation>Barátkérések</translation>
+        <translation type="unfinished">Barátkérések</translation>
     </message>
     <message>
         <location line="-146"/>
         <source>Non-Retroshare connections</source>
-        <translation>Nem RetroShare-kapcsolatok</translation>
+        <translation type="unfinished">Nem RetroShare-kapcsolatok</translation>
     </message>
     <message>
         <location line="+111"/>
@@ -16204,7 +16204,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+45"/>
         <source>Toaster position</source>
-        <translation>Felugró értesítések helyzete</translation>
+        <translation type="unfinished">Felugró értesítések helyzete</translation>
     </message>
     <message>
         <location line="+158"/>
@@ -16249,7 +16249,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+88"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Notify&lt;/h1&gt; 		  &lt;p&gt;Retroshare will notify you about what happens in your network.         		  Depending on your usage, you may want to enable or disable some of the    		  notifications. This page is designed for that!&lt;/p&gt;                        		  </source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Értesítések&lt;/h1&gt; 		  &lt;p&gt;A Retroshare értesít arról, mi történik a hálózatodban.         		  A használati szokásaidtól függően érdemes lehet egyes értesítéseket    		  bekapcsolni vagy kikapcsolni. Ez az oldal erre szolgál!&lt;/p&gt;                        		  </translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Értesítések&lt;/h1&gt; 		  &lt;p&gt;A Retroshare értesít arról, mi történik a hálózatodban.         		  A használati szokásaidtól függően érdemes lehet egyes értesítéseket    		  bekapcsolni vagy kikapcsolni. Ez az oldal erre szolgál!&lt;/p&gt;                        		  </translation>
     </message>
     <message>
         <location line="+125"/>
@@ -16279,12 +16279,12 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location filename="../gui/settings/NotifyPage.ui" line="-250"/>
         <source>Disable All Toasters</source>
-        <translation>Összes felugró értesítés kikapcsolása</translation>
+        <translation type="unfinished">Összes felugró értesítés kikapcsolása</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Disable All Toaster temporarily</source>
-        <translation>Összes felugró értesítés ideiglenes kikapcsolása</translation>
+        <translation type="unfinished">Összes felugró értesítés ideiglenes kikapcsolása</translation>
     </message>
     <message>
         <location line="+229"/>
@@ -16342,7 +16342,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
         <location line="+4"/>
         <location line="+5"/>
         <source>Turtle routing disabled!</source>
-        <translation>A Turtle útválasztás ki van kapcsolva!</translation>
+        <translation type="unfinished">A Turtle útválasztás ki van kapcsolva!</translation>
     </message>
 </context>
 <context>
@@ -16350,17 +16350,17 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location filename="../gui/statistics/OutQueueStatistics.cpp" line="+89"/>
         <source>Outqueue statistics</source>
-        <translation>Kimenő sor statisztikái</translation>
+        <translation type="unfinished">Kimenő sor statisztikái</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By priority:</source>
-        <translation>Prioritás szerint:</translation>
+        <translation type="unfinished">Prioritás szerint:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>By service :</source>
-        <translation>Szolgáltatás szerint :</translation>
+        <translation type="unfinished">Szolgáltatás szerint :</translation>
     </message>
 </context>
 <context>
@@ -16383,22 +16383,22 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="-10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The PGP key fingerprint is a---supposedly unforgeable---characteristics of the PGP key. In order to make sure that you&apos;re dealing with the right key, compare the fingerprints.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A PGP kulcs ujjlenyomata a PGP kulcs — elvileg hamisíthatatlan — jellemzője. Ha meg akarsz győződni róla, hogy a megfelelő kulccsal van dolgod, hasonlítsd össze az ujjlenyomatokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A PGP kulcs ujjlenyomata a PGP kulcs — elvileg hamisíthatatlan — jellemzője. Ha meg akarsz győződni róla, hogy a megfelelő kulccsal van dolgod, hasonlítsd össze az ujjlenyomatokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>Trust level:</source>
-        <translation>Bizalmi szint:</translation>
+        <translation type="unfinished">Bizalmi szint:</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The trust level is an optional and local parameter that you can set in order to remember your option about a given PGP key. It is not used whatsoever to authorize connections. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A bizalmi szint egy opcionális, helyi paraméter, amelyet azért állíthatsz be, hogy megjegyezd a véleményedet egy adott PGP kulcsról. Semmilyen módon nem használatos a kapcsolatok engedélyezéséhez. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A bizalmi szint egy opcionális, helyi paraméter, amelyet azért állíthatsz be, hogy megjegyezd a véleményedet egy adott PGP kulcsról. Semmilyen módon nem használatos a kapcsolatok engedélyezéséhez. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unset</source>
-        <translation>Nincs beállítva</translation>
+        <translation type="unfinished">Nincs beállítva</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -16408,7 +16408,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+9"/>
         <source>No trust</source>
-        <translation>Nincs bizalom</translation>
+        <translation type="unfinished">Nincs bizalom</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -16428,7 +16428,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
     <message>
         <location line="+190"/>
         <source>This profile has signed your own profile key</source>
-        <translation>Ez a profil aláírta a saját profilkulcsodat</translation>
+        <translation type="unfinished">Ez a profil aláírta a saját profilkulcsodat</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -16442,7 +16442,7 @@ legalább egy partner nem lett hozzáadva a csoporthoz</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p align=&quot;justify&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Signing a friend&apos;s key is a way to express your trust into this friend, to your other friends. It helps them to decide whether to allow connections from that key based on your own trust. Signing a key is absolutely optional and cannot be undone, so do it wisely.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -16461,7 +16461,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Friend options</source>
-        <translation>Baráti beállítások</translation>
+        <translation type="unfinished">Baráti beállítások</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -16471,12 +16471,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-223"/>
         <source>Keysigning:</source>
-        <translation>Kulcsaláírás:</translation>
+        <translation type="unfinished">Kulcsaláírás:</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click here if you want to refuse connections to nodes authenticated by this key.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide, ha el szeretnéd utasítani az ezzel a kulccsal hitelesített csomópontok kapcsolódását.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide, ha el szeretnéd utasítani az ezzel a kulccsal hitelesített csomópontok kapcsolódását.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16486,7 +16486,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click this if you want your node to accept connecting to Retroshare nodes authenticated by this PGP key. This is done automatically when exchanging your Retroshare certificate with someone. In order to make friends, it is better to exchange certificates than accept connections from a given key, since the certificate also contain useful connection information (IP, DNS, SSL ids, etc).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide, ha szeretnéd, hogy a csomópontod elfogadja az ezzel a PGP kulccsal hitelesített Retroshare csomópontok kapcsolódását. Ez automatikusan megtörténik, amikor valakivel kicseréled a Retroshare tanúsítványodat. Barátkozáshoz jobb tanúsítványokat cserélni, mint egy adott kulcs kapcsolatait elfogadni, mert a tanúsítvány hasznos kapcsolódási adatokat is tartalmaz (IP, DNS, SSL azonosítók stb.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kattints ide, ha szeretnéd, hogy a csomópontod elfogadja az ezzel a PGP kulccsal hitelesített Retroshare csomópontok kapcsolódását. Ez automatikusan megtörténik, amikor valakivel kicseréled a Retroshare tanúsítványodat. Barátkozáshoz jobb tanúsítványokat cserélni, mint egy adott kulcs kapcsolatait elfogadni, mert a tanúsítvány hasznos kapcsolódási adatokat is tartalmaz (IP, DNS, SSL azonosítók stb.).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16496,12 +16496,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+78"/>
         <source>Below is the node&apos;s profile key in PGP ASCII format. It identifies all nodes of the same profile. A &quot;Retroshare certificate&quot; that you can exchange in order to make friends, is in the the &quot;details&quot; of each separate node.</source>
-        <translation>Lent a csomópont profilkulcsa látható PGP ASCII formátumban. Ez azonosítja az azonos profilhoz tartozó összes csomópontot. A barátkozáshoz cserélhető &quot;Retroshare tanúsítvány&quot; az egyes csomópontok &quot;részletei&quot; között található.</translation>
+        <translation type="unfinished">Lent a csomópont profilkulcsa látható PGP ASCII formátumban. Ez azonosítja az azonos profilhoz tartozó összes csomópontot. A barátkozáshoz cserélhető &quot;Retroshare tanúsítvány&quot; az egyes csomópontok &quot;részletei&quot; között található.</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button will toggle the inclusion of signatures in the ascii display of the PGP key. See the comments about signatures in the other tab. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a gomb ki-/bekapcsolja az aláírások megjelenítését a PGP kulcs ASCII nézetében. Lásd az aláírásokkal kapcsolatos megjegyzéseket a másik lapon. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a gomb ki-/bekapcsolja az aláírások megjelenítését a PGP kulcs ASCII nézetében. Lásd az aláírásokkal kapcsolatos megjegyzéseket a másik lapon. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16516,12 +16516,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Use as direct source, when available</source>
-        <translation>Közvetlen forrásként használat, ha elérhető</translation>
+        <translation type="unfinished">Közvetlen forrásként használat, ha elérhető</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This option allows you to automatically download a file that is recommended in an message coming from this profile (e.g. when the message author is a signed identity that belongs to this profile). This can be used for instance to send files between your own nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás lehetővé teszi egy olyan fájl automatikus letöltését, amelyet egy ettől a profiltól érkező üzenet ajánl (pl. amikor az üzenet szerzője egy ehhez a profilhoz tartozó aláírt személyazonosság). Ez használható például fájlok küldésére a saját csomópontjaid között.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a beállítás lehetővé teszi egy olyan fájl automatikus letöltését, amelyet egy ettől a profiltól érkező üzenet ajánl (pl. amikor az üzenet szerzője egy ehhez a profilhoz tartozó aláírt személyazonosság). Ez használható például fájlok küldésére a saját csomópontjaid között.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16536,7 +16536,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Require white list clearance</source>
-        <translation>Fehérlistás engedély megkövetelése</translation>
+        <translation type="unfinished">Fehérlistás engedély megkövetelése</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -16592,12 +16592,12 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+57"/>
         <source>The trust level is a way to express your own trust in this key. It is not used by the software nor shared, but can be useful to you in order to remember good/bad keys.</source>
-        <translation>A bizalmi szinttel kifejezheted a saját bizalmadat ebben a kulcsban. A program nem használja és nem osztja meg, de hasznos lehet számodra a jó/rossz kulcsok megjegyzéséhez.</translation>
+        <translation type="unfinished">A bizalmi szinttel kifejezheted a saját bizalmadat ebben a kulcsban. A program nem használja és nem osztja meg, de hasznos lehet számodra a jó/rossz kulcsok megjegyzéséhez.</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Your trust in this peer is ultimate</source>
-        <translation>Teljes mértékben megbízol ebben a partnerben</translation>
+        <translation type="unfinished">Teljes mértékben megbízol ebben a partnerben</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16617,7 +16617,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+11"/>
         <source>This key has signed your own PGP key</source>
-        <translation>Ez a kulcs aláírta a saját PGP kulcsodat</translation>
+        <translation type="unfinished">Ez a kulcs aláírta a saját PGP kulcsodat</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -16627,27 +16627,27 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+4"/>
         <source>You have chosen to accept connections from Retroshare nodes signed by this key.</source>
-        <translation>Úgy döntöttél, hogy elfogadod az ezzel a kulccsal aláírt Retroshare csomópontok kapcsolódását.</translation>
+        <translation type="unfinished">Úgy döntöttél, hogy elfogadod az ezzel a kulccsal aláírt Retroshare csomópontok kapcsolódását.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You are currently not allowing connections from Retroshare nodes signed by this key.</source>
-        <translation>Jelenleg nem engedélyezed az ezzel a kulccsal aláírt Retroshare csomópontok kapcsolódását.</translation>
+        <translation type="unfinished">Jelenleg nem engedélyezed az ezzel a kulccsal aláírt Retroshare csomópontok kapcsolódását.</translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Profile password needed.</source>
-        <translation>Profiljelszó szükséges.</translation>
+        <translation type="unfinished">Profiljelszó szükséges.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity creation failed</source>
-        <translation>Az személyazonosság létrehozása sikertelen</translation>
+        <translation type="unfinished">Az személyazonosság létrehozása sikertelen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Cannot create an identity linked to your profile without your profile password.</source>
-        <translation>A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
+        <translation type="unfinished">A profiljelszó nélkül nem hozható létre a profilodhoz kötött személyazonosság.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -16657,12 +16657,12 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+0"/>
         <source>Check the password!</source>
-        <translation>Ellenőrizd a jelszót!</translation>
+        <translation type="unfinished">Ellenőrizd a jelszót!</translation>
     </message>
     <message>
         <location line="-136"/>
         <source>You haven&apos;t set a trust level for this key.</source>
-        <translation>Nem állítottál be bizalmi szintet ehhez a kulcshoz.</translation>
+        <translation type="unfinished">Nem állítottál be bizalmi szintet ehhez a kulcshoz.</translation>
     </message>
     <message>
         <location filename="../gui/connect/PGPKeyDialog.ui" line="-463"/>
@@ -16673,12 +16673,12 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location filename="../gui/connect/PGPKeyDialog.cpp" line="+109"/>
         <source>This is your own PGP key, and it is signed by :</source>
-        <translation>Ez a saját PGP kulcsod, és a következők írták alá :</translation>
+        <translation type="unfinished">Ez a saját PGP kulcsod, és a következők írták alá :</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>This key is signed by :</source>
-        <translation>Ezt a kulcsot a következők írták alá :</translation>
+        <translation type="unfinished">Ezt a kulcsot a következők írták alá :</translation>
     </message>
 </context>
 <context>
@@ -16775,7 +16775,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+3"/>
         <source>Connection refused by peer</source>
-        <translation>A partner elutasította a kapcsolatot</translation>
+        <translation type="unfinished">A partner elutasította a kapcsolatot</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16796,7 +16796,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation>Ismeretlen partner</translation>
+        <translation type="unfinished">Ismeretlen partner</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16808,7 +16808,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
         <location line="+1"/>
         <location line="+1"/>
         <source>Unknown</source>
-        <translation>Ismeretlen</translation>
+        <translation type="unfinished">Ismeretlen</translation>
     </message>
     <message>
         <location line="+90"/>
@@ -16871,22 +16871,22 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="-28"/>
         <source>Invite to Circle</source>
-        <translation>Meghívás a körbe</translation>
+        <translation type="unfinished">Meghívás a körbe</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Send message</source>
-        <translation>Üzenet küldése</translation>
+        <translation type="unfinished">Üzenet küldése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Send invite</source>
-        <translation>Meghívó küldése</translation>
+        <translation type="unfinished">Meghívó küldése</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Add to Contacts</source>
-        <translation>Hozzáadás a névjegyekhez</translation>
+        <translation type="unfinished">Hozzáadás a névjegyekhez</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -16924,17 +16924,17 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anyone in your contact list will automatically have a positive opinion if not set. This allows to automatically raise reputations of used nodes. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A névjegylistádban szereplők automatikusan pozitív véleményt kapnak, ha nincs beállítva más. Így automatikusan nő a használt csomópontok hírneve. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A névjegylistádban szereplők automatikusan pozitív véleményt kapnak, ha nincs beállítva más. Így automatikusan nő a használt csomópontok hírneve. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>use &quot;positive&quot; as the default opinion for contacts (instead of neutral)</source>
-        <translation>&quot;pozitív&quot; használata alapértelmezett véleményként a névjegyekhez (semleges helyett)</translation>
+        <translation type="unfinished">&quot;pozitív&quot; használata alapértelmezett véleményként a névjegyekhez (semleges helyett)</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Automatically add identities owned by friend nodes to my contacts</source>
-        <translation>A baráti csomópontokhoz tartozó személyazonosságok automatikus hozzáadása a névjegyeimhez</translation>
+        <translation type="unfinished">A baráti csomópontokhoz tartozó személyazonosságok automatikus hozzáadása a névjegyeimhez</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -16944,12 +16944,12 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more negative votes than positive votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Negative (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha egy személyazonosság több negatív, mint pozitív szavazatot kap, &amp;quot;Semleges&amp;quot; állapotból &amp;quot;Negatív (a barátaid szerint)&amp;quot; állapotba kerül. Alapértelmezetten egy szavazatnyi különbség is elég, de itt nagyobb számot választva megnehezítheted ezt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha egy személyazonosság több negatív, mint pozitív szavazatot kap, &amp;quot;Semleges&amp;quot; állapotból &amp;quot;Negatív (a barátaid szerint)&amp;quot; állapotba kerül. Alapértelmezetten egy szavazatnyi különbség is elég, de itt nagyobb számot választva megnehezítheted ezt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When an identity receives more positive votes than negative votes, it switches from &amp;quot;Neutral&amp;quot; to &amp;quot;Positive (according to your friends)&amp;quot;. By default, a one-vote difference is enough, but you can make this harder to happen by selecting a higher number here.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha egy személyazonosság több pozitív, mint negatív szavazatot kap, &amp;quot;Semleges&amp;quot; állapotból &amp;quot;Pozitív (a barátaid szerint)&amp;quot; állapotba kerül. Alapértelmezetten egy szavazatnyi különbség is elég, de itt nagyobb számot választva megnehezítheted ezt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ha egy személyazonosság több pozitív, mint negatív szavazatot kap, &amp;quot;Semleges&amp;quot; állapotból &amp;quot;Pozitív (a barátaid szerint)&amp;quot; állapotba kerül. Alapértelmezetten egy szavazatnyi különbség is elég, de itt nagyobb számot választva megnehezítheted ezt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
@@ -16959,7 +16959,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+13"/>
         <source>Delete banned identities after (0 means never):</source>
-        <translation>Kitiltott személyazonosságok törlése ennyi idő után (0: soha):</translation>
+        <translation type="unfinished">Kitiltott személyazonosságok törlése ennyi idő után (0: soha):</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16969,7 +16969,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Banned identities are not stamped and therefore lose activity. They get deleted automatically after a finit period of time.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A tiltott személyazonosságok nem kapnak időbélyeget, ezért elveszítik aktivitásukat. Egy meghatározott idő után automatikusan törlődnek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A tiltott személyazonosságok nem kapnak időbélyeget, ezért elveszítik aktivitásukat. Egy meghatározott idő után automatikusan törlődnek.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -16980,7 +16980,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="-3"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;In order to prevent deleted banned IDs to come back because they are used in e.g. forums or channels, banned identities are kept in a list for some time. After that, they are &amp;quot;cleared&amp;quot; from the banning list, and will be downloaded again as unbanned if used in forus, chat rooms, etc.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Annak megakadályozására, hogy a törölt tiltott azonosítók visszatérjenek, mert pl. fórumokban vagy csatornákban használják őket, a tiltott személyazonosságok egy ideig egy listán maradnak. Ezután &amp;quot;törlődnek&amp;quot; a tiltólistáról, és ha fórumokban, társalgószobákban stb. használják őket, újra letöltődnek tiltás nélkül.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Annak megakadályozására, hogy a törölt tiltott azonosítók visszatérjenek, mert pl. fórumokban vagy csatornákban használják őket, a tiltott személyazonosságok egy ideig egy listán maradnak. Ezután &amp;quot;törlődnek&amp;quot; a tiltólistáról, és ha fórumokban, társalgószobákban stb. használják őket, újra letöltődnek tiltás nélkül.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -16998,37 +16998,37 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location line="-52"/>
         <source>Album / Photo Name</source>
-        <translation>Album / fénykép neve</translation>
+        <translation type="unfinished">Album / fénykép neve</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>Details</source>
-        <translation>Részletek</translation>
+        <translation type="unfinished">Részletek</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>50 %</source>
-        <translation>50 %</translation>
+        <translation type="unfinished">50 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>75 %</source>
-        <translation>75 %</translation>
+        <translation type="unfinished">75 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>100 %</source>
-        <translation>100 %</translation>
+        <translation type="unfinished">100 %</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>200 %</source>
-        <translation>200 %</translation>
+        <translation type="unfinished">200 %</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -17058,7 +17058,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
     <message>
         <location filename="../gui/PhotoShare/PhotoDialog.cpp" line="+76"/>
         <source>Album</source>
-        <translation>Album</translation>
+        <translation type="unfinished">Album</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.ui" line="+42"/>
@@ -17066,7 +17066,7 @@ Figyelmeztetés: az Átvitel beállításainál Nem engedélyezted a közvetlen 
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Photo View&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+        <translation type="unfinished">&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:8pt; font-weight:600;&quot;&gt;Fényképnézet&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
@@ -17074,136 +17074,136 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>Peer</source>
-        <translation>Partner</translation>
+        <translation type="unfinished">Partner</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Slideshow</source>
-        <translation>Diavetítés</translation>
+        <translation type="unfinished">Diavetítés</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Photo</source>
-        <translation>Fénykép</translation>
+        <translation type="unfinished">Fénykép</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Thumb Image</source>
-        <translation>Bélyegkép</translation>
+        <translation type="unfinished">Bélyegkép</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Image Name</source>
-        <translation>Kép neve</translation>
+        <translation type="unfinished">Kép neve</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+138"/>
         <source>Comment</source>
-        <translation>Hozzászólás</translation>
+        <translation type="unfinished">Hozzászólás</translation>
     </message>
     <message>
         <location line="-133"/>
         <location line="+103"/>
         <source>Date</source>
-        <translation>Dátum</translation>
+        <translation type="unfinished">Dátum</translation>
     </message>
     <message>
         <location line="-98"/>
         <location line="+108"/>
         <source>Location</source>
-        <translation>Hely</translation>
+        <translation type="unfinished">Hely</translation>
     </message>
     <message>
         <location line="-103"/>
         <source>Size</source>
-        <translation>Méret</translation>
+        <translation type="unfinished">Méret</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PeerId</source>
-        <translation>Partner azonosító</translation>
+        <translation type="unfinished">Partner azonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>PhotoId</source>
-        <translation>Fényképazonosító</translation>
+        <translation type="unfinished">Fényképazonosító</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+3"/>
         <source>Add Photo(s)</source>
-        <translation>Fénykép(ek) hozzáadása</translation>
+        <translation type="unfinished">Fénykép(ek) hozzáadása</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Add Photo SlideShow</source>
-        <translation>Diavetítés hozzáadása</translation>
+        <translation type="unfinished">Diavetítés hozzáadása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Update Details</source>
-        <translation>Részletek frissítése</translation>
+        <translation type="unfinished">Részletek frissítése</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation>Fénykép </translation>
+        <translation type="unfinished">Fénykép </translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Description</source>
-        <translation>Leírás</translation>
+        <translation type="unfinished">Leírás</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/PhotoDialog.cpp" line="+137"/>
         <source>Insert Show Lists</source>
-        <translation>Vetítési listák beszúrása</translation>
+        <translation type="unfinished">Vetítési listák beszúrása</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Open</source>
-        <translation>Megnyitás</translation>
+        <translation type="unfinished">Megnyitás</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Excellent</source>
-        <translation>Kiváló</translation>
+        <translation type="unfinished">Kiváló</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Good</source>
-        <translation>Jó</translation>
+        <translation type="unfinished">Jó</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Average</source>
-        <translation>Átlagos</translation>
+        <translation type="unfinished">Átlagos</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Below avarage</source>
-        <translation>Átlag alatti</translation>
+        <translation type="unfinished">Átlag alatti</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Bad</source>
-        <translation>Rossz</translation>
+        <translation type="unfinished">Rossz</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Unrated</source>
-        <translation>Nem értékelt</translation>
+        <translation type="unfinished">Nem értékelt</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Rating</source>
-        <translation>Értékelés</translation>
+        <translation type="unfinished">Értékelés</translation>
     </message>
 </context>
 <context>
@@ -17273,12 +17273,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Edit Album Details</source>
-        <translation>Album részleteinek szerkesztése</translation>
+        <translation type="unfinished">Album részleteinek szerkesztése</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Edit Album Photos</source>
-        <translation>Album fényképeinek szerkesztése</translation>
+        <translation type="unfinished">Album fényképeinek szerkesztése</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17324,7 +17324,7 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/PhotoShare/PhotoShare.h" line="+56"/>
         <source>Photo Albums</source>
-        <translation>Fényképalbumok</translation>
+        <translation type="unfinished">Fényképalbumok</translation>
     </message>
 </context>
 <context>
@@ -17332,117 +17332,117 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/unfinished/PhotoShow.ui" line="+14"/>
         <source>Photo Show</source>
-        <translation>Fényképvetítés</translation>
+        <translation type="unfinished">Fényképvetítés</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Date:</source>
-        <translation>Dátum:</translation>
+        <translation type="unfinished">Dátum:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Location:</source>
-        <translation>Hely:</translation>
+        <translation type="unfinished">Hely:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Comment:</source>
-        <translation>Hozzászólás:</translation>
+        <translation type="unfinished">Hozzászólás:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Display Size:</source>
-        <translation>Megjelenítési méret:</translation>
+        <translation type="unfinished">Megjelenítési méret:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>320 x 320</source>
-        <translation>320 x 320</translation>
+        <translation type="unfinished">320 x 320</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>640 x 640</source>
-        <translation>640 x 640</translation>
+        <translation type="unfinished">640 x 640</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Full Size</source>
-        <translation>Teljes méret</translation>
+        <translation type="unfinished">Teljes méret</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Play Rate:</source>
-        <translation>Lejátszási sebesség:</translation>
+        <translation type="unfinished">Lejátszási sebesség:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>1 Sec</source>
-        <translation>1 mp</translation>
+        <translation type="unfinished">1 mp</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>2 Sec</source>
-        <translation>2 mp</translation>
+        <translation type="unfinished">2 mp</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>5 Sec</source>
-        <translation>5 mp</translation>
+        <translation type="unfinished">5 mp</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>10 Sec</source>
-        <translation>10 mp</translation>
+        <translation type="unfinished">10 mp</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>20 Sec</source>
-        <translation>20 mp</translation>
+        <translation type="unfinished">20 mp</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>1 Min</source>
-        <translation>1 perc</translation>
+        <translation type="unfinished">1 perc</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Edit Photo Details</source>
-        <translation>Fénykép részleteinek szerkesztése</translation>
+        <translation type="unfinished">Fénykép részleteinek szerkesztése</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Save Photo</source>
-        <translation>Fénykép mentése</translation>
+        <translation type="unfinished">Fénykép mentése</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>No Photo Selected</source>
-        <translation>Nincs kiválasztott fénykép</translation>
+        <translation type="unfinished">Nincs kiválasztott fénykép</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Back</source>
-        <translation>Vissza</translation>
+        <translation type="unfinished">Vissza</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Start</source>
-        <translation>Indítás</translation>
+        <translation type="unfinished">Indítás</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation>Lejátszás </translation>
+        <translation type="unfinished">Lejátszás </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Pause</source>
-        <translation>Szünet</translation>
+        <translation type="unfinished">Szünet</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Forward</source>
-        <translation>Előre</translation>
+        <translation type="unfinished">Előre</translation>
     </message>
 </context>
 <context>
@@ -17504,59 +17504,59 @@ requesting to edit it!</source>
     <message>
         <location filename="../gui/Posted/PhotoView.ui" line="+14"/>
         <source>Photo View</source>
-        <translation>Fényképnézet</translation>
+        <translation type="unfinished">Fényképnézet</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+121"/>
         <location line="+12"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-63"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Previuos&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Előző&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Előző&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Posted by</source>
-        <translation>Beküldte:</translation>
+        <translation type="unfinished">Beküldte:</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>ago</source>
-        <translation>ezelőtt</translation>
+        <translation type="unfinished">ezelőtt</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy RetroShare link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Share</source>
-        <translation>Megosztás</translation>
+        <translation type="unfinished">Megosztás</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Next&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Következő&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Következő&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PhotoView.cpp" line="+145"/>
         <source>information</source>
-        <translation>információ</translation>
+        <translation type="unfinished">információ</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>A Retroshare link a vágólapra került.</translation>
+        <translation type="unfinished">A Retroshare link a vágólapra került.</translation>
     </message>
 </context>
 <context>
@@ -17653,37 +17653,37 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/PluginManager.cpp" line="+63"/>
         <source>base folder %1 doesn&apos;t exist, default load failed</source>
-        <translation>A(z) %1 alapmappa nem létezik, az alapértelmezett betöltés sikertelen</translation>
+        <translation type="unfinished">A(z) %1 alapmappa nem létezik, az alapértelmezett betöltés sikertelen</translation>
     </message>
     <message>
         <location line="+141"/>
         <source>Error: instance &apos;%1&apos; can&apos;t create a widget</source>
-        <translation>Hiba: a(z) &apos;%1&apos; példány nem tud widgetet létrehozni</translation>
+        <translation type="unfinished">Hiba: a(z) &apos;%1&apos; példány nem tud widgetet létrehozni</translation>
     </message>
     <message>
         <location line="+84"/>
         <source>Error: failed to remove file %1 (uninstalling plugin &apos;%2&apos;)</source>
-        <translation>Hiba: nem sikerült eltávolítani a(z) %1 fájlt (a(z) &apos;%2&apos; beépülő eltávolítása)</translation>
+        <translation type="unfinished">Hiba: nem sikerült eltávolítani a(z) %1 fájlt (a(z) &apos;%2&apos; beépülő eltávolítása)</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Error (uninstall): no plugin with name &apos;%1&apos; found</source>
-        <translation>Hiba (eltávolítás): nem található &apos;%1&apos; nevű beépülő</translation>
+        <translation type="unfinished">Hiba (eltávolítás): nem található &apos;%1&apos; nevű beépülő</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>Error (installation): plugin file %1 doesn&apos;t exist</source>
-        <translation>Hiba (telepítés): a(z) %1 beépülőfájl nem létezik</translation>
+        <translation type="unfinished">Hiba (telepítés): a(z) %1 beépülőfájl nem létezik</translation>
     </message>
     <message>
         <location line="-99"/>
         <source>Error: no plugin with name &apos;%1&apos; found</source>
-        <translation>Hiba: nem található &apos;%1&apos; nevű beépülő</translation>
+        <translation type="unfinished">Hiba: nem található &apos;%1&apos; nevű beépülő</translation>
     </message>
     <message>
         <location line="+123"/>
         <source>Error: can&apos;t copy %1 to %2</source>
-        <translation>Hiba: nem másolható %1 ide: %2</translation>
+        <translation type="unfinished">Hiba: nem másolható %1 ide: %2</translation>
     </message>
 </context>
 <context>
@@ -17706,7 +17706,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Widget for plugin %1 not found on plugins frame</source>
-        <translation>A(z) %1 beépülő widgetje nem található a beépülőek keretében</translation>
+        <translation type="unfinished">A(z) %1 beépülő widgetje nem található a beépülőek keretében</translation>
     </message>
 </context>
 <context>
@@ -17792,28 +17792,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/chat/PopupChatWindow.cpp" line="+107"/>
         <source>Ban this person (Sets negative opinion)</source>
-        <translation>Személy tiltása (negatív véleményt állít be)</translation>
+        <translation type="unfinished">Személy tiltása (negatív véleményt állít be)</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give neutral opinion</source>
-        <translation>Semleges vélemény adása</translation>
+        <translation type="unfinished">Semleges vélemény adása</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Give positive opinion</source>
-        <translation>Pozitív vélemény adása</translation>
+        <translation type="unfinished">Pozitív vélemény adása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Choose window color...</source>
-        <translation>Ablak színének kiválasztása...</translation>
+        <translation type="unfinished">Ablak színének kiválasztása...</translation>
     </message>
     <message>
         <location line="+36"/>
         <location line="+2"/>
         <source>Dock window</source>
-        <translation>Ablak dokkolása</translation>
+        <translation type="unfinished">Ablak dokkolása</translation>
     </message>
 </context>
 <context>
@@ -17829,57 +17829,57 @@ p, li { white-space: pre-wrap; }
         <location line="+13"/>
         <location line="+45"/>
         <source>Can&apos;t send message immediately, because there is no tunnel available.</source>
-        <translation>Az üzenet nem küldhető el azonnal, mert nincs elérhető alagút.</translation>
+        <translation type="unfinished">Az üzenet nem küldhető el azonnal, mert nincs elérhető alagút.</translation>
     </message>
     <message>
         <location line="-74"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Végponttól végpontig titkosított beszélgetés létrejött</translation>
+        <translation type="unfinished">Végponttól végpontig titkosított beszélgetés létrejött</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Tunnel is being established. Please wait...</source>
-        <translation>Az alagút felépítése folyamatban. Kérlek, várj...</translation>
+        <translation type="unfinished">Az alagút felépítése folyamatban. Kérlek, várj...</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Connexion refused.</source>
-        <translation>Kapcsolat elutasítva.</translation>
+        <translation type="unfinished">Kapcsolat elutasítva.</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+2"/>
         <source>The distant peer refuses distant chat.</source>
-        <translation>A távoli partner elutasítja a távoli csevegést.</translation>
+        <translation type="unfinished">A távoli partner elutasítja a távoli csevegést.</translation>
     </message>
     <message>
         <location line="-1"/>
         <location line="+24"/>
         <location line="+30"/>
         <source>Chat status</source>
-        <translation>Csevegés állapota</translation>
+        <translation type="unfinished">Csevegés állapota</translation>
     </message>
     <message>
         <location line="-33"/>
         <location line="+1"/>
         <location line="+3"/>
         <source>Your partner closed the conversation.</source>
-        <translation>A partnered lezárta a beszélgetést.</translation>
+        <translation type="unfinished">A partnered lezárta a beszélgetést.</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Tunnel is secured. You can talk!</source>
-        <translation>Az alagút biztonságos. Beszélgethetsz!</translation>
+        <translation type="unfinished">Az alagút biztonságos. Beszélgethetsz!</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Closing this window will end the conversation. Unsent messages will be dropped.</source>
-        <translation>Az ablak bezárása befejezi a beszélgetést. Az el nem küldött üzenetek elvesznek.</translation>
+        <translation type="unfinished">Az ablak bezárása befejezi a beszélgetést. Az el nem küldött üzenetek elvesznek.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Close conversation?</source>
-        <translation>Lezárod a beszélgetést?</translation>
+        <translation type="unfinished">Lezárod a beszélgetést?</translation>
     </message>
 </context>
 <context>
@@ -17887,94 +17887,94 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCardView.ui" line="+146"/>
         <source>Posted by</source>
-        <translation>Beküldte:</translation>
+        <translation type="unfinished">Beküldte:</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+61"/>
         <source>Vote up</source>
-        <translation>Fel szavazás</translation>
+        <translation type="unfinished">Fel szavazás</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Vote down</source>
-        <translation>Le szavazás</translation>
+        <translation type="unfinished">Le szavazás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <location filename="../gui/Posted/PostedCardView.cpp" line="+323"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Share</source>
-        <translation>Megosztás</translation>
+        <translation type="unfinished">Megosztás</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Set as read and remove item</source>
-        <translation>Megjelölés olvasottként és eltávolítás</translation>
+        <translation type="unfinished">Megjelölés olvasottként és eltávolítás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>PictureLabel</source>
-        <translation>PictureLabel</translation>
+        <translation type="unfinished">PictureLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedCardView.cpp" line="-261"/>
         <location line="+266"/>
         <source>Comment</source>
-        <translation>Hozzászólás</translation>
+        <translation type="unfinished">Hozzászólás</translation>
     </message>
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation>Hozzászólások </translation>
+        <translation type="unfinished">Hozzászólások </translation>
     </message>
     <message>
         <location line="+67"/>
         <source>Loading</source>
-        <translation>Betöltés</translation>
+        <translation type="unfinished">Betöltés</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Szerző megjelenítése az Személyek lapon</translation>
+        <translation type="unfinished">Szerző megjelenítése az Személyek lapon</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -17982,7 +17982,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.cpp" line="+73"/>
         <source>Create a new Post</source>
-        <translation>Új bejegyzés létrehozása</translation>
+        <translation type="unfinished">Új bejegyzés létrehozása</translation>
     </message>
     <message>
         <location line="+86"/>
@@ -17997,92 +17997,92 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+26"/>
         <source>Message is too large.&lt;br /&gt;actual size: %1 bytes, maximum size: %2 bytes.</source>
-        <translation>Az üzenet túl nagy.&lt;br /&gt;jelenlegi méret: %1 bájt, legnagyobb méret: %2 bájt.</translation>
+        <translation type="unfinished">Az üzenet túl nagy.&lt;br /&gt;jelenlegi méret: %1 bájt, legnagyobb méret: %2 bájt.</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Error while creating post</source>
-        <translation>Hiba a bejegyzés létrehozásakor</translation>
+        <translation type="unfinished">Hiba a bejegyzés létrehozásakor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>An error occurred while creating the post.</source>
-        <translation>Hiba történt a bejegyzés létrehozása közben.</translation>
+        <translation type="unfinished">Hiba történt a bejegyzés létrehozása közben.</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>Load Picture File</source>
-        <translation>Képfájl betöltése</translation>
+        <translation type="unfinished">Képfájl betöltése</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Image Too Large</source>
-        <translation>Túl nagy kép</translation>
+        <translation type="unfinished">Túl nagy kép</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Animated images must be under 194KB. This image is %1KB.
 
 Please use a smaller animated image or a static image instead.</source>
-        <translation>Az animált képeknek 194KB alatt kell lenniük. Ez a kép %1KB.
+        <translation type="unfinished">Az animált képeknek 194KB alatt kell lenniük. Ez a kép %1KB.
 
 Használj kisebb animált képet vagy állóképet.</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Invalid Image</source>
-        <translation>Érvénytelen kép</translation>
+        <translation type="unfinished">Érvénytelen kép</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The selected animated image is corrupted or invalid.</source>
-        <translation>A kiválasztott animált kép sérült vagy érvénytelen.</translation>
+        <translation type="unfinished">A kiválasztott animált kép sérült vagy érvénytelen.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Error</source>
-        <translation>Hiba</translation>
+        <translation type="unfinished">Hiba</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Could not read animated image file.</source>
-        <translation>Az animált képfájl nem olvasható.</translation>
+        <translation type="unfinished">Az animált képfájl nem olvasható.</translation>
     </message>
     <message>
         <location line="+28"/>
         <location line="+3"/>
         <source>Post image</source>
-        <translation>Bejegyzés képe</translation>
+        <translation type="unfinished">Bejegyzés képe</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Do you want to share and link the original image?</source>
-        <translation>Szeretnéd megosztani és belinkelni az eredeti képet?</translation>
+        <translation type="unfinished">Szeretnéd megosztani és belinkelni az eredeti képet?</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>You already added a link.&lt;br /&gt;Do you want to replace it?</source>
-        <translation>Már hozzáadtál egy linket.&lt;br /&gt;Szeretnéd lecserélni?</translation>
+        <translation type="unfinished">Már hozzáadtál egy linket.&lt;br /&gt;Szeretnéd lecserélni?</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>No clipboard image found.</source>
-        <translation>Nem található kép a vágólapon.</translation>
+        <translation type="unfinished">Nem található kép a vágólapon.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>There is no image data in the clipboard to paste</source>
-        <translation>Nincs beilleszthető képadat a vágólapon</translation>
+        <translation type="unfinished">Nincs beilleszthető képadat a vágólapon</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Close this window?</source>
-        <translation>Bezárja ezt az ablakot?</translation>
+        <translation type="unfinished">Bezárja ezt az ablakot?</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Do you really want to discard your post?</source>
-        <translation>Biztosan elveted a bejegyzésedet?</translation>
+        <translation type="unfinished">Biztosan elveted a bejegyzésedet?</translation>
     </message>
     <message>
         <location line="-245"/>
@@ -18092,63 +18092,63 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedCreatePostDialog.ui" line="+14"/>
         <source>Create a Post</source>
-        <translation>Bejegyzés létrehozása</translation>
+        <translation type="unfinished">Bejegyzés létrehozása</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>Preview</source>
-        <translation>Előnézet</translation>
+        <translation type="unfinished">Előnézet</translation>
     </message>
     <message>
         <location line="+66"/>
         <source>Add Picture</source>
-        <translation>Kép hozzáadása</translation>
+        <translation type="unfinished">Kép hozzáadása</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Post size is limited to 32 KB, pictures will be downscaled.</source>
-        <translation>A bejegyzés mérete legfeljebb 32 KB lehet, a képek kicsinyítésre kerülnek.</translation>
+        <translation type="unfinished">A bejegyzés mérete legfeljebb 32 KB lehet, a képek kicsinyítésre kerülnek.</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste image from clipboard</source>
-        <translation>Kép beillesztése a vágólapról</translation>
+        <translation type="unfinished">Kép beillesztése a vágólapról</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste Picture</source>
-        <translation>Kép beillesztése</translation>
+        <translation type="unfinished">Kép beillesztése</translation>
     </message>
     <message>
         <location line="+48"/>
         <source>Remove image</source>
-        <translation>Kép eltávolítása</translation>
+        <translation type="unfinished">Kép eltávolítása</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Url</source>
-        <translation>URL</translation>
+        <translation type="unfinished">URL</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Post as</source>
-        <translation>Közzététel mint</translation>
+        <translation type="unfinished">Közzététel mint</translation>
     </message>
     <message>
         <location line="+35"/>
         <location line="+28"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="unfinished">Kép</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>You are submitting a post. The key to a successful submission is interesting content and a descriptive title.</source>
-        <translation>Bejegyzést küldesz be. A sikeres bejegyzés kulcsa az érdekes tartalom és a kifejező cím.</translation>
+        <translation type="unfinished">Bejegyzést küldesz be. A sikeres bejegyzés kulcsa az érdekes tartalom és a kifejező cím.</translation>
     </message>
     <message>
         <location line="+40"/>
@@ -18166,38 +18166,38 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedDialog.cpp" line="+106"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Boards&lt;/h1&gt;&lt;p&gt;The Boards service allows you to share images, blog posts &amp; internet links, that spread among Retroshare nodes like forums and   channels&lt;/p&gt;&lt;p&gt;Posts can be commented by subscribed users. A promotion system also gives the opportunity to   enlight important links.&lt;/p&gt;&lt;p&gt;There is no restriction on which links are shared. Be careful when clicking on them.&lt;/p&gt;&lt;p&gt;Boards are kept for %2 days, and sync-ed over the last %3 days, unless you change this.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Táblák&lt;/h1&gt;&lt;p&gt;A Táblák szolgáltatással képeket, blogbejegyzéseket és internetes linkeket oszthatsz meg, amelyek a fórumokhoz és   csatornákhoz hasonlóan terjednek a Retroshare csomópontok között&lt;/p&gt;&lt;p&gt;A bejegyzésekhez a feliratkozott felhasználók hozzászólhatnak. Egy kiemelési rendszer lehetőséget ad arra is, hogy   a fontos linkeket előtérbe helyezzék.&lt;/p&gt;&lt;p&gt;Nincs korlátozás arra, milyen linkek oszthatók meg. Legyél óvatos, amikor rájuk kattintasz.&lt;/p&gt;&lt;p&gt;A táblák %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak ezt meg nem változtatod.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Táblák&lt;/h1&gt;&lt;p&gt;A Táblák szolgáltatással képeket, blogbejegyzéseket és internetes linkeket oszthatsz meg, amelyek a fórumokhoz és   csatornákhoz hasonlóan terjednek a Retroshare csomópontok között&lt;/p&gt;&lt;p&gt;A bejegyzésekhez a feliratkozott felhasználók hozzászólhatnak. Egy kiemelési rendszer lehetőséget ad arra is, hogy   a fontos linkeket előtérbe helyezzék.&lt;/p&gt;&lt;p&gt;Nincs korlátozás arra, milyen linkek oszthatók meg. Legyél óvatos, amikor rájuk kattintasz.&lt;/p&gt;&lt;p&gt;A táblák %2 napig maradnak meg, és az utolsó %3 nap szinkronizálódik, hacsak ezt meg nem változtatod.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+19"/>
         <location filename="../gui/Posted/PostedDialog.h" line="+40"/>
         <source>Boards</source>
-        <translation>Táblák</translation>
+        <translation type="unfinished">Táblák</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Create Board</source>
-        <translation>Tábla létrehozása</translation>
+        <translation type="unfinished">Tábla létrehozása</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>My Boards</source>
-        <translation>Tábláim</translation>
+        <translation type="unfinished">Tábláim</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribed Boards</source>
-        <translation>Feliratkozott táblák</translation>
+        <translation type="unfinished">Feliratkozott táblák</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Popular Boards</source>
-        <translation>Népszerű táblák</translation>
+        <translation type="unfinished">Népszerű táblák</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Other Boards</source>
-        <translation>Egyéb táblák</translation>
+        <translation type="unfinished">Egyéb táblák</translation>
     </message>
 </context>
 <context>
@@ -18205,7 +18205,7 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedGroupDialog.cpp" line="+75"/>
         <source>Create New Board</source>
-        <translation>Új tábla létrehozása</translation>
+        <translation type="unfinished">Új tábla létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -18215,27 +18215,27 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="+3"/>
         <source>Board</source>
-        <translation>Tábla</translation>
+        <translation type="unfinished">Tábla</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Board</source>
-        <translation>Tábla szerkesztése</translation>
+        <translation type="unfinished">Tábla szerkesztése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Board</source>
-        <translation>Tábla frissítése</translation>
+        <translation type="unfinished">Tábla frissítése</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Board Admins</source>
-        <translation>Tábla adminisztrátorainak hozzáadása</translation>
+        <translation type="unfinished">Tábla adminisztrátorainak hozzáadása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Board Admins</source>
-        <translation>Tábla adminisztrátorainak kiválasztása</translation>
+        <translation type="unfinished">Tábla adminisztrátorainak kiválasztása</translation>
     </message>
 </context>
 <context>
@@ -18243,31 +18243,31 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/feeds/PostedGroupItem.ui" line="+200"/>
         <source>Last activity</source>
-        <translation>Utolsó tevékenység</translation>
+        <translation type="unfinished">Utolsó tevékenység</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Subscribe to Posted</source>
-        <translation>Feliratkozás a táblára</translation>
+        <translation type="unfinished">Feliratkozás a táblára</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Subscribe</source>
-        <translation>Feliratkozás</translation>
+        <translation type="unfinished">Feliratkozás</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+246"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="+243"/>
         <source>Expand</source>
         <translation>Lenyitás</translation>
     </message>
@@ -18279,22 +18279,22 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="+71"/>
         <source>Board Description</source>
-        <translation>Tábla leírása</translation>
+        <translation type="unfinished">Tábla leírása</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-152"/>
+        <location filename="../gui/feeds/PostedGroupItem.cpp" line="-155"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+97"/>
+        <location line="+100"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>New Board</source>
-        <translation>Új tábla</translation>
+        <translation type="unfinished">Új tábla</translation>
     </message>
     <message>
         <location line="+30"/>
@@ -18311,19 +18311,19 @@ Használj kisebb animált képet vagy állóképet.</translation>
     </message>
     <message>
         <location line="+370"/>
-        <location filename="../gui/Posted/PostedItem.cpp" line="+629"/>
+        <location filename="../gui/Posted/PostedItem.cpp" line="+638"/>
         <source>Comments</source>
         <translation>Hozzászólások</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-213"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show author in people tab</source>
-        <translation>Szerző megjelenítése az Személyek lapon</translation>
+        <translation type="unfinished">Szerző megjelenítése az Személyek lapon</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -18334,22 +18334,22 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation>Hozzászólások </translation>
+        <translation type="unfinished">Hozzászólások </translation>
     </message>
     <message>
         <location line="+18"/>
         <source>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;The author of this message (with ID %1) is banned.&lt;/b&gt;</source>
-        <translation>&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;&lt;font color=&quot;#ff0000&quot;&gt;&lt;b&gt;Az üzenet szerzője (azonosító: %1) bannolva van.&lt;/b&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Click to view Picture</source>
-        <translation>Kattints a kép megtekintéséhez</translation>
+        <translation type="unfinished">Kattints a kép megtekintéséhez</translation>
     </message>
     <message>
         <location line="+147"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.ui" line="-395"/>
@@ -18379,23 +18379,23 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="+10"/>
         <source>Comment Value</source>
-        <translation>Hozzászólás értéke</translation>
+        <translation type="unfinished">Hozzászólás értéke</translation>
     </message>
     <message>
         <location line="+38"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Posted by</source>
-        <translation>Beküldte:</translation>
+        <translation type="unfinished">Beküldte:</translation>
     </message>
     <message>
         <location line="+87"/>
         <location filename="../gui/Posted/PostedItem.cpp" line="+6"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -18405,12 +18405,12 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="+56"/>
         <source>Share</source>
-        <translation>Megosztás</translation>
+        <translation type="unfinished">Megosztás</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Notes</source>
-        <translation>Megjegyzések</translation>
+        <translation type="unfinished">Megjegyzések</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -18420,7 +18420,7 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location line="+49"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedItem.cpp" line="-340"/>
@@ -18433,159 +18433,159 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedListWidget.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Create Post</source>
-        <translation>Bejegyzés létrehozása</translation>
+        <translation type="unfinished">Bejegyzés létrehozása</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Rendezés kiválasztása&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Rendezés kiválasztása&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Hot</source>
-        <translation>Népszerű</translation>
+        <translation type="unfinished">Népszerű</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>Legjobb</translation>
+        <translation type="unfinished">Legjobb</translation>
     </message>
     <message>
         <location line="+30"/>
         <source>Classic view</source>
-        <translation>Klasszikus nézet</translation>
+        <translation type="unfinished">Klasszikus nézet</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Card View</source>
-        <translation>Kártyanézet</translation>
+        <translation type="unfinished">Kártyanézet</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Előző</translation>
+        <translation type="unfinished">Előző</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Következő</translation>
+        <translation type="unfinished">Következő</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szavazáskor használt alapértelmezett személyazonosság&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szavazáskor használt alapértelmezett személyazonosság&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+37"/>
         <source>Board Details</source>
-        <translation>Tábla részletei</translation>
+        <translation type="unfinished">Tábla részletei</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Popularity</source>
-        <translation>Népszerűség</translation>
+        <translation type="unfinished">Népszerűség</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Posts</source>
-        <translation>Bejegyzések</translation>
+        <translation type="unfinished">Bejegyzések</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Created</source>
-        <translation>Létrehozva</translation>
+        <translation type="unfinished">Létrehozva</translation>
     </message>
     <message>
         <location line="+7"/>
         <location line="+20"/>
         <location line="+23"/>
         <source>unknown</source>
-        <translation>ismeretlen</translation>
+        <translation type="unfinished">ismeretlen</translation>
     </message>
     <message>
         <location line="-30"/>
         <source>Administrator:</source>
-        <translation>Adminisztrátor:</translation>
+        <translation type="unfinished">Adminisztrátor:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Distribution:</source>
-        <translation>Terjesztés:</translation>
+        <translation type="unfinished">Terjesztés:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Last Post:</source>
-        <translation>Utolsó bejegyzés:</translation>
+        <translation type="unfinished">Utolsó bejegyzés:</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidget.cpp" line="+101"/>
         <source>&lt;p&gt;Subscribing to the links will gather 	                                        available posts from your subscribed friends, and make the 	                                        links visible to all other friends.&lt;/p&gt;&lt;p&gt;Afterwards you can unsubscribe from the context menu of the links list at left.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A hivatkozásokra való feliratkozás összegyűjti a feliratkozott barátaidtól 	                                        elérhető bejegyzéseket, és a 	                                        hivatkozásokat láthatóvá teszi minden más barátod számára.&lt;/p&gt;&lt;p&gt;Később a bal oldali hivatkozáslista helyi menüjéből iratkozhatsz le.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A hivatkozásokra való feliratkozás összegyűjti a feliratkozott barátaidtól 	                                        elérhető bejegyzéseket, és a 	                                        hivatkozásokat láthatóvá teszi minden más barátod számára.&lt;/p&gt;&lt;p&gt;Később a bal oldali hivatkozáslista helyi menüjéből iratkozhatsz le.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please create or choose a default identity to use for voting</source>
-        <translation>Hozz létre vagy válassz egy alapértelmezett személyazonosságot a szavazáshoz</translation>
+        <translation type="unfinished">Hozz létre vagy válassz egy alapértelmezett személyazonosságot a szavazáshoz</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Public</source>
-        <translation>Nyilvános</translation>
+        <translation type="unfinished">Nyilvános</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Csak a következő kör tagjai számára: &quot;</translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Csak a következő kör tagjai számára: </translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Csak neked</translation>
+        <translation type="unfinished">Csak neked</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Te és a baráti csomópontjaid</translation>
+        <translation type="unfinished">Te és a baráti csomópontjaid</translation>
     </message>
 </context>
 <context>
@@ -18593,37 +18593,37 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Details</source>
-        <translation>Részletek</translation>
+        <translation type="unfinished">Részletek</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Board Details</source>
-        <translation>Tábla részletei</translation>
+        <translation type="unfinished">Tábla részletei</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of data items (including posts, comments, votes) across friend nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Adatelemek (bejegyzések, hozzászólások, szavazatok) legnagyobb száma a baráti csomópontokon.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Adatelemek (bejegyzések, hozzászólások, szavazatok) legnagyobb száma a baráti csomópontokon.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Items (at friends):</source>
-        <translation>Elemek (barátoknál):</translation>
+        <translation type="unfinished">Elemek (barátoknál):</translation>
     </message>
     <message>
         <location line="+118"/>
         <source>0</source>
-        <translation>0</translation>
+        <translation type="unfinished">0</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Administrator:</source>
-        <translation>Adminisztrátor:</translation>
+        <translation type="unfinished">Adminisztrátor:</translation>
     </message>
     <message>
         <location line="-124"/>
@@ -18631,276 +18631,276 @@ Használj kisebb animált képet vagy állóképet.</translation>
         <location line="+88"/>
         <location line="+46"/>
         <source>unknown</source>
-        <translation>ismeretlen</translation>
+        <translation type="unfinished">ismeretlen</translation>
     </message>
     <message>
         <location line="-69"/>
         <source>Distribution:</source>
-        <translation>Terjesztés:</translation>
+        <translation type="unfinished">Terjesztés:</translation>
     </message>
     <message>
         <location line="-39"/>
         <source>Last activity:</source>
-        <translation>Utolsó tevékenység:</translation>
+        <translation type="unfinished">Utolsó tevékenység:</translation>
     </message>
     <message>
         <location line="+101"/>
         <source>Created</source>
-        <translation>Létrehozva</translation>
+        <translation type="unfinished">Létrehozva</translation>
     </message>
     <message>
         <location line="+91"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-137"/>
         <source>Popularity:</source>
-        <translation>Népszerűség:</translation>
+        <translation type="unfinished">Népszerűség:</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>Sync period:</source>
-        <translation>Szinkronizálási időszak:</translation>
+        <translation type="unfinished">Szinkronizálási időszak:</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Number of subscribed friend nodes</source>
-        <translation>Feliratkozott baráti csomópontok száma</translation>
+        <translation type="unfinished">Feliratkozott baráti csomópontok száma</translation>
     </message>
     <message>
         <location line="+166"/>
         <source>Posts</source>
-        <translation>Bejegyzések</translation>
+        <translation type="unfinished">Bejegyzések</translation>
     </message>
     <message>
         <location line="+39"/>
         <source>Create Post</source>
-        <translation>Bejegyzés létrehozása</translation>
+        <translation type="unfinished">Bejegyzés létrehozása</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Select sorting&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Rendezés kiválasztása&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-family:&apos;-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol&apos;; font-size:14pt; color:#24292e; background-color:#ffffff;&quot;&gt;Rendezés kiválasztása&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Top</source>
-        <translation>Legjobb</translation>
+        <translation type="unfinished">Legjobb</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Hot</source>
-        <translation>Népszerű</translation>
+        <translation type="unfinished">Népszerű</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Search</source>
-        <translation>Keresés</translation>
+        <translation type="unfinished">Keresés</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Classic view</source>
-        <translation>Klasszikus nézet</translation>
+        <translation type="unfinished">Klasszikus nézet</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Previous</source>
-        <translation>Előző</translation>
+        <translation type="unfinished">Előző</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>1-10</source>
-        <translation>1-10</translation>
+        <translation type="unfinished">1-10</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Next</source>
-        <translation>Következő</translation>
+        <translation type="unfinished">Következő</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Default identity used when voting&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szavazáskor használt alapértelmezett személyazonosság&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szavazáskor használt alapértelmezett személyazonosság&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/Posted/PostedListWidgetWithModel.cpp" line="+276"/>
         <source>No files in this post, or no post selected</source>
-        <translation>Nincs fájl ebben a bejegyzésben, vagy nincs bejegyzés kiválasztva</translation>
+        <translation type="unfinished">Nincs fájl ebben a bejegyzésben, vagy nincs bejegyzés kiválasztva</translation>
     </message>
     <message>
         <location line="+28"/>
         <source>No posts available in this board</source>
-        <translation>Nincsenek elérhető bejegyzések ezen a táblán</translation>
+        <translation type="unfinished">Nincsenek elérhető bejegyzések ezen a táblán</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Click to switch to card view</source>
-        <translation>Kattints a kártyanézetre váltáshoz</translation>
+        <translation type="unfinished">Kattints a kártyanézetre váltáshoz</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Click to switch to compact view</source>
-        <translation>Kattints a tömör nézetre váltáshoz</translation>
+        <translation type="unfinished">Kattints a tömör nézetre váltáshoz</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>Empty</source>
-        <translation>Üres</translation>
+        <translation type="unfinished">Üres</translation>
     </message>
     <message>
         <location line="-65"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare link másolása</translation>
+        <translation type="unfinished">RetroShare link másolása</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Copy http Link</source>
-        <translation>Http link másolása</translation>
+        <translation type="unfinished">Http link másolása</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Show author in People tab</source>
-        <translation>Szerző megjelenítése az Személyek lapon</translation>
+        <translation type="unfinished">Szerző megjelenítése az Személyek lapon</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Edit</source>
-        <translation>Szerkesztés</translation>
+        <translation type="unfinished">Szerkesztés</translation>
     </message>
     <message>
         <location line="+127"/>
         <location line="+32"/>
         <source>information</source>
-        <translation>információ</translation>
+        <translation type="unfinished">információ</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>The Retrohare link was copied to your clipboard.</source>
-        <translation>A Retroshare link a vágólapra került.</translation>
+        <translation type="unfinished">A Retroshare link a vágólapra került.</translation>
     </message>
     <message>
         <location line="-28"/>
         <location line="+32"/>
         <source>Link creation error</source>
-        <translation>Hiba a link létrehozásakor</translation>
+        <translation type="unfinished">Hiba a link létrehozásakor</translation>
     </message>
     <message>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation>A link nem hozható létre: </translation>
+        <translation type="unfinished">A link nem hozható létre: </translation>
     </message>
     <message>
         <location line="+318"/>
         <source>[No name]</source>
-        <translation>[Nincs név]</translation>
+        <translation type="unfinished">[Nincs név]</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Subscribed</source>
-        <translation>Feliratkozva</translation>
+        <translation type="unfinished">Feliratkozva</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Subscribe</source>
-        <translation>Feliratkozás</translation>
+        <translation type="unfinished">Feliratkozás</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>5 days</source>
-        <translation>5 nap</translation>
+        <translation type="unfinished">5 nap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>2 weeks</source>
-        <translation>2 hét</translation>
+        <translation type="unfinished">2 hét</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 month</source>
-        <translation>1 hónap</translation>
+        <translation type="unfinished">1 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 months</source>
-        <translation>3 hónap</translation>
+        <translation type="unfinished">3 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>6 months</source>
-        <translation>6 hónap</translation>
+        <translation type="unfinished">6 hónap</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>1 year</source>
-        <translation>1 év</translation>
+        <translation type="unfinished">1 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 év</translation>
+        <translation type="unfinished">3 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 év</translation>
+        <translation type="unfinished">5 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>indefinitly</source>
-        <translation>korlátlanul</translation>
+        <translation type="unfinished">korlátlanul</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Unknown</source>
-        <translation>Ismeretlen</translation>
+        <translation type="unfinished">Ismeretlen</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Public</source>
-        <translation>Nyilvános</translation>
+        <translation type="unfinished">Nyilvános</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Restricted to members of circle &quot;</source>
-        <translation>Csak a következő kör tagjai számára: &quot;</translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: &quot;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation>Csak a következő kör tagjai számára: </translation>
+        <translation type="unfinished">Csak a következő kör tagjai számára: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your eyes only</source>
-        <translation>Csak neked</translation>
+        <translation type="unfinished">Csak neked</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You and your friend nodes</source>
-        <translation>Te és a baráti csomópontjaid</translation>
+        <translation type="unfinished">Te és a baráti csomópontjaid</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>Could not vote</source>
-        <translation>Nem sikerült szavazni</translation>
+        <translation type="unfinished">Nem sikerült szavazni</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation>Hiba történt a szavazás közben: </translation>
+        <translation type="unfinished">Hiba történt a szavazás közben: </translation>
     </message>
 </context>
 <context>
@@ -18913,12 +18913,12 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/settings/PostedPage.cpp" line="+33"/>
         <source>Open each board in a new tab</source>
-        <translation>Minden tábla megnyitása új lapon</translation>
+        <translation type="unfinished">Minden tábla megnyitása új lapon</translation>
     </message>
     <message>
         <location filename="../gui/settings/PostedPage.h" line="+43"/>
         <source>Boards</source>
-        <translation>Táblák</translation>
+        <translation type="unfinished">Táblák</translation>
     </message>
 </context>
 <context>
@@ -18926,22 +18926,22 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/Posted/PostedUserNotify.cpp" line="+33"/>
         <source>Board Post</source>
-        <translation>Táblabejegyzés</translation>
+        <translation type="unfinished">Táblabejegyzés</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>You have %1 new board posts</source>
-        <translation>%1 új táblabejegyzésed van</translation>
+        <translation type="unfinished">%1 új táblabejegyzésed van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 new board post</source>
-        <translation>%1 új táblabejegyzésed van</translation>
+        <translation type="unfinished">%1 új táblabejegyzésed van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 new board post</source>
-        <translation>%1 új táblabejegyzés</translation>
+        <translation type="unfinished">%1 új táblabejegyzés</translation>
     </message>
 </context>
 <context>
@@ -18987,98 +18987,98 @@ Használj kisebb animált képet vagy állóképet.</translation>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.ui" line="+14"/>
         <source>Profile Edit</source>
-        <translation>Profil szerkesztése</translation>
+        <translation type="unfinished">Profil szerkesztése</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Profile</source>
-        <translation>Profil</translation>
+        <translation type="unfinished">Profil</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Category</source>
-        <translation>Kategória</translation>
+        <translation type="unfinished">Kategória</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Gondolatok</translation>
+        <translation type="unfinished">Gondolatok</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Edit Profile Category</source>
-        <translation>Profilkategória szerkesztése</translation>
+        <translation type="unfinished">Profilkategória szerkesztése</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Birthday</source>
-        <translation>Születésnap</translation>
+        <translation type="unfinished">Születésnap</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>School</source>
-        <translation>Iskola</translation>
+        <translation type="unfinished">Iskola</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>University</source>
-        <translation>Egyetem</translation>
+        <translation type="unfinished">Egyetem</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Phone Number</source>
-        <translation>Telefonszám</translation>
+        <translation type="unfinished">Telefonszám</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Books</source>
-        <translation>Kedvenc könyvek</translation>
+        <translation type="unfinished">Kedvenc könyvek</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Music</source>
-        <translation>Kedvenc zene</translation>
+        <translation type="unfinished">Kedvenc zene</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Favourite Films</source>
-        <translation>Kedvenc filmek</translation>
+        <translation type="unfinished">Kedvenc filmek</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>or Custom Entry</source>
-        <translation>vagy egyéni bejegyzés</translation>
+        <translation type="unfinished">vagy egyéni bejegyzés</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Add Entry</source>
-        <translation>Bejegyzés hozzáadása</translation>
+        <translation type="unfinished">Bejegyzés hozzáadása</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+11"/>
         <source>Move</source>
-        <translation>Áthelyezés</translation>
+        <translation type="unfinished">Áthelyezés</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Close Editor</source>
-        <translation>Szerkesztő bezárása</translation>
+        <translation type="unfinished">Szerkesztő bezárása</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileEdit.cpp" line="+49"/>
         <source>Remove Profile Entry</source>
-        <translation>Profilbejegyzés eltávolítása</translation>
+        <translation type="unfinished">Profilbejegyzés eltávolítása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Up</source>
-        <translation>Profilbejegyzés mozgatása felfelé</translation>
+        <translation type="unfinished">Profilbejegyzés mozgatása felfelé</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Move Profile Entry Down</source>
-        <translation>Profilbejegyzés mozgatása lefelé</translation>
+        <translation type="unfinished">Profilbejegyzés mozgatása lefelé</translation>
     </message>
 </context>
 <context>
@@ -19100,7 +19100,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;To create a new location on a different computer,  select the identity manager in the login window. From there you can import the key file and create a new location for that key. &lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt;&quot;&gt;Creating a new node with the same key allows your friend nodes to accept you automatically.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -19201,7 +19201,7 @@ az importálás gombot, hogy betöltsd.</translation>
     <message>
         <location filename="../gui/profile/ProfileManager.ui" line="-23"/>
         <source>Full keys available in your keyring:</source>
-        <translation>A kulcstartódban elérhető teljes kulcsok:</translation>
+        <translation type="unfinished">A kulcstartódban elérhető teljes kulcsok:</translation>
     </message>
     <message>
         <location line="+37"/>
@@ -19219,23 +19219,23 @@ az importálás gombot, hogy betöltsd.</translation>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.ui" line="+14"/>
         <source>Profile View</source>
-        <translation>Profilnézet</translation>
+        <translation type="unfinished">Profilnézet</translation>
     </message>
     <message>
         <location line="+46"/>
         <location line="+183"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="-165"/>
         <source>Peer ID</source>
-        <translation>Partner azonosító</translation>
+        <translation type="unfinished">Partner azonosító</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Last Post:</source>
-        <translation>Utolsó bejegyzés:</translation>
+        <translation type="unfinished">Utolsó bejegyzés:</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -19244,7 +19244,7 @@ az importálás gombot, hogy betöltsd.</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:16pt; vertical-align:sub;&quot;&gt;Profile&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans Serif&apos;; font-size:9pt; font-weight:600; font-style:normal;&quot;&gt;
@@ -19254,77 +19254,77 @@ p, li { white-space: pre-wrap; }
         <location line="+24"/>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="+87"/>
         <source>Edit Profile</source>
-        <translation>Profil szerkesztése</translation>
+        <translation type="unfinished">Profil szerkesztése</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Category</source>
-        <translation>Kategória</translation>
+        <translation type="unfinished">Kategória</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Thoughts</source>
-        <translation>Gondolatok</translation>
+        <translation type="unfinished">Gondolatok</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Favourite Files</source>
-        <translation>Kedvenc fájlok</translation>
+        <translation type="unfinished">Kedvenc fájlok</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Size</source>
-        <translation>Méret</translation>
+        <translation type="unfinished">Méret</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Close Profile</source>
-        <translation>Profil bezárása</translation>
+        <translation type="unfinished">Profil bezárása</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/profile/ProfileView.cpp" line="-22"/>
         <source>Clear Photo</source>
-        <translation>Fénykép törlése</translation>
+        <translation type="unfinished">Fénykép törlése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Change Photo</source>
-        <translation>Fénykép módosítása</translation>
+        <translation type="unfinished">Fénykép módosítása</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Remove Favourite</source>
-        <translation>Eltávolítás a kedvencek közül</translation>
+        <translation type="unfinished">Eltávolítás a kedvencek közül</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Clear Favourites</source>
-        <translation>Kedvencek törlése</translation>
+        <translation type="unfinished">Kedvencek törlése</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download File</source>
-        <translation>Fájl letöltése</translation>
+        <translation type="unfinished">Fájl letöltése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Download All</source>
-        <translation>Összes letöltése</translation>
+        <translation type="unfinished">Összes letöltése</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error : cannot get peer details.</source>
-        <translation>Hiba: a partner adatai nem elérhetőek.</translation>
+        <translation type="unfinished">Hiba: a partner adatai nem elérhetőek.</translation>
     </message>
 </context>
 <context>
@@ -19447,58 +19447,58 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-308"/>
         <source>GroupLabel</source>
-        <translation>GroupLabel</translation>
+        <translation type="unfinished">GroupLabel</translation>
     </message>
     <message>
         <location line="-25"/>
         <source>IDLabel</source>
-        <translation>IDLabel</translation>
+        <translation type="unfinished">IDLabel</translation>
     </message>
     <message>
         <location line="-7"/>
         <source>From:</source>
-        <translation>Feladó:</translation>
+        <translation type="unfinished">Feladó:</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Head</source>
-        <translation>Fejléc</translation>
+        <translation type="unfinished">Fejléc</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Head Shot</source>
-        <translation>Fejléckép</translation>
+        <translation type="unfinished">Fejléckép</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation>Válasz hangulata: </translation>
+        <translation type="unfinished">Válasz hangulata: </translation>
     </message>
     <message>
         <location line="+20"/>
         <source>No Sentiment</source>
-        <translation>Nincs hangulat</translation>
+        <translation type="unfinished">Nincs hangulat</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Positive</source>
-        <translation>Pozitív</translation>
+        <translation type="unfinished">Pozitív</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Neutral</source>
-        <translation>Semleges</translation>
+        <translation type="unfinished">Semleges</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Negative</source>
-        <translation>Negatív</translation>
+        <translation type="unfinished">Negatív</translation>
     </message>
     <message>
         <location line="+35"/>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="+178"/>
         <source>Whats happening?</source>
-        <translation>Mi történik?</translation>
+        <translation type="unfinished">Mi történik?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -19510,27 +19510,27 @@ p, li { white-space: pre-wrap; }
         <location line="+4"/>
         <location line="+4"/>
         <source>Drag and Drop Image</source>
-        <translation>Kép húzása ide</translation>
+        <translation type="unfinished">Kép húzása ide</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Remove all images</source>
-        <translation>Összes kép eltávolítása</translation>
+        <translation type="unfinished">Összes kép eltávolítása</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Clear Display As</source>
-        <translation>Megjelenítés törlése</translation>
+        <translation type="unfinished">Megjelenítés törlése</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Add Picture</source>
-        <translation>Kép hozzáadása</translation>
+        <translation type="unfinished">Kép hozzáadása</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation>Közzététel </translation>
+        <translation type="unfinished">Közzététel </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19540,47 +19540,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseAddDialog.cpp" line="-22"/>
         <source>Post</source>
-        <translation>Közzététel</translation>
+        <translation type="unfinished">Közzététel</translation>
     </message>
     <message>
         <location line="+64"/>
         <source>Reply to Pulse</source>
-        <translation>Válasz a Pulse-ra</translation>
+        <translation type="unfinished">Válasz a Pulse-ra</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Pulse your reply</source>
-        <translation>Írd meg a válaszodat</translation>
+        <translation type="unfinished">Írd meg a válaszodat</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Republish Pulse</source>
-        <translation>Pulse újraközzététele</translation>
+        <translation type="unfinished">Pulse újraközzététele</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Like Pulse</source>
-        <translation>Pulse kedvelése</translation>
+        <translation type="unfinished">Pulse kedvelése</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+371"/>
         <source>Hide Pictures</source>
-        <translation>Képek elrejtése</translation>
+        <translation type="unfinished">Képek elrejtése</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Pictures</source>
-        <translation>Képek hozzáadása</translation>
+        <translation type="unfinished">Képek hozzáadása</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Load Picture File</source>
-        <translation>Képfájl betöltése</translation>
+        <translation type="unfinished">Képfájl betöltése</translation>
     </message>
 </context>
 <context>
@@ -19588,7 +19588,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseMessage.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -19596,7 +19596,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Click to view picture</source>
-        <translation>Kattints a kép megtekintéséhez</translation>
+        <translation type="unfinished">Kattints a kép megtekintéséhez</translation>
     </message>
     <message>
         <location line="-54"/>
@@ -19604,7 +19604,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+19"/>
         <source>Image</source>
-        <translation>Kép</translation>
+        <translation type="unfinished">Kép</translation>
     </message>
 </context>
 <context>
@@ -19612,84 +19612,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseReply.ui" line="+116"/>
         <source>icn</source>
-        <translation>icn</translation>
+        <translation type="unfinished">icn</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>retweeted</source>
-        <translation>újraközzétette</translation>
+        <translation type="unfinished">újraközzétette</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>REPLY</source>
-        <translation>VÁLASZ</translation>
+        <translation type="unfinished">VÁLASZ</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>ÚJRAKÖZZÉTÉTEL</translation>
+        <translation type="unfinished">ÚJRAKÖZZÉTÉTEL</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>TETSZIK</translation>
+        <translation type="unfinished">TETSZIK</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>MUTAT</translation>
+        <translation type="unfinished">MUTAT</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>KÖVETÉS</translation>
+        <translation type="unfinished">KÖVETÉS</translation>
     </message>
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation> a válaszstatisztikákért </translation>
+        <translation type="unfinished"> a válaszstatisztikákért </translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;·  Apr 13 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fejléc&lt;/p&gt;&lt;p&gt;kép&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fejléc&lt;/p&gt;&lt;p&gt;kép&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Replying to @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Válasz neki: @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;Válasz neki: @sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -19697,130 +19697,130 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseTopLevel.ui" line="+123"/>
         <source>retweeted</source>
-        <translation>újraközzétette</translation>
+        <translation type="unfinished">újraközzétette</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>open Parent Pulse</source>
-        <translation>szülő Pulse megnyitása</translation>
+        <translation type="unfinished">szülő Pulse megnyitása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW PARENT</source>
-        <translation>SZÜLŐ MUTATÁSA</translation>
+        <translation type="unfinished">SZÜLŐ MUTATÁSA</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>follow Parent Group</source>
-        <translation>szülőcsoport követése</translation>
+        <translation type="unfinished">szülőcsoport követése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+96"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Head&lt;/p&gt;&lt;p&gt;Shot&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fejléc&lt;/p&gt;&lt;p&gt;kép&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Fejléc&lt;/p&gt;&lt;p&gt;kép&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-106"/>
         <source>open Group</source>
-        <translation>csoport megnyitása</translation>
+        <translation type="unfinished">csoport megnyitása</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>SHOW GROUP</source>
-        <translation>CSOPORT MUTATÁSA</translation>
+        <translation type="unfinished">CSOPORT MUTATÁSA</translation>
     </message>
     <message>
         <location line="+71"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+47"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Válaszok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Válaszok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Újraközzétételek&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Újraközzétételek&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Kedvelések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Kedvelések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>REPLY</source>
-        <translation>VÁLASZ</translation>
+        <translation type="unfinished">VÁLASZ</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+54"/>
         <location line="+54"/>
         <source>1</source>
-        <translation>1</translation>
+        <translation type="unfinished">1</translation>
     </message>
     <message>
         <location line="-71"/>
         <source>REPUBLISH</source>
-        <translation>ÚJRAKÖZZÉTÉTEL</translation>
+        <translation type="unfinished">ÚJRAKÖZZÉTÉTEL</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>LIKE</source>
-        <translation>TETSZIK</translation>
+        <translation type="unfinished">TETSZIK</translation>
     </message>
     <message>
         <location line="+54"/>
         <source>SHOW</source>
-        <translation>MUTAT</translation>
+        <translation type="unfinished">MUTAT</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>COPY LINK</source>
-        <translation>HIVATKOZÁS MÁSOLÁSA</translation>
+        <translation type="unfinished">HIVATKOZÁS MÁSOLÁSA</translation>
     </message>
     <message>
         <location line="+70"/>
         <source>FOLLOW</source>
-        <translation>KÖVETÉS</translation>
+        <translation type="unfinished">KÖVETÉS</translation>
     </message>
 </context>
 <context>
@@ -19828,95 +19828,95 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TheWire/PulseViewGroup.ui" line="+116"/>
         <source>headshot</source>
-        <translation>profilkép</translation>
+        <translation type="unfinished">profilkép</translation>
     </message>
     <message>
         <location line="+85"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#555753;&quot;&gt;@sidler_here&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Sidler&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+157"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;3:58 AM · Apr 13, 2020 ·&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-38"/>
         <source>Location</source>
-        <translation>Hely</translation>
+        <translation type="unfinished">Hely</translation>
     </message>
     <message>
         <location line="-64"/>
         <source>Edit profile</source>
-        <translation>Profil szerkesztése</translation>
+        <translation type="unfinished">Profil szerkesztése</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>COPY LINK</source>
-        <translation>HIVATKOZÁS MÁSOLÁSA</translation>
+        <translation type="unfinished">HIVATKOZÁS MÁSOLÁSA</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>Tag Line</source>
-        <translation>Mottó</translation>
+        <translation type="unfinished">Mottó</translation>
     </message>
     <message>
         <location line="+82"/>
         <location line="+34"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;1.2K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-61"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulses&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulse-ok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Pulse-ok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Replies&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Válaszok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Válaszok&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Republishes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Újraközzétételek&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Újraközzétételek&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;21.3K&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Likes&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Kedvelések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Kedvelések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+27"/>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;0&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-27"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Following&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Követések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Követések&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Followers&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Követők&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; color:#2e3436;&quot;&gt;Követők&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>FOLLOW</source>
-        <translation>KÖVETÉS</translation>
+        <translation type="unfinished">KÖVETÉS</translation>
     </message>
 </context>
 <context>
@@ -19944,12 +19944,12 @@ and open the Make Friend Wizard.
     <message>
         <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
-        <translation>Figyelem: a Retroshare arra készül, hogy megkérje a rendszeredet a fájl megnyitására. </translation>
+        <translation type="unfinished">Figyelem: a Retroshare arra készül, hogy megkérje a rendszeredet a fájl megnyitására. </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Before you do so, please make sure that this file does not contain malicious executable code.</source>
-        <translation>Mielőtt ezt megteszed, győződj meg róla, hogy a fájl nem tartalmaz kártékony futtatható kódot.</translation>
+        <translation type="unfinished">Mielőtt ezt megteszed, győződj meg róla, hogy a fájl nem tartalmaz kártékony futtatható kódot.</translation>
     </message>
     <message>
         <location line="+79"/>
@@ -20084,37 +20084,37 @@ and open the Make Friend Wizard.
     <message>
         <location line="+7"/>
         <source>Wire not found</source>
-        <translation>A Wire nem található</translation>
+        <translation type="unfinished">A Wire nem található</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wires not found</source>
-        <translation>A Wire-ök nem találhatók</translation>
+        <translation type="unfinished">A Wire-ök nem találhatók</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire message not found</source>
-        <translation>A Wire-üzenet nem található</translation>
+        <translation type="unfinished">A Wire-üzenet nem található</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Wire messages not found</source>
-        <translation>A Wire-üzenetek nem találhatók</translation>
+        <translation type="unfinished">A Wire-üzenetek nem találhatók</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Posted not found</source>
-        <translation>A tábla nem található</translation>
+        <translation type="unfinished">A tábla nem található</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Posted message not found</source>
-        <translation>A táblabejegyzés nem található</translation>
+        <translation type="unfinished">A táblabejegyzés nem található</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Posted messages not found</source>
-        <translation>A táblabejegyzések nem találhatók</translation>
+        <translation type="unfinished">A táblabejegyzések nem találhatók</translation>
     </message>
     <message>
         <location line="-13"/>
@@ -20124,12 +20124,12 @@ and open the Make Friend Wizard.
     <message>
         <location line="-1032"/>
         <source>Click to browse/download this file collection</source>
-        <translation>Kattints a fájlgyűjtemény böngészéséhez/letöltéséhez</translation>
+        <translation type="unfinished">Kattints a fájlgyűjtemény böngészéséhez/letöltéséhez</translation>
     </message>
     <message>
         <location line="+185"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2)</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -20139,7 +20139,7 @@ and open the Make Friend Wizard.
     <message>
         <location line="+3"/>
         <source>%1 (%2 files, %3)</source>
-        <translation>%1 (%2 fájl, %3)</translation>
+        <translation type="unfinished">%1 (%2 fájl, %3)</translation>
     </message>
     <message>
         <location line="+821"/>
@@ -20207,12 +20207,12 @@ A &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; karakterek le lesznek cs
     <message>
         <location filename="../main.cpp" line="+137"/>
         <source>Retroshare commandline arguments</source>
-        <translation>Retroshare parancssori argumentumok</translation>
+        <translation type="unfinished">Retroshare parancssori argumentumok</translation>
     </message>
     <message>
         <location line="+258"/>
         <source>Display this help</source>
-        <translation>Ennek a súgónak a megjelenítése</translation>
+        <translation type="unfinished">Ennek a súgónak a megjelenítése</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -20269,19 +20269,19 @@ A &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; karakterek le lesznek cs
         <source>Sorry but Tor cannot be started on your system!
 
 The error reported is:&quot;</source>
-        <translation>Sajnos a Tor nem indítható el a rendszereden!
+        <translation type="unfinished">Sajnos a Tor nem indítható el a rendszereden!
 
 A jelentett hiba:&quot;</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cannot start a hidden tor service!</source>
-        <translation>Nem indítható rejtett Tor szolgáltatás!</translation>
+        <translation type="unfinished">Nem indítható rejtett Tor szolgáltatás!</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>It was not possible to start a hidden service.</source>
-        <translation>Nem sikerült rejtett szolgáltatást indítani.</translation>
+        <translation type="unfinished">Nem sikerült rejtett szolgáltatást indítani.</translation>
     </message>
     <message>
         <location filename="../rshare.cpp" line="+632"/>
@@ -20310,22 +20310,22 @@ Zárolófájl:
     <message>
         <location line="+5"/>
         <source>Old certificate</source>
-        <translation>Régi tanúsítvány</translation>
+        <translation type="unfinished">Régi tanúsítvány</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This node uses old certificate settings that are considered too weak by your current OpenSSL library version. You need to create a new node possibly using the same profile.</source>
-        <translation>Ez a csomópont olyan régi tanúsítványbeállításokat használ, amelyeket a jelenlegi OpenSSL könyvtárverziód túl gyengének tart. Új csomópontot kell létrehoznod, lehetőleg ugyanazzal a profillal.</translation>
+        <translation type="unfinished">Ez a csomópont olyan régi tanúsítványbeállításokat használ, amelyeket a jelenlegi OpenSSL könyvtárverziód túl gyengének tart. Új csomópontot kell létrehoznod, lehetőleg ugyanazzal a profillal.</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor error</source>
-        <translation>Tor hiba</translation>
+        <translation type="unfinished">Tor hiba</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Cannot run/configure Tor. Make sure it is installed on your system.</source>
-        <translation>A Tor nem futtatható/konfigurálható. Győződj meg róla, hogy telepítve van a rendszereden.</translation>
+        <translation type="unfinished">A Tor nem futtatható/konfigurálható. Győződj meg róla, hogy telepítve van a rendszereden.</translation>
     </message>
     <message>
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
@@ -20335,17 +20335,17 @@ Zárolófájl:
     <message>
         <location line="+13"/>
         <source>Tunnel is pending</source>
-        <translation>Az alagút függőben van</translation>
+        <translation type="unfinished">Az alagút függőben van</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>(some undelivered messages)</source>
-        <translation>(néhány kézbesítetlen üzenet)</translation>
+        <translation type="unfinished">(néhány kézbesítetlen üzenet)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>End-to-end encrypted conversation established</source>
-        <translation>Végponttól végpontig titkosított beszélgetés létrejött</translation>
+        <translation type="unfinished">Végponttól végpontig titkosított beszélgetés létrejött</translation>
     </message>
     <message>
         <location filename="../gui/RetroShareLink.cpp" line="-1078"/>
@@ -20355,12 +20355,12 @@ Zárolófájl:
     <message>
         <location line="-8"/>
         <source>%1 (%2, Extra - Source included)</source>
-        <translation>%1 (%2, Extra - forrással együtt)</translation>
+        <translation type="unfinished">%1 (%2, Extra - forrással együtt)</translation>
     </message>
     <message>
         <location line="+222"/>
         <source>Click this link to send a private message to %1 (%2)</source>
-        <translation>Kattints erre a linkre, ha privát üzenetet szeretnél küldeni neki: %1 (%2)</translation>
+        <translation type="unfinished">Kattints erre a linkre, ha privát üzenetet szeretnél küldeni neki: %1 (%2)</translation>
     </message>
     <message>
         <location line="-6"/>
@@ -20375,22 +20375,22 @@ Zárolófájl:
     <message>
         <location filename="../gui/statistics/turtlegraph.h" line="+36"/>
         <source>TR up</source>
-        <translation>TR fel</translation>
+        <translation type="unfinished">TR fel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>TR dn</source>
-        <translation>TR le</translation>
+        <translation type="unfinished">TR le</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Data up</source>
-        <translation>Adat fel</translation>
+        <translation type="unfinished">Adat fel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Data dn</source>
-        <translation>Adat le</translation>
+        <translation type="unfinished">Adat le</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20400,12 +20400,12 @@ Zárolófájl:
     <message>
         <location filename="../main.cpp" line="-379"/>
         <source>You appear to have nodes associated to DSA keys:</source>
-        <translation>Úgy tűnik, vannak DSA kulcsokhoz társított csomópontjaid:</translation>
+        <translation type="unfinished">Úgy tűnik, vannak DSA kulcsokhoz társított csomópontjaid:</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>DSA keys are not yet supported by this version of RetroShare. All these nodes will be unusable. We&apos;re very sorry for that.</source>
-        <translation>A RetroShare ezen verziója még nem támogatja a DSA kulcsokat. Ezek a csomópontok mind használhatatlanok lesznek. Nagyon sajnáljuk.</translation>
+        <translation type="unfinished">A RetroShare ezen verziója még nem támogatja a DSA kulcsokat. Ezek a csomópontok mind használhatatlanok lesznek. Nagyon sajnáljuk.</translation>
     </message>
     <message>
         <location filename="../gui/ChatLobbyWidget.cpp" line="+231"/>
@@ -20420,17 +20420,17 @@ Zárolófájl:
     <message>
         <location filename="../gui/settings/ServerPage.cpp" line="+743"/>
         <source>Move IP %1 to whitelist</source>
-        <translation>%1 IP-cím áthelyezése a fehérlistára</translation>
+        <translation type="unfinished">%1 IP-cím áthelyezése a fehérlistára</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Whitelist entire range %1</source>
-        <translation>Teljes %1 tartomány fehérlistára tétele</translation>
+        <translation type="unfinished">Teljes %1 tartomány fehérlistára tétele</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>whitelist entire range %1</source>
-        <translation>teljes %1 tartomány fehérlistára tétele</translation>
+        <translation type="unfinished">teljes %1 tartomány fehérlistára tétele</translation>
     </message>
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-287"/>
@@ -20532,7 +20532,7 @@ Biztonság: névtelen azonosítók nem engedélyezettek</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.cpp" line="-85"/>
         <source>Indefinitely</source>
-        <translation>Korlátlanul</translation>
+        <translation type="unfinished">Korlátlanul</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20567,12 +20567,12 @@ Biztonság: névtelen azonosítók nem engedélyezettek</translation>
     <message>
         <location line="+1"/>
         <source>3 years</source>
-        <translation>3 év</translation>
+        <translation type="unfinished">3 év</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>5 years</source>
-        <translation>5 év</translation>
+        <translation type="unfinished">5 év</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -20602,17 +20602,17 @@ Biztonság: névtelen azonosítók nem engedélyezettek</translation>
     <message>
         <location line="+1"/>
         <source>Serializing</source>
-        <translation>Szerializálás</translation>
+        <translation type="unfinished">Szerializálás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Creating payload</source>
-        <translation>Hasznos adat létrehozása</translation>
+        <translation type="unfinished">Hasznos adat létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Encrypting payload</source>
-        <translation>Hasznos adat titkosítása</translation>
+        <translation type="unfinished">Hasznos adat titkosítása</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20642,169 +20642,169 @@ Biztonság: névtelen azonosítók nem engedélyezettek</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="-418"/>
         <source>Discovery</source>
-        <translation>Felfedezés</translation>
+        <translation type="unfinished">Felfedezés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat</source>
-        <translation>Csevegés</translation>
+        <translation type="unfinished">Csevegés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Messages</source>
-        <translation>Üzenetek</translation>
+        <translation type="unfinished">Üzenetek</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Turtle</source>
-        <translation>Turtle</translation>
+        <translation type="unfinished">Turtle</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heartbeat</source>
-        <translation>Szívverés</translation>
+        <translation type="unfinished">Szívverés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer</source>
-        <translation>Fájlátvitel</translation>
+        <translation type="unfinished">Fájlátvitel</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router</source>
-        <translation>Globális útválasztó</translation>
+        <translation type="unfinished">Globális útválasztó</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File database</source>
-        <translation>Fájladatbázis</translation>
+        <translation type="unfinished">Fájladatbázis</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service info</source>
-        <translation>Szolgáltatásinformáció</translation>
+        <translation type="unfinished">Szolgáltatásinformáció</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Bandwidth control</source>
-        <translation>Sávszélesség-szabályozás</translation>
+        <translation type="unfinished">Sávszélesség-szabályozás</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+1"/>
         <source>Mail</source>
-        <translation>Levél</translation>
+        <translation type="unfinished">Levél</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant mail</source>
-        <translation>Távoli levél</translation>
+        <translation type="unfinished">Távoli levél</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Service control</source>
-        <translation>Szolgáltatásvezérlés</translation>
+        <translation type="unfinished">Szolgáltatásvezérlés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Distant chat</source>
-        <translation>Távoli csevegés</translation>
+        <translation type="unfinished">Távoli csevegés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Tunnel</source>
-        <translation>GXS alagút</translation>
+        <translation type="unfinished">GXS alagút</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Ban list</source>
-        <translation>Tiltólista</translation>
+        <translation type="unfinished">Tiltólista</translation>
     </message>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+17"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Node</source>
-        <translation>Csomópont</translation>
+        <translation type="unfinished">Csomópont</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Address</source>
-        <translation>Cím</translation>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
         <location line="+1"/>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+1"/>
         <source>NXS</source>
-        <translation>NXS</translation>
+        <translation type="unfinished">NXS</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identities</source>
-        <translation>Személyazonosságok</translation>
+        <translation type="unfinished">Személyazonosságok</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Photo</source>
-        <translation>GXS fénykép</translation>
+        <translation type="unfinished">GXS fénykép</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Wiki</source>
-        <translation>GXS Wiki</translation>
+        <translation type="unfinished">GXS Wiki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS TheWire</source>
-        <translation>GXS TheWire</translation>
+        <translation type="unfinished">GXS TheWire</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Forums</source>
-        <translation>Fórumok</translation>
+        <translation type="unfinished">Fórumok</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Boards</source>
-        <translation>Táblák</translation>
+        <translation type="unfinished">Táblák</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Channels</source>
-        <translation>Csatornák</translation>
+        <translation type="unfinished">Csatornák</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circles</source>
-        <translation>Körök</translation>
+        <translation type="unfinished">Körök</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reputation</source>
-        <translation>Hírnév</translation>
+        <translation type="unfinished">Hírnév</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Recogn</source>
-        <translation>Recogn</translation>
+        <translation type="unfinished">Recogn</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>GXS Transport</source>
-        <translation>GXS szállítás</translation>
+        <translation type="unfinished">GXS szállítás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>JSon API</source>
-        <translation>JSON API</translation>
+        <translation type="unfinished">JSON API</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -20818,223 +20818,223 @@ Biztonság: névtelen azonosítók nem engedélyezettek</translation>
     <message>
         <location line="+1"/>
         <source>Group admin signature creation</source>
-        <translation>Csoport-adminisztrátori aláírás létrehozása</translation>
+        <translation type="unfinished">Csoport-adminisztrátori aláírás létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group admin signature validation</source>
-        <translation>Csoport-adminisztrátori aláírás ellenőrzése</translation>
+        <translation type="unfinished">Csoport-adminisztrátori aláírás ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature creation</source>
-        <translation>Csoportszerzői aláírás létrehozása</translation>
+        <translation type="unfinished">Csoportszerzői aláírás létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Group author signature validation</source>
-        <translation>Csoportszerzői aláírás ellenőrzése</translation>
+        <translation type="unfinished">Csoportszerzői aláírás ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature creation</source>
-        <translation>Üzenetszerzői aláírás létrehozása</translation>
+        <translation type="unfinished">Üzenetszerzői aláírás létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message author signature validation</source>
-        <translation>Üzenetszerzői aláírás ellenőrzése</translation>
+        <translation type="unfinished">Üzenetszerzői aláírás ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine group author signature check.</source>
-        <translation>Csoportszerzői aláírás rutinszerű ellenőrzése.</translation>
+        <translation type="unfinished">Csoportszerzői aláírás rutinszerű ellenőrzése.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Routine message author signature check</source>
-        <translation>Üzenetszerzői aláírás rutinszerű ellenőrzése</translation>
+        <translation type="unfinished">Üzenetszerzői aláírás rutinszerű ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Chat room signature validation</source>
-        <translation>Társalgószoba aláírásának ellenőrzése</translation>
+        <translation type="unfinished">Társalgószoba aláírásának ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message validation</source>
-        <translation>Globális útválasztó üzenetének ellenőrzése</translation>
+        <translation type="unfinished">Globális útválasztó üzenetének ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Global router message creation</source>
-        <translation>Globális útválasztó üzenetének létrehozása</translation>
+        <translation type="unfinished">Globális útválasztó üzenetének létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange validation for GXS tunnel</source>
-        <translation>DH kulcscsere ellenőrzése a GXS alagúthoz</translation>
+        <translation type="unfinished">DH kulcscsere ellenőrzése a GXS alagúthoz</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>DH Key exchange creation for GXS tunnel</source>
-        <translation>DH kulcscsere létrehozása a GXS alagúthoz</translation>
+        <translation type="unfinished">DH kulcscsere létrehozása a GXS alagúthoz</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity from GXS sync</source>
-        <translation>Új személyazonosság GXS szinkronizálásból</translation>
+        <translation type="unfinished">Új személyazonosság GXS szinkronizálásból</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New friend identity from discovery</source>
-        <translation>Új baráti személyazonosság felfedezésből</translation>
+        <translation type="unfinished">Új baráti személyazonosság felfedezésből</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>New identity requested from friend node</source>
-        <translation>Baráti csomóponttól kért új személyazonosság</translation>
+        <translation type="unfinished">Baráti csomóponttól kért új személyazonosság</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature validation</source>
-        <translation>Általános aláírás ellenőrzése</translation>
+        <translation type="unfinished">Általános aláírás ellenőrzése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic signature creation</source>
-        <translation>Általános aláírás létrehozása</translation>
+        <translation type="unfinished">Általános aláírás létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data decryption</source>
-        <translation>Általános adatvisszafejtés</translation>
+        <translation type="unfinished">Általános adatvisszafejtés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Generic data encryption</source>
-        <translation>Általános adattitkosítás</translation>
+        <translation type="unfinished">Általános adattitkosítás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Circle membership checking</source>
-        <translation>Körtagság ellenőrzése</translation>
+        <translation type="unfinished">Körtagság ellenőrzése</translation>
     </message>
     <message>
         <location filename="../gui/statusbar/hashingstatus.cpp" line="-14"/>
         <source>Click to pause the hashing process</source>
-        <translation>Kattints a hashelés szüneteltetéséhez</translation>
+        <translation type="unfinished">Kattints a hashelés szüneteltetéséhez</translation>
     </message>
     <message>
         <location line="-29"/>
         <source>[Hashing is paused]</source>
-        <translation>[A hashelés szüneteltetve]</translation>
+        <translation type="unfinished">[A hashelés szüneteltetve]</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to resume the hashing process</source>
-        <translation>Kattints a hashelés folytatásához</translation>
+        <translation type="unfinished">Kattints a hashelés folytatásához</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.cpp" line="-44"/>
         <source>Idle</source>
-        <translation>Tétlen</translation>
+        <translation type="unfinished">Tétlen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Virtual peers available</source>
-        <translation>Virtuális partnerek elérhetők</translation>
+        <translation type="unfinished">Virtuális partnerek elérhetők</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Passive</source>
-        <translation>Passzív</translation>
+        <translation type="unfinished">Passzív</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Active</source>
-        <translation>Aktív</translation>
+        <translation type="unfinished">Aktív</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation>Partnerek kérése</translation>
+        <translation type="unfinished">Partnerek kérése</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Tunnel OK</source>
-        <translation>Alagút OK</translation>
+        <translation type="unfinished">Alagút OK</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tunnel active</source>
-        <translation>Alagút aktív</translation>
+        <translation type="unfinished">Alagút aktív</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Client</source>
-        <translation>Kliens</translation>
+        <translation type="unfinished">Kliens</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Server</source>
-        <translation>Kiszolgáló</translation>
+        <translation type="unfinished">Kiszolgáló</translation>
     </message>
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.cpp" line="-69"/>
         <source>Missing channel post</source>
-        <translation>Hiányzó csatornabejegyzés</translation>
+        <translation type="unfinished">Hiányzó csatornabejegyzés</translation>
     </message>
     <message>
         <location filename="../gui/gxs/GxsIdTreeWidgetItem.h" line="+113"/>
         <location line="+17"/>
         <source>[System]</source>
-        <translation>[Rendszer]</translation>
+        <translation type="unfinished">[Rendszer]</translation>
     </message>
     <message>
         <location filename="../gui/common/RsCollection.cpp" line="+166"/>
         <source>Unknown error</source>
-        <translation>Ismeretlen hiba</translation>
+        <translation type="unfinished">Ismeretlen hiba</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No error</source>
-        <translation>Nincs hiba</translation>
+        <translation type="unfinished">Nincs hiba</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Error while openning file</source>
-        <translation>Hiba a fájl megnyitásakor</translation>
+        <translation type="unfinished">Hiba a fájl megnyitásakor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Collection file contains potentially harmful code</source>
-        <translation>A gyűjteményfájl potenciálisan káros kódot tartalmaz</translation>
+        <translation type="unfinished">A gyűjteményfájl potenciálisan káros kódot tartalmaz</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Invalid root node. RsCollection node was expected.</source>
-        <translation>Érvénytelen gyökércsomópont. RsCollection csomópont volt várható.</translation>
+        <translation type="unfinished">Érvénytelen gyökércsomópont. RsCollection csomópont volt várható.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>XML parsing error in collection file</source>
-        <translation>XML-feldolgozási hiba a gyűjteményfájlban</translation>
+        <translation type="unfinished">XML-feldolgozási hiba a gyűjteményfájlban</translation>
     </message>
     <message>
         <location filename="../gui/People/CircleItem.cpp" line="+154"/>
         <source>Group details</source>
-        <translation>Csoport részletei</translation>
+        <translation type="unfinished">Csoport részletei</translation>
     </message>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation>Csevegés ezzel a partnerrel</translation>
+        <translation type="unfinished">Csevegés ezzel a partnerrel</translation>
     </message>
 </context>
 <context>
@@ -21241,7 +21241,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+93"/>
         <source>RetroShare Page Display Style</source>
-        <translation>RetroShare oldalmegjelenítési stílus</translation>
+        <translation type="unfinished">RetroShare oldalmegjelenítési stílus</translation>
     </message>
     <message>
         <location line="+6"/>
@@ -21402,7 +21402,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;You will find more information about Retroshare on the Following Webpages:&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;http://www.retroshare.org&quot;&gt;&lt;span style=&quot; font-family:&apos;Lucida Grande&apos;; font-size:13pt; text-decoration: underline; color:#0000ff;&quot;&gt;Retroshare Offical Website&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21460,7 +21460,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Cut and Paste their invitation into the new Window and click Okay. Then click Make friend to add them.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to send them your certificate as well, otherwise you will not connect.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21490,12 +21490,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+34"/>
         <source>Add Friend</source>
-        <translation>Barát hozzáadása</translation>
+        <translation type="unfinished">Barát hozzáadása</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Launch Invite Email</source>
-        <translation>Meghívó e-mail indítása</translation>
+        <translation type="unfinished">Meghívó e-mail indítása</translation>
     </message>
     <message>
         <location line="+113"/>
@@ -21513,7 +21513,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt; font-weight:600;&quot;&gt;	Anonymously shared&lt;/span&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:14pt;&quot;&gt;: files can be downloaded by anybody through anonymous tunnels.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;When you add a new folder, It will be initially be shared both Anonymously and be Browsable by your Friends.&lt;/span&gt;&lt;/p&gt;
 &lt;p style=&quot; margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:14pt;&quot;&gt;Be sure to change the shared flags to your prefered settings.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21559,7 +21559,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Lucida Grande&apos;; font-size:14pt; text-decoration: underline; color:#0000ff;&quot;&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-size:18pt; font-weight:600; font-style:italic;&quot;&gt;Thank you for trying out Retroshare. We hope that you find it useful.&lt;/span&gt;&lt;/p&gt;
 &lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:14pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:8.25pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -21666,122 +21666,122 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+181"/>
         <source>Location info exchange between friends. Helps to find actual address in case of dynamic IPs&lt;br&gt;Without it you will have to rely on DHT only for getting fresh addresses</source>
-        <translation>Helyadatok cseréje a barátok között. Dinamikus IP-címek esetén segít megtalálni az aktuális címet&lt;br&gt;Nélküle csak a DHT-ra hagyatkozhatsz a friss címek beszerzésében</translation>
+        <translation type="unfinished">Helyadatok cseréje a barátok között. Dinamikus IP-címek esetén segít megtalálni az aktuális címet&lt;br&gt;Nélküle csak a DHT-ra hagyatkozhatsz a friss címek beszerzésében</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by direct F2F chat, distant chat and chat lobbies</source>
-        <translation>A közvetlen F2F csevegés, a távoli csevegés és a társalgószobák használják</translation>
+        <translation type="unfinished">A közvetlen F2F csevegés, a távoli csevegés és a társalgószobák használják</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mailing service. Also required for direct f2f chat</source>
-        <translation>Levelezőszolgáltatás. A közvetlen f2f csevegéshez is szükséges</translation>
+        <translation type="unfinished">Levelezőszolgáltatás. A közvetlen f2f csevegéshez is szükséges</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation>Névtelen útválasztás. A fájlátvitel és fájlkeresés,&lt;br&gt; a távoli csevegés, a távoli levelezés és a távoli csatornák stb. szinkronizálása használja</translation>
+        <translation type="unfinished">Névtelen útválasztás. A fájlátvitel és fájlkeresés,&lt;br&gt; a távoli csevegés, a távoli levelezés és a távoli csatornák stb. szinkronizálása használja</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation>Ellenőrzi, hogy a partnerek élnek-e</translation>
+        <translation type="unfinished">Ellenőrzi, hogy a partnerek élnek-e</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>File transfer. If you kill it - you won&apos;t be able to dl files from friend shares. Anonymous access unnaffected</source>
-        <translation>Fájlátvitel. Ha leállítod, nem tudsz letölteni a barátaid megosztásaiból. A névtelen hozzáférést nem érinti</translation>
+        <translation type="unfinished">Fájlátvitel. Ha leállítod, nem tudsz letölteni a barátaid megosztásaiból. A névtelen hozzáférést nem érinti</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for immediate delivery using anonymous tunnels (turtle router)</source>
-        <translation>A távoli levelezés használja azonnali kézbesítésre névtelen alagutakon keresztül (turtle útválasztó)</translation>
+        <translation type="unfinished">A távoli levelezés használja azonnali kézbesítésre névtelen alagutakon keresztül (turtle útválasztó)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Exchange shared directories info, aka browsable(visible) files</source>
-        <translation>Megosztott mappák adatainak cseréje, azaz a böngészhető (látható) fájloké</translation>
+        <translation type="unfinished">Megosztott mappák adatainak cseréje, azaz a böngészhető (látható) fájloké</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Allows your node to tell to your friends which service are ON on your side, and vice-versa</source>
-        <translation>Lehetővé teszi, hogy a csomópontod közölje a barátaiddal, mely szolgáltatások vannak bekapcsolva nálad, és fordítva</translation>
+        <translation type="unfinished">Lehetővé teszi, hogy a csomópontod közölje a barátaiddal, mely szolgáltatások vannak bekapcsolva nálad, és fordítva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Speed management</source>
-        <translation>Sebességkezelés</translation>
+        <translation type="unfinished">Sebességkezelés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant chat, distant mail, and distant channels sync for transfer data using anonymous tunnels</source>
-        <translation>A távoli csevegés, a távoli levelezés és a távoli csatornák szinkronizálása használja adatátvitelre névtelen alagutakon keresztül</translation>
+        <translation type="unfinished">A távoli csevegés, a távoli levelezés és a távoli csatornák szinkronizálása használja adatátvitelre névtelen alagutakon keresztül</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP filter lists exchange</source>
-        <translation>IP-szűrőlisták cseréje</translation>
+        <translation type="unfinished">IP-szűrőlisták cseréje</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Share user status like online, away, busy with friends</source>
-        <translation>Megosztja a barátokkal a felhasználó állapotát, például elérhető, távol, elfoglalt</translation>
+        <translation type="unfinished">Megosztja a barátokkal a felhasználó állapotát, például elérhető, távol, elfoglalt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Identity data exchange. Required by all identities-related functions like chats, forums, mail, etc</source>
-        <translation>Személyazonosságadatok cseréje. Minden személyazonossággal kapcsolatos funkcióhoz szükséges, például csevegés, fórumok, levelezés stb.</translation>
+        <translation type="unfinished">Személyazonosságadatok cseréje. Minden személyazonossággal kapcsolatos funkcióhoz szükséges, például csevegés, fórumok, levelezés stb.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_PHOTO</source>
-        <translation>RS_SERVICE_GXS_TYPE_PHOTO</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_PHOTO</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>RS_SERVICE_GXS_TYPE_WIKI</source>
-        <translation>RS_SERVICE_GXS_TYPE_WIKI</translation>
+        <translation type="unfinished">RS_SERVICE_GXS_TYPE_WIKI</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Forums</source>
-        <translation>Fórumok átvitele</translation>
+        <translation type="unfinished">Fórumok átvitele</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Posted</source>
-        <translation>Táblák átvitele</translation>
+        <translation type="unfinished">Táblák átvitele</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Channels</source>
-        <translation>Csatornák átvitele</translation>
+        <translation type="unfinished">Csatornák átvitele</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Transfer Circles</source>
-        <translation>Körök átvitele</translation>
+        <translation type="unfinished">Körök átvitele</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Votes exchange - bans/upvotes for Identities</source>
-        <translation>Szavazatcsere - tiltások/pozitív szavazatok személyazonosságokra</translation>
+        <translation type="unfinished">Szavazatcsere - tiltások/pozitív szavazatok személyazonosságokra</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Used by distant mail for deferred delivery - stored at friends when target offline</source>
-        <translation>A távoli levelezés használja késleltetett kézbesítésre - a barátoknál tárolódik, amíg a címzett offline</translation>
+        <translation type="unfinished">A távoli levelezés használja késleltetett kézbesítésre - a barátoknál tárolódik, amíg a címzett offline</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Measures the Round Trip Time between you and your friends</source>
-        <translation>Méri a körbejárási időt közted és a barátaid között</translation>
+        <translation type="unfinished">Méri a körbejárási időt közted és a barátaid között</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>unknown</source>
-        <translation>ismeretlen</translation>
+        <translation type="unfinished">ismeretlen</translation>
     </message>
     <message>
         <location line="-222"/>
@@ -21804,22 +21804,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RSTextBrowser.cpp" line="+294"/>
         <source>View &amp;Source</source>
-        <translation>&amp;Forrás megtekintése</translation>
+        <translation type="unfinished">&amp;Forrás megtekintése</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Save image</source>
-        <translation>Kép mentése</translation>
+        <translation type="unfinished">Kép mentése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy image</source>
-        <translation>Kép másolása</translation>
+        <translation type="unfinished">Kép másolása</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Document source</source>
-        <translation>Dokumentum forrása</translation>
+        <translation type="unfinished">Dokumentum forrása</translation>
     </message>
 </context>
 <context>
@@ -21832,33 +21832,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source>Show Header</source>
-        <translation>Fejléc megjelenítése</translation>
+        <translation type="unfinished">Fejléc megjelenítése</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Sort by column …</source>
-        <translation>Rendezés oszlop szerint …</translation>
+        <translation type="unfinished">Rendezés oszlop szerint …</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Sort Descending Order</source>
-        <translation>Csökkenő sorrend</translation>
+        <translation type="unfinished">Csökkenő sorrend</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Sort Ascending Order</source>
-        <translation>Növekvő sorrend</translation>
+        <translation type="unfinished">Növekvő sorrend</translation>
     </message>
     <message>
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation> [nincs cím]</translation>
+        <translation type="unfinished"> [nincs cím]</translation>
     </message>
     <message>
         <location line="-15"/>
         <source>Show column …</source>
-        <translation>Oszlop megjelenítése …</translation>
+        <translation type="unfinished">Oszlop megjelenítése …</translation>
     </message>
 </context>
 <context>
@@ -21894,7 +21894,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+9"/>
         <source>Recommend in a message to...</source>
-        <translation>Ajánlás üzenetben neki...</translation>
+        <translation type="unfinished">Ajánlás üzenetben neki...</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -21930,234 +21930,234 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../util/RichTextEdit.ui" line="+56"/>
         <source>Paragraph formatting</source>
-        <translation>Bekezdés formázása</translation>
+        <translation type="unfinished">Bekezdés formázása</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Font size</source>
-        <translation>Betűméret</translation>
+        <translation type="unfinished">Betűméret</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Text foreground color</source>
-        <translation>Szövegszín</translation>
+        <translation type="unfinished">Szövegszín</translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+19"/>
         <source>.</source>
-        <translation>.</translation>
+        <translation type="unfinished">.</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Text background color</source>
-        <translation>Szöveg háttérszíne</translation>
+        <translation type="unfinished">Szöveg háttérszíne</translation>
     </message>
     <message>
         <location line="+29"/>
         <source>Undo (CTRL+Z)</source>
-        <translation>Visszavonás (CTRL+Z)</translation>
+        <translation type="unfinished">Visszavonás (CTRL+Z)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Undo</source>
-        <translation>Visszavonás</translation>
+        <translation type="unfinished">Visszavonás</translation>
     </message>
     <message>
         <location line="+23"/>
         <location line="+3"/>
         <source>Redo</source>
-        <translation>Újra</translation>
+        <translation type="unfinished">Újra</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Cut (CTRL+X)</source>
-        <translation>Kivágás (CTRL+X)</translation>
+        <translation type="unfinished">Kivágás (CTRL+X)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Cut</source>
-        <translation>Kivágás</translation>
+        <translation type="unfinished">Kivágás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Copy (CTRL+C)</source>
-        <translation>Másolás (CTRL+C)</translation>
+        <translation type="unfinished">Másolás (CTRL+C)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Copy</source>
-        <translation>Másolás</translation>
+        <translation type="unfinished">Másolás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Paste (CTRL+V)</source>
-        <translation>Beillesztés (CTRL+V)</translation>
+        <translation type="unfinished">Beillesztés (CTRL+V)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Paste</source>
-        <translation>Beillesztés</translation>
+        <translation type="unfinished">Beillesztés</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Link (CTRL+L)</source>
-        <translation>Link (CTRL+L)</translation>
+        <translation type="unfinished">Link (CTRL+L)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Link</source>
-        <translation>Link</translation>
+        <translation type="unfinished">Link</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Bold</source>
-        <translation>Félkövér</translation>
+        <translation type="unfinished">Félkövér</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Italic (CTRL+I)</source>
-        <translation>Dőlt (CTRL+I)</translation>
+        <translation type="unfinished">Dőlt (CTRL+I)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Italic</source>
-        <translation>Dőlt</translation>
+        <translation type="unfinished">Dőlt</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Underline (CTRL+U)</source>
-        <translation>Aláhúzott (CTRL+U)</translation>
+        <translation type="unfinished">Aláhúzott (CTRL+U)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Underline</source>
-        <translation>Aláhúzott</translation>
+        <translation type="unfinished">Aláhúzott</translation>
     </message>
     <message>
         <location line="+47"/>
         <source>Bullet list (CTRL+-)</source>
-        <translation>Felsorolás (CTRL+-)</translation>
+        <translation type="unfinished">Felsorolás (CTRL+-)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Bullet list</source>
-        <translation>Felsorolás</translation>
+        <translation type="unfinished">Felsorolás</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Ordered list (CTRL+=)</source>
-        <translation>Számozott lista (CTRL+=)</translation>
+        <translation type="unfinished">Számozott lista (CTRL+=)</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ordered list</source>
-        <translation>Számozott lista</translation>
+        <translation type="unfinished">Számozott lista</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Decrease indentation (CTRL+,)</source>
-        <translation>Behúzás csökkentése (CTRL+,)</translation>
+        <translation type="unfinished">Behúzás csökkentése (CTRL+,)</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Increase indentation (CTRL+.)</source>
-        <translation>Behúzás növelése (CTRL+.)</translation>
+        <translation type="unfinished">Behúzás növelése (CTRL+.)</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Attach a Picture</source>
-        <translation>Kép csatolása</translation>
+        <translation type="unfinished">Kép csatolása</translation>
     </message>
     <message>
         <location line="+86"/>
         <source>Text</source>
-        <translation>Szöveg</translation>
+        <translation type="unfinished">Szöveg</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location filename="../util/RichTextEdit.cpp" line="+69"/>
         <source>Standard</source>
-        <translation>Normál</translation>
+        <translation type="unfinished">Normál</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 1</source>
-        <translation>Címsor 1</translation>
+        <translation type="unfinished">Címsor 1</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 2</source>
-        <translation>Címsor 2</translation>
+        <translation type="unfinished">Címsor 2</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 3</source>
-        <translation>Címsor 3</translation>
+        <translation type="unfinished">Címsor 3</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Heading 4</source>
-        <translation>Címsor 4</translation>
+        <translation type="unfinished">Címsor 4</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Monospace</source>
-        <translation>Fix szélességű</translation>
+        <translation type="unfinished">Fix szélességű</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Remove character formatting</source>
-        <translation>Karakterformázás eltávolítása</translation>
+        <translation type="unfinished">Karakterformázás eltávolítása</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Remove all formatting</source>
-        <translation>Összes formázás eltávolítása</translation>
+        <translation type="unfinished">Összes formázás eltávolítása</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Edit document source</source>
-        <translation>Dokumentum forrásának szerkesztése</translation>
+        <translation type="unfinished">Dokumentum forrásának szerkesztése</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Document source</source>
-        <translation>Dokumentum forrása</translation>
+        <translation type="unfinished">Dokumentum forrása</translation>
     </message>
     <message>
         <location line="+93"/>
         <source>Create a link</source>
-        <translation>Link létrehozása</translation>
+        <translation type="unfinished">Link létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Link URL:</source>
-        <translation>Link URL-je:</translation>
+        <translation type="unfinished">Link URL-je:</translation>
     </message>
     <message>
         <location line="+287"/>
         <source>Load Picture File</source>
-        <translation>Képfájl betöltése</translation>
+        <translation type="unfinished">Képfájl betöltése</translation>
     </message>
     <message>
         <location line="+15"/>
         <source>It remains %1 characters after HTML conversion.</source>
-        <translation>HTML-átalakítás után %1 karakter maradt.</translation>
+        <translation type="unfinished">HTML-átalakítás után %1 karakter maradt.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning: This message is too big of %1 characters after HTML conversion.</source>
-        <translation>Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
+        <translation type="unfinished">Figyelem: ez az üzenet HTML-átalakítás után %1 karakterrel túl hosszú.</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Text (optional)</source>
-        <translation>Szöveg (opcionális)</translation>
+        <translation type="unfinished">Szöveg (opcionális)</translation>
     </message>
 </context>
 <context>
@@ -22165,7 +22165,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../rshare.cpp" line="-143"/>
         <source>built-in</source>
-        <translation>beépített</translation>
+        <translation type="unfinished">beépített</translation>
     </message>
 </context>
 <context>
@@ -22173,22 +22173,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsBanListDefs.cpp" line="+50"/>
         <source>IP address not checked</source>
-        <translation>Az IP-cím nincs ellenőrizve</translation>
+        <translation type="unfinished">Az IP-cím nincs ellenőrizve</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>IP address is blacklisted</source>
-        <translation>Az IP-cím feketelistán van</translation>
+        <translation type="unfinished">Az IP-cím feketelistán van</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>IP address is not whitelisted</source>
-        <translation>Az IP-cím nincs a fehérlistán</translation>
+        <translation type="unfinished">Az IP-cím nincs a fehérlistán</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>IP address accepted</source>
-        <translation>Az IP-cím elfogadva</translation>
+        <translation type="unfinished">Az IP-cím elfogadva</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -22206,17 +22206,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Remove IP from whitelist</source>
-        <translation>IP-cím eltávolítása a fehérlistáról</translation>
+        <translation type="unfinished">IP-cím eltávolítása a fehérlistáról</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add IP to blacklist</source>
-        <translation>IP-cím hozzáadása a feketelistához</translation>
+        <translation type="unfinished">IP-cím hozzáadása a feketelistához</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Remove IP from blacklist</source>
-        <translation>IP-cím eltávolítása a feketelistáról</translation>
+        <translation type="unfinished">IP-cím eltávolítása a feketelistáról</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -22255,7 +22255,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+27"/>
         <source>Right click to change download directory</source>
-        <translation>Jobb kattintással módosíthatod a letöltési mappát</translation>
+        <translation type="unfinished">Jobb kattintással módosíthatod a letöltési mappát</translation>
     </message>
     <message>
         <location line="+23"/>
@@ -22283,12 +22283,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-140"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection one by one.&lt;/p&gt;&lt;p&gt;Select parent dir to add this too.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kijelölt elem hozzáadása a gyűjteményhez egyenként.&lt;/p&gt;&lt;p&gt;A szülőmappát is jelöld ki, ha azt is hozzá akarod adni.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kijelölt elem hozzáadása a gyűjteményhez egyenként.&lt;/p&gt;&lt;p&gt;A szülőmappát is jelöld ki, ha azt is hozzá akarod adni.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic; vertical-align:sub;&quot;&gt;&amp;lt;Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add selected item to collection.&lt;/p&gt;&lt;p&gt;If a directory is selected, all of his children will be added.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; vertical-align:sub;&quot;&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kijelölt elem hozzáadása a gyűjteményhez.&lt;/p&gt;&lt;p&gt;Ha egy mappa van kijelölve, minden tartalma hozzáadásra kerül.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; vertical-align:sub;&quot;&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A kijelölt elem hozzáadása a gyűjteményhez.&lt;/p&gt;&lt;p&gt;Ha egy mappa van kijelölve, minden tartalma hozzáadásra kerül.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; text-decoration: underline; vertical-align:sub;&quot;&gt;&amp;lt;Shift + Enter&amp;gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+52"/>
@@ -22313,7 +22313,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+107"/>
         <source>Specify...</source>
-        <translation>Megadás...</translation>
+        <translation type="unfinished">Megadás...</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -22323,7 +22323,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-156"/>
         <source>Could not load collection file</source>
-        <translation>A gyűjteményfájl nem tölthető be</translation>
+        <translation type="unfinished">A gyűjteményfájl nem tölthető be</translation>
     </message>
     <message>
         <location line="+335"/>
@@ -22352,68 +22352,68 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+132"/>
         <source>Please wait for all files to be properly processed before saving.</source>
-        <translation>Mentés előtt várd meg, amíg minden fájl megfelelően feldolgozásra kerül.</translation>
+        <translation type="unfinished">Mentés előtt várd meg, amíg minden fájl megfelelően feldolgozásra kerül.</translation>
     </message>
     <message>
         <location line="+40"/>
         <source>Too many places selected</source>
-        <translation>Túl sok hely van kiválasztva</translation>
+        <translation type="unfinished">Túl sok hely van kiválasztva</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+13"/>
         <source>Please select at most one directory where to create the new folder</source>
-        <translation>Legfeljebb egy mappát válassz ki, amelyben az új mappa létrejön</translation>
+        <translation type="unfinished">Legfeljebb egy mappát válassz ki, amelyben az új mappa létrejön</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Selected place cannot be a file</source>
-        <translation>A kiválasztott hely nem lehet fájl</translation>
+        <translation type="unfinished">A kiválasztott hely nem lehet fájl</translation>
     </message>
     <message>
         <location line="+88"/>
         <source>Unable to make path</source>
-        <translation>Az útvonal nem hozható létre</translation>
+        <translation type="unfinished">Az útvonal nem hozható létre</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Unable to make path:</source>
-        <translation>Az útvonal nem hozható létre:</translation>
+        <translation type="unfinished">Az útvonal nem hozható létre:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Incompatible filename.</source>
-        <translation>Nem kompatibilis fájlnév.</translation>
+        <translation type="unfinished">Nem kompatibilis fájlnév.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This filename is not usable on your system.</source>
-        <translation>Ez a fájlnév nem használható a rendszereden.</translation>
+        <translation type="unfinished">Ez a fájlnév nem használható a rendszereden.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Retroshare can replace every problematic chars by &apos;_&apos;.</source>
-        <translation>A Retroshare minden problémás karaktert &apos;_&apos; karakterre cserélhet.</translation>
+        <translation type="unfinished">A Retroshare minden problémás karaktert &apos;_&apos; karakterre cserélhet.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Correct filename</source>
-        <translation>Fájlnév javítása</translation>
+        <translation type="unfinished">Fájlnév javítása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Correct all</source>
-        <translation>Összes javítása</translation>
+        <translation type="unfinished">Összes javítása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip this file</source>
-        <translation>Fájl kihagyása</translation>
+        <translation type="unfinished">Fájl kihagyása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Skip all</source>
-        <translation>Összes kihagyása</translation>
+        <translation type="unfinished">Összes kihagyása</translation>
     </message>
     <message>
         <location line="-114"/>
@@ -22472,27 +22472,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/RsCollectionModel.cpp" line="+118"/>
         <source>File</source>
-        <translation>Fájl</translation>
+        <translation type="unfinished">Fájl</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Size</source>
-        <translation>Méret</translation>
+        <translation type="unfinished">Méret</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Count</source>
-        <translation>Darabszám</translation>
+        <translation type="unfinished">Darabszám</translation>
     </message>
     <message>
         <location line="+297"/>
         <source>[File is being hashed]</source>
-        <translation>[A fájl hash-elése folyamatban]</translation>
+        <translation type="unfinished">[A fájl hash-elése folyamatban]</translation>
     </message>
 </context>
 <context>
@@ -22540,7 +22540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Speed / Queue position</source>
-        <translation>Sebesség / Sorbeli pozíció</translation>
+        <translation type="unfinished">Sebesség / Sorbeli pozíció</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -22556,13 +22556,13 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Hash</source>
-        <translation>Hash</translation>
+        <translation type="unfinished">Hash</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last Time Seen</source>
         <comment>i.e: Last Time Receiced Data</comment>
-        <translation>Utoljára látva</translation>
+        <translation type="unfinished">Utoljára látva</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -22621,32 +22621,32 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/FriendListModel.cpp" line="+377"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Last contact</source>
-        <translation>Utolsó kapcsolat</translation>
+        <translation type="unfinished">Utolsó kapcsolat</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>IP</source>
-        <translation>IP</translation>
+        <translation type="unfinished">IP</translation>
     </message>
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation>Profilazonosító </translation>
+        <translation type="unfinished">Profilazonosító </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation> (Még nincs ellenőrizve)</translation>
+        <translation type="unfinished"> (Még nincs ellenőrizve)</translation>
     </message>
 </context>
 <context>
@@ -22654,87 +22654,87 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/RsGUIEventManager.cpp" line="+128"/>
         <source>Passphrase required</source>
-        <translation>Jelmondat szükséges</translation>
+        <translation type="unfinished">Jelmondat szükséges</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your node&apos;s certificate.</source>
-        <translation>Alá kell írnod a csomópontod tanúsítványát.</translation>
+        <translation type="unfinished">Alá kell írnod a csomópontod tanúsítványát.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>You need to sign your forum/chatrooms identity.</source>
-        <translation>Alá kell írnod a fórum- vagy társalgószobabeli személyazonosságodat.</translation>
+        <translation type="unfinished">Alá kell írnod a fórum- vagy társalgószobabeli személyazonosságodat.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Wrong password !</source>
-        <translation>Rossz jelszó!</translation>
+        <translation type="unfinished">Rossz jelszó!</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation>Add meg a Retroshare jelmondatodat</translation>
+        <translation type="unfinished">Add meg a Retroshare jelmondatodat</translation>
     </message>
     <message>
         <location line="+59"/>
         <source>Unregistered plugin/executable</source>
-        <translation>Nem regisztrált beépülő/futtatható állomány</translation>
+        <translation type="unfinished">Nem regisztrált beépülő/futtatható állomány</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>RetroShare has detected an unregistered plugin. This happens in two cases:&lt;UL&gt;&lt;LI&gt;Your RetroShare executable has changed.&lt;/LI&gt;&lt;LI&gt;The plugin has changed&lt;/LI&gt;&lt;/UL&gt;Click on Yes to authorize this plugin, or No to deny it. You can change your mind later in Options -&gt; Plugins, then restart.</source>
-        <translation>A RetroShare regisztrálatlan beépülőt észlelt. Ez két esetben történhet:&lt;UL&gt;&lt;LI&gt;A RetroShare megváltozott.&lt;/LI&gt;&lt;LI&gt;A beépülő megváltozott&lt;/LI&gt;&lt;/UL&gt;Kattints az Igenre a beépülő hitelesítéséhez, vagy a Nemre az elutasításához. Később is megváltoztathatod a döntésedet a Beállítások -&gt; Beépülők menüben, amit követően újra kell indítanod a programot.</translation>
+        <translation type="unfinished">A RetroShare regisztrálatlan beépülőt észlelt. Ez két esetben történhet:&lt;UL&gt;&lt;LI&gt;A RetroShare megváltozott.&lt;/LI&gt;&lt;LI&gt;A beépülő megváltozott&lt;/LI&gt;&lt;/UL&gt;Kattints az Igenre a beépülő hitelesítéséhez, vagy a Nemre az elutasításához. Később is megváltoztathatod a döntésedet a Beállítások -&gt; Beépülők menüben, amit követően újra kell indítanod a programot.</translation>
     </message>
     <message>
         <location line="+182"/>
         <source>System time mismatch</source>
-        <translation>Rendszeridő-eltérés</translation>
+        <translation type="unfinished">Rendszeridő-eltérés</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Time shift problem notification. Make sure your machine is on time, because it will break chat rooms.</source>
-        <translation>Időeltolódási probléma. Ellenőrizd, hogy a géped órája pontos-e, mert különben a társalgószobák nem fognak működni.</translation>
+        <translation type="unfinished">Időeltolódási probléma. Ellenőrizd, hogy a géped órája pontos-e, mert különben a társalgószobák nem fognak működni.</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Internal error</source>
-        <translation>Belső hiba</translation>
+        <translation type="unfinished">Belső hiba</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>Test</source>
-        <translation>Teszt</translation>
+        <translation type="unfinished">Teszt</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>This is a test.</source>
-        <translation>Ez egy teszt.</translation>
+        <translation type="unfinished">Ez egy teszt.</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Unknown title</source>
-        <translation>Ismeretlen cím</translation>
+        <translation type="unfinished">Ismeretlen cím</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Encrypted message</source>
-        <translation>Titkosított üzenet</translation>
+        <translation type="unfinished">Titkosított üzenet</translation>
     </message>
     <message>
         <location line="+313"/>
         <source>Low disk space warning</source>
-        <translation>Figyelmeztetés: Nincs elég hely</translation>
+        <translation type="unfinished">Figyelmeztetés: Nincs elég hely</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The disk space in your</source>
-        <translation>A lemezterület ebben:</translation>
+        <translation type="unfinished">A lemezterület ebben:</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>directory is running low (current limit is</source>
-        <translation>a mappában fogyóban van (jelenlegi korlát:</translation>
+        <translation type="unfinished">a mappában fogyóban van (jelenlegi korlát:</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -22743,7 +22743,7 @@ p, li { white-space: pre-wrap; }
  RetroShare will now safely suspend any disk access to this directory. 
 
  Please make some free space and click Ok.</source>
-        <translation>MB). 
+        <translation type="unfinished">MB). 
 
  A RetroShare most megszakít minden folyamatot a mappában. 
 
@@ -22755,33 +22755,33 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/gxsforums/GxsForumModel.cpp" line="+341"/>
         <source>Title</source>
-        <translation>Cím</translation>
+        <translation type="unfinished">Cím</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>UnRead</source>
-        <translation>Olvasatlan</translation>
+        <translation type="unfinished">Olvasatlan</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Date</source>
-        <translation>Dátum</translation>
+        <translation type="unfinished">Dátum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Author</source>
-        <translation>Szerző</translation>
+        <translation type="unfinished">Szerző</translation>
     </message>
     <message>
         <location line="+215"/>
         <source>Information for this identity is currently missing.</source>
-        <translation>Az személyazonossághoz tartozó információ jelenleg hiányzik.</translation>
+        <translation type="unfinished">Az személyazonossághoz tartozó információ jelenleg hiányzik.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>You have banned this ID. The message will not be
 displayed nor forwarded to your friends.</source>
-        <translation>Tiltottad ezt az azonosítót. Az üzenet nem lesz
+        <translation type="unfinished">Tiltottad ezt az azonosítót. Az üzenet nem lesz
 megjelenítve és nem lesz továbbítva a barátaid számára.</translation>
     </message>
     <message>
@@ -22789,29 +22789,29 @@ megjelenítve és nem lesz továbbítva a barátaid számára.</translation>
         <source>You have not set an opinion for this person,
  and your friends do not vote positively: Spam regulation 
 prevents the message to be forwarded to your friends.</source>
-        <translation>Nem adtál meg véleményt erről a személyről,
+        <translation type="unfinished">Nem adtál meg véleményt erről a személyről,
  és a barátaid sem szavaztak rá pozitívan: a spamszabályozás 
 megakadályozza, hogy az üzenet továbbítódjon a barátaidnak.</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Message will be forwarded to your friends.</source>
-        <translation>Az üzenet továbbítódik a barátaidnak.</translation>
+        <translation type="unfinished">Az üzenet továbbítódik a barátaidnak.</translation>
     </message>
     <message>
         <location line="+99"/>
         <source>[ ... Redacted message ... ]</source>
-        <translation>[ ... Kitakart üzenet ... ]</translation>
+        <translation type="unfinished">[ ... Kitakart üzenet ... ]</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>[Notification]</source>
-        <translation>[Értesítés]</translation>
+        <translation type="unfinished">[Értesítés]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Ismeretlen]</translation>
+        <translation type="unfinished">[Ismeretlen]</translation>
     </message>
 </context>
 <context>
@@ -22819,28 +22819,28 @@ megakadályozza, hogy az üzenet továbbítódjon a barátaidnak.</translation>
     <message>
         <location filename="../gui/Identity/IdentityListModel.cpp" line="+404"/>
         <source>Name</source>
-        <translation>Név</translation>
+        <translation type="unfinished">Név</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Id</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Owner Id</source>
-        <translation>Tulajdonos azonosítója</translation>
+        <translation type="unfinished">Tulajdonos azonosítója</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Owner</source>
-        <translation>Tulajdonos</translation>
+        <translation type="unfinished">Tulajdonos</translation>
     </message>
     <message>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation>
+        <translation type="unfinished">
 Ennek a személyazonosságnak nem biztonságos az ujjlenyomata, ezért már nem támogatott (valószínűleg elég régi).</translation>
     </message>
     <message>
@@ -22848,7 +22848,7 @@ Ennek a személyazonosságnak nem biztonságos az ujjlenyomata, ezért már nem 
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation>
+        <translation type="unfinished">
 Ne használd tovább, hanem hozz létre egy újat.
 .</translation>
     </message>
@@ -22857,44 +22857,44 @@ Ne használd tovább, hanem hozz létre egy újat.
         <source>This identity is owned by you but was created in a format
 that is now deprecated. Just select &quot;edit&quot; from the context menu
 and press &quot;update&quot; in order to fix this.</source>
-        <translation>Ez a személyazonosság a tiéd, de olyan formátumban jött létre,
+        <translation type="unfinished">Ez a személyazonosság a tiéd, de olyan formátumban jött létre,
 amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehetőséget,
 és nyomd meg a &quot;frissítés&quot; gombot a javításhoz.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>This identity is owned by you</source>
-        <translation>Ez a személyazonosság a tiéd</translation>
+        <translation type="unfinished">Ez a személyazonosság a tiéd</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Identity owned by profile</source>
-        <translation>A profilhoz tartozó személyazonosság</translation>
+        <translation type="unfinished">A profilhoz tartozó személyazonosság</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Identity possibly owned by unknown profile</source>
-        <translation>Valószínűleg ismeretlen profilhoz tartozó személyazonosság</translation>
+        <translation type="unfinished">Valószínűleg ismeretlen profilhoz tartozó személyazonosság</translation>
     </message>
     <message>
         <location line="+209"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+140"/>
         <source>My own identities</source>
-        <translation>Saját személyazonosságaim</translation>
+        <translation type="unfinished">Saját személyazonosságaim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My contacts</source>
-        <translation>Kapcsolataim</translation>
+        <translation type="unfinished">Kapcsolataim</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>All</source>
-        <translation>Összes</translation>
+        <translation type="unfinished">Összes</translation>
     </message>
 </context>
 <context>
@@ -22902,84 +22902,84 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location filename="../gui/msgs/MessageModel.cpp" line="+171"/>
         <source>Date</source>
-        <translation>Dátum</translation>
+        <translation type="unfinished">Dátum</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>From</source>
-        <translation>Feladó</translation>
+        <translation type="unfinished">Feladó</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>To</source>
-        <translation>Címzett</translation>
+        <translation type="unfinished">Címzett</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Subject</source>
-        <translation>Tárgy</translation>
+        <translation type="unfinished">Tárgy</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tags</source>
-        <translation>Címkék</translation>
+        <translation type="unfinished">Címkék</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Click to sort by attachments</source>
-        <translation>Kattints a mellékletek szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a mellékletek szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by subject</source>
-        <translation>Kattints a tárgy szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a tárgy szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by read status</source>
-        <translation>Kattints az olvasottság szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints az olvasottság szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by author</source>
-        <translation>Kattints a szerző szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a szerző szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by destination</source>
-        <translation>Kattints a címzett szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a címzett szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by date</source>
-        <translation>Kattints a dátum szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a dátum szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by tags</source>
-        <translation>Kattints a címkék szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a címkék szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by star</source>
-        <translation>Kattints a csillagozás szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a csillagozás szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Click to sort by junk status</source>
-        <translation>Kattints a levélszemét-állapot szerinti rendezéshez</translation>
+        <translation type="unfinished">Kattints a levélszemét-állapot szerinti rendezéshez</translation>
     </message>
     <message>
         <location line="+351"/>
         <location line="+14"/>
         <location line="+17"/>
         <source>[Notification]</source>
-        <translation>[Értesítés]</translation>
+        <translation type="unfinished">[Értesítés]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>[Unknown]</source>
-        <translation>[Ismeretlen]</translation>
+        <translation type="unfinished">[Ismeretlen]</translation>
     </message>
 </context>
 <context>
@@ -22996,7 +22996,7 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
         <location filename="../gui/settings/rsharesettings.cpp" line="+887"/>
         <location line="+14"/>
         <source>Registry Access Error. Maybe you need Administrator right.</source>
-        <translation>Hiba a beállításjegyzék elérésekor. Lehet, hogy rendszergazdai jog szükséges.</translation>
+        <translation type="unfinished">Hiba a beállításjegyzék elérésekor. Lehet, hogy rendszergazdai jog szükséges.</translation>
     </message>
 </context>
 <context>
@@ -23009,32 +23009,55 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="+11"/>
         <source>Graph View</source>
-        <translation>Grafikonnézet</translation>
+        <translation type="unfinished">Grafikonnézet</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Table View</source>
-        <translation>Táblázatnézet</translation>
+        <translation type="unfinished">Táblázatnézet</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Peer Name</source>
-        <translation>Partner neve</translation>
+        <translation type="unfinished">Partner neve</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>RTT (ms)</source>
-        <translation>RTT (ms)</translation>
+        <translation type="unfinished">RTT (ms)</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Node ID</source>
-        <translation>Csomópont-azonosító</translation>
+        <translation type="unfinished">Csomópont-azonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>IP Address</source>
-        <translation>IP-cím</translation>
+        <translation type="unfinished">IP-cím</translation>
+    </message>
+</context>
+<context>
+    <name>SFListDelegate</name>
+    <message>
+        <location filename="../Unused/SFListDelegate.cpp" line="+42"/>
+        <source>B</source>
+        <translation type="unfinished">B</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>KB</source>
+        <translation type="unfinished">KB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>MB</source>
+        <translation type="unfinished">MB</translation>
+    </message>
+    <message>
+        <location line="+0"/>
+        <source>GB</source>
+        <translation type="unfinished">GB</translation>
     </message>
 </context>
 <context>
@@ -23245,7 +23268,7 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="+3"/>
         <source>Mark as bad</source>
-        <translation>Megjelölés rosszként</translation>
+        <translation type="unfinished">Megjelölés rosszként</translation>
     </message>
     <message>
         <location line="+85"/>
@@ -23260,7 +23283,7 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="+164"/>
         <source>Error open RsCollection file</source>
-        <translation>Hiba az RsCollection fájl megnyitásakor</translation>
+        <translation type="unfinished">Hiba az RsCollection fájl megnyitásakor</translation>
     </message>
     <message>
         <location line="+58"/>
@@ -23298,7 +23321,7 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation>Forrás: </translation>
+        <translation type="unfinished">Forrás: </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23389,33 +23412,33 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location filename="../gui/feeds/SecurityIpItem.ui" line="-224"/>
         <source>but reported:</source>
-        <translation>de a jelentett:</translation>
+        <translation type="unfinished">de a jelentett:</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SecurityIpItem.cpp" line="-50"/>
         <source>Wrong external ip address reported</source>
-        <translation>Hibás külső IP-cím jelentve</translation>
+        <translation type="unfinished">Hibás külső IP-cím jelentve</translation>
     </message>
     <message>
         <location line="+83"/>
         <source>IP address %1 was added to the whitelist</source>
-        <translation>A(z) %1 IP-cím fel lett véve a fehérlistára</translation>
+        <translation type="unfinished">A(z) %1 IP-cím fel lett véve a fehérlistára</translation>
     </message>
     <message>
         <location line="-81"/>
         <source>&lt;p&gt;This is the external IP your Retroshare node thinks it is using.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ez az a külső IP-cím, amelyet a Retroshare csomópontod szerint használ.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Ez az a külső IP-cím, amelyet a Retroshare csomópontod szerint használ.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;p&gt;This is the IP your friend claims it is connected to. If you just changed IPs, this is a false warning. If not, that means your connection to this friend is forwarded by an intermediate peer, which would be suspicious.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;Ez az az IP-cím, amelyhez a barátod szerint kapcsolódik. Ha nemrég változott az IP-címed, ez téves figyelmeztetés. Ha nem, akkor a kapcsolatodat ehhez a baráthoz egy köztes partner továbbítja, ami gyanús lenne.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Ez az az IP-cím, amelyhez a barátod szerint kapcsolódik. Ha nemrég változott az IP-címed, ez téves figyelmeztetés. Ha nem, akkor a kapcsolatodat ehhez a baráthoz egy köztes partner továbbítja, ami gyanús lenne.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SecurityIpItem.ui" line="-112"/>
         <location line="+99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This warning is here to protect you against traffic forwarding attacks. In such a case, the friend you&apos;re connected to will not see your external IP, but the attacker&apos;s IP. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;However, if you just changed IPs for some reason (some ISPs regularly force change IPs) this warning just tells you that a friend connected to the new IP before Retroshare figured out the IP changed. Nothing&apos;s wrong in this case.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;You can easily suppress false warnings by white-listing your own IPs (e.g. the range of your ISP), or by completely disabling these warnings in Options-&amp;gt;Notify-&amp;gt;News Feed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a figyelmeztetés a forgalomtovábbításos támadások elleni védelmet szolgálja. Ilyen esetben a barát, akihez kapcsolódsz, nem a te külső IP-címedet látja, hanem a támadóét. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Ha viszont valamiért nemrég változott az IP-címed (egyes internetszolgáltatók rendszeresen kényszerítik az IP-cím változását), ez a figyelmeztetés csak azt jelzi, hogy egy barát az új IP-címhez kapcsolódott, mielőtt a Retroshare észlelte volna a változást. Ebben az esetben nincs semmi baj.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;A téves figyelmeztetéseket könnyen elnémíthatod, ha fehérlistára teszed a saját IP-címeidet (pl. az internetszolgáltatód tartományát), vagy ha teljesen kikapcsolod ezeket a figyelmeztetéseket a Beállítások-&amp;gt;Értesítések-&amp;gt;Hírfolyam menüpontban.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a figyelmeztetés a forgalomtovábbításos támadások elleni védelmet szolgálja. Ilyen esetben a barát, akihez kapcsolódsz, nem a te külső IP-címedet látja, hanem a támadóét. &lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Ha viszont valamiért nemrég változott az IP-címed (egyes internetszolgáltatók rendszeresen kényszerítik az IP-cím változását), ez a figyelmeztetés csak azt jelzi, hogy egy barát az új IP-címhez kapcsolódott, mielőtt a Retroshare észlelte volna a változást. Ebben az esetben nincs semmi baj.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;A téves figyelmeztetéseket könnyen elnémíthatod, ha fehérlistára teszed a saját IP-címeidet (pl. az internetszolgáltatód tartományát), vagy ha teljesen kikapcsolod ezeket a figyelmeztetéseket a Beállítások-&amp;gt;Értesítések-&amp;gt;Hírfolyam menüpontban.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -23525,13 +23548,13 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
         <location line="+16"/>
         <location line="+9"/>
         <source>Connection attempt from</source>
-        <translation>Csatlakozási kísérlet innen:</translation>
+        <translation type="unfinished">Csatlakozási kísérlet innen:</translation>
     </message>
     <message>
         <location line="-9"/>
         <location line="+9"/>
         <source>Not a Retroshare user.</source>
-        <translation>Nem Retroshare-felhasználó.</translation>
+        <translation type="unfinished">Nem Retroshare-felhasználó.</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -23541,22 +23564,22 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="+68"/>
         <source>SSL request</source>
-        <translation>SSL kérés</translation>
+        <translation type="unfinished">SSL kérés</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation>Egy ismeretlen partner</translation>
+        <translation type="unfinished">Egy ismeretlen partner</translation>
     </message>
     <message>
         <location line="-31"/>
         <source>Unknown</source>
-        <translation>Ismeretlen</translation>
+        <translation type="unfinished">Ismeretlen</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation>Profilazonosító: </translation>
+        <translation type="unfinished">Profilazonosító: </translation>
     </message>
     <message>
         <location line="+129"/>
@@ -23571,12 +23594,12 @@ amely már elavult. Válaszd a helyi menüből a &quot;szerkesztés&quot; lehet�
     <message>
         <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
-        <translation>A tanúsítvány aláírása hibás!! Ez a partner nem az, akinek mondja magát.</translation>
+        <translation type="unfinished">A tanúsítvány aláírása hibás!! Ez a partner nem az, akinek mondja magát.</translation>
     </message>
     <message>
         <location line="+34"/>
         <source>Certificate caused an internal error.</source>
-        <translation>A tanúsítvány belső hibát okozott.</translation>
+        <translation type="unfinished">A tanúsítvány belső hibát okozott.</translation>
     </message>
     <message>
         <location line="-30"/>
@@ -23698,12 +23721,12 @@ behind a firewall or a VPN.</source>
     <message>
         <location line="-1992"/>
         <source>Acceptable ports range from 10 to 65535. Normally Ports below 1024 are reserved by your system.</source>
-        <translation>Az elfogadható portok 10 és 65535 között vannak. Az 1024 alatti portokat általában a rendszer foglalja le.</translation>
+        <translation type="unfinished">Az elfogadható portok 10 és 65535 között vannak. Az 1024 alatti portokat általában a rendszer foglalja le.</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Acceptable ports range from 10 to 65535. Normally ports below 1024 are reserved by your system.</source>
-        <translation>Az elfogadható portok 10 és 65535 között vannak. Az 1024 alatti portokat általában a rendszer foglalja le.</translation>
+        <translation type="unfinished">Az elfogadható portok 10 és 65535 között vannak. Az 1024 alatti portokat általában a rendszer foglalja le.</translation>
     </message>
     <message>
         <location filename="../gui/settings/ServerPage.cpp" line="+508"/>
@@ -23713,28 +23736,28 @@ behind a firewall or a VPN.</source>
     <message>
         <location line="-90"/>
         <source>Discovery On (recommended)</source>
-        <translation>Felfedezés be (ajánlott)</translation>
+        <translation type="unfinished">Felfedezés be (ajánlott)</translation>
     </message>
     <message>
         <location line="-1036"/>
         <location line="+1"/>
         <source>Tor has been automatically configured by Retroshare. You shouldn&apos;t need to change anything here.</source>
-        <translation>A Tort a Retroshare automatikusan beállította. Itt semmit sem kell módosítanod.</translation>
+        <translation type="unfinished">A Tort a Retroshare automatikusan beállította. Itt semmit sem kell módosítanod.</translation>
     </message>
     <message>
         <location line="+829"/>
         <source>sec</source>
-        <translation>mp</translation>
+        <translation type="unfinished">mp</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>local</source>
-        <translation>helyi</translation>
+        <translation type="unfinished">helyi</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>external</source>
-        <translation>külső</translation>
+        <translation type="unfinished">külső</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -23742,7 +23765,7 @@ behind a firewall or a VPN.</source>
 
 List of found external IP:
 </source>
-        <translation>
+        <translation type="unfinished">
 
 Talált külső IP-címek listája:
 </translation>
@@ -23750,7 +23773,7 @@ Talált külső IP-címek listája:
     <message>
         <location line="+197"/>
         <source>Discovery Off</source>
-        <translation>Felfedezés ki</translation>
+        <translation type="unfinished">Felfedezés ki</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -23765,56 +23788,56 @@ Talált külső IP-címek listája:
     <message>
         <location line="+1"/>
         <source>I2P incoming ok</source>
-        <translation>I2P bejövő rendben</translation>
+        <translation type="unfinished">I2P bejövő rendben</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation>Erre mutat: </translation>
+        <translation type="unfinished">Erre mutat: </translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Tor incoming ok</source>
-        <translation>Tor bejövő rendben</translation>
+        <translation type="unfinished">Tor bejövő rendben</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>incoming ok</source>
-        <translation>bejövő rendben</translation>
+        <translation type="unfinished">bejövő rendben</translation>
     </message>
     <message>
         <location line="+119"/>
         <location line="+18"/>
         <location line="+15"/>
         <source>Proxy seems to work.</source>
-        <translation>A proxy működőképesnek tűnik.</translation>
+        <translation type="unfinished">A proxy működőképesnek tűnik.</translation>
     </message>
     <message>
         <location line="-10"/>
         <location line="+15"/>
         <source>I2P proxy is not enabled</source>
-        <translation>Az I2P proxy nincs bekapcsolva</translation>
+        <translation type="unfinished">Az I2P proxy nincs bekapcsolva</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>SAMv3 is running and accessible</source>
-        <translation>A SAMv3 fut és elérhető</translation>
+        <translation type="unfinished">A SAMv3 fut és elérhető</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>SAMv3 is not accessible! Is i2p running and SAM enabled?</source>
-        <translation>A SAMv3 nem érhető el! Fut az i2p, és engedélyezve van a SAM?</translation>
+        <translation type="unfinished">A SAMv3 nem érhető el! Fut az i2p, és engedélyezve van a SAM?</translation>
     </message>
     <message>
         <location line="+311"/>
         <source>Your key uses the following algorithms: %1 and %2</source>
-        <translation>A kulcsod a következő algoritmusokat használja: %1 és %2</translation>
+        <translation type="unfinished">A kulcsod a következő algoritmusokat használja: %1 és %2</translation>
     </message>
     <message>
         <location line="+4"/>
         <location line="+118"/>
         <source>unkown key type</source>
-        <translation>ismeretlen kulcstípus</translation>
+        <translation type="unfinished">ismeretlen kulcstípus</translation>
     </message>
     <message>
         <location line="-94"/>
@@ -23824,7 +23847,7 @@ Talált külső IP-címek listája:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation>A RetroShare SAMv3-at használ egy %1 alagút létrehozásához itt: %2:%3
+        <translation type="unfinished">A RetroShare SAMv3-at használ egy %1 alagút létrehozásához itt: %2:%3
 (azonosító: %4)
 
 A beállítások módosításakor a lenti gombokkal indítsd újra a SAMv3-at.
@@ -23835,49 +23858,49 @@ A beállítások módosításakor a lenti gombokkal indítsd újra a SAMv3-at.
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation>Offline, még nem jött létre SAM munkamenet.
+        <translation type="unfinished">Offline, még nem jött létre SAM munkamenet.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation>A SAM megpróbál munkamenetet létrehozni... ez eltarthat egy ideig.
+        <translation type="unfinished">A SAM megpróbál munkamenetet létrehozni... ez eltarthat egy ideig.
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation>SAM munkamenet létrejött! Továbbító munkamenet beállítása...
+        <translation type="unfinished">SAM munkamenet létrejött! Továbbító munkamenet beállítása...
 </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation>Online, a SAM megfelelően működik
+        <translation type="unfinished">Online, a SAM megfelelően működik
 </translation>
     </message>
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation>A kulcsod aláíráshoz %1, titkosításhoz %2 algoritmust használ</translation>
+        <translation type="unfinished">A kulcsod aláíráshoz %1, titkosításhoz %2 algoritmust használ</translation>
     </message>
     <message>
         <location line="+42"/>
         <source>stop SAM tunnel first to generate a new key</source>
-        <translation>új kulcs létrehozásához előbb állítsd le a SAM alagutat</translation>
+        <translation type="unfinished">új kulcs létrehozásához előbb állítsd le a SAM alagutat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to load a key</source>
-        <translation>kulcs betöltéséhez előbb állítsd le a SAM alagutat</translation>
+        <translation type="unfinished">kulcs betöltéséhez előbb állítsd le a SAM alagutat</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>stop SAM tunnel first to disable SAM</source>
-        <translation>a SAM kikapcsolásához előbb állítsd le a SAM alagutat</translation>
+        <translation type="unfinished">a SAM kikapcsolásához előbb állítsd le a SAM alagutat</translation>
     </message>
     <message>
         <location line="-136"/>
@@ -23897,12 +23920,12 @@ A beállítások módosításakor a lenti gombokkal indítsd újra a SAMv3-at.
     <message>
         <location line="+118"/>
         <source>request a new server key</source>
-        <translation>új kiszolgálókulcs kérése</translation>
+        <translation type="unfinished">új kiszolgálókulcs kérése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>load server key from base64</source>
-        <translation>kiszolgálókulcs betöltése base64-ből</translation>
+        <translation type="unfinished">kiszolgálókulcs betöltése base64-ből</translation>
     </message>
     <message>
         <location line="+22"/>
@@ -23914,7 +23937,7 @@ A beállítások módosításakor a lenti gombokkal indítsd újra a SAMv3-at.
         <source>The proxy is not enabled or broken.
 Are all services up and running fine??
 Also check your ports!</source>
-        <translation>A proxy nincs bekapcsolva vagy hibás.
+        <translation type="unfinished">A proxy nincs bekapcsolva vagy hibás.
 Minden szolgáltatás rendben fut?
 Ellenőrizd a portokat is!</translation>
     </message>
@@ -23926,7 +23949,7 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location line="+267"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This clears the list of known addresses. This action is useful if for some reason your address list contains an invalid/irrelevant/expired address that you want to avoid passing to your friends as a contact address.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez törli az ismert címek listáját. Akkor hasznos, ha a címlistád valamiért érvénytelen/nem releváns/lejárt címet tartalmaz, amelyet nem szeretnél kapcsolattartási címként átadni a barátaidnak.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez törli az ismert címek listáját. Akkor hasznos, ha a címlistád valamiért érvénytelen/nem releváns/lejárt címet tartalmaz, amelyet nem szeretnél kapcsolattartási címként átadni a barátaidnak.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -23941,7 +23964,7 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This download limit covers the whole application. However, in some situations, such as when transfering many small files at once, the estimated bandwidth becomes unreliable and the total value reported by Retroshare might exceed that limit. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a letöltési korlát a teljes alkalmazásra vonatkozik. Bizonyos helyzetekben azonban, például ha egyszerre sok kis fájlt viszel át, a becsült sávszélesség megbízhatatlanná válik, és a Retroshare által jelentett összérték meghaladhatja ezt a korlátot. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a letöltési korlát a teljes alkalmazásra vonatkozik. Bizonyos helyzetekben azonban, például ha egyszerre sok kis fájlt viszel át, a becsült sávszélesség megbízhatatlanná válik, és a Retroshare által jelentett összérték meghaladhatja ezt a korlátot. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-20"/>
@@ -23951,19 +23974,19 @@ Ellenőrizd a portokat is!</translation>
     <message>
         <location line="+239"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The upload limit covers the entire software. Too small an upload limit might eventually block low priority services (forums, channels). A minimum recommended value is 50KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A feltöltési korlát az egész programra vonatkozik. A túl alacsony feltöltési korlát végül blokkolhatja az alacsony prioritású szolgáltatásokat (fórumok, csatornák). Az ajánlott minimum 50 KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A feltöltési korlát az egész programra vonatkozik. A túl alacsony feltöltési korlát végül blokkolhatja az alacsony prioritású szolgáltatásokat (fórumok, csatornák). Az ajánlott minimum 50 KB/s. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+336"/>
         <source>WARNING:
 These values don&apos;t take into account the Relays.</source>
-        <translation>FIGYELEM:
+        <translation type="unfinished">FIGYELEM:
 Ezek az értékek nem veszik figyelembe a továbbítókat.</translation>
     </message>
     <message>
         <location line="+127"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Configure your Tor and I2P SOCKS proxy here. It will allow you to also connect &lt;/p&gt;&lt;p&gt;to hidden nodes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Itt állíthatod be a Tor és I2P SOCKS proxyt. Ezzel kapcsolódni tudsz &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz is.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Itt állíthatod be a Tor és I2P SOCKS proxyt. Ezzel kapcsolódni tudsz &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz is.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+130"/>
@@ -23974,7 +23997,7 @@ Tunnel Wizard -&gt; Client Tunnel -&gt; SOCKS 4/4a/5 -&gt; enter a name -&gt; le
 Now enter the address (e.g. 127.0.0.1) and the port you&apos;ve picked before for the I2P Proxy.
 
 You can connect to Hidden Nodes, even if you are running a standard Node, so why not setup Tor and/or I2P?</source>
-        <translation>A Tor Socks proxy alapértéke: 127.0.0.1:9050. Állítsd be a torrc konfigurációban, és frissítsd itt.
+        <translation type="unfinished">A Tor Socks proxy alapértéke: 127.0.0.1:9050. Állítsd be a torrc konfigurációban, és frissítsd itt.
 
 I2P Socks proxy: kliensalagút beállításához lásd: http://127.0.0.1:7657/i2ptunnelmgr
 Alagút varázsló -&gt; Kliensalagút -&gt; SOCKS 4/4a/5 -&gt; adj meg egy nevet -&gt; az &apos;Outproxies&apos; mezőt hagyd üresen -&gt; add meg a portot (jegyezd meg!) [az elérhetőséget érdemes lehet 127.0.0.1-re állítani] -&gt; Tovább -&gt; jelöld be az &apos;Auto Start&apos; lehetőséget -&gt; befejezés!
@@ -23985,17 +24008,17 @@ Rejtett csomópontokhoz akkor is kapcsolódhatsz, ha normál csomópontot futtat
     <message>
         <location line="+253"/>
         <source>enableds advanced settings</source>
-        <translation>speciális beállítások engedélyezése</translation>
+        <translation type="unfinished">speciális beállítások engedélyezése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>advanced mode</source>
-        <translation>speciális mód</translation>
+        <translation type="unfinished">speciális mód</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>I2P Instance address</source>
-        <translation>I2P példány címe</translation>
+        <translation type="unfinished">I2P példány címe</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -24010,32 +24033,32 @@ Rejtett csomópontokhoz akkor is kapcsolódhatsz, ha normál csomópontot futtat
     <message>
         <location line="+13"/>
         <source>.b32.i2p</source>
-        <translation>.b32.i2p</translation>
+        <translation type="unfinished">.b32.i2p</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>generate new</source>
-        <translation>új létrehozása</translation>
+        <translation type="unfinished">új létrehozása</translation>
     </message>
     <message>
         <location line="+53"/>
         <source>Tunnel length (in/out)</source>
-        <translation>Alagút hossza (be/ki)</translation>
+        <translation type="unfinished">Alagút hossza (be/ki)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Tunnel quantity (in/out)</source>
-        <translation>Alagutak száma (be/ki)</translation>
+        <translation type="unfinished">Alagutak száma (be/ki)</translation>
     </message>
     <message>
         <location line="+49"/>
         <source>Tunnel variance (in/out)</source>
-        <translation>Alagút változatossága (be/ki)</translation>
+        <translation type="unfinished">Alagút változatossága (be/ki)</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Server Key - When a key it set it will be used to setup a hidden&lt;br/&gt;service for I2P. Otherwise only a client tunnel is created.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kiszolgálókulcs - Ha be van állítva kulcs, az I2P rejtett szolgáltatás&lt;br/&gt;létrehozására szolgál. Egyébként csak kliensalagút jön létre.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kiszolgálókulcs - Ha be van állítva kulcs, az I2P rejtett szolgáltatás&lt;br/&gt;létrehozására szolgál. Egyébként csak kliensalagút jön létre.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -24065,12 +24088,12 @@ Rejtett csomópontokhoz akkor is kapcsolódhatsz, ha normál csomópontot futtat
     <message>
         <location line="+6"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Setup your hidden address (and port if needed)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg a rejtett címedet (és szükség esetén a portot)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg a rejtett címedet (és szükség esetén a portot)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This button simulates a SSL connection to your hidden address using the corresponding proxy. If your hidden node is reachable, it should cause a SSL handshake error, which RS will interpret as a valid connection state. This operation might also cause several &amp;quot;security warning&amp;quot; about connections from your local host IP (127.0.0.1) in the News Feed if you enabled it, which you should interpret as a sign of good communication.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a gomb SSL-kapcsolatot szimulál a rejtett címedhez a megfelelő proxyn keresztül. Ha a rejtett csomópontod elérhető, SSL-kézfogási hibát kell okoznia, amelyet az RS érvényes kapcsolati állapotként értelmez. Ha engedélyezted, ez a művelet több &amp;quot;biztonsági figyelmeztetést&amp;quot; is okozhat a hírfolyamban a helyi gép IP-címéről (127.0.0.1) érkező kapcsolatokról, ezt a jó kommunikáció jeleként értelmezd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a gomb SSL-kapcsolatot szimulál a rejtett címedhez a megfelelő proxyn keresztül. Ha a rejtett csomópontod elérhető, SSL-kézfogási hibát kell okoznia, amelyet az RS érvényes kapcsolati állapotként értelmez. Ha engedélyezted, ez a művelet több &amp;quot;biztonsági figyelmeztetést&amp;quot; is okozhat a hírfolyamban a helyi gép IP-címéről (127.0.0.1) érkező kapcsolatokról, ezt a jó kommunikáció jeleként értelmezd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24091,7 +24114,7 @@ This is your external address on the Tor/I2P network.
 Finally make sure that the Ports match the configuration.
 
 If you have issues connecting over Tor check the Tor logs too.</source>
-        <translation>Kapcsolatok fogadásához először be kell állítanod egy Tor/I2P rejtett szolgáltatást. 
+        <translation type="unfinished">Kapcsolatok fogadásához először be kell állítanod egy Tor/I2P rejtett szolgáltatást. 
 
 Tor esetén: a részletekért lásd a torrc fájlt és a dokumentációt.
 
@@ -24107,27 +24130,27 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="+32"/>
         <source>Automatic I2P</source>
-        <translation>Automatikus I2P</translation>
+        <translation type="unfinished">Automatikus I2P</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Enable I2P SAMv3 - changing this requires a restart to fully take effect</source>
-        <translation>I2P SAMv3 engedélyezése - a módosítás teljes érvényesüléséhez újraindítás szükséges</translation>
+        <translation type="unfinished">I2P SAMv3 engedélyezése - a módosítás teljes érvényesüléséhez újraindítás szükséges</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>I2P Simple Anonymous Messaging</source>
-        <translation>I2P Simple Anonymous Messaging</translation>
+        <translation type="unfinished">I2P Simple Anonymous Messaging</translation>
     </message>
     <message>
         <location line="+62"/>
         <source>SAM accessible</source>
-        <translation>SAM elérhető</translation>
+        <translation type="unfinished">SAM elérhető</translation>
     </message>
     <message>
         <location line="+350"/>
         <source>SAM status</source>
-        <translation>SAM állapota</translation>
+        <translation type="unfinished">SAM állapota</translation>
     </message>
     <message>
         <location line="+301"/>
@@ -24187,7 +24210,7 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="+270"/>
         <source>Warning: This bandwidth adds up to the max bandwidth.</source>
-        <translation>Figyelem: ez a sávszélesség hozzáadódik a maximális sávszélességhez.</translation>
+        <translation type="unfinished">Figyelem: ez a sávszélesség hozzáadódik a maximális sávszélességhez.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -24214,7 +24237,7 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
         <source>&lt;p&gt;By activating relays, you allow your Retroshare node to act as a bridge between Retroshare  users who cannot connect directly, e.g. because they&apos;re firewalled.&lt;/p&gt;
 &lt;p&gt;You may choose to act as a relay by checking &lt;i&gt;enable relay connections&lt;/i&gt;, or simply  benefit from other peers acting as relay, by checking &lt;i&gt;use relay servers&lt;/i&gt;. For the former,  you may specify the bandwidth allocated when acting as a relay for friends of you, for friends of your friends, or anyone in the Retroshare network.&lt;/p&gt;
 &lt;p&gt;In any case, a Retroshare node acting as a relay cannot see the relayed traffic, since it is encrypted and authenticated by the two relayed nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A továbbítók bekapcsolásával megengeded, hogy a Retroshare csomópontod hídként működjön azok között a Retroshare felhasználók között, akik nem tudnak közvetlenül kapcsolódni, pl. mert tűzfal mögött vannak.&lt;/p&gt;
+        <translation type="unfinished">&lt;p&gt;A továbbítók bekapcsolásával megengeded, hogy a Retroshare csomópontod hídként működjön azok között a Retroshare felhasználók között, akik nem tudnak közvetlenül kapcsolódni, pl. mert tűzfal mögött vannak.&lt;/p&gt;
 &lt;p&gt;Választhatod, hogy továbbítóként működsz a &lt;i&gt;továbbító kapcsolatok engedélyezése&lt;/i&gt; bejelölésével, vagy egyszerűen kihasználod a továbbítóként működő más partnereket a &lt;i&gt;továbbító kiszolgálók használata&lt;/i&gt; bejelölésével. Előbbi esetben megadhatod, mekkora sávszélességet szánsz a továbbításra a barátaid, a barátaid barátai vagy bárki számára a Retroshare hálózatban.&lt;/p&gt;
 &lt;p&gt;A továbbítóként működő Retroshare csomópont semmiképpen sem látja a továbbított forgalmat, mivel azt a két összekötött csomópont titkosítja és hitelesíti.&lt;/p&gt;</translation>
     </message>
@@ -24314,39 +24337,39 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="-43"/>
         <source>Allow RetroShare to ask my ip to these DNS servers:</source>
-        <translation>A RetroShare lekérdezheti az IP-címemet ezektől a DNS-kiszolgálóktól:</translation>
+        <translation type="unfinished">A RetroShare lekérdezheti az IP-címemet ezektől a DNS-kiszolgálóktól:</translation>
     </message>
     <message>
         <location line="+16"/>
         <location filename="../gui/settings/ServerPage.cpp" line="+819"/>
         <source>List of OpenDns servers used.</source>
-        <translation>A használt OpenDns kiszolgálók listája.</translation>
+        <translation type="unfinished">A használt OpenDns kiszolgálók listája.</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the Tor Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though Tor. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a Tor Socks proxy portja. A Retroshare csomópontod ezen a porton keresztül kapcsolódhat&lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz. A jobb oldali jelzőfény zöldre vált, ha ez a port aktív a számítógépeden. &lt;/p&gt;&lt;p&gt;Ez azonban nem jelenti azt, hogy a Retroshare forgalmad a Toron halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a Tor Socks proxy portja. A Retroshare csomópontod ezen a porton keresztül kapcsolódhat&lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz. A jobb oldali jelzőfény zöldre vált, ha ez a port aktív a számítógépeden. &lt;/p&gt;&lt;p&gt;Ez azonban nem jelenti azt, hogy a Retroshare forgalmad a Toron halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+35"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though Tor. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény zöld, ha a bal oldali figyelő port aktív a számítógépeden. Ez nem&lt;/p&gt;&lt;p&gt;jelenti azt, hogy a Retroshare forgalmad a Toron halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény zöld, ha a bal oldali figyelő port aktív a számítógépeden. Ez nem&lt;/p&gt;&lt;p&gt;jelenti azt, hogy a Retroshare forgalmad a Toron halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>I2P Socks Proxy</source>
-        <translation>I2P Socks proxy</translation>
+        <translation type="unfinished">I2P Socks proxy</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the port of the I2P Socks proxy. Your Retroshare node can use this port to connect to&lt;/p&gt;&lt;p&gt;Hidden nodes. The led at right turns green when this port is active on your computer. &lt;/p&gt;&lt;p&gt;This does not mean however that your Retroshare traffic transits though I2P. It does only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az I2P Socks proxy portja. A Retroshare csomópontod ezen a porton keresztül kapcsolódhat&lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz. A jobb oldali jelzőfény zöldre vált, ha ez a port aktív a számítógépeden. &lt;/p&gt;&lt;p&gt;Ez azonban nem jelenti azt, hogy a Retroshare forgalmad az I2P-n halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az I2P Socks proxy portja. A Retroshare csomópontod ezen a porton keresztül kapcsolódhat&lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz. A jobb oldali jelzőfény zöldre vált, ha ez a port aktív a számítógépeden. &lt;/p&gt;&lt;p&gt;Ez azonban nem jelenti azt, hogy a Retroshare forgalmad az I2P-n halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+25"/>
         <location line="+356"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led is green when the port listen on the left is active on your computer. It does not&lt;/p&gt;&lt;p&gt;mean that your Retroshare traffic transits though I2P. It will do so only if &lt;/p&gt;&lt;p&gt;you connect to Hidden nodes, or if you are running a Hidden node yourself.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény zöld, ha a bal oldali figyelő port aktív a számítógépeden. Ez nem&lt;/p&gt;&lt;p&gt;jelenti azt, hogy a Retroshare forgalmad az I2P-n halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény zöld, ha a bal oldali figyelő port aktív a számítógépeden. Ez nem&lt;/p&gt;&lt;p&gt;jelenti azt, hogy a Retroshare forgalmad az I2P-n halad át. Csak akkor, ha &lt;/p&gt;&lt;p&gt;rejtett csomópontokhoz kapcsolódsz, vagy ha te magad is rejtett csomópontot futtatsz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-353"/>
@@ -24362,17 +24385,17 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is your hidden address. It should look like &lt;span style=&quot; font-weight:600;&quot;&gt;[something].onion&lt;/span&gt; or &lt;span style=&quot; font-weight:600;&quot;&gt;[something].b32.i2p. &lt;/span&gt;If you configured a hidden service with Tor, the onion address is generated automatically by Tor. You can get it in e.g. &lt;span style=&quot; font-weight:600;&quot;&gt;/var/lib/tor/[service name]/hostname&lt;/span&gt;. For I2P: Setup a server tunnel ( http://127.0.0.1:7657/i2ptunnelmgr ) and copy it&apos;s base32 address when it is started (should end with .b32.i2p)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a rejtett címed. Így kell kinéznie: &lt;span style=&quot; font-weight:600;&quot;&gt;[valami].onion&lt;/span&gt; vagy &lt;span style=&quot; font-weight:600;&quot;&gt;[valami].b32.i2p. &lt;/span&gt;Ha Torral állítottál be rejtett szolgáltatást, az onion címet a Tor automatikusan létrehozza. Megtalálod például itt: &lt;span style=&quot; font-weight:600;&quot;&gt;/var/lib/tor/[szolgáltatás neve]/hostname&lt;/span&gt;. I2P esetén: állíts be egy kiszolgálóalagutat ( http://127.0.0.1:7657/i2ptunnelmgr ), és indítás után másold ki a base32 címét (.b32.i2p végződésűnek kell lennie)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a rejtett címed. Így kell kinéznie: &lt;span style=&quot; font-weight:600;&quot;&gt;[valami].onion&lt;/span&gt; vagy &lt;span style=&quot; font-weight:600;&quot;&gt;[valami].b32.i2p. &lt;/span&gt;Ha Torral állítottál be rejtett szolgáltatást, az onion címet a Tor automatikusan létrehozza. Megtalálod például itt: &lt;span style=&quot; font-weight:600;&quot;&gt;/var/lib/tor/[szolgáltatás neve]/hostname&lt;/span&gt;. I2P esetén: állíts be egy kiszolgálóalagutat ( http://127.0.0.1:7657/i2ptunnelmgr ), és indítás után másold ki a base32 címét (.b32.i2p végződésűnek kell lennie)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is the local address to which the hidden service points at your localhost. Most of the time, &lt;span style=&quot; font-weight:600;&quot;&gt;127.0.0.1&lt;/span&gt; is the right answer.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az a helyi cím, amelyre a rejtett szolgáltatás a gépeden mutat. A legtöbb esetben a &lt;span style=&quot; font-weight:600;&quot;&gt;127.0.0.1&lt;/span&gt; a helyes válasz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az a helyi cím, amelyre a rejtett szolgáltatás a gépeden mutat. A legtöbb esetben a &lt;span style=&quot; font-weight:600;&quot;&gt;127.0.0.1&lt;/span&gt; a helyes válasz.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény csak akkor vált zöldre, ha a fenti gombbal aktív tesztet indítasz. &lt;/p&gt;&lt;p&gt;Ilyenkor ez azt jelenti, hogy a rejtett csomópontod bárhonnan elérhető a Tor (ill. I2P) &lt;/p&gt;&lt;p&gt;hálózaton keresztül. Gratulálunk!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a jelzőfény csak akkor vált zöldre, ha a fenti gombbal aktív tesztet indítasz. &lt;/p&gt;&lt;p&gt;Ilyenkor ez azt jelenti, hogy a rejtett csomópontod bárhonnan elérhető a Tor (ill. I2P) &lt;/p&gt;&lt;p&gt;hálózaton keresztül. Gratulálunk!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24397,12 +24420,12 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="+550"/>
         <source>Reported by DHT for IP masquerading</source>
-        <translation>A DHT IP-álcázásként jelentette</translation>
+        <translation type="unfinished">A DHT IP-álcázásként jelentette</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Range made from %1 collected addresses</source>
-        <translation>%1 összegyűjtött címből képzett tartomány</translation>
+        <translation type="unfinished">%1 összegyűjtött címből képzett tartomány</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -24420,27 +24443,27 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location filename="../gui/settings/ServerPage.ui" line="+678"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;White listed IPs are gathered from the following sources: IPs coming inside a manually exchanged certificate, IP ranges entered by you in this window, or in the security feed items.&lt;/p&gt;&lt;p&gt;The default behavior for Retroshare is to (1) always allow connection to peers with IP in the whitelist, even if that IP is also blacklisted; (2) optionally require IPs to be  in the whitelist. You can change this behavior for each peer in the &amp;quot;Details&amp;quot; window of each Retroshare node. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A fehérlistás IP-címek a következő forrásokból származnak: kézzel cserélt tanúsítványokban lévő IP-címek, az általad ebben az ablakban megadott IP-tartományok, vagy a biztonsági hírfolyam elemei.&lt;/p&gt;&lt;p&gt;A Retroshare alapértelmezett viselkedése: (1) mindig engedélyezi a kapcsolatot a fehérlistán lévő IP-című partnerekkel, akkor is, ha az IP-cím feketelistán is szerepel; (2) opcionálisan megköveteli, hogy az IP-címek a fehérlistán legyenek. Ezt a viselkedést minden partnernél módosíthatod az adott Retroshare csomópont &amp;quot;Részletek&amp;quot; ablakában. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A fehérlistás IP-címek a következő forrásokból származnak: kézzel cserélt tanúsítványokban lévő IP-címek, az általad ebben az ablakban megadott IP-tartományok, vagy a biztonsági hírfolyam elemei.&lt;/p&gt;&lt;p&gt;A Retroshare alapértelmezett viselkedése: (1) mindig engedélyezi a kapcsolatot a fehérlistán lévő IP-című partnerekkel, akkor is, ha az IP-cím feketelistán is szerepel; (2) opcionálisan megköveteli, hogy az IP-címek a fehérlistán legyenek. Ezt a viselkedést minden partnernél módosíthatod az adott Retroshare csomópont &amp;quot;Részletek&amp;quot; ablakában. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-1560"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The DHT allows you to answer connection requests from your friends using BitTorrent&apos;s DHT. It greatly improves the connectivity. No information is actually stored in the DHT. It is only used as a proxy system to get in touch with other Retroshare nodes.&lt;/p&gt;&lt;p&gt;The Discovery service sends node name and ids of your trusted contacts to connected peers, to help them choose new friends. The friendship is never automatic however, and both peers still need to trust each other to allow connection. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A DHT lehetővé teszi, hogy a BitTorrent DHT segítségével válaszolj a barátaid kapcsolódási kéréseire. Ez nagyban javítja a kapcsolódást. A DHT-ban valójában semmilyen információ nem tárolódik. Csak proxyrendszerként szolgál a más Retroshare csomópontokkal való kapcsolatfelvételhez.&lt;/p&gt;&lt;p&gt;A Felfedezés szolgáltatás elküldi a megbízható kapcsolataid csomópontnevét és azonosítóit a kapcsolódó partnereknek, hogy segítsen nekik új barátokat választani. A barátság azonban sosem automatikus, a kapcsolódáshoz mindkét partnernek meg kell bíznia a másikban. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A DHT lehetővé teszi, hogy a BitTorrent DHT segítségével válaszolj a barátaid kapcsolódási kéréseire. Ez nagyban javítja a kapcsolódást. A DHT-ban valójában semmilyen információ nem tárolódik. Csak proxyrendszerként szolgál a más Retroshare csomópontokkal való kapcsolatfelvételhez.&lt;/p&gt;&lt;p&gt;A Felfedezés szolgáltatás elküldi a megbízható kapcsolataid csomópontnevét és azonosítóit a kapcsolódó partnereknek, hogy segítsen nekik új barátokat választani. A barátság azonban sosem automatikus, a kapcsolódáshoz mindkét partnernek meg kell bíznia a másikban. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+60"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The bullet turns green as soon as Retroshare manages to get your own IP from the websites listed below, if you enabled that action. Retroshare will also use other means to find out your own IP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A jelzés zöldre vált, amint a Retroshare-nek sikerül lekérnie a saját IP-címedet az alább felsorolt weboldalakról, ha engedélyezted ezt a műveletet. A Retroshare más módszereket is használ a saját IP-címed megállapítására.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A jelzés zöldre vált, amint a Retroshare-nek sikerül lekérnie a saját IP-címedet az alább felsorolt weboldalakról, ha engedélyezted ezt a műveletet. A Retroshare más módszereket is használ a saját IP-címed megállapítására.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+1386"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This list gets automatically filled with information gathered at multiple sources: masquerading peers reported by the DHT, IP ranges entered by you, and IP ranges reported by your friends. Default settings should protect you against large scale traffic relaying.&lt;/p&gt;&lt;p&gt;Automatically guessing masquerading IPs can put your friends IPs in the blacklist. In this case, use the context menu to whitelist them.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a lista automatikusan feltöltődik a több forrásból gyűjtött információkkal: a DHT által jelentett álcázó partnerekkel, az általad megadott IP-tartományokkal és a barátaid által jelentett IP-tartományokkal. Az alapértelmezett beállításoknak meg kell védeniük a nagy léptékű forgalomtovábbítástól.&lt;/p&gt;&lt;p&gt;Az álcázó IP-címek automatikus kitalálása a barátaid IP-címeit is feketelistára teheti. Ilyenkor a helyi menüvel tedd őket fehérlistára.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez a lista automatikusan feltöltődik a több forrásból gyűjtött információkkal: a DHT által jelentett álcázó partnerekkel, az általad megadott IP-tartományokkal és a barátaid által jelentett IP-tartományokkal. Az alapértelmezett beállításoknak meg kell védeniük a nagy léptékű forgalomtovábbítástól.&lt;/p&gt;&lt;p&gt;Az álcázó IP-címek automatikus kitalálása a barátaid IP-címeit is feketelistára teheti. Ilyenkor a helyi menüvel tedd őket fehérlistára.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This is very drastic, be careful. Since masquerading IPs might be actual real IPs, this option might cause disconnection, and will probably force you to add your friends&apos; IPs into the whitelist.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez nagyon drasztikus, légy óvatos. Mivel az álcázó IP-címek valódi IP-címek is lehetnek, ez a beállítás kapcsolatbontást okozhat, és valószínűleg arra kényszerít, hogy a barátaid IP-címeit fehérlistára tedd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez nagyon drasztikus, légy óvatos. Mivel az álcázó IP-címek valódi IP-címek is lehetnek, ez a beállítás kapcsolatbontást okozhat, és valószínűleg arra kényszerít, hogy a barátaid IP-címeit fehérlistára tedd.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24450,27 +24473,27 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Another drastic option. If you use it, be prepared to add your friends&apos; IPs into the whitelist when needed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Egy másik drasztikus beállítás. Ha használod, készülj fel arra, hogy szükség esetén fehérlistára kell tenned a barátaid IP-címeit.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Egy másik drasztikus beállítás. Ha használod, készülj fel arra, hogy szükség esetén fehérlistára kell tenned a barátaid IP-címeit.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ban every masquerading IP reported by your DHT</source>
-        <translation>A DHT által jelentett összes álcázó IP-cím tiltása</translation>
+        <translation type="unfinished">A DHT által jelentett összes álcázó IP-cím tiltása</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;If used alone, this option protects you quite well from large scale IP masquerading.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Önmagában használva ez a beállítás elég jól megvéd a nagy léptékű IP-álcázástól.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Önmagában használva ez a beállítás elég jól megvéd a nagy léptékű IP-álcázástól.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically ban ranges of DHT masquerading IPs starting at</source>
-        <translation>DHT által álcázónak jelentett IP-tartományok automatikus tiltása ennyi címtől kezdve:</translation>
+        <translation type="unfinished">DHT által álcázónak jelentett IP-tartományok automatikus tiltása ennyi címtől kezdve:</translation>
     </message>
     <message>
         <location line="-938"/>
         <source>Outgoing Manual Tor/I2P</source>
-        <translation>Kimenő kézi Tor/I2P</translation>
+        <translation type="unfinished">Kimenő kézi Tor/I2P</translation>
     </message>
     <message>
         <location line="+31"/>
@@ -24541,7 +24564,7 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location filename="../gui/settings/ServicePermissionsPage.cpp" line="+49"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Permissions&lt;/h1&gt;      &lt;p&gt;Permissions allow you to control which services are available to which friends.&lt;/p&gt;    &lt;p&gt;Each interruptor shows two lights, indicating whether you or your friend has enabled             that service. Both need to be ON (showing &lt;img height=20 src=&quot;:/images/switch11.png&quot;/&gt;) to                   let information transfer for a specific service/friend combination.&lt;/p&gt;                   &lt;p&gt;For each service, the global switch &lt;img height=20 src=&quot;:/images/global_switch_on.png&quot;&gt; / &lt;img height=20 src=&quot;:/images/global_switch_off.png&quot;&gt;                   allows you to turn a service ON/OFF for all friends at once.&lt;/p&gt;                   &lt;p&gt;Be very careful: Some services depend on each other. For instance turning turtle OFF will also                   stop all anonymous transfer, distant chat and distant messaging.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Jogosultságok&lt;/h1&gt;      &lt;p&gt;A jogosultságokkal szabályozhatod, mely szolgáltatások mely barátaid számára érhetők el.&lt;/p&gt;    &lt;p&gt;Minden kapcsoló két jelzőfényt mutat, amelyek azt jelzik, hogy te vagy a barátod engedélyezte-e             az adott szolgáltatást. Mindkettőnek BE állapotban kell lennie (&lt;img height=20 src=&quot;:/images/switch11.png&quot;/&gt;), hogy                   az adott szolgáltatás/barát kombinációnál adatátvitel történhessen.&lt;/p&gt;                   &lt;p&gt;Minden szolgáltatásnál a &lt;img height=20 src=&quot;:/images/global_switch_on.png&quot;&gt; / &lt;img height=20 src=&quot;:/images/global_switch_off.png&quot;&gt; globális kapcsolóval                   egyszerre minden barátnál BE/KI kapcsolhatod a szolgáltatást.&lt;/p&gt;                   &lt;p&gt;Légy nagyon óvatos: egyes szolgáltatások egymástól függenek. Például a turtle KIkapcsolása                   leállít minden névtelen átvitelt, távoli csevegést és távoli üzenetküldést is.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Jogosultságok&lt;/h1&gt;      &lt;p&gt;A jogosultságokkal szabályozhatod, mely szolgáltatások mely barátaid számára érhetők el.&lt;/p&gt;    &lt;p&gt;Minden kapcsoló két jelzőfényt mutat, amelyek azt jelzik, hogy te vagy a barátod engedélyezte-e             az adott szolgáltatást. Mindkettőnek BE állapotban kell lennie (&lt;img height=20 src=&quot;:/images/switch11.png&quot;/&gt;), hogy                   az adott szolgáltatás/barát kombinációnál adatátvitel történhessen.&lt;/p&gt;                   &lt;p&gt;Minden szolgáltatásnál a &lt;img height=20 src=&quot;:/images/global_switch_on.png&quot;&gt; / &lt;img height=20 src=&quot;:/images/global_switch_off.png&quot;&gt; globális kapcsolóval                   egyszerre minden barátnál BE/KI kapcsolhatod a szolgáltatást.&lt;/p&gt;                   &lt;p&gt;Légy nagyon óvatos: egyes szolgáltatások egymástól függenek. Például a turtle KIkapcsolása                   leállít minden névtelen átvitelt, távoli csevegést és távoli üzenetküldést is.&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -24554,7 +24577,7 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
     <message>
         <location filename="../gui/settings/settings.ui" line="+14"/>
         <source>Options</source>
-        <translation>Beállítások</translation>
+        <translation type="unfinished">Beállítások</translation>
     </message>
 </context>
 <context>
@@ -24586,7 +24609,7 @@ Ha gondod van a Toron keresztüli kapcsolódással, nézd meg a Tor naplóit is.
         <location line="+160"/>
         <source>You can let your friends know about your Channel by sharing it with them. 
 Select the Friends with which you want to Share your Channel.</source>
-        <translation>A csatornád megosztásával tudathatod a barátaiddal, hogy létezik. 
+        <translation type="unfinished">A csatornád megosztásával tudathatod a barátaiddal, hogy létezik. 
 Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.</translation>
     </message>
 </context>
@@ -24685,17 +24708,17 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+1"/>
         <source>Double click to change the name that friends will see.</source>
-        <translation>Dupla kattintással módosíthatod a barátok által látott nevet.</translation>
+        <translation type="unfinished">Dupla kattintással módosíthatod a barátok által látott nevet.</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Double click to change shared directory path</source>
-        <translation>Dupla kattintással módosíthatod a megosztott mappa elérési útját</translation>
+        <translation type="unfinished">Dupla kattintással módosíthatod a megosztott mappa elérési útját</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Directory does not exist! Double click to change shared directory path</source>
-        <translation>A mappa nem létezik! Dupla kattintással módosíthatod a megosztott mappa elérési útját</translation>
+        <translation type="unfinished">A mappa nem létezik! Dupla kattintással módosíthatod a megosztott mappa elérési útját</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -24774,12 +24797,12 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+8"/>
         <source>Show only files and folders that have been successfully uploaded to other peers</source>
-        <translation>Csak azok a fájlok és mappák, amelyeket sikeresen feltöltöttél más partnereknek</translation>
+        <translation type="unfinished">Csak azok a fájlok és mappák, amelyeket sikeresen feltöltöttél más partnereknek</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Popular files</source>
-        <translation>Népszerű fájlok</translation>
+        <translation type="unfinished">Népszerű fájlok</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -24804,7 +24827,7 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+19"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Forces the re-check of all shared directories. While automatic file checking only cares for new/removed files for efficiency reasons, this button will force the re-scan of all files, possibly re-hashing existing files that may have changed. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kikényszeríti az összes megosztott mappa újraellenőrzését. Míg az automatikus fájlellenőrzés hatékonysági okokból csak az új/eltávolított fájlokkal foglalkozik, ez a gomb az összes fájl újravizsgálatát kényszeríti ki, és szükség esetén újrahasheli a megváltozott meglévő fájlokat. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Kikényszeríti az összes megosztott mappa újraellenőrzését. Míg az automatikus fájlellenőrzés hatékonysági okokból csak az új/eltávolított fájlokkal foglalkozik, ez a gomb az összes fájl újravizsgálatát kényszeríti ki, és szükség esetén újrahasheli a megváltozott meglévő fájlokat. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -24839,7 +24862,7 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+466"/>
         <source>Some files have been omitted</source>
-        <translation>Néhány fájl kimaradt</translation>
+        <translation type="unfinished">Néhány fájl kimaradt</translation>
     </message>
     <message>
         <location line="+33"/>
@@ -24860,7 +24883,7 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="-3"/>
         <source>Stop sharing this file</source>
-        <translation>Fájl megosztásának leállítása</translation>
+        <translation type="unfinished">Fájl megosztásának leállítása</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -24880,37 +24903,37 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+454"/>
         <source>Some files have been omitted because they have not been indexed yet.</source>
-        <translation>Néhány fájl kimaradt, mert még nincsenek indexelve.</translation>
+        <translation type="unfinished">Néhány fájl kimaradt, mert még nincsenek indexelve.</translation>
     </message>
     <message>
         <location line="+516"/>
         <source>More than %1 results...</source>
-        <translation>Több mint %1 találat...</translation>
+        <translation type="unfinished">Több mint %1 találat...</translation>
     </message>
     <message>
         <location line="+265"/>
         <source>Search string should be at least 3 characters long.</source>
-        <translation>A keresett szövegnek legalább 3 karakter hosszúnak kell lennie.</translation>
+        <translation type="unfinished">A keresett szövegnek legalább 3 karakter hosszúnak kell lennie.</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>More than 3000 results. Add more/longer search words to select less.</source>
-        <translation>Több mint 3000 találat. Adj meg több vagy hosszabb keresőszót a szűkítéshez.</translation>
+        <translation type="unfinished">Több mint 3000 találat. Adj meg több vagy hosszabb keresőszót a szűkítéshez.</translation>
     </message>
     <message>
         <location line="+74"/>
         <source>Warning: You reach max (%1) files in flat list. No more will be added.</source>
-        <translation>Figyelem: elérted a fájlok maximális számát (%1) az egyszerű listában. Több nem kerül hozzáadásra.</translation>
+        <translation type="unfinished">Figyelem: elérted a fájlok maximális számát (%1) az egyszerű listában. Több nem kerül hozzáadásra.</translation>
     </message>
     <message>
         <location line="-384"/>
         <source>No result.</source>
-        <translation>Nincs találat.</translation>
+        <translation type="unfinished">Nincs találat.</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Found %1 results.</source>
-        <translation>%1 találat.</translation>
+        <translation type="unfinished">%1 találat.</translation>
     </message>
 </context>
 <context>
@@ -24959,7 +24982,7 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location line="+1"/>
         <source>Lobby</source>
-        <translation>Társalgószoba</translation>
+        <translation type="unfinished">Társalgószoba</translation>
     </message>
 </context>
 <context>
@@ -25002,7 +25025,7 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location filename="../gui/settings/SoundPage.ui" line="-7"/>
         <source>Default</source>
-        <translation>Alapértelmezett</translation>
+        <translation type="unfinished">Alapértelmezett</translation>
     </message>
 </context>
 <context>
@@ -25010,12 +25033,12 @@ Válaszd ki azokat a barátokat, akikkel meg szeretnéd osztani a csatornádat.<
     <message>
         <location filename="../gui/statusbar/SoundStatus.cpp" line="+59"/>
         <source>Sound is off, click to turn it on</source>
-        <translation>A hang ki van kapcsolva, kattints a bekapcsoláshoz</translation>
+        <translation type="unfinished">A hang ki van kapcsolva, kattints a bekapcsoláshoz</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Sound is on, click to turn it off</source>
-        <translation>A hang be van kapcsolva, kattints a kikapcsoláshoz</translation>
+        <translation type="unfinished">A hang be van kapcsolva, kattints a kikapcsoláshoz</translation>
     </message>
 </context>
 <context>
@@ -25070,7 +25093,7 @@ A jelenlegi személyazonosságok, helyszínek nem érintettek.</translation>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;Create new Profile...&quot;&gt;&lt;span style=&quot; font-family:&apos;MS Shell Dlg 2&apos;; font-size:14pt; text-decoration: underline; color:#366fe0;&quot;&gt;New Profile/Node&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:13pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -25105,7 +25128,7 @@ p, li { white-space: pre-wrap; }
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva az asztali környezet kulcstartójában. 
+        <translation type="unfinished">Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva az asztali környezet kulcstartójában. 
 
  A PGP-jelszavad nem lesz tárolva.
 
@@ -25118,7 +25141,7 @@ Ez a választás a beállításokban visszavonható.</translation>
  Your PGP passwd will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva a kulcskarikádban. 
+        <translation type="unfinished">Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva a kulcskarikádban. 
 
  A PGP jelszavad nem lesz tárolva.
 
@@ -25131,7 +25154,7 @@ Ez a döntés a beállításokban visszavonható.</translation>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva a keys/help.dta fájlban. Ez nem biztonságos. 
+        <translation type="unfinished">Az SSL-tanúsítványod (a csomópontod) jelszava titkosítva lesz tárolva a keys/help.dta fájlban. Ez nem biztonságos. 
 
  A PGP jelszavad nem lesz tárolva.
 
@@ -25143,84 +25166,84 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.ui" line="+521"/>
         <source>Statistics</source>
-        <translation>Statisztika</translation>
+        <translation type="unfinished">Statisztika</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Now</source>
-        <translation>Most</translation>
+        <translation type="unfinished">Most</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Transfer</source>
-        <translation>Átvitel</translation>
+        <translation type="unfinished">Átvitel</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session UL:DL Ratio:</source>
-        <translation>Feltöltés:letöltés arány a munkamenetben:</translation>
+        <translation type="unfinished">Feltöltés:letöltés arány a munkamenetben:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Cumulative UL:DL Ratio</source>
-        <translation>Összesített feltöltés:letöltés arány</translation>
+        <translation type="unfinished">Összesített feltöltés:letöltés arány</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Download</source>
-        <translation>Letöltés</translation>
+        <translation type="unfinished">Letöltés</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Session:</source>
-        <translation>Munkamenet:</translation>
+        <translation type="unfinished">Munkamenet:</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+28"/>
         <source>Downloaded:</source>
-        <translation>Letöltve:</translation>
+        <translation type="unfinished">Letöltve:</translation>
     </message>
     <message>
         <location line="-20"/>
         <location line="+28"/>
         <source>Count of Downloads:</source>
-        <translation>Letöltések száma:</translation>
+        <translation type="unfinished">Letöltések száma:</translation>
     </message>
     <message>
         <location line="-19"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Overall</source>
-        <translation>Összesen</translation>
+        <translation type="unfinished">Összesen</translation>
     </message>
     <message>
         <location line="-107"/>
         <source>Upload</source>
-        <translation>Feltöltés</translation>
+        <translation type="unfinished">Feltöltés</translation>
     </message>
     <message>
         <location line="+11"/>
         <location line="+68"/>
         <location line="+68"/>
         <source>Session</source>
-        <translation>Munkamenet</translation>
+        <translation type="unfinished">Munkamenet</translation>
     </message>
     <message>
         <location line="-125"/>
         <source>Uploaded:</source>
-        <translation>Feltöltve:</translation>
+        <translation type="unfinished">Feltöltve:</translation>
     </message>
     <message>
         <location line="+8"/>
         <location line="+28"/>
         <source>Count of Uploads:</source>
-        <translation>Feltöltések száma:</translation>
+        <translation type="unfinished">Feltöltések száma:</translation>
     </message>
     <message>
         <location line="-8"/>
         <source>Uploaded</source>
-        <translation>Feltöltve</translation>
+        <translation type="unfinished">Feltöltve</translation>
     </message>
     <message>
         <location line="+18"/>
@@ -25228,116 +25251,116 @@ Ez a döntés a beállításokban visszavonható.</translation>
         <location line="+28"/>
         <location line="+105"/>
         <source>Connections:</source>
-        <translation>Kapcsolatok:</translation>
+        <translation type="unfinished">Kapcsolatok:</translation>
     </message>
     <message>
         <location line="-125"/>
         <location line="+28"/>
         <location line="+105"/>
         <source>Peers:</source>
-        <translation>Partnerek:</translation>
+        <translation type="unfinished">Partnerek:</translation>
     </message>
     <message>
         <location line="-95"/>
         <source>Time Statistics</source>
-        <translation>Időstatisztika</translation>
+        <translation type="unfinished">Időstatisztika</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+28"/>
         <source>Uptime</source>
-        <translation>Üzemidő</translation>
+        <translation type="unfinished">Üzemidő</translation>
     </message>
     <message>
         <location line="-20"/>
         <source>Since:</source>
-        <translation>Ekkortól:</translation>
+        <translation type="unfinished">Ekkortól:</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Cumulative</source>
-        <translation>Összesített</translation>
+        <translation type="unfinished">Összesített</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Records</source>
-        <translation>Rekordok</translation>
+        <translation type="unfinished">Rekordok</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Uploadspeed:</source>
-        <translation>Feltöltési sebesség:</translation>
+        <translation type="unfinished">Feltöltési sebesség:</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Downloadspeed:</source>
-        <translation>Letöltési sebesség:</translation>
+        <translation type="unfinished">Letöltési sebesség:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Uptime:</source>
-        <translation>Üzemidő:</translation>
+        <translation type="unfinished">Üzemidő:</translation>
     </message>
     <message>
         <location line="+70"/>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="+252"/>
         <source>Show Settings</source>
-        <translation>Beállítások megjelenítése</translation>
+        <translation type="unfinished">Beállítások megjelenítése</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>Reset</source>
-        <translation>Visszaállítás</translation>
+        <translation type="unfinished">Visszaállítás</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Receive Rate</source>
-        <translation>Fogadási sebesség</translation>
+        <translation type="unfinished">Fogadási sebesség</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Send Rate</source>
-        <translation>Küldési sebesség</translation>
+        <translation type="unfinished">Küldési sebesség</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Always On Top</source>
-        <translation>Mindig felül</translation>
+        <translation type="unfinished">Mindig felül</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>100</source>
-        <translation>100</translation>
+        <translation type="unfinished">100</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>% Opaque</source>
-        <translation>% átlátszatlanság</translation>
+        <translation type="unfinished">% átlátszatlanság</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Changes the transparency of the Bandwidth Graph</source>
-        <translation>A sávszélesség grafikon átlátszóságának megváltoztatása</translation>
+        <translation type="unfinished">A sávszélesség grafikon átlátszóságának megváltoztatása</translation>
     </message>
     <message>
         <location line="+80"/>
         <source>Save</source>
-        <translation>Mentés</translation>
+        <translation type="unfinished">Mentés</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Cancel</source>
-        <translation>Mégse</translation>
+        <translation type="unfinished">Mégse</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/StatisticDialog.cpp" line="-135"/>
         <source>%1 days</source>
-        <translation>%1 nap</translation>
+        <translation type="unfinished">%1 nap</translation>
     </message>
     <message>
         <location line="+131"/>
         <source>Hide Settings</source>
-        <translation>Beállítások elrejtése</translation>
+        <translation type="unfinished">Beállítások elrejtése</translation>
     </message>
 </context>
 <context>
@@ -25416,17 +25439,17 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location line="+3"/>
         <source>Identities</source>
-        <translation>Személyazonosságok</translation>
+        <translation type="unfinished">Személyazonosságok</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Global Router</source>
-        <translation>Globális útválasztó</translation>
+        <translation type="unfinished">Globális útválasztó</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Gxs Transport</source>
-        <translation>GXS szállítás</translation>
+        <translation type="unfinished">GXS szállítás</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25533,7 +25556,7 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location line="+8"/>
         <source>Connected: I2P</source>
-        <translation>Kapcsolódva: I2P</translation>
+        <translation type="unfinished">Kapcsolódva: I2P</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -25548,12 +25571,12 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location line="+42"/>
         <source>TCP-in</source>
-        <translation>TCP-be</translation>
+        <translation type="unfinished">TCP-be</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>TCP-out</source>
-        <translation>TCP-ki</translation>
+        <translation type="unfinished">TCP-ki</translation>
     </message>
     <message>
         <location line="-59"/>
@@ -25568,27 +25591,27 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location line="+61"/>
         <source>UDP</source>
-        <translation>UDP</translation>
+        <translation type="unfinished">UDP</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Tor-in</source>
-        <translation>Tor-be</translation>
+        <translation type="unfinished">Tor-be</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Tor-out</source>
-        <translation>Tor-ki</translation>
+        <translation type="unfinished">Tor-ki</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>I2P-in</source>
-        <translation>I2P-be</translation>
+        <translation type="unfinished">I2P-be</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>I2P-out</source>
-        <translation>I2P-ki</translation>
+        <translation type="unfinished">I2P-ki</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -25598,7 +25621,7 @@ Ez a döntés a beállításokban visszavonható.</translation>
     <message>
         <location line="-88"/>
         <source>Connected: Tor</source>
-        <translation>Kapcsolódva: Tor</translation>
+        <translation type="unfinished">Kapcsolódva: Tor</translation>
     </message>
 </context>
 <context>
@@ -25727,7 +25750,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source>Remove this item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location filename="../gui/feeds/SubFileItem.cpp" line="-374"/>
@@ -25828,53 +25851,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/feeds/TLSItem.ui" line="+136"/>
         <source>Incoming IP:</source>
-        <translation>Bejövő IP:</translation>
+        <translation type="unfinished">Bejövő IP:</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>iplabel</source>
-        <translation>iplabel</translation>
+        <translation type="unfinished">iplabel</translation>
     </message>
     <message>
         <location line="+45"/>
         <location filename="../gui/feeds/TLSItem.cpp" line="+119"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This item records connection attempts that are not made by Retroshare instances. Most of the time these are due to bots crawling the internet for TLS open ports. Retroshare rejects them early because they do not provide proper certificates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az elem a nem RetroShare-példányoktól származó csatlakozási kísérleteket rögzíti. Ezeket többnyire az internetet nyitott TLS-portok után kutató botok okozzák. A RetroShare korán elutasítja őket, mert nem adnak megfelelő tanúsítványt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az elem a nem RetroShare-példányoktól származó csatlakozási kísérleteket rögzíti. Ezeket többnyire az internetet nyitott TLS-portok után kutató botok okozzák. A RetroShare korán elutasítja őket, mert nem adnak megfelelő tanúsítványt.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Non-Retroshare connection attempt (TLS)</source>
-        <translation>Nem RetroShare csatlakozási kísérlet (TLS)</translation>
+        <translation type="unfinished">Nem RetroShare csatlakozási kísérlet (TLS)</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>Origin IP Address</source>
-        <translation>Forrás IP-cím</translation>
+        <translation type="unfinished">Forrás IP-cím</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Time</source>
-        <translation>Idő</translation>
+        <translation type="unfinished">Idő</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Write Message</source>
-        <translation>Üzenet írása</translation>
+        <translation type="unfinished">Üzenet írása</translation>
     </message>
     <message>
         <location filename="../gui/feeds/TLSItem.cpp" line="-6"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
 </context>
 <context>
@@ -25923,12 +25946,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statusbar/ToasterDisable.cpp" line="+62"/>
         <source>All Toasters are disabled</source>
-        <translation>Minden felugró értesítés ki van kapcsolva</translation>
+        <translation type="unfinished">Minden felugró értesítés ki van kapcsolva</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Toasters are enabled</source>
-        <translation>A felugró értesítések be vannak kapcsolva</translation>
+        <translation type="unfinished">A felugró értesítések be vannak kapcsolva</translation>
     </message>
 </context>
 <context>
@@ -25937,20 +25960,20 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+20"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+20"/>
         <source>Dialog</source>
-        <translation>Párbeszédablak</translation>
+        <translation type="unfinished">Párbeszédablak</translation>
     </message>
     <message>
         <location line="+12"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+12"/>
         <source>Setting up Tor...</source>
-        <translation>A Tor beállítása...</translation>
+        <translation type="unfinished">A Tor beállítása...</translation>
     </message>
     <message>
         <location line="+27"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+39"/>
         <location line="+46"/>
         <source>Tor status:</source>
-        <translation>Tor állapota:</translation>
+        <translation type="unfinished">Tor állapota:</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -25964,22 +25987,22 @@ p, li { white-space: pre-wrap; }
         <location line="+7"/>
         <location filename="../TorControl/TorControlWindow.ui" line="+7"/>
         <source>Not started</source>
-        <translation>Nincs elindítva</translation>
+        <translation type="unfinished">Nincs elindítva</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hidden service address:</source>
-        <translation>Rejtett szolgáltatás címe:</translation>
+        <translation type="unfinished">Rejtett szolgáltatás címe:</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Tor bootstrap status:</source>
-        <translation>Tor indítási állapota:</translation>
+        <translation type="unfinished">Tor indítási állapota:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.ui" line="+13"/>
         <source>Hidden address:</source>
-        <translation>Rejtett cím:</translation>
+        <translation type="unfinished">Rejtett cím:</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.ui" line="+10"/>
@@ -25993,64 +26016,64 @@ p, li { white-space: pre-wrap; }
         <location line="-10"/>
         <location filename="../TorControl/TorControlWindow.ui" line="-10"/>
         <source>Onion address:</source>
-        <translation>Onion cím:</translation>
+        <translation type="unfinished">Onion cím:</translation>
     </message>
     <message>
         <location filename="../TorControl/TorControlWindow.cpp" line="-13"/>
         <source>Error</source>
-        <translation>Hiba</translation>
+        <translation type="unfinished">Hiba</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Not connected</source>
-        <translation>Nincs kapcsolódva</translation>
+        <translation type="unfinished">Nincs kapcsolódva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Connecting</source>
-        <translation>Kapcsolódás</translation>
+        <translation type="unfinished">Kapcsolódás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Socket connected</source>
-        <translation>Socket kapcsolódva</translation>
+        <translation type="unfinished">Socket kapcsolódva</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticating</source>
-        <translation>Hitelesítés</translation>
+        <translation type="unfinished">Hitelesítés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Authenticated</source>
-        <translation>Hitelesítve</translation>
+        <translation type="unfinished">Hitelesítve</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Hidden service ready</source>
-        <translation>A rejtett szolgáltatás kész</translation>
+        <translation type="unfinished">A rejtett szolgáltatás kész</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation>A Tor offline</translation>
+        <translation type="unfinished">A Tor offline</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Tor ready</source>
-        <translation>A Tor kész</translation>
+        <translation type="unfinished">A Tor kész</translation>
     </message>
     <message>
         <location filename="../gui/TorControl/TorControlWindow.cpp" line="+86"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+6"/>
         <source>Check that Tor is accessible in your executable path</source>
-        <translation>Ellenőrizd, hogy a Tor elérhető-e a futtatható fájlok elérési útján</translation>
+        <translation type="unfinished">Ellenőrizd, hogy a Tor elérhető-e a futtatható fájlok elérési útján</translation>
     </message>
     <message>
         <location line="+18"/>
         <location filename="../TorControl/TorControlWindow.cpp" line="+17"/>
         <source>[Waiting for Tor...]</source>
-        <translation>[Várakozás a Torra...]</translation>
+        <translation type="unfinished">[Várakozás a Torra...]</translation>
     </message>
 </context>
 <context>
@@ -26063,12 +26086,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>&lt;p&gt;This version of Retroshare uses Tor to connect to your trusted nodes.&lt;/p&gt;</source>
-        <translation>&lt;p&gt;A Retroshare ezen verziója a Tort használja a megbízható csomópontjaidhoz való kapcsolódáshoz.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;A Retroshare ezen verziója a Tort használja a megbízható csomópontjaidhoz való kapcsolódáshoz.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+78"/>
         <source>Tor is currently offline</source>
-        <translation>A Tor jelenleg offline</translation>
+        <translation type="unfinished">A Tor jelenleg offline</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -26079,32 +26102,32 @@ p, li { white-space: pre-wrap; }
         <location line="+6"/>
         <location line="+55"/>
         <source>No tor configuration</source>
-        <translation>Nincs Tor konfiguráció</translation>
+        <translation type="unfinished">Nincs Tor konfiguráció</translation>
     </message>
     <message>
         <location line="-28"/>
         <source>Tor proxy is OK</source>
-        <translation>A Tor proxy rendben</translation>
+        <translation type="unfinished">A Tor proxy rendben</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Tor proxy is not available</source>
-        <translation>A Tor proxy nem érhető el</translation>
+        <translation type="unfinished">A Tor proxy nem érhető el</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>I2P</source>
-        <translation>I2P</translation>
+        <translation type="unfinished">I2P</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>i2p proxy is OK</source>
-        <translation>Az i2p proxy rendben</translation>
+        <translation type="unfinished">Az i2p proxy rendben</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>i2p proxy is not available</source>
-        <translation>Az i2p proxy nem érhető el</translation>
+        <translation type="unfinished">Az i2p proxy nem érhető el</translation>
     </message>
 </context>
 <context>
@@ -26128,82 +26151,82 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+29"/>
         <source>Automatically share incoming directory (Recommended)</source>
-        <translation>A bejövő mappa automatikus megosztása (ajánlott)</translation>
+        <translation type="unfinished">A bejövő mappa automatikus megosztása (ajánlott)</translation>
     </message>
     <message>
         <location line="-35"/>
         <source>Directories</source>
-        <translation>Mappák</translation>
+        <translation type="unfinished">Mappák</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>Configure shared directories</source>
-        <translation>Megosztott mappák beállítása</translation>
+        <translation type="unfinished">Megosztott mappák beállítása</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Auto-check shared directories every </source>
-        <translation>Megosztott mappák automatikus ellenőrzése ennyi időnként: </translation>
+        <translation type="unfinished">Megosztott mappák automatikus ellenőrzése ennyi időnként: </translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will quickly scan shared directories for new/removed files. It will not detect changes in existing files for efficiency reasons. It is however possible to force a full re-scan of the entire hierarchy including possibly modified files using the &amp;quot;check files&amp;quot; button in shared files tab.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare gyorsan átvizsgálja a megosztott mappákat új/eltávolított fájlok után. Hatékonysági okokból a meglévő fájlok változásait nem észleli. A teljes hierarchia újravizsgálata azonban kikényszeríthető, beleértve az esetleg módosított fájlokat is, a megosztott fájlok lapon található &amp;quot;fájlok ellenőrzése&amp;quot; gombbal.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare gyorsan átvizsgálja a megosztott mappákat új/eltávolított fájlok után. Hatékonysági okokból a meglévő fájlok változásait nem észleli. A teljes hierarchia újravizsgálata azonban kikényszeríthető, beleértve az esetleg módosított fájlokat is, a megosztott fájlok lapon található &amp;quot;fájlok ellenőrzése&amp;quot; gombbal.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source> minute(s)</source>
-        <translation> perc</translation>
+        <translation type="unfinished"> perc</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Tells Retroshare to follow the links. Loops and duplicate directories are automatically taken care of. If unchecked, Retroshare will just ignore symbolic links to both files and directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Utasítja a Retroshare-t a linkek követésére. A hurkokat és az ismétlődő mappákat automatikusan kezeli. Ha nincs bejelölve, a Retroshare egyszerűen figyelmen kívül hagyja a fájlokra és mappákra mutató szimbolikus linkeket.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Utasítja a Retroshare-t a linkek követésére. A hurkokat és az ismétlődő mappákat automatikusan kezeli. Ha nincs bejelölve, a Retroshare egyszerűen figyelmen kívül hagyja a fájlokra és mappákra mutató szimbolikus linkeket.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>follow symbolic links</source>
-        <translation>szimbolikus linkek követése</translation>
+        <translation type="unfinished">szimbolikus linkek követése</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When following sybolic links, Retroshare can encounter the same directory/file more than once. If checked, this option will make tell Retroshare to silently ignore the file. This option saves Retroshare indexing against directory loops.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szimbolikus linkek követésekor a Retroshare ugyanazzal a mappával/fájllal többször is találkozhat. Ha be van jelölve, a Retroshare csendben figyelmen kívül hagyja a fájlt. Ez a beállítás megvédi a Retroshare indexelését a mappahurkoktól.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Szimbolikus linkek követésekor a Retroshare ugyanazzal a mappával/fájllal többször is találkozhat. Ha be van jelölve, a Retroshare csendben figyelmen kívül hagyja a fájlt. Ez a beállítás megvédi a Retroshare indexelését a mappahurkoktól.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Ignore duplicate files/directories</source>
-        <translation>Ismétlődő fájlok/mappák figyelmen kívül hagyása</translation>
+        <translation type="unfinished">Ismétlődő fájlok/mappák figyelmen kívül hagyása</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Maximum depth (0=unlimited):</source>
-        <translation>Legnagyobb mélység (0=korlátlan):</translation>
+        <translation type="unfinished">Legnagyobb mélység (0=korlátlan):</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value allows you to limit the depth of the directory hierarchy you are indexing, starting from the base directory. If you allow Retroshare to follow symbolic links and unchecked &amp;quot;Ignore duplicate files/directories&amp;quot;, this option will avoid that Retroshare loops indefinitly while parsing directories.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel az értékkel korlátozhatod az indexelt mappahierarchia mélységét az alapmappától számítva. Ha engedélyezed a Retroshare-nek a szimbolikus linkek követését, és nem jelölted be az &amp;quot;Ismétlődő fájlok/mappák figyelmen kívül hagyása&amp;quot; beállítást, ez megakadályozza, hogy a Retroshare végtelen ciklusba kerüljön a mappák feldolgozása közben.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ezzel az értékkel korlátozhatod az indexelt mappahierarchia mélységét az alapmappától számítva. Ha engedélyezed a Retroshare-nek a szimbolikus linkek követését, és nem jelölted be az &amp;quot;Ismétlődő fájlok/mappák figyelmen kívül hagyása&amp;quot; beállítást, ez megakadályozza, hogy a Retroshare végtelen ciklusba kerüljön a mappák feldolgozása közben.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Ignore files ending with:</source>
-        <translation>Fájlok figyelmen kívül hagyása, amelyek vége:</translation>
+        <translation type="unfinished">Fájlok figyelmen kívül hagyása, amelyek vége:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of suffixes separated by &amp;quot;;&amp;quot; for instance &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg a végződések tetszőleges kombinációját &amp;quot;;&amp;quot; karakterrel elválasztva, például &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg a végződések tetszőleges kombinációját &amp;quot;;&amp;quot; karakterrel elválasztva, például &amp;quot;~;.bak;.old&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>ignore files starting with:</source>
-        <translation>fájlok figyelmen kívül hagyása, amelyek eleje:</translation>
+        <translation type="unfinished">fájlok figyelmen kívül hagyása, amelyek eleje:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add any combination of prefixes, separated by &amp;quot;;&amp;quot; for instance &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg az előtagok tetszőleges kombinációját &amp;quot;;&amp;quot; karakterrel elválasztva, például &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Add meg az előtagok tetszőleges kombinációját &amp;quot;;&amp;quot; karakterrel elválasztva, például &amp;quot;.;~&amp;quot;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26219,12 +26242,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;WARNING&lt;/span&gt;: Some collection may contains a lot of files.&lt;/p&gt;&lt;p&gt;With this option you cannot check the collection contents before download.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;FIGYELEM&lt;/span&gt;: egyes gyűjtemények nagyon sok fájlt tartalmazhatnak.&lt;/p&gt;&lt;p&gt;Ezzel a beállítással letöltés előtt nem ellenőrizheted a gyűjtemény tartalmát.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;FIGYELEM&lt;/span&gt;: egyes gyűjtemények nagyon sok fájlt tartalmazhatnak.&lt;/p&gt;&lt;p&gt;Ezzel a beállítással letöltés előtt nem ellenőrizheted a gyűjtemény tartalmát.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Automatically donwload RsCollection file content (Not recommended)</source>
-        <translation>RsCollection fájlok tartalmának automatikus letöltése (nem ajánlott)</translation>
+        <translation type="unfinished">RsCollection fájlok tartalmának automatikus letöltése (nem ajánlott)</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26234,27 +26257,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>Upload Statistics</source>
-        <translation>Feltöltési statisztikák</translation>
+        <translation type="unfinished">Feltöltési statisztikák</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Keep upload statistics for:</source>
-        <translation>Feltöltési statisztikák megőrzése:</translation>
+        <translation type="unfinished">Feltöltési statisztikák megőrzése:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation> nap (0 = örökre)</translation>
+        <translation type="unfinished"> nap (0 = örökre)</translation>
     </message>
     <message>
         <location line="+12"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Upload statistics older than this number of days will be deleted. Set to 0 to keep them forever.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az ennél több napos feltöltési statisztikák törlődnek. 0 értékkel örökre megmaradnak.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Az ennél több napos feltöltési statisztikák törlődnek. 0 értékkel örökre megmaradnak.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Clear upload statistics</source>
-        <translation>Feltöltési statisztikák törlése</translation>
+        <translation type="unfinished">Feltöltési statisztikák törlése</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -26267,7 +26290,7 @@ p, li { white-space: pre-wrap; }
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot;&gt;You can separately setup share flags for each shared directory in the shared files dialog to be:&lt;/span&gt;&lt;/p&gt;
 &lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Browsable by friends&lt;/span&gt;: files are seen by your friends.&lt;/li&gt;
 &lt;li style=&quot; font-family:&apos;Sans&apos;; font-size:8pt;&quot; style=&quot; margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Anonymously shared&lt;/span&gt;: files are anonymously reachable through distant F2F tunnels.&lt;/li&gt;&lt;/ul&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+        <translation type="unfinished">&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Ubuntu&apos;; font-size:11pt; font-weight:400; font-style:normal;&quot;&gt;
@@ -26280,7 +26303,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Minimum font size for Shared Files</source>
-        <translation>Legkisebb betűméret a megosztott fájlokhoz</translation>
+        <translation type="unfinished">Legkisebb betűméret a megosztott fájlokhoz</translation>
     </message>
     <message>
         <location line="+69"/>
@@ -26305,7 +26328,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Streaming &lt;/span&gt;causes the transfer to request 1MB file chunks in increasing order, facilitating preview while downloading. &lt;span style=&quot; font-weight:600;&quot;&gt;Random&lt;/span&gt; is purely random and favors swarming behavior (although not recommended on Windows systems). &lt;span style=&quot; font-weight:600;&quot;&gt;Progressive&lt;/span&gt; is a good compromise, selecting the next chunk at random within less than 50MB after the end of the partial file. That allows some randomness while preventing large empty file initialization times.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Folyamatos &lt;/span&gt;módban az átvitel 1 MB-os fájldarabokat kér növekvő sorrendben, ami megkönnyíti az előnézetet letöltés közben. A &lt;span style=&quot; font-weight:600;&quot;&gt;Véletlenszerű&lt;/span&gt; mód teljesen véletlenszerű, és a rajszerű működést segíti (bár Windows rendszereken nem ajánlott). A &lt;span style=&quot; font-weight:600;&quot;&gt;Fokozatos&lt;/span&gt; jó kompromisszum: a következő darabot véletlenszerűen választja a részleges fájl végétől számított 50 MB-on belül. Ez némi véletlenszerűséget tesz lehetővé, miközben elkerüli a nagy üres fájlok hosszú előkészítési idejét.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Folyamatos &lt;/span&gt;módban az átvitel 1 MB-os fájldarabokat kér növekvő sorrendben, ami megkönnyíti az előnézetet letöltés közben. A &lt;span style=&quot; font-weight:600;&quot;&gt;Véletlenszerű&lt;/span&gt; mód teljesen véletlenszerű, és a rajszerű működést segíti (bár Windows rendszereken nem ajánlott). A &lt;span style=&quot; font-weight:600;&quot;&gt;Fokozatos&lt;/span&gt; jó kompromisszum: a következő darabot véletlenszerűen választja a részleges fájl végétől számított 50 MB-on belül. Ez némi véletlenszerűséget tesz lehetővé, miközben elkerüli a nagy üres fájlok hosszú előkészítési idejét.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26330,7 +26353,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+38"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;How RS manage direct download setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hogyan kezelje az RS a közvetlen letöltés beállítását.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Hogyan kezelje az RS a közvetlen letöltés beállítását.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26350,7 +26373,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation>Megbízás a baráti csomópontokban a tiltott fájlok tekintetében</translation>
+        <translation type="unfinished">Megbízás a baráti csomópontokban a tiltott fájlok tekintetében</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -26360,22 +26383,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+62"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Retroshare will suspend all transfers and config file saving if the disk space goes below this limit. That prevents loss of information on some systems. A popup window will warn you when that happens.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare felfüggeszt minden átvitelt és a konfigurációs fájlok mentését, ha a szabad lemezterület e korlát alá csökken. Ez egyes rendszereken megakadályozza az adatvesztést. Ilyenkor egy felugró ablak figyelmeztet.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;A Retroshare felfüggeszt minden átvitelt és a konfigurációs fájlok mentését, ha a szabad lemezterület e korlát alá csökken. Ez egyes rendszereken megakadályozza az adatvesztést. Ilyenkor egy felugró ablak figyelmeztet.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This value controls how many tunnel request your peer can forward per second. &lt;/p&gt;&lt;p&gt;If you have a large internet bandwidth, you may raise this up to 30-40, to allow statistically longer tunnels to pass. Be very careful though, since this generates  many small packets that can significantly slow down your own file transfer. &lt;/p&gt;&lt;p&gt;The default value is 20. If you&apos;re not sure, keep it that way.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az érték szabályozza, hány alagútkérést továbbíthat a partnered másodpercenként. &lt;/p&gt;&lt;p&gt;Ha nagy internetes sávszélességgel rendelkezel, felemelheted 30-40-re, hogy statisztikailag hosszabb alagutak is átjussanak. Légy azonban nagyon óvatos, mert ez sok kis csomagot generál, ami jelentősen lelassíthatja a saját fájlátvitelt. &lt;/p&gt;&lt;p&gt;Az alapérték 20. Ha nem vagy biztos benne, hagyd így.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ez az érték szabályozza, hány alagútkérést továbbíthat a partnered másodpercenként. &lt;/p&gt;&lt;p&gt;Ha nagy internetes sávszélességgel rendelkezel, felemelheted 30-40-re, hogy statisztikailag hosszabb alagutak is átjussanak. Légy azonban nagyon óvatos, mert ez sok kis csomagot generál, ami jelentősen lelassíthatja a saját fájlátvitelt. &lt;/p&gt;&lt;p&gt;Az alapérték 20. Ha nem vagy biztos benne, hagyd így.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.cpp" line="+232"/>
         <source>Warning</source>
-        <translation>Figyelem</translation>
+        <translation type="unfinished">Figyelem</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, randomly writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway (otherwise use &quot;progressive&quot;)?</source>
-        <translation>Windows rendszereken a nagy üres fájlok közepébe történő véletlenszerű írás néhány másodpercre lefagyaszthatja a programot. Mégis használni szeretnéd ezt a beállítást (egyébként használd a &quot;fokozatos&quot; módot)?</translation>
+        <translation type="unfinished">Windows rendszereken a nagy üres fájlok közepébe történő véletlenszerű írás néhány másodpercre lefagyaszthatja a programot. Mégis használni szeretnéd ezt a beállítást (egyébként használd a &quot;fokozatos&quot; módot)?</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -26385,7 +26408,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. Have you got the right to write on it?</source>
-        <translation>Érvénytelen bemenet. Van jogod írni bele?</translation>
+        <translation type="unfinished">Érvénytelen bemenet. Van jogod írni bele?</translation>
     </message>
     <message>
         <location line="+21"/>
@@ -26395,7 +26418,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Invalid Input. It can&apos;t be an already shared directory.</source>
-        <translation>Érvénytelen bemenet. Nem lehet már megosztott mappa.</translation>
+        <translation type="unfinished">Érvénytelen bemenet. Nem lehet már megosztott mappa.</translation>
     </message>
     <message>
         <location filename="../gui/settings/TransferPage.h" line="+42"/>
@@ -26413,22 +26436,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>You have %1 completed transfers</source>
-        <translation>%1 befejezett átviteled van</translation>
+        <translation type="unfinished">%1 befejezett átviteled van</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>You have %1 completed transfer</source>
-        <translation>%1 befejezett átviteled van</translation>
+        <translation type="unfinished">%1 befejezett átviteled van</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>%1 completed transfers</source>
-        <translation>%1 befejezett átvitel</translation>
+        <translation type="unfinished">%1 befejezett átvitel</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>%1 completed transfer</source>
-        <translation>%1 befejezett átvitel</translation>
+        <translation type="unfinished">%1 befejezett átvitel</translation>
     </message>
 </context>
 <context>
@@ -26655,7 +26678,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+87"/>
         <source>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    File Transfer&lt;/h1&gt;&lt;p&gt;Retroshare brings two ways of transferring files: direct    transfers from your friends, and distant anonymous tunnelled    transfers. In addition, file transfer is multi-source and    allows swarming (you can be a source while downloading)&lt;/p&gt;&lt;p&gt;You can share files using the    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   icon from the left side bar. These files will be listed in    the My Files tab. You can decide for each friend group whether   they can or not see these files in their Friends Files tab&lt;/p&gt;&lt;p&gt;The search tab reports files from your friends&apos; file lists,   and distant files that can be reached anonymously using the    multi-hop tunnelling system.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Fájlátvitel&lt;/h1&gt;&lt;p&gt;A Retroshare kétféle fájlátvitelt kínál: közvetlen    átvitelt a barátaidtól, valamint távoli, névtelen, alagutakon    keresztüli átvitelt. Emellett a fájlátvitel több forrásból történik, és    lehetővé teszi a rajszerű működést (letöltés közben forrás is lehetsz)&lt;/p&gt;&lt;p&gt;Fájlokat a bal oldali sáv    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   ikonjával oszthatsz meg. Ezek a fájlok    a Fájljaim lapon jelennek meg. Minden baráti csoportnál eldöntheted,   láthatják-e ezeket a fájlokat a Barátok fájljai lapjukon&lt;/p&gt;&lt;p&gt;A keresés lap a barátaid fájllistáiból származó fájlokat mutatja,   valamint a többugrásos alagútrendszerrel névtelenül elérhető    távoli fájlokat.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;    Fájlátvitel&lt;/h1&gt;&lt;p&gt;A Retroshare kétféle fájlátvitelt kínál: közvetlen    átvitelt a barátaidtól, valamint távoli, névtelen, alagutakon    keresztüli átvitelt. Emellett a fájlátvitel több forrásból történik, és    lehetővé teszi a rajszerű működést (letöltés közben forrás is lehetsz)&lt;/p&gt;&lt;p&gt;Fájlokat a bal oldali sáv    &lt;img src=&quot;:/images/directoryadd_24x24_shadow.png&quot; width=%2 /&gt;   ikonjával oszthatsz meg. Ezek a fájlok    a Fájljaim lapon jelennek meg. Minden baráti csoportnál eldöntheted,   láthatják-e ezeket a fájlokat a Barátok fájljai lapjukon&lt;/p&gt;&lt;p&gt;A keresés lap a barátaid fájllistáiból származó fájlokat mutatja,   valamint a többugrásos alagútrendszerrel névtelenül elérhető    távoli fájlokat.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+168"/>
@@ -26685,7 +26708,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+301"/>
         <source>Anonymous end-to-end encrypted tunnel 0x</source>
-        <translation>Névtelen, végponttól végpontig titkosított alagút 0x</translation>
+        <translation type="unfinished">Névtelen, végponttól végpontig titkosított alagút 0x</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -26739,12 +26762,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+28"/>
         <source>Warning</source>
-        <translation>Figyelem</translation>
+        <translation type="unfinished">Figyelem</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>On Windows systems, writing in the middle of large empty files may hang the software for several seconds. Do you want to use this option anyway?</source>
-        <translation>Windows rendszereken a nagy üres fájlok közepébe történő írás néhány másodpercre lefagyaszthatja a programot. Mégis használni szeretnéd ezt a beállítást?</translation>
+        <translation type="unfinished">Windows rendszereken a nagy üres fájlok közepébe történő írás néhány másodpercre lefagyaszthatja a programot. Mégis használni szeretnéd ezt a beállítást?</translation>
     </message>
     <message>
         <location line="+103"/>
@@ -26764,7 +26787,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+237"/>
         <source>Error openning collection file</source>
-        <translation>Hiba a gyűjteményfájl megnyitásakor</translation>
+        <translation type="unfinished">Hiba a gyűjteményfájl megnyitásakor</translation>
     </message>
     <message>
         <location line="-1574"/>
@@ -26870,28 +26893,28 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source>Peer</source>
-        <translation>Partner</translation>
+        <translation type="unfinished">Partner</translation>
     </message>
     <message>
         <location line="+1"/>
         <location line="+3"/>
         <source>Show Peer Column</source>
-        <translation>Partner oszlop megjelenítése</translation>
+        <translation type="unfinished">Partner oszlop megjelenítése</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Show Transferred Column</source>
-        <translation>Átvitt oszlop megjelenítése</translation>
+        <translation type="unfinished">Átvitt oszlop megjelenítése</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Progress</source>
-        <translation>Haladás</translation>
+        <translation type="unfinished">Haladás</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Show Progress Column</source>
-        <translation>Haladás oszlop megjelenítése</translation>
+        <translation type="unfinished">Haladás oszlop megjelenítése</translation>
     </message>
     <message>
         <location line="+378"/>
@@ -26917,7 +26940,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1119"/>
         <source>Could not delete preview file</source>
-        <translation>Nem sikerült törölni az előnézeti fájlt</translation>
+        <translation type="unfinished">Nem sikerült törölni az előnézeti fájlt</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -26952,7 +26975,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+249"/>
         <source>Anonymous tunnel 0x</source>
-        <translation>Névtelen alagút 0x</translation>
+        <translation type="unfinished">Névtelen alagút 0x</translation>
     </message>
     <message>
         <location filename="../gui/FileTransfer/TransfersDialog.h" line="+68"/>
@@ -26983,12 +27006,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-1635"/>
         <source>Show Empty</source>
-        <translation>Üresek megjelenítése</translation>
+        <translation type="unfinished">Üresek megjelenítése</translation>
     </message>
     <message>
         <location line="+1523"/>
         <source>Temporary shared files</source>
-        <translation>Ideiglenesen megosztott fájlok</translation>
+        <translation type="unfinished">Ideiglenesen megosztott fájlok</translation>
     </message>
     <message>
         <location line="+17"/>
@@ -27011,7 +27034,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+180"/>
         <source>Friends Directories [updating...]</source>
-        <translation>Barátok mappái [frissítés...]</translation>
+        <translation type="unfinished">Barátok mappái [frissítés...]</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27021,7 +27044,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>My Directories [updating...]</source>
-        <translation>Mappáim [frissítés...]</translation>
+        <translation type="unfinished">Mappáim [frissítés...]</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27061,7 +27084,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Uploaded</source>
-        <translation>Feltöltve</translation>
+        <translation type="unfinished">Feltöltve</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -27084,84 +27107,84 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/TrustView.ui" line="+33"/>
         <source>Zoom :</source>
-        <translation>Nagyítás :</translation>
+        <translation type="unfinished">Nagyítás :</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>Update</source>
-        <translation>Frissítés</translation>
+        <translation type="unfinished">Frissítés</translation>
     </message>
     <message>
         <location line="+7"/>
         <location filename="../gui/TrustView.cpp" line="+243"/>
         <source>Showing: whole network</source>
-        <translation>Megjelenítve: teljes hálózat</translation>
+        <translation type="unfinished">Megjelenítve: teljes hálózat</translation>
     </message>
     <message>
         <location filename="../gui/TrustView.cpp" line="-212"/>
         <source>This table normally auto-updates every 10 seconds.</source>
-        <translation>Ez a táblázat általában 10 másodpercenként automatikusan frissül.</translation>
+        <translation type="unfinished">Ez a táblázat általában 10 másodpercenként automatikusan frissül.</translation>
     </message>
     <message>
         <location line="+138"/>
         <source>Self</source>
-        <translation>Saját</translation>
+        <translation type="unfinished">Saját</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Trust</source>
-        <translation>Bizalom</translation>
+        <translation type="unfinished">Bizalom</translation>
     </message>
     <message>
         <location line="+31"/>
         <source>is authenticated (one way) by</source>
-        <translation>egyirányúan hitelesítette:</translation>
+        <translation type="unfinished">egyirányúan hitelesítette:</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Half</source>
-        <translation>Részleges</translation>
+        <translation type="unfinished">Részleges</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>authenticated himself</source>
-        <translation>hitelesítette önmagát</translation>
+        <translation type="unfinished">hitelesítette önmagát</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>and</source>
-        <translation>és</translation>
+        <translation type="unfinished">és</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated each other</source>
-        <translation>kölcsönösen hitelesítették egymást</translation>
+        <translation type="unfinished">kölcsönösen hitelesítették egymást</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Full</source>
-        <translation>Teljes</translation>
+        <translation type="unfinished">Teljes</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>is authenticated by</source>
-        <translation>hitelesítette:</translation>
+        <translation type="unfinished">hitelesítette:</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+3"/>
         <source>peers, including him(her)self.</source>
-        <translation>partner, önmagát is beleértve.</translation>
+        <translation type="unfinished">partner, önmagát is beleértve.</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>authenticated</source>
-        <translation>hitelesítve</translation>
+        <translation type="unfinished">hitelesítve</translation>
     </message>
     <message>
         <location line="+36"/>
         <source>Showing: peers connected to</source>
-        <translation>Megjelenítve: kapcsolódó partnerek ehhez:</translation>
+        <translation type="unfinished">Megjelenítve: kapcsolódó partnerek ehhez:</translation>
     </message>
 </context>
 <context>
@@ -27170,42 +27193,42 @@ p, li { white-space: pre-wrap; }
         <location filename="../gui/statistics/TunnelStatisticsDialog.cpp" line="+119"/>
         <location line="+19"/>
         <source>Unknown Peer</source>
-        <translation>Ismeretlen partner</translation>
+        <translation type="unfinished">Ismeretlen partner</translation>
     </message>
     <message>
         <location filename="../gui/statistics/TunnelStatisticsDialog.ui" line="+14"/>
         <source>Tunnel Statistics</source>
-        <translation>Alagútstatisztikák</translation>
+        <translation type="unfinished">Alagútstatisztikák</translation>
     </message>
     <message>
         <location line="+13"/>
         <source>Tunnel ID</source>
-        <translation>Alagútazonosító</translation>
+        <translation type="unfinished">Alagútazonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>From</source>
-        <translation>Feladó</translation>
+        <translation type="unfinished">Feladó</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>To</source>
-        <translation>Címzett</translation>
+        <translation type="unfinished">Címzett</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Status</source>
-        <translation>Állapot</translation>
+        <translation type="unfinished">Állapot</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total sent</source>
-        <translation>Összes elküldött</translation>
+        <translation type="unfinished">Összes elküldött</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Total received</source>
-        <translation>Összes fogadott</translation>
+        <translation type="unfinished">Összes fogadott</translation>
     </message>
 </context>
 <context>
@@ -27236,7 +27259,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-50"/>
         <source>last 50 received TRs out of %1</source>
-        <translation>az utolsó 50 fogadott TR ennyiből: %1</translation>
+        <translation type="unfinished">az utolsó 50 fogadott TR ennyiből: %1</translation>
     </message>
 </context>
 <context>
@@ -27249,53 +27272,53 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Requests</source>
-        <translation>Kérések</translation>
+        <translation type="unfinished">Kérések</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Request ID</source>
-        <translation>Kérésazonosító</translation>
+        <translation type="unfinished">Kérésazonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <location line="+56"/>
         <source>From</source>
-        <translation>Feladó</translation>
+        <translation type="unfinished">Feladó</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Time</source>
-        <translation>Idő</translation>
+        <translation type="unfinished">Idő</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>String</source>
-        <translation>Karakterlánc</translation>
+        <translation type="unfinished">Karakterlánc</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>Tunnels</source>
-        <translation>Alagutak</translation>
+        <translation type="unfinished">Alagutak</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Hashes \ Tunnel ID</source>
-        <translation>Hash-ek \ alagútazonosító</translation>
+        <translation type="unfinished">Hash-ek \ alagútazonosító</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Speed</source>
-        <translation>Sebesség</translation>
+        <translation type="unfinished">Sebesség</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last Transfer</source>
-        <translation>Utolsó átvitel</translation>
+        <translation type="unfinished">Utolsó átvitel</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>To</source>
-        <translation>Címzett</translation>
+        <translation type="unfinished">Címzett</translation>
     </message>
 </context>
 <context>
@@ -27323,17 +27346,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+48"/>
         <source>File transfer tunnels</source>
-        <translation>Fájlátviteli alagutak</translation>
+        <translation type="unfinished">Fájlátviteli alagutak</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Authenticated tunnels</source>
-        <translation>Hitelesített alagutak</translation>
+        <translation type="unfinished">Hitelesített alagutak</translation>
     </message>
     <message>
         <location line="-1"/>
         <source>GXS sync tunnels</source>
-        <translation>GXS szinkronizálási alagutak</translation>
+        <translation type="unfinished">GXS szinkronizálási alagutak</translation>
     </message>
     <message>
         <location line="+77"/>
@@ -27520,47 +27543,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Enable Retroshare WEB Interface</source>
-        <translation>Retroshare WEBES felület engedélyezése</translation>
+        <translation type="unfinished">Retroshare WEBES felület engedélyezése</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Status:</source>
-        <translation>Állapot:</translation>
+        <translation type="unfinished">Állapot:</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Web parameters</source>
-        <translation>Webes paraméterek</translation>
+        <translation type="unfinished">Webes paraméterek</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation>Jelszó:</translation>
+        <translation type="unfinished">Jelszó:</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Web interface directory:</source>
-        <translation>Webes felület mappája:</translation>
+        <translation type="unfinished">Webes felület mappája:</translation>
     </message>
     <message>
         <location line="+23"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Select directory for webinterface files (advanced)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válaszd ki a webes felület fájljainak mappáját (haladó)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Válaszd ki a webes felület fájljainak mappáját (haladó)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Apply settings</source>
-        <translation>Beállítások alkalmazása</translation>
+        <translation type="unfinished">Beállítások alkalmazása</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Start web browser</source>
-        <translation>Webböngésző indítása</translation>
+        <translation type="unfinished">Webböngésző indítása</translation>
     </message>
     <message>
         <location line="+9"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Note: these settings do not affect retroshare-service, which has a command line switch to activate the web interface and select the listening port.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Megjegyzés: ezek a beállítások nem érintik a retroshare-service programot, amelynek parancssori kapcsolója van a webes felület bekapcsolásához és a figyelő port kiválasztásához.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Megjegyzés: ezek a beállítások nem érintik a retroshare-service programot, amelynek parancssori kapcsolója van a webes felület bekapcsolásához és a figyelő port kiválasztásához.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="-28"/>
@@ -27570,22 +27593,22 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/settings/WebuiPage.cpp" line="+76"/>
         <source>Please select the directory were to find retroshare webinterface files</source>
-        <translation>Válaszd ki a mappát, ahol a retroshare webes felület fájljai találhatók</translation>
+        <translation type="unfinished">Válaszd ki a mappát, ahol a retroshare webes felület fájljai találhatók</translation>
     </message>
     <message>
         <location line="+45"/>
         <source>Missing passphrase</source>
-        <translation>Hiányzik a jelmondat</translation>
+        <translation type="unfinished">Hiányzik a jelmondat</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation>Állíts be egy jelmondatot a WEBES felülethez való hozzáférés védelmére.</translation>
+        <translation type="unfinished">Állíts be egy jelmondatot a WEBES felülethez való hozzáférés védelmére.</translation>
     </message>
     <message>
         <location line="+43"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webinterface&lt;/h1&gt;       &lt;p&gt;The webinterface allows you to control Retroshare from the browser. Multiple devices can share control over one Retroshare instance. So you could start a conversation on a tablet computer and later use a desktop computer to continue it.&lt;/p&gt;     &lt;p&gt;Warning: don&apos;t expose the webinterface to the internet, because there is no access control and no encryption. If you want to use the webinterface over the internet, use a SSH tunnel or a proxy to secure the connection.&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webes felület&lt;/h1&gt;       &lt;p&gt;A webes felülettel böngészőből vezérelheted a Retroshare-t. Több eszköz is vezérelheti ugyanazt a Retroshare példányt. Így elkezdhetsz egy beszélgetést táblagépen, és később asztali számítógépen folytathatod.&lt;/p&gt;     &lt;p&gt;Figyelem: ne tedd elérhetővé a webes felületet az interneten, mert nincs hozzáférés-szabályozás és titkosítás. Ha az interneten keresztül szeretnéd használni a webes felületet, a kapcsolat védelmére használj SSH alagutat vagy proxyt.&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Webes felület&lt;/h1&gt;       &lt;p&gt;A webes felülettel böngészőből vezérelheted a Retroshare-t. Több eszköz is vezérelheti ugyanazt a Retroshare példányt. Így elkezdhetsz egy beszélgetést táblagépen, és később asztali számítógépen folytathatod.&lt;/p&gt;     &lt;p&gt;Figyelem: ne tedd elérhetővé a webes felületet az interneten, mert nincs hozzáférés-szabályozás és titkosítás. Ha az interneten keresztül szeretnéd használni a webes felületet, a kapcsolat védelmére használj SSH alagutat vagy proxyt.&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -27779,12 +27802,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+84"/>
         <source>Page</source>
-        <translation>Oldal</translation>
+        <translation type="unfinished">Oldal</translation>
     </message>
     <message>
         <location line="+22"/>
         <source>Comments</source>
-        <translation>Hozzászólások</translation>
+        <translation type="unfinished">Hozzászólások</translation>
     </message>
     <message>
         <location line="-38"/>
@@ -27814,27 +27837,27 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Create Group</source>
-        <translation>Csoport létrehozása</translation>
+        <translation type="unfinished">Csoport létrehozása</translation>
     </message>
     <message>
         <location line="+238"/>
         <source>Mark as read</source>
-        <translation>Megjelölés olvasottként</translation>
+        <translation type="unfinished">Megjelölés olvasottként</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Mark as unread</source>
-        <translation>Megjelölés olvasatlanként</translation>
+        <translation type="unfinished">Megjelölés olvasatlanként</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Show Page Id</source>
-        <translation>Oldalazonosító megjelenítése</translation>
+        <translation type="unfinished">Oldalazonosító megjelenítése</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Show Orig Id</source>
-        <translation>Eredeti azonosító megjelenítése</translation>
+        <translation type="unfinished">Eredeti azonosító megjelenítése</translation>
     </message>
     <message>
         <location line="+431"/>
@@ -27859,7 +27882,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiDialog.h" line="+50"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -27882,7 +27905,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+10"/>
         <source>Merge for Republish</source>
-        <translation>Egyesítés újraközzétételhez</translation>
+        <translation type="unfinished">Egyesítés újraközzétételhez</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -27932,7 +27955,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+37"/>
         <source>History</source>
-        <translation>Előzmények</translation>
+        <translation type="unfinished">Előzmények</translation>
     </message>
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="+437"/>
@@ -27970,24 +27993,24 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/WikiPoos/WikiEditDialog.cpp" line="-978"/>
         <source>Merge Error</source>
-        <translation>Egyesítési hiba</translation>
+        <translation type="unfinished">Egyesítési hiba</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Please select at least one edit to merge.</source>
-        <translation>Válassz ki legalább egy szerkesztést az egyesítéshez.</translation>
+        <translation type="unfinished">Válassz ki legalább egy szerkesztést az egyesítéshez.</translation>
     </message>
     <message>
         <location line="+13"/>
         <location line="+923"/>
         <source>Merge Failed</source>
-        <translation>Az egyesítés sikertelen</translation>
+        <translation type="unfinished">Az egyesítés sikertelen</translation>
     </message>
     <message>
         <location line="-922"/>
         <location line="+923"/>
         <source>Could not fetch content from selected edits.</source>
-        <translation>A kiválasztott szerkesztések tartalma nem kérhető le.</translation>
+        <translation type="unfinished">A kiválasztott szerkesztések tartalma nem kérhető le.</translation>
     </message>
     <message>
         <location line="-642"/>
@@ -28019,47 +28042,47 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>Error loading wiki group</source>
-        <translation>Hiba a wikicsoport betöltésekor</translation>
+        <translation type="unfinished">Hiba a wikicsoport betöltésekor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki group data could not be loaded.
 Please try again later.</source>
-        <translation>A wikicsoport adatai nem tölthetők be.
+        <translation type="unfinished">A wikicsoport adatai nem tölthetők be.
 Próbáld újra később.</translation>
     </message>
     <message>
         <location line="+44"/>
         <source>Error loading wiki page</source>
-        <translation>Hiba a wikioldal betöltésekor</translation>
+        <translation type="unfinished">Hiba a wikioldal betöltésekor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki page data could not be loaded.
 Please try again later.</source>
-        <translation>A wikioldal adatai nem tölthetők be.
+        <translation type="unfinished">A wikioldal adatai nem tölthetők be.
 Próbáld újra később.</translation>
     </message>
     <message>
         <location line="+55"/>
         <source>History loading failed</source>
-        <translation>Az előzmények betöltése sikertelen</translation>
+        <translation type="unfinished">Az előzmények betöltése sikertelen</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unable to load the wiki page history. Please check your connection and try again.</source>
-        <translation>A wikioldal előzményei nem tölthetők be. Ellenőrizd a kapcsolatot, és próbáld újra.</translation>
+        <translation type="unfinished">A wikioldal előzményei nem tölthetők be. Ellenőrizd a kapcsolatot, és próbáld újra.</translation>
     </message>
     <message>
         <location line="+87"/>
         <source>Error loading wiki history</source>
-        <translation>Hiba a wiki előzményeinek betöltésekor</translation>
+        <translation type="unfinished">Hiba a wiki előzményeinek betöltésekor</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>The wiki edit history could not be loaded.
 Please try again later.</source>
-        <translation>A wiki szerkesztési előzményei nem tölthetők be.
+        <translation type="unfinished">A wiki szerkesztési előzményei nem tölthetők be.
 Próbáld újra később.</translation>
     </message>
     <message>
@@ -28067,37 +28090,37 @@ Próbáld újra később.</translation>
         <source>&lt;!-- MERGED CONTENT FROM MULTIPLE EDITS --&gt;
 
 </source>
-        <translation>&lt;!-- TÖBB SZERKESZTÉSBŐL EGYESÍTETT TARTALOM --&gt;
+        <translation type="unfinished">&lt;!-- TÖBB SZERKESZTÉSBŐL EGYESÍTETT TARTALOM --&gt;
 
 </translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Unknown date</source>
-        <translation>Ismeretlen dátum</translation>
+        <translation type="unfinished">Ismeretlen dátum</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>&lt;!-- Edit by %1 on %2 --&gt;
 </source>
-        <translation>&lt;!-- Szerkesztette: %1, %2 --&gt;
+        <translation type="unfinished">&lt;!-- Szerkesztette: %1, %2 --&gt;
 </translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Merge Complete</source>
-        <translation>Egyesítés kész</translation>
+        <translation type="unfinished">Egyesítés kész</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Content from %1 edit(s) has been merged. Review and submit.</source>
-        <translation>%1 szerkesztés tartalma egyesítve. Ellenőrizd és küldd el.</translation>
+        <translation type="unfinished">%1 szerkesztés tartalma egyesítve. Ellenőrizd és küldd el.</translation>
     </message>
     <message>
         <location line="+22"/>
         <location line="+14"/>
         <source>Unknown author</source>
-        <translation>Ismeretlen szerző</translation>
+        <translation type="unfinished">Ismeretlen szerző</translation>
     </message>
 </context>
 <context>
@@ -28130,27 +28153,27 @@ Próbáld újra később.</translation>
     <message>
         <location line="+9"/>
         <source>Moderators</source>
-        <translation>Moderátorok</translation>
+        <translation type="unfinished">Moderátorok</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>List of users who can moderate this wiki</source>
-        <translation>A wikit moderálni képes felhasználók listája</translation>
+        <translation type="unfinished">A wikit moderálni képes felhasználók listája</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Moderator</source>
-        <translation>Moderátor</translation>
+        <translation type="unfinished">Moderátor</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>Id</source>
-        <translation>Azonosító</translation>
+        <translation type="unfinished">Azonosító</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Add Moderator</source>
-        <translation>Moderátor hozzáadása</translation>
+        <translation type="unfinished">Moderátor hozzáadása</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -28158,109 +28181,109 @@ Próbáld újra később.</translation>
         <location line="+8"/>
         <location line="+6"/>
         <source>Remove Moderator</source>
-        <translation>Moderátor eltávolítása</translation>
+        <translation type="unfinished">Moderátor eltávolítása</translation>
     </message>
     <message>
         <location line="-259"/>
         <source>[Unknown]</source>
-        <translation>[Ismeretlen]</translation>
+        <translation type="unfinished">[Ismeretlen]</translation>
     </message>
     <message>
         <location line="+17"/>
         <source>[None]</source>
-        <translation>[Nincs]</translation>
+        <translation type="unfinished">[Nincs]</translation>
     </message>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation> (Inaktív)</translation>
+        <translation type="unfinished"> (Inaktív)</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Moderators can be managed after the group is created.</source>
-        <translation>A moderátorok a csoport létrehozása után kezelhetők.</translation>
+        <translation type="unfinished">A moderátorok a csoport létrehozása után kezelhetők.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Only group administrators can manage moderators</source>
-        <translation>Csak a csoport adminisztrátorai kezelhetik a moderátorokat</translation>
+        <translation type="unfinished">Csak a csoport adminisztrátorai kezelhetik a moderátorokat</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Moderator management is not available</source>
-        <translation>A moderátorok kezelése nem érhető el</translation>
+        <translation type="unfinished">A moderátorok kezelése nem érhető el</translation>
     </message>
     <message>
         <location line="+16"/>
         <source>Select Moderators</source>
-        <translation>Moderátorok kiválasztása</translation>
+        <translation type="unfinished">Moderátorok kiválasztása</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Show:</source>
-        <translation>Megjelenítés:</translation>
+        <translation type="unfinished">Megjelenítés:</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>All People</source>
-        <translation>Mindenki</translation>
+        <translation type="unfinished">Mindenki</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>My Contacts</source>
-        <translation>Kapcsolataim</translation>
+        <translation type="unfinished">Kapcsolataim</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Moderators:</source>
-        <translation>Moderátorok:</translation>
+        <translation type="unfinished">Moderátorok:</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>Add Moderators</source>
-        <translation>Moderátorok hozzáadása</translation>
+        <translation type="unfinished">Moderátorok hozzáadása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>No new moderators selected.</source>
-        <translation>Nincs kiválasztva új moderátor.</translation>
+        <translation type="unfinished">Nincs kiválasztva új moderátor.</translation>
     </message>
     <message>
         <location line="+31"/>
         <location line="+58"/>
         <source>Error</source>
-        <translation>Hiba</translation>
+        <translation type="unfinished">Hiba</translation>
     </message>
     <message>
         <location line="-57"/>
         <source>Failed to submit moderator add requests.</source>
-        <translation>A moderátor-hozzáadási kérelmek elküldése sikertelen.</translation>
+        <translation type="unfinished">A moderátor-hozzáadási kérelmek elküldése sikertelen.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Warning</source>
-        <translation>Figyelmeztetés</translation>
+        <translation type="unfinished">Figyelmeztetés</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Some moderator requests could not be submitted.</source>
-        <translation>Néhány moderátorkérelmet nem sikerült elküldeni.</translation>
+        <translation type="unfinished">Néhány moderátorkérelmet nem sikerült elküldeni.</translation>
     </message>
     <message>
         <location line="+18"/>
         <location line="+8"/>
         <source>Please select a moderator to remove.</source>
-        <translation>Válassz ki egy eltávolítandó moderátort.</translation>
+        <translation type="unfinished">Válassz ki egy eltávolítandó moderátort.</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Are you sure you want to remove this moderator?</source>
-        <translation>Biztosan eltávolítod ezt a moderátort?</translation>
+        <translation type="unfinished">Biztosan eltávolítod ezt a moderátort?</translation>
     </message>
     <message>
         <location line="+21"/>
         <source>Failed to submit moderator remove request.</source>
-        <translation>A moderátor-eltávolítási kérelem elküldése sikertelen.</translation>
+        <translation type="unfinished">A moderátor-eltávolítási kérelem elküldése sikertelen.</translation>
     </message>
     <message>
         <location line="-476"/>
@@ -28278,7 +28301,7 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/WikiPoos/WikiUserNotify.cpp" line="+39"/>
         <source>Wiki</source>
-        <translation>Wiki</translation>
+        <translation type="unfinished">Wiki</translation>
     </message>
 </context>
 <context>
@@ -28286,22 +28309,22 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.ui" line="+65"/>
         <source>Create Account</source>
-        <translation>Fiók létrehozása</translation>
+        <translation type="unfinished">Fiók létrehozása</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Post Pulse</source>
-        <translation>Pulse közzététele</translation>
+        <translation type="unfinished">Pulse közzététele</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>Home</source>
-        <translation>Kezdőlap</translation>
+        <translation type="unfinished">Kezdőlap</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation>Beállítások</translation>
+        <translation type="unfinished">Beállítások</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -28311,62 +28334,62 @@ Próbáld újra később.</translation>
     <message>
         <location line="+15"/>
         <source>Others</source>
-        <translation>Mások</translation>
+        <translation type="unfinished">Mások</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Search...</source>
-        <translation>Keresés...</translation>
+        <translation type="unfinished">Keresés...</translation>
     </message>
     <message>
         <location line="+18"/>
         <source>Who to Follow</source>
-        <translation>Kiket érdemes követni</translation>
+        <translation type="unfinished">Kiket érdemes követni</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>HomePage</source>
-        <translation>Kezdőlap</translation>
+        <translation type="unfinished">Kezdőlap</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>&lt;</source>
-        <translation>&lt;</translation>
+        <translation type="unfinished">&lt;</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>&gt;</source>
-        <translation>&gt;</translation>
+        <translation type="unfinished">&gt;</translation>
     </message>
     <message>
         <location line="+32"/>
         <source>Most Recent</source>
-        <translation>Legutóbbiak</translation>
+        <translation type="unfinished">Legutóbbiak</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation>Bejegyzések megjelenítése: </translation>
+        <translation type="unfinished">Bejegyzések megjelenítése: </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation> Mindig</translation>
+        <translation type="unfinished"> Mindig</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 24 hours</source>
-        <translation>Utolsó 24 óra</translation>
+        <translation type="unfinished">Utolsó 24 óra</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 7 days</source>
-        <translation>Utolsó 7 nap</translation>
+        <translation type="unfinished">Utolsó 7 nap</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Last 30 days</source>
-        <translation>Utolsó 30 nap</translation>
+        <translation type="unfinished">Utolsó 30 nap</translation>
     </message>
     <message>
         <location line="-227"/>
@@ -28381,59 +28404,59 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireDialog.cpp" line="+98"/>
         <source>Sort by Ascending</source>
-        <translation>Rendezés növekvő sorrendben</translation>
+        <translation type="unfinished">Rendezés növekvő sorrendben</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sort by Name</source>
-        <translation>Név szerint rendezés</translation>
+        <translation type="unfinished">Név szerint rendezés</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Sort by Activity</source>
-        <translation>Aktivitás szerint rendezés</translation>
+        <translation type="unfinished">Aktivitás szerint rendezés</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Hide inactive (&gt;30d)</source>
-        <translation>Inaktívak elrejtése (&gt;30 nap)</translation>
+        <translation type="unfinished">Inaktívak elrejtése (&gt;30 nap)</translation>
     </message>
     <message>
         <location line="+312"/>
         <location line="+94"/>
         <source>RetroShare</source>
-        <translation>RetroShare</translation>
+        <translation type="unfinished">RetroShare</translation>
     </message>
     <message>
         <location line="-94"/>
         <location line="+94"/>
         <source>Please create or choose Wire Groupd first</source>
-        <translation>Először hozz létre vagy válassz ki egy Wire csoportot</translation>
+        <translation type="unfinished">Először hozz létre vagy válassz ki egy Wire csoportot</translation>
     </message>
     <message>
         <location line="+908"/>
         <source>All (%1)</source>
-        <translation>Összes (%1)</translation>
+        <translation type="unfinished">Összes (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Yourself (%1)</source>
-        <translation>Saját (%1)</translation>
+        <translation type="unfinished">Saját (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Following (%1)</source>
-        <translation>Követett (%1)</translation>
+        <translation type="unfinished">Követett (%1)</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Others (%1)</source>
-        <translation>Mások (%1)</translation>
+        <translation type="unfinished">Mások (%1)</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireDialog.h" line="+84"/>
         <source>The Wire</source>
-        <translation>The Wire</translation>
+        <translation type="unfinished">The Wire</translation>
     </message>
 </context>
 <context>
@@ -28441,37 +28464,37 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupDialog.cpp" line="+78"/>
         <source>Create New Wire</source>
-        <translation>Új Wire létrehozása</translation>
+        <translation type="unfinished">Új Wire létrehozása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Create</source>
-        <translation>Létrehozás</translation>
+        <translation type="unfinished">Létrehozás</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire</source>
-        <translation>Wire</translation>
+        <translation type="unfinished">Wire</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Edit Wire</source>
-        <translation>Wire szerkesztése</translation>
+        <translation type="unfinished">Wire szerkesztése</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Update Wire</source>
-        <translation>Wire frissítése</translation>
+        <translation type="unfinished">Wire frissítése</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Add Wire Admins</source>
-        <translation>Wire adminisztrátorainak hozzáadása</translation>
+        <translation type="unfinished">Wire adminisztrátorainak hozzáadása</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Select Wire Admins</source>
-        <translation>Wire adminisztrátorainak kiválasztása</translation>
+        <translation type="unfinished">Wire adminisztrátorainak kiválasztása</translation>
     </message>
 </context>
 <context>
@@ -28479,44 +28502,44 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.ui" line="+20"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+36"/>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="+71"/>
         <location line="+7"/>
         <source>MastHead background Image</source>
-        <translation>Fejléc háttérképe</translation>
+        <translation type="unfinished">Fejléc háttérképe</translation>
     </message>
     <message>
         <location line="+46"/>
         <source>Select Image</source>
-        <translation>Kép kiválasztása</translation>
+        <translation type="unfinished">Kép kiválasztása</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>Tagline:</source>
-        <translation>Mottó:</translation>
+        <translation type="unfinished">Mottó:</translation>
     </message>
     <message>
         <location line="-51"/>
         <source>Remove</source>
-        <translation>Eltávolítás</translation>
+        <translation type="unfinished">Eltávolítás</translation>
     </message>
     <message>
         <location line="+58"/>
         <source>Location:</source>
-        <translation>Hely:</translation>
+        <translation type="unfinished">Hely:</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupExtra.cpp" line="-34"/>
         <source>Load Masthead</source>
-        <translation>Fejléc betöltése</translation>
+        <translation type="unfinished">Fejléc betöltése</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Use the mouse to zoom and adjust the image for your background.</source>
-        <translation>Az egérrel nagyíthatod és igazíthatod a háttérképet.</translation>
+        <translation type="unfinished">Az egérrel nagyíthatod és igazíthatod a háttérképet.</translation>
     </message>
 </context>
 <context>
@@ -28524,83 +28547,83 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.ui" line="+14"/>
         <source>Form</source>
-        <translation>Űrlap</translation>
+        <translation type="unfinished">Űrlap</translation>
     </message>
     <message>
         <location line="+53"/>
         <location line="+65"/>
         <source>Avatar</source>
-        <translation>Avatár</translation>
+        <translation type="unfinished">Avatár</translation>
     </message>
     <message>
         <location line="-49"/>
         <source>WireGroupName</source>
-        <translation>WireGroupName</translation>
+        <translation type="unfinished">WireGroupName</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Type</source>
-        <translation>Típus</translation>
+        <translation type="unfinished">Típus</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>\/</source>
-        <translation>\/</translation>
+        <translation type="unfinished">\/</translation>
     </message>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation> GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Mark all as read all</source>
-        <translation>Összes megjelölése olvasottként</translation>
+        <translation type="unfinished">Összes megjelölése olvasottként</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="unfinished">...</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Sub/Un</source>
-        <translation>Fel/Le</translation>
+        <translation type="unfinished">Fel/Le</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>Edit Profile</source>
-        <translation>Profil szerkesztése</translation>
+        <translation type="unfinished">Profil szerkesztése</translation>
     </message>
     <message>
         <location filename="../gui/TheWire/WireGroupItem.cpp" line="+133"/>
         <source>Own</source>
-        <translation>Saját</translation>
+        <translation type="unfinished">Saját</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>N/A</source>
-        <translation>N/A</translation>
+        <translation type="unfinished">N/A</translation>
     </message>
     <message>
         <location line="+6"/>
         <source>Following</source>
-        <translation>Követve</translation>
+        <translation type="unfinished">Követve</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Unfollow</source>
-        <translation>Követés megszüntetése</translation>
+        <translation type="unfinished">Követés megszüntetése</translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Other</source>
-        <translation>Egyéb</translation>
+        <translation type="unfinished">Egyéb</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Follow</source>
-        <translation>Követés</translation>
+        <translation type="unfinished">Követés</translation>
     </message>
 </context>
 <context>
@@ -28608,73 +28631,73 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/feeds/WireNotifyGroupItem.ui" line="+225"/>
         <source>Last activity</source>
-        <translation>Utolsó tevékenység</translation>
+        <translation type="unfinished">Utolsó tevékenység</translation>
     </message>
     <message>
         <location line="+14"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Follow to User&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Felhasználó követése&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Felhasználó követése&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Follow</source>
-        <translation>Követés</translation>
+        <translation type="unfinished">Követés</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare-hivatkozás másolása</translation>
+        <translation type="unfinished">RetroShare-hivatkozás másolása</translation>
     </message>
     <message>
         <location line="+20"/>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+252"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="+258"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
         <location line="+33"/>
         <source>Wire Description</source>
-        <translation>Wire leírása</translation>
+        <translation type="unfinished">Wire leírása</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-163"/>
+        <location filename="../gui/feeds/WireNotifyGroupItem.cpp" line="-167"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
-        <location line="+115"/>
+        <location line="+119"/>
         <source>Never</source>
-        <translation>Soha</translation>
+        <translation type="unfinished">Soha</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Now Following</source>
-        <translation>Most már követed</translation>
+        <translation type="unfinished">Most már követed</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Wire Updated</source>
-        <translation>Wire frissítve</translation>
+        <translation type="unfinished">Wire frissítve</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>New Wire</source>
-        <translation>Új Wire</translation>
+        <translation type="unfinished">Új Wire</translation>
     </message>
     <message>
         <location line="+27"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
 </context>
 <context>
@@ -28684,103 +28707,103 @@ Próbáld újra később.</translation>
         <location line="+37"/>
         <location line="+74"/>
         <source>TextLabel</source>
-        <translation>TextLabel</translation>
+        <translation type="unfinished">TextLabel</translation>
     </message>
     <message>
         <location line="-14"/>
         <source>New</source>
-        <translation>Új</translation>
+        <translation type="unfinished">Új</translation>
     </message>
     <message>
         <location line="+56"/>
         <source>Toggle Message Read Status</source>
-        <translation>Üzenet olvasottságának váltása</translation>
+        <translation type="unfinished">Üzenet olvasottságának váltása</translation>
     </message>
     <message>
         <location line="+25"/>
         <source>Unsubscribe From Wire</source>
-        <translation>Leiratkozás a Wire-ről</translation>
+        <translation type="unfinished">Leiratkozás a Wire-ről</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unsubscribe</source>
-        <translation>Leiratkozás</translation>
+        <translation type="unfinished">Leiratkozás</translation>
     </message>
     <message>
         <location line="+26"/>
         <source>Copy RetroShare Link</source>
-        <translation>RetroShare-hivatkozás másolása</translation>
+        <translation type="unfinished">RetroShare-hivatkozás másolása</translation>
     </message>
     <message>
         <location line="+16"/>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+341"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="+338"/>
         <source>Expand</source>
-        <translation>Kibontás</translation>
+        <translation type="unfinished">Kibontás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Set as read and remove item</source>
-        <translation>Megjelölés olvasottként és eltávolítás</translation>
+        <translation type="unfinished">Megjelölés olvasottként és eltávolítás</translation>
     </message>
     <message>
         <location line="+20"/>
         <source>Remove Item</source>
-        <translation>Elem eltávolítása</translation>
+        <translation type="unfinished">Elem eltávolítása</translation>
     </message>
     <message>
-        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-200"/>
+        <location filename="../gui/feeds/WireNotifyPostItem.cpp" line="-207"/>
         <source>Loading...</source>
-        <translation>Betöltés...</translation>
+        <translation type="unfinished">Betöltés...</translation>
     </message>
     <message>
         <location line="+69"/>
         <source>New Pulse</source>
-        <translation>Új pulzus</translation>
+        <translation type="unfinished">Új pulzus</translation>
     </message>
     <message>
-        <location line="+123"/>
+        <location line="+130"/>
         <source>Hide</source>
-        <translation>Elrejtés</translation>
+        <translation type="unfinished">Elrejtés</translation>
     </message>
     <message>
         <location line="+41"/>
         <source>Like</source>
-        <translation>Tetszik</translation>
+        <translation type="unfinished">Tetszik</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Republish</source>
-        <translation>Újraküldés</translation>
+        <translation type="unfinished">Újraküldés</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Reply</source>
-        <translation>Válasz</translation>
+        <translation type="unfinished">Válasz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Pulse</source>
-        <translation>Pulzus</translation>
+        <translation type="unfinished">Pulzus</translation>
     </message>
     <message>
         <location line="+72"/>
         <source>New Like</source>
-        <translation>Új kedvelés</translation>
+        <translation type="unfinished">Új kedvelés</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Republish</source>
-        <translation>Új újraközzététel</translation>
+        <translation type="unfinished">Új újraközzététel</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>New Reply</source>
-        <translation>Új válasz</translation>
+        <translation type="unfinished">Új válasz</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>Wire Feed</source>
-        <translation>Wire-hírfolyam</translation>
+        <translation type="unfinished">Wire-hírfolyam</translation>
     </message>
 </context>
 <context>
@@ -28788,7 +28811,7 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/TheWire/WireUserNotify.cpp" line="+33"/>
         <source>Wire Post</source>
-        <translation>Wire-bejegyzés</translation>
+        <translation type="unfinished">Wire-bejegyzés</translation>
     </message>
 </context>
 <context>
@@ -28834,7 +28857,7 @@ Próbáld újra később.</translation>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation> PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28903,7 +28926,7 @@ Próbáld újra később.</translation>
     <message>
         <location line="+23"/>
         <source>Pictures (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</source>
-        <translation>Képek (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
+        <translation type="unfinished">Képek (*.png *.jpeg *.xpm *.jpg *.tiff *.gif *.webp)</translation>
     </message>
 </context>
 <context>
@@ -28911,7 +28934,7 @@ Próbáld újra később.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation> Elfogadod az ezzel a profillal aláírt kapcsolatokat?</translation>
+        <translation type="unfinished"> Elfogadod az ezzel a profillal aláírt kapcsolatokat?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28921,12 +28944,12 @@ Próbáld újra később.</translation>
     <message>
         <location line="+3"/>
         <source>This column indicates the trust level you indicated and whether you signed the profile PGP key</source>
-        <translation>Ez az oszlop az általad megadott bizalmi szintet mutatja, és azt, hogy aláírtad-e a profil PGP kulcsát</translation>
+        <translation type="unfinished">Ez az oszlop az általad megadott bizalmi szintet mutatja, és azt, hogy aláírtad-e a profil PGP kulcsát</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Did that peer sign your own profile PGP key</source>
-        <translation>Aláírta-e ez a partner a saját profilod PGP kulcsát</translation>
+        <translation type="unfinished">Aláírta-e ez a partner a saját profilod PGP kulcsát</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28936,7 +28959,7 @@ Próbáld újra később.</translation>
     <message>
         <location line="+3"/>
         <source>Last time this key was used (received time, or to check connection)</source>
-        <translation>A kulcs legutóbbi használata (fogadás ideje vagy kapcsolatellenőrzés)</translation>
+        <translation type="unfinished">A kulcs legutóbbi használata (fogadás ideje vagy kapcsolatellenőrzés)</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -29026,7 +29049,7 @@ Próbáld újra később.</translation>
     <message>
         <location line="+2"/>
         <source>Denied</source>
-        <translation>Elutasítva</translation>
+        <translation type="unfinished">Elutasítva</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -29037,7 +29060,7 @@ Próbáld újra később.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation> hitelesített téged. 
+        <translation type="unfinished"> hitelesített téged. 
 Kattints jobb gombbal, és válaszd a &apos;barátság kezdeményezése&apos; lehetőséget a kapcsolódáshoz.</translation>
     </message>
 </context>
@@ -29046,17 +29069,17 @@ Kattints jobb gombbal, és válaszd a &apos;barátság kezdeményezése&apos; le
     <message>
         <location filename="../gui/settings/PluginsPage.cpp" line="+62"/>
         <source>Plugin disabled. Click the enable button and restart Retroshare</source>
-        <translation>Beépülő kikapcsolva. Kattints az engedélyezés gombra, és indítsd újra a Retroshare-t</translation>
+        <translation type="unfinished">Beépülő kikapcsolva. Kattints az engedélyezés gombra, és indítsd újra a Retroshare-t</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>[disabled]</source>
-        <translation>[kikapcsolva]</translation>
+        <translation type="unfinished">[kikapcsolva]</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>No API number supplied. Please read plugin development manual.</source>
-        <translation>Nincs megadva API szám. Olvasd el a beépülőfejlesztési kézikönyvet.</translation>
+        <translation type="unfinished">Nincs megadva API szám. Olvasd el a beépülőfejlesztési kézikönyvet.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -29065,37 +29088,37 @@ Kattints jobb gombbal, és válaszd a &apos;barátság kezdeményezése&apos; le
         <location line="+4"/>
         <location line="+4"/>
         <source>[loading problem]</source>
-        <translation>[betöltési hiba]</translation>
+        <translation type="unfinished">[betöltési hiba]</translation>
     </message>
     <message>
         <location line="-13"/>
         <source>No SVN number supplied. Please read plugin development manual.</source>
-        <translation>Nincs megadva SVN szám. Olvasd el a beépülőfejlesztési kézikönyvet.</translation>
+        <translation type="unfinished">Nincs megadva SVN szám. Olvasd el a beépülőfejlesztési kézikönyvet.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Loading error.</source>
-        <translation>Betöltési hiba.</translation>
+        <translation type="unfinished">Betöltési hiba.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Missing symbol. Wrong version?</source>
-        <translation>Hiányzó szimbólum. Rossz verzió?</translation>
+        <translation type="unfinished">Hiányzó szimbólum. Rossz verzió?</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>No plugin object</source>
-        <translation>Nincs beépülőobjektum</translation>
+        <translation type="unfinished">Nincs beépülőobjektum</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>Plugins is loaded.</source>
-        <translation>A beépülő betöltve.</translation>
+        <translation type="unfinished">A beépülő betöltve.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Unknown status.</source>
-        <translation>Ismeretlen állapot.</translation>
+        <translation type="unfinished">Ismeretlen állapot.</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -29103,7 +29126,7 @@ Kattints jobb gombbal, és válaszd a &apos;barátság kezdeményezése&apos; le
 be checked for the hash. However, in normal
 times, checking the hash protects you from
 malicious behavior of crafted plugins.</source>
-        <translation>Jelöld be beépülőek fejlesztéséhez. Ilyenkor nem
+        <translation type="unfinished">Jelöld be beépülőek fejlesztéséhez. Ilyenkor nem
 lesz ellenőrizve a hash értékük. Normál esetben
 azonban a hash ellenőrzése megvéd a
 módosított beépülőek kártékony viselkedésétől.</translation>
@@ -29111,12 +29134,12 @@ módosított beépülőek kártékony viselkedésétől.</translation>
     <message>
         <location line="+7"/>
         <source>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Plugins&lt;/h1&gt;                   &lt;p&gt;Plugins are loaded from the directories listed in the bottom list.&lt;/p&gt;                       &lt;p&gt;For security reasons, accepted plugins load automatically until                              the main Retroshare executable or the plugin library changes. In                                such a case, the user needs to confirm them again.                                              After the program is started, you can enable a plugin manually by clicking on the               &quot;Enable&quot; button and then restart Retroshare.&lt;/p&gt;                                              &lt;p&gt;If you want to develop your own plugins, contact the developpers team                        they will be happy to help you out!&lt;/p&gt;</source>
-        <translation>&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Beépülőek&lt;/h1&gt;                   &lt;p&gt;A beépülőek az alsó listában felsorolt mappákból töltődnek be.&lt;/p&gt;                       &lt;p&gt;Biztonsági okokból az elfogadott beépülőek automatikusan betöltődnek, amíg                              a fő Retroshare futtatható fájl vagy a beépülőkönyvtár meg nem változik. Ilyen                                esetben a felhasználónak újra jóvá kell hagynia őket.                                              A program indítása után a beépülőeket kézzel is engedélyezheted az               &quot;Engedélyezés&quot; gombra kattintva, majd a Retroshare újraindításával.&lt;/p&gt;                                              &lt;p&gt;Ha saját beépülőeket szeretnél fejleszteni, vedd fel a kapcsolatot a fejlesztőcsapattal,                        szívesen segítenek!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;24&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Beépülőek&lt;/h1&gt;                   &lt;p&gt;A beépülőek az alsó listában felsorolt mappákból töltődnek be.&lt;/p&gt;                       &lt;p&gt;Biztonsági okokból az elfogadott beépülőek automatikusan betöltődnek, amíg                              a fő Retroshare futtatható fájl vagy a beépülőkönyvtár meg nem változik. Ilyen                                esetben a felhasználónak újra jóvá kell hagynia őket.                                              A program indítása után a beépülőeket kézzel is engedélyezheted az               &quot;Engedélyezés&quot; gombra kattintva, majd a Retroshare újraindításával.&lt;/p&gt;                                              &lt;p&gt;Ha saját beépülőeket szeretnél fejleszteni, vedd fel a kapcsolatot a fejlesztőcsapattal,                        szívesen segítenek!&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginsPage.h" line="+41"/>
         <source>Plugins</source>
-        <translation>Beépülőek</translation>
+        <translation type="unfinished">Beépülőek</translation>
     </message>
 </context>
 </TS>
