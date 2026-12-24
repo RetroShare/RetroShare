@@ -110,7 +110,8 @@
         <location line="+1"/>
         <source>Sorry, can&apos;t determine system default command for this file
 </source>
-        <translation type="unfinished">Sorry, can&apos;t determine system default command for this file</translation>
+        <translation type="unfinished">Jammer, kan nie die stelsel se verstekopdrag vir hierdie lêer bepaal nie
+</translation>
     </message>
 </context>
 <context>
@@ -465,7 +466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Minimum lettergrootte </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -590,8 +591,8 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Warning: The services here are experimental. Please help us test them. 
- But Remember: Any data here *WILL* be lost when we upgrade the protocols.</translation>
+        <translation type="unfinished"> Waarskuwing: Die dienste hier is eksperimenteel. Help ons asseblief om hulle te toets. 
+ Maar onthou: Enige data hier *SAL* verlore gaan wanneer ons die protokolle opgradeer.</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+22"/>
@@ -1093,7 +1094,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentaar </translation>
     </message>
     <message>
         <location line="+106"/>
@@ -1568,7 +1569,7 @@ in die beeld, sodat
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation type="unfinished">New Comment from</translation>
+        <translation type="unfinished">Nuwe kommentaar van </translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1656,7 +1657,7 @@ in die beeld, sodat
     <message>
         <location line="+2"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekondes</translation>
     </message>
     <message>
         <location line="-566"/>
@@ -2892,23 +2893,24 @@ na HTML-omskakeling.</translation>
     <message>
         <location line="-870"/>
         <source>Person id: </source>
-        <translation type="unfinished">Person id:</translation>
+        <translation type="unfinished">Persoon-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation type="unfinished">Double click on it to add his name on text writer.</translation>
+        <translation type="unfinished">
+Dubbelklik daarop om sy naam by die teks te voeg.</translation>
     </message>
     <message>
         <location line="+471"/>
         <source> Unsigned</source>
-        <translation type="unfinished">Unsigned</translation>
+        <translation type="unfinished"> Ongeteken</translation>
     </message>
     <message>
         <location line="+351"/>
         <source> items found.</source>
-        <translation type="unfinished">items found.</translation>
+        <translation type="unfinished"> items gevind.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2954,7 +2956,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/Circles/CirclesDialog.ui" line="+118"/>
         <source>Showing details: </source>
-        <translation type="unfinished">Showing details:</translation>
+        <translation type="unfinished">Wys besonderhede: </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3318,7 +3320,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+120"/>
         <source>RetroShare is better with Friends </source>
-        <translation type="unfinished">RetroShare is better with Friends</translation>
+        <translation type="unfinished">RetroShare is beter met vriende </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3551,13 +3553,15 @@ Double click on it to add his name on text writer.</source>
         <location line="+26"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Waarskuwing: In jou lêeroordrag-opsies het jy direkte aflaai op Ja gestel.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Waarskuwing: In jou lêeroordrag-opsies het jy direkte aflaai op Nee gestel.</translation>
     </message>
     <message>
         <location line="+134"/>
@@ -3782,7 +3786,7 @@ al maak jy nie vriende nie.</translation>
     <message>
         <location line="-145"/>
         <source>Network </source>
-        <translation type="unfinished">Network</translation>
+        <translation type="unfinished">Netwerk </translation>
     </message>
     <message>
         <location line="+152"/>
@@ -4099,12 +4103,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>     - You are not connected to the Internet</source>
-        <translation type="unfinished">- You are not connected to the Internet</translation>
+        <translation type="unfinished">     - Jy is nie aan die internet gekoppel nie</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>     - You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</source>
-        <translation type="unfinished">- You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</translation>
+        <translation type="unfinished">     - Jou DHT-selflaailêer (bdboot.txt) ontbreek of is verouderd</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4440,7 +4444,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>Remove </source>
-        <translation type="unfinished">Remove</translation>
+        <translation type="unfinished">Verwyder </translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-804"/>
@@ -6228,7 +6232,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+188"/>
         <source> Friend Help</source>
-        <translation type="unfinished">Friend Help</translation>
+        <translation type="unfinished"> Hulp met vriende</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6413,17 +6417,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>C </source>
-        <translation type="unfinished">C</translation>
+        <translation type="unfinished">C </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation type="unfinished">APK</translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation type="unfinished">DLL</translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6912,20 +6916,23 @@ p, li { white-space: pre-wrap; }
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Jou vriendelys word gestoor by:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(onthou dat die lêer nie geënkripteer is nie!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Jou vriendelys is ingevoer vanaf:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -6936,13 +6943,15 @@ p, li { white-space: pre-wrap; }
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+ten minste een eweknie is nie bygevoeg nie</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+ten minste een eweknie is nie by &apos;n groep gevoeg nie</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6970,13 +6979,15 @@ at least one peer was not added to a group</source>
         <location line="-111"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Lêer kan nie geskryf word nie!
+</translation>
     </message>
     <message>
         <location line="+112"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Lêer kan nie gelees word nie!
+</translation>
     </message>
     <message>
         <location line="+285"/>
@@ -7169,7 +7180,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation type="unfinished">Friends to request:</translation>
+        <translation type="unfinished">Vriende om te versoek: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7917,7 +7928,7 @@ en gebruik die invoerknoppie om dit te laai</translation>
     <message>
         <location line="+12"/>
         <source>For Advanced Users </source>
-        <translation type="unfinished">For Advanced Users</translation>
+        <translation type="unfinished">Vir gevorderde gebruikers </translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7992,7 +8003,7 @@ en gebruik die invoerknoppie om dit te laai</translation>
     <message>
         <location line="+3"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekondes</translation>
     </message>
     <message>
         <location filename="../gui/settings/GeneralPage.cpp" line="+60"/>
@@ -8068,7 +8079,7 @@ en gebruik die invoerknoppie om dit te laai</translation>
     <message>
         <location line="+23"/>
         <source> Add Friends </source>
-        <translation type="unfinished">Add Friends</translation>
+        <translation type="unfinished"> Voeg vriende by </translation>
     </message>
     <message>
         <location line="+53"/>
@@ -8421,7 +8432,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-97"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : Diens-ID =</translation>
     </message>
 </context>
 <context>
@@ -9045,12 +9056,12 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation type="unfinished">Publish permission received for channel:</translation>
+        <translation type="unfinished">Publikasietoestemming ontvang vir kanaal: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation type="unfinished">New Channel:</translation>
+        <translation type="unfinished">Nuwe kanaal: </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9406,7 +9417,7 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Skakel kon nie geskep word nie: </translation>
     </message>
     <message>
         <location line="+49"/>
@@ -9511,7 +9522,7 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Beperk tot lede van kring </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9650,12 +9661,12 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation type="unfinished">has left this circle.</translation>
+        <translation type="unfinished"> het hierdie kring verlaat.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished">which you invited, has joined this circle you&apos;re administrating.</translation>
+        <translation type="unfinished"> wat jy uitgenooi het, het aangesluit by hierdie kring wat jy administreer.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9665,7 +9676,7 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation type="unfinished">has joined this circle.</translation>
+        <translation type="unfinished"> het by hierdie kring aangesluit.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -9825,7 +9836,7 @@ en druk &quot;Update&quot; om dit weer in die nuwe formaat te onderteken.</trans
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation type="unfinished">Error while voting:</translation>
+        <translation type="unfinished">Fout tydens stemming: </translation>
     </message>
 </context>
 <context>
@@ -10024,7 +10035,7 @@ voordat jy kommentaar kan lewer</translation>
         <location filename="../gui/feeds/GxsForumMsgItem.ui" line="+207"/>
         <location line="+331"/>
         <source>Subject: </source>
-        <translation type="unfinished">Subject:</translation>
+        <translation type="unfinished">Onderwerp: </translation>
     </message>
     <message>
         <location line="-286"/>
@@ -10055,7 +10066,7 @@ voordat jy kommentaar kan lewer</translation>
     <message>
         <location line="+68"/>
         <source>In Reply to: </source>
-        <translation type="unfinished">In Reply to:</translation>
+        <translation type="unfinished">In antwoord op: </translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
@@ -10271,12 +10282,12 @@ voordat jy kommentaar kan lewer</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Beperk tot lede van kring </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Slegs vriendnodusse in groep </translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10532,12 +10543,12 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="-855"/>
         <source>(Latest) </source>
-        <translation type="unfinished">(Latest)</translation>
+        <translation type="unfinished">(Nuutste) </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>(Old) </source>
-        <translation type="unfinished">(Old)</translation>
+        <translation type="unfinished">(Oud) </translation>
     </message>
     <message>
         <location line="+406"/>
@@ -10582,7 +10593,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.ui" line="+41"/>
         <source>By </source>
-        <translation type="unfinished">By</translation>
+        <translation type="unfinished">By </translation>
     </message>
 </context>
 <context>
@@ -10804,13 +10815,13 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+39"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Slegs vriendnodusse in groep </translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation type="unfinished">Failed to Prepare Group MetaData:</translation>
+        <translation type="unfinished">Kon nie groepmetadata voorberei nie: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10886,7 +10897,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation type="unfinished">Restricted node group</translation>
+        <translation type="unfinished">Beperkte nodusgroep </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -11226,7 +11237,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation type="unfinished">Total identities:</translation>
+        <translation type="unfinished">Totale identiteite: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11246,7 +11257,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation type="unfinished">Last used (hours ago):</translation>
+        <translation type="unfinished">Laas gebruik (ure gelede): </translation>
     </message>
     <message>
         <location line="+104"/>
@@ -11256,7 +11267,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : Diens-ID =</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11300,7 +11311,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation type="unfinished">(No Peer information available)</translation>
+        <translation type="unfinished"> (Geen eweknie-inligting beskikbaar nie)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
@@ -11408,7 +11419,7 @@ Hierdie boodskap ontbreek. Jy behoort dit later te ontvang.</translation>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation type="unfinished">Number of messages</translation>
+        <translation type="unfinished">Aantal boodskappe </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11834,8 +11845,9 @@ p, li { white-space: pre-wrap; }
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation type="unfinished">Open Source cross-platform, 
-private and secure decentralized communication platform.</translation>
+        <translation type="unfinished">Oopbron, oor platforms heen, 
+privaat en veilige gedesentraliseerde kommunikasieplatform.
+</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -12137,7 +12149,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-134"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [ongeverifieer]</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -12197,12 +12209,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> positief </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negatief </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12513,12 +12525,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"/>
         <source>Circle ID: </source>
-        <translation type="unfinished">Circle ID:</translation>
+        <translation type="unfinished">Kring-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Visibility: </source>
-        <translation type="unfinished">Visibility:</translation>
+        <translation type="unfinished">Sigbaarheid: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12528,7 +12540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only visible to full members of circle </source>
-        <translation type="unfinished">Only visible to full members of circle</translation>
+        <translation type="unfinished">Slegs sigbaar vir volle lede van kring </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12538,7 +12550,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Your role: </source>
-        <translation type="unfinished">Your role:</translation>
+        <translation type="unfinished">Jou rol: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12553,7 +12565,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation type="unfinished">Distribution:</translation>
+        <translation type="unfinished">Verspreiding: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12573,7 +12585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Your status: </source>
-        <translation type="unfinished">Your status:</translation>
+        <translation type="unfinished">Jou status: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12588,12 +12600,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+110"/>
         <source>Identity ID: </source>
-        <translation type="unfinished">Identity ID:</translation>
+        <translation type="unfinished">Identiteit-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12671,7 +12683,7 @@ p, li { white-space: pre-wrap; }
         <location line="+26"/>
         <location line="+2"/>
         <source>for identity </source>
-        <translation type="unfinished">for identity</translation>
+        <translation type="unfinished">vir identiteit </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -12689,9 +12701,10 @@ p, li { white-space: pre-wrap; }
 This identity has a unsecure fingerprint (It&apos;s probably quite old).
 You should get rid of it now and use a new one.
 These identities will soon be not supported anymore.</source>
-        <translation type="unfinished">This identity has a unsecure fingerprint (It&apos;s probably quite old).
-You should get rid of it now and use a new one.
-These identities will soon be not supported anymore.</translation>
+        <translation type="unfinished">
+Hierdie identiteit het &apos;n onveilige vingerafdruk (dit is waarskynlik redelik oud).
+Jy moet nou daarvan ontslae raak en &apos;n nuwe een gebruik.
+Sulke identiteite sal binnekort nie meer ondersteun word nie.</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -12703,7 +12716,7 @@ These identities will soon be not supported anymore.</translation>
         <location line="-124"/>
         <location line="+1"/>
         <source>Unverified signature from node </source>
-        <translation type="unfinished">Unverified signature from node</translation>
+        <translation type="unfinished">Ongeverifieerde handtekening van nodus </translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12714,7 +12727,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+83"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [ongeverifieer]</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -12744,7 +12757,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation type="unfinished">GxsMail author</translation>
+        <translation type="unfinished">GxsMail-outeur </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12831,12 +12844,12 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+1440"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> positief </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negatief </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14593,7 +14606,7 @@ Wil jy boodskap stoor?</translation>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Minimum lettergrootte </translation>
     </message>
     <message>
         <location line="+16"/>
@@ -14849,7 +14862,7 @@ Wil jy boodskap stoor?</translation>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15603,8 +15616,10 @@ Notas: Jou ou sleutelring sal gerugsteun word.
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation type="unfinished">%1 keys have been deleted from your keyring. 
-For security, your keyring was previously backed-up to file</translation>
+        <translation type="unfinished">%1 sleutels is uit jou sleutelring geskrap. 
+Vir sekuriteit is jou sleutelring vooraf gerugsteun na die lêer 
+
+</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15820,7 +15835,7 @@ Gerapporteerde fout:</translation>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation type="unfinished">Remove from group</translation>
+        <translation type="unfinished">Verwyder uit groep </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -15897,20 +15912,23 @@ Gerapporteerde fout:</translation>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Jou vriendelys word gestoor by:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(onthou dat die lêer nie geënkripteer is nie!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Jou vriendelys is ingevoer vanaf:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -15921,13 +15939,15 @@ Gerapporteerde fout:</translation>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+ten minste een eweknie is nie bygevoeg nie</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+ten minste een eweknie is nie by &apos;n groep gevoeg nie</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -15955,13 +15975,15 @@ at least one peer was not added to a group</source>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Lêer kan nie geskryf word nie!
+</translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Lêer kan nie gelees word nie!
+</translation>
     </message>
 </context>
 <context>
@@ -16530,7 +16552,7 @@ p, li { white-space: pre-wrap; }
         <location line="+14"/>
         <location line="+10"/>
         <source> kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation type="unfinished"> kB/s</translation>
     </message>
     <message>
         <location filename="../gui/connect/PGPKeyDialog.cpp" line="+133"/>
@@ -16557,13 +16579,15 @@ p, li { white-space: pre-wrap; }
         <location line="+17"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Waarskuwing: In jou lêeroordrag-opsies het jy direkte aflaai op Ja gestel.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Waarskuwing: In jou lêeroordrag-opsies het jy direkte aflaai op Nee gestel.</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -16706,7 +16730,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Vertroue: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16951,7 +16975,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+3"/>
         <location line="+16"/>
         <source> days</source>
-        <translation type="unfinished">days</translation>
+        <translation type="unfinished"> dae</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -17124,7 +17148,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation type="unfinished">Photo</translation>
+        <translation type="unfinished">Foto </translation>
     </message>
     <message>
         <location line="+30"/>
@@ -17409,7 +17433,7 @@ versoek om dit te wysig!</translation>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation type="unfinished">Play</translation>
+        <translation type="unfinished">Speel </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -17607,7 +17631,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>File name: </source>
-        <translation type="unfinished">File name:</translation>
+        <translation type="unfinished">Lêernaam: </translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17617,7 +17641,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginItem.cpp" line="+37"/>
@@ -17931,7 +17955,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentaar </translation>
     </message>
     <message>
         <location line="+67"/>
@@ -18311,7 +18335,7 @@ Gebruik asseblief eerder &apos;n kleiner geanimeerde prent of &apos;n statiese p
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentaar </translation>
     </message>
     <message>
         <location line="+18"/>
@@ -18552,7 +18576,7 @@ Gebruik asseblief eerder &apos;n kleiner geanimeerde prent of &apos;n statiese p
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Beperk tot lede van kring </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18772,7 +18796,7 @@ Gebruik asseblief eerder &apos;n kleiner geanimeerde prent of &apos;n statiese p
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Skakel kon nie geskep word nie: </translation>
     </message>
     <message>
         <location line="+318"/>
@@ -18857,7 +18881,7 @@ Gebruik asseblief eerder &apos;n kleiner geanimeerde prent of &apos;n statiese p
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Beperk tot lede van kring </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18877,7 +18901,7 @@ Gebruik asseblief eerder &apos;n kleiner geanimeerde prent of &apos;n statiese p
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation type="unfinished">Error occured while voting:</translation>
+        <translation type="unfinished">Fout tydens stemming: </translation>
     </message>
 </context>
 <context>
@@ -19451,7 +19475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation type="unfinished">Response Sentiment:</translation>
+        <translation type="unfinished">Reaksiesentiment: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -19509,7 +19533,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation type="unfinished">Post</translation>
+        <translation type="unfinished">Plasing </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19633,7 +19657,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation type="unfinished">for response statistics</translation>
+        <translation type="unfinished"> vir reaksiestatistieke </translation>
     </message>
     <message>
         <location line="+56"/>
@@ -19916,13 +19940,14 @@ p, li { white-space: pre-wrap; }
         <source>Click to add this RetroShare cert to your PGP keyring
 and open the Make Friend Wizard.
 </source>
-        <translation type="unfinished">Click to add this RetroShare cert to your PGP keyring
-and open the Make Friend Wizard.</translation>
+        <translation type="unfinished">Klik om hierdie RetroShare-sertifikaat by jou PGP-sleutelring te voeg
+en die Maak Vriend-assistent oop te maak.
+</translation>
     </message>
     <message>
         <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
-        <translation type="unfinished">Warning: Retroshare is about to ask your system to open this file.</translation>
+        <translation type="unfinished">Waarskuwing: Retroshare gaan jou stelsel vra om hierdie lêer oop te maak. </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20233,7 +20258,9 @@ Karakters &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; sal deur &apos;_
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation type="unfinished">Tor cannot be started on your system:</translation>
+        <translation type="unfinished">Tor kan nie op jou stelsel begin word nie: 
+
+</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -20270,16 +20297,18 @@ Die fout aangemeld is:&quot;</translation>
         <source>Another RetroShare using the same profile is already running on your system. Please close that instance first
  Lock file:
 </source>
-        <translation type="unfinished">Another RetroShare using the same profile is already running on your system. Please close that instance first
- Lock file:</translation>
+        <translation type="unfinished">&apos;n Ander RetroShare met dieselfde profiel loop reeds op jou stelsel. Maak eers daardie een toe
+ Slotlêer:
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unexpected error occurred when Retroshare tried to acquire the single instance lock
  Lock file:
 </source>
-        <translation type="unfinished">An unexpected error occurred when Retroshare tried to acquire the single instance lock
- Lock file:</translation>
+        <translation type="unfinished">&apos;n Onverwagte fout het voorgekom toe Retroshare die enkelinstansie-slot probeer verkry het
+ Slotlêer:
+</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -20472,7 +20501,8 @@ Die fout aangemeld is:&quot;</translation>
         <location line="+4"/>
         <source>
 Security: no anonymous IDs</source>
-        <translation type="unfinished">Security: no anonymous IDs</translation>
+        <translation type="unfinished">
+Sekuriteit: geen anonieme ID&apos;s nie</translation>
     </message>
     <message>
         <location line="+766"/>
@@ -21086,18 +21116,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>Choose your download speed limit: </source>
-        <translation type="unfinished">Choose your download speed limit:</translation>
+        <translation type="unfinished">Kies jou aflaaispoedlimiet: </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+35"/>
         <source> KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation type="unfinished"> KB/s</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Choose your upload speed limit: </source>
-        <translation type="unfinished">Choose your upload speed limit:</translation>
+        <translation type="unfinished">Kies jou oplaaispoedlimiet: </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -21826,7 +21856,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation type="unfinished">[no title]</translation>
+        <translation type="unfinished"> [geen titel]</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -21885,7 +21915,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only </source>
-        <translation type="unfinished">Only</translation>
+        <translation type="unfinished">Slegs </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -22614,12 +22644,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation type="unfinished">Profile ID</translation>
+        <translation type="unfinished">Profiel-ID </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation type="unfinished">(Not yet validated)</translation>
+        <translation type="unfinished"> (Nog nie bekragtig nie)</translation>
     </message>
 </context>
 <context>
@@ -22813,14 +22843,16 @@ verhoed dat die boodskap na jou vriende aangestuur word.</translation>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation type="unfinished">This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</translation>
+        <translation type="unfinished">
+Hierdie identiteit het &apos;n onveilige vingerafdruk en word nie meer ondersteun nie (dit is waarskynlik redelik oud).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation type="unfinished">You should stop using it and create a new one.
+        <translation type="unfinished">
+Jy moet ophou om dit te gebruik en &apos;n nuwe een skep.
 .</translation>
     </message>
     <message>
@@ -23292,7 +23324,7 @@ en druk &quot;updateer&quot; om dit reg te stel.</translation>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation type="unfinished">Obtained via</translation>
+        <translation type="unfinished">Verkry via </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23468,7 +23500,7 @@ en druk &quot;updateer&quot; om dit reg te stel.</translation>
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Vertroue: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23540,7 +23572,7 @@ en druk &quot;updateer&quot; om dit reg te stel.</translation>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation type="unfinished">Profile ID:</translation>
+        <translation type="unfinished">Profiel-ID: </translation>
     </message>
     <message>
         <location line="+24"/>
@@ -23739,7 +23771,10 @@ agter &apos;n firewall of &apos;n VPN.</translation>
 
 List of found external IP:
 </source>
-        <translation type="unfinished">List of found external IP:</translation>
+        <translation type="unfinished">
+
+Lys van gevonde eksterne IP-adresse:
+</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -23764,7 +23799,7 @@ List of found external IP:
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation type="unfinished">Points at:</translation>
+        <translation type="unfinished">Wys na: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23818,34 +23853,40 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation type="unfinished">RetroShare uses SAMv3 to set up a %1 tunnel at %2:%3
+        <translation type="unfinished">RetroShare gebruik SAMv3 om &apos;n %1-tonnel by %2:%3 op te stel
 (id: %4)
 
-When changing options use the buttons at the bottom to restart SAMv3.</translation>
+Gebruik die knoppies onderaan om SAMv3 te herbegin wanneer jy opsies verander.
+
+</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation type="unfinished">Offline, no SAM session is established yet.</translation>
+        <translation type="unfinished">Vanlyn, nog geen SAM-sessie is gevestig nie.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation type="unfinished">SAM is trying to establish a session ... this can take some time.</translation>
+        <translation type="unfinished">SAM probeer &apos;n sessie vestig ... dit kan &apos;n rukkie duur.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation type="unfinished">SAM session established! Now setting up a forward session ...</translation>
+        <translation type="unfinished">SAM-sessie gevestig! Stel nou &apos;n aanstuursessie op ...
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation type="unfinished">Online, SAM is working as exptected</translation>
+        <translation type="unfinished">Aanlyn, SAM werk soos verwag
+</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -23924,7 +23965,7 @@ Kontroleer ook jou poorte!</translation>
     <message>
         <location line="-625"/>
         <source>Download limit (KB/s) </source>
-        <translation type="unfinished">Download limit (KB/s)</translation>
+        <translation type="unfinished">Aflaailimiet (KB/s) </translation>
     </message>
     <message>
         <location line="+33"/>
@@ -23934,7 +23975,7 @@ Kontroleer ook jou poorte!</translation>
     <message>
         <location line="-20"/>
         <source>Upload limit (KB/s) </source>
-        <translation type="unfinished">Upload limit (KB/s)</translation>
+        <translation type="unfinished">Oplaailimiet (KB/s) </translation>
     </message>
     <message>
         <location line="+239"/>
@@ -24262,7 +24303,7 @@ As jy probleme het om oor Tor te koppel, kyk ook na die Tor-logboeke.</translati
     <message>
         <location line="-74"/>
         <source>  IPs</source>
-        <translation type="unfinished">IPs</translation>
+        <translation type="unfinished">  IP&apos;s</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -25119,7 +25160,7 @@ Hierdie keuse kan in instellings teruggedraai word.</translation>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished">Die wagwoord vir jou SSL-sertifikaat (jou nodus) sal geïnkripteer in die sleutels/help.dta-lêer gestoor word. Dit is nie veilig nie. 
+        <translation type="unfinished">Die wagwoord vir jou SSL-sertifikaat (jou nodus) sal geïnkripteer in die keys/help.dta-lêer gestoor word. Dit is nie veilig nie. 
 
  Jou PGP-wagwoord sal nie gestoor word nie.
 
@@ -26131,7 +26172,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Auto-check shared directories every </source>
-        <translation type="unfinished">Auto-check shared directories every</translation>
+        <translation type="unfinished">Kontroleer gedeelde gidse outomaties elke </translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26141,7 +26182,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source> minute(s)</source>
-        <translation type="unfinished">minute(s)</translation>
+        <translation type="unfinished"> minuut/minute</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -26232,7 +26273,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation type="unfinished">days (0 = forever)</translation>
+        <translation type="unfinished"> dae (0 = vir altyd)</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26313,7 +26354,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source> MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -27712,7 +27753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>Cancel </source>
-        <translation type="unfinished">Cancel</translation>
+        <translation type="unfinished">Kanselleer </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28161,7 +28202,7 @@ Probeer asseblief later weer.</translation>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation type="unfinished">(Inactive)</translation>
+        <translation type="unfinished"> (Onaktief)</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -28329,12 +28370,12 @@ Probeer asseblief later weer.</translation>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation type="unfinished">Show Posts from</translation>
+        <translation type="unfinished">Wys plasings van </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation type="unfinished">All Time</translation>
+        <translation type="unfinished"> Altyd</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -28538,7 +28579,7 @@ Probeer asseblief later weer.</translation>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28791,38 +28832,38 @@ Probeer asseblief later weer.</translation>
         <location line="+2"/>
         <source> B</source>
         <comment>bytes</comment>
-        <translation type="unfinished">B</translation>
+        <translation type="unfinished"> B</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> KB</source>
         <comment>kilobytes (1024 bytes)</comment>
-        <translation type="unfinished">KB</translation>
+        <translation type="unfinished"> KB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> MB</source>
         <comment>megabytes (1024 kilobytes)</comment>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> GB</source>
         <comment>gigabytes (1024 megabytes)</comment>
-        <translation type="unfinished">GB</translation>
+        <translation type="unfinished"> GB</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+7"/>
         <source> TB</source>
         <comment>terabytes (1024 gigabytes)</comment>
-        <translation type="unfinished">TB</translation>
+        <translation type="unfinished"> TB</translation>
     </message>
     <message>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation type="unfinished">PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28899,7 +28940,7 @@ Probeer asseblief later weer.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation type="unfinished">Do you accept connections signed by this profile?</translation>
+        <translation type="unfinished"> Aanvaar jy verbindings wat deur hierdie profiel geteken is?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -29025,8 +29066,8 @@ Probeer asseblief later weer.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation type="unfinished">has authenticated you. 
-Right-click and select &apos;make friend&apos; to be able to connect.</translation>
+        <translation type="unfinished"> het jou gewaarmerk. 
+Regsklik en kies &apos;maak vriend&apos; om te kan koppel.</translation>
     </message>
 </context>
 <context>

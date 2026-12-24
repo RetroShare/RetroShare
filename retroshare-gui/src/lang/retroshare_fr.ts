@@ -591,7 +591,7 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Avertissements : Ces services sont expérimentaux. Aidez nous à les tester 
+        <translation type="unfinished"> Avertissements : Ces services sont expérimentaux. Aidez nous à les tester 
 Mais rappelez-vous : Toutes les données *SERONT* perdus quand nous mettrons à jour les protocoles.</translation>
     </message>
     <message>
@@ -25168,7 +25168,7 @@ Ce choix peut être inversé dans des paramétrages.</translation>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation>Le mot de passe de votre certificat SSL (votre noeud) sera stocké chiffré dans le fichier clés/help.dta. Ceci n&apos;est pas sécurisé.
+        <translation type="unfinished">Le mot de passe de votre certificat SSL (votre noeud) sera stocké chiffré dans le fichier keys/help.dta. Ceci n&apos;est pas sécurisé.
 
 Votre mot de passe PGP ne sera pas stocké.
 

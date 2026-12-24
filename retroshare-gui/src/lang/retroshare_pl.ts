@@ -23053,12 +23053,12 @@ i naciśnij &quot;aktualizuj&quot;, aby to naprawić.</translation>
     <message>
         <location line="+0"/>
         <source>MB</source>
-        <translation type="unfinished"> MB</translation>
+        <translation type="unfinished">MB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source>GB</source>
-        <translation type="unfinished"> GB</translation>
+        <translation type="unfinished">GB</translation>
     </message>
 </context>
 <context>

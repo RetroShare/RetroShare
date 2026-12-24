@@ -110,7 +110,8 @@
         <location line="+1"/>
         <source>Sorry, can&apos;t determine system default command for this file
 </source>
-        <translation type="unfinished">Žal ni mogoče določiti privzetega sistemskega ukaza za to datoteko</translation>
+        <translation type="unfinished">Žal ni mogoče določiti privzetega sistemskega ukaza za to datoteko
+</translation>
     </message>
 </context>
 <context>
@@ -465,7 +466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Najmanjša velikost pisave</translation>
+        <translation type="unfinished">Najmanjša velikost pisave </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -590,7 +591,7 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Opozorilo: Tukajšnje storitve so eksperimentalne. Prosimo, pomagajte nam jih preizkusiti. 
+        <translation type="unfinished"> Opozorilo: Tukajšnje storitve so eksperimentalne. Prosimo, pomagajte nam jih preizkusiti. 
  Vendar ne pozabite: vsi podatki tukaj *BODO* izgubljeni, ko bomo nadgradili protokole.</translation>
     </message>
     <message>
@@ -1656,7 +1657,7 @@ na sliko, da jo lahko
     <message>
         <location line="+2"/>
         <source> seconds</source>
-        <translation type="unfinished">sekund</translation>
+        <translation type="unfinished"> sekund</translation>
     </message>
     <message>
         <location line="-566"/>
@@ -2892,23 +2893,24 @@ po pretvorbi v HTML.</translation>
     <message>
         <location line="-870"/>
         <source>Person id: </source>
-        <translation type="unfinished">ID osebe:</translation>
+        <translation type="unfinished">ID osebe: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation type="unfinished">&amp;#10;Dvokliknite nanj, da dodate njegovo ime v urejevalnik besedila.</translation>
+        <translation type="unfinished">
+Dvokliknite nanj, da dodate njegovo ime v urejevalnik besedila.</translation>
     </message>
     <message>
         <location line="+471"/>
         <source> Unsigned</source>
-        <translation type="unfinished">Nepodpisano</translation>
+        <translation type="unfinished"> Nepodpisano</translation>
     </message>
     <message>
         <location line="+351"/>
         <source> items found.</source>
-        <translation type="unfinished">Najdeni elementi.</translation>
+        <translation type="unfinished"> Najdeni elementi.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2954,7 +2956,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/Circles/CirclesDialog.ui" line="+118"/>
         <source>Showing details: </source>
-        <translation type="unfinished">Prikaz podrobnosti:</translation>
+        <translation type="unfinished">Prikaz podrobnosti: </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3163,12 +3165,12 @@ Double click on it to add his name on text writer.</source>
         <location line="+11"/>
         <location line="+3"/>
         <source>&lt;li&gt;&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP-naslov&lt;/b&gt; in &lt;b&gt;vrata&lt;/b&gt;:</translation>
+        <translation type="unfinished">&lt;li&gt;&lt;b&gt;IP-naslov&lt;/b&gt; in &lt;b&gt;vrata&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="-9"/>
         <source>&lt;b&gt;IP address&lt;/b&gt; and &lt;b&gt;port&lt;/b&gt;: </source>
-        <translation type="unfinished">&lt;b&gt;IP-naslov&lt;/b&gt; in &lt;b&gt;vrata&lt;/b&gt;:</translation>
+        <translation type="unfinished">&lt;b&gt;IP-naslov&lt;/b&gt; in &lt;b&gt;vrata&lt;/b&gt;: </translation>
     </message>
     <message>
         <location filename="../gui/connect/ConfCertDialog.ui" line="-212"/>
@@ -3265,7 +3267,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+24"/>
         <source>&lt;b&gt;DNS:&lt;/b&gt; : </source>
-        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt;:</translation>
+        <translation type="unfinished">&lt;b&gt;DNS:&lt;/b&gt;: </translation>
     </message>
     <message>
         <location line="+8"/>
@@ -3318,7 +3320,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+120"/>
         <source>RetroShare is better with Friends </source>
-        <translation type="unfinished">RetroShare je boljši s prijatelji</translation>
+        <translation type="unfinished">RetroShare je boljši s prijatelji </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -7213,7 +7215,7 @@ vsaj en soležnik ni bil dodan v skupino</translation>
     <message>
         <location filename="../gui/FriendServerControl.cpp" line="+64"/>
         <source>                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Friend Server&lt;/h1&gt;                                                     &lt;p&gt;This configuration panel allows you to specify the onion address of a                                                               friend server. Retroshare will talk to that server anonymously through Tor                                                           and use it to acquire a fixed number of friends.&lt;/p&gt;                                                                               &lt;p&gt;The friend server will continue supplying new friends until that number is reached                                                  in particular if you add your own friends manually, the friend server may become useless                                             and you will save bandwidth disabling it. When disabling it, you will keep existing friends.&lt;/p&gt;                                                                                      &lt;p&gt;The friend server only knows your peer ID and profile public key. It doesn&apos;t know your IP address.&lt;/p&gt;                            </source>
-        <translation type="unfinished">&lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Strežnik za prijatelje&lt;/h1&gt;                                                     &lt;p&gt;V tem konfiguracijskem razdelku lahko določite naslov »onion« strežnika za prijatelje. Retroshare bo s tem strežnikom anonimno komuniciral prek omrežja Tor in ga uporabil za pridobitev določenega števila prijateljev.&lt;/p&gt;                                                                               &lt;p&gt;Strežnik za prijatelje bo zagotavljal nove prijatelje, dokler ni doseženo nastavljeno število. Če na primer sami ročno dodate prijatelje, lahko strežnik za prijatelje postane odveč; z njegovo onemogočitvijo boste prihranili pasovno širino. Ob onemogočitvi bodo obstoječi prijatelji ostali.&lt;/p&gt;                                                                                      &lt;p&gt;Strežnik za prijatelje pozna le vaš ID odjemalca (peer ID) in javni ključ vašega profila. Ne pozna pa vašega naslova IP.&lt;/p&gt;</translation>
+        <translation type="unfinished">                          &lt;h1&gt;&lt;img width=&quot;%1&quot; src=&quot;:/icons/help_64.png&quot;&gt;&amp;nbsp;&amp;nbsp;Strežnik za prijatelje&lt;/h1&gt;                                                     &lt;p&gt;V tem konfiguracijskem razdelku lahko določite naslov »onion« strežnika za prijatelje. Retroshare bo s tem strežnikom anonimno komuniciral prek omrežja Tor in ga uporabil za pridobitev določenega števila prijateljev.&lt;/p&gt;                                                                               &lt;p&gt;Strežnik za prijatelje bo zagotavljal nove prijatelje, dokler ni doseženo nastavljeno število. Če na primer sami ročno dodate prijatelje, lahko strežnik za prijatelje postane odveč; z njegovo onemogočitvijo boste prihranili pasovno širino. Ob onemogočitvi bodo obstoječi prijatelji ostali.&lt;/p&gt;                                                                                      &lt;p&gt;Strežnik za prijatelje pozna le vaš ID odjemalca (peer ID) in javni ključ vašega profila. Ne pozna pa vašega naslova IP.&lt;/p&gt;                            </translation>
     </message>
     <message>
         <location line="+41"/>

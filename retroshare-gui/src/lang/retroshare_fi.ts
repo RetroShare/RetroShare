@@ -22732,7 +22732,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>directory is running low (current limit is</source>
-        <translation type="unfinished">on käymässä vähiin (tämänhetkinen raja on </translation>
+        <translation type="unfinished">on käymässä vähiin (tämänhetkinen raja on</translation>
     </message>
     <message>
         <location line="+0"/>

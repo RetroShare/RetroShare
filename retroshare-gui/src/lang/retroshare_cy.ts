@@ -110,7 +110,8 @@
         <location line="+1"/>
         <source>Sorry, can&apos;t determine system default command for this file
 </source>
-        <translation type="unfinished">Sorry, can&apos;t determine system default command for this file</translation>
+        <translation type="unfinished">Mae&apos;n ddrwg gennym, nid oes modd pennu gorchymyn diofyn y system ar gyfer y ffeil hon
+</translation>
     </message>
 </context>
 <context>
@@ -465,7 +466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Maint ffont lleiaf </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -590,8 +591,8 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Warning: The services here are experimental. Please help us test them. 
- But Remember: Any data here *WILL* be lost when we upgrade the protocols.</translation>
+        <translation type="unfinished"> Rhybudd: Mae&apos;r gwasanaethau yma yn arbrofol. Helpwch ni i&apos;w profi. 
+ Ond cofiwch: *BYDD* unrhyw ddata yma yn cael ei golli pan fyddwn yn uwchraddio&apos;r protocolau.</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+22"/>
@@ -1093,7 +1094,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Sylwadau </translation>
     </message>
     <message>
         <location line="+106"/>
@@ -1512,7 +1513,7 @@ i mewn i&apos;r ddelw, fel ag i
     <message>
         <location filename="../gui/feeds/ChannelsCommentsItem.ui" line="+98"/>
         <source>New Comment from </source>
-        <translation type="unfinished">New Comment from</translation>
+        <translation type="unfinished">Sylw newydd gan </translation>
     </message>
     <message>
         <location line="+24"/>
@@ -1656,7 +1657,7 @@ i mewn i&apos;r ddelw, fel ag i
     <message>
         <location line="+2"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> eiliad</translation>
     </message>
     <message>
         <location line="-566"/>
@@ -1915,7 +1916,7 @@ Cliciwch ddwywaith ar ystafell sgwrsio i fynd i mewn a sgwrsio.</translation>
     <message>
         <location line="+12"/>
         <source>Choose a non anonymous identity for this chat room:</source>
-        <translation type="unfinished">Dewiswch hunaniaeth ddienw ar gyfer yr ystafell sgwrsio hon:</translation>
+        <translation type="unfinished">Dewiswch hunaniaeth nad yw&apos;n ddienw ar gyfer yr ystafell sgwrsio hon:</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -2892,23 +2893,24 @@ ar ôl trosi HTML.</translation>
     <message>
         <location line="-870"/>
         <source>Person id: </source>
-        <translation type="unfinished">Person id:</translation>
+        <translation type="unfinished">ID person: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation type="unfinished">Double click on it to add his name on text writer.</translation>
+        <translation type="unfinished">
+Cliciwch ddwywaith arno i ychwanegu ei enw at y testun.</translation>
     </message>
     <message>
         <location line="+471"/>
         <source> Unsigned</source>
-        <translation type="unfinished">Unsigned</translation>
+        <translation type="unfinished"> Heb ei llofnodi</translation>
     </message>
     <message>
         <location line="+351"/>
         <source> items found.</source>
-        <translation type="unfinished">items found.</translation>
+        <translation type="unfinished"> eitem wedi&apos;u canfod.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2954,7 +2956,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/Circles/CirclesDialog.ui" line="+118"/>
         <source>Showing details: </source>
-        <translation type="unfinished">Showing details:</translation>
+        <translation type="unfinished">Yn dangos manylion: </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3318,7 +3320,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+120"/>
         <source>RetroShare is better with Friends </source>
-        <translation type="unfinished">RetroShare is better with Friends</translation>
+        <translation type="unfinished">Mae RetroShare yn well gyda Ffrindiau </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3551,13 +3553,15 @@ Double click on it to add his name on text writer.</source>
         <location line="+26"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Rhybudd: Yn eich dewisiadau Trosglwyddo Ffeiliau, rydych wedi gosod llwytho i lawr uniongyrchol i Ie.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Rhybudd: Yn eich dewisiadau Trosglwyddo Ffeiliau, rydych wedi gosod llwytho i lawr uniongyrchol i Na.</translation>
     </message>
     <message>
         <location line="+134"/>
@@ -3782,7 +3786,7 @@ hyd yn oed os nad ydych yn gwneud ffrindiau.</translation>
     <message>
         <location line="-145"/>
         <source>Network </source>
-        <translation type="unfinished">Network</translation>
+        <translation type="unfinished">Rhwydwaith </translation>
     </message>
     <message>
         <location line="+152"/>
@@ -4099,12 +4103,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>     - You are not connected to the Internet</source>
-        <translation type="unfinished">- You are not connected to the Internet</translation>
+        <translation type="unfinished">     - Nid ydych wedi&apos;ch cysylltu â&apos;r Rhyngrwyd</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>     - You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</source>
-        <translation type="unfinished">- You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</translation>
+        <translation type="unfinished">     - Mae ffeil gychwyn DHT (bdboot.txt) ar goll neu wedi dyddio</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4440,7 +4444,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>Remove </source>
-        <translation type="unfinished">Remove</translation>
+        <translation type="unfinished">Tynnu </translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-804"/>
@@ -6228,7 +6232,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+188"/>
         <source> Friend Help</source>
-        <translation type="unfinished">Friend Help</translation>
+        <translation type="unfinished"> Cymorth Ffrindiau</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6413,17 +6417,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>C </source>
-        <translation type="unfinished">C</translation>
+        <translation type="unfinished">C </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation type="unfinished">APK</translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation type="unfinished">DLL</translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6912,20 +6916,23 @@ p, li { white-space: pre-wrap; }
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Mae eich rhestr ffrindiau wedi&apos;i chadw yn:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(cofiwch nad yw&apos;r ffeil wedi&apos;i hamgryptio!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Mewnforiwyd eich rhestr ffrindiau o:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -6936,13 +6943,15 @@ p, li { white-space: pre-wrap; }
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+ni ychwanegwyd o leiaf un cymar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+ni ychwanegwyd o leiaf un cymar at grŵp</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6970,13 +6979,15 @@ at least one peer was not added to a group</source>
         <location line="-111"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Nid oes modd ysgrifennu i&apos;r ffeil!
+</translation>
     </message>
     <message>
         <location line="+112"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Nid oes modd darllen y ffeil!
+</translation>
     </message>
     <message>
         <location line="+285"/>
@@ -7169,7 +7180,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation type="unfinished">Friends to request:</translation>
+        <translation type="unfinished">Ffrindiau i ofyn amdanynt: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7917,7 +7928,7 @@ a defnyddiwch y botwm mewnforio i&apos;w lwytho</translation>
     <message>
         <location line="+12"/>
         <source>For Advanced Users </source>
-        <translation type="unfinished">For Advanced Users</translation>
+        <translation type="unfinished">Ar gyfer Defnyddwyr Profiadol </translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7992,7 +8003,7 @@ a defnyddiwch y botwm mewnforio i&apos;w lwytho</translation>
     <message>
         <location line="+3"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> eiliad</translation>
     </message>
     <message>
         <location filename="../gui/settings/GeneralPage.cpp" line="+60"/>
@@ -8068,7 +8079,7 @@ a defnyddiwch y botwm mewnforio i&apos;w lwytho</translation>
     <message>
         <location line="+23"/>
         <source> Add Friends </source>
-        <translation type="unfinished">Add Friends</translation>
+        <translation type="unfinished"> Ychwanegu Ffrindiau </translation>
     </message>
     <message>
         <location line="+53"/>
@@ -8421,7 +8432,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-97"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : ID gwasanaeth =</translation>
     </message>
 </context>
 <context>
@@ -9045,12 +9056,12 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation type="unfinished">Publish permission received for channel:</translation>
+        <translation type="unfinished">Derbyniwyd caniatâd cyhoeddi ar gyfer y sianel: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation type="unfinished">New Channel:</translation>
+        <translation type="unfinished">Sianel newydd: </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9406,7 +9417,7 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Nid oedd modd creu&apos;r ddolen: </translation>
     </message>
     <message>
         <location line="+49"/>
@@ -9511,7 +9522,7 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Wedi&apos;i gyfyngu i aelodau&apos;r cylch </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9650,12 +9661,12 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation type="unfinished">has left this circle.</translation>
+        <translation type="unfinished"> wedi gadael y cylch hwn.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished">which you invited, has joined this circle you&apos;re administrating.</translation>
+        <translation type="unfinished"> a wahoddwyd gennych, wedi ymuno â&apos;r cylch hwn rydych yn ei weinyddu.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9665,7 +9676,7 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation type="unfinished">has joined this circle.</translation>
+        <translation type="unfinished"> wedi ymuno â&apos;r cylch hwn.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -9825,7 +9836,7 @@ a gwasgwch &quot;Diweddariad&quot; i&apos;w ail-lofnodi yn y fformat newydd.</tr
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation type="unfinished">Error while voting:</translation>
+        <translation type="unfinished">Gwall wrth bleidleisio: </translation>
     </message>
 </context>
 <context>
@@ -10024,7 +10035,7 @@ cyn y gallwch wneud sylw</translation>
         <location filename="../gui/feeds/GxsForumMsgItem.ui" line="+207"/>
         <location line="+331"/>
         <source>Subject: </source>
-        <translation type="unfinished">Subject:</translation>
+        <translation type="unfinished">Pwnc: </translation>
     </message>
     <message>
         <location line="-286"/>
@@ -10055,7 +10066,7 @@ cyn y gallwch wneud sylw</translation>
     <message>
         <location line="+68"/>
         <source>In Reply to: </source>
-        <translation type="unfinished">In Reply to:</translation>
+        <translation type="unfinished">Mewn ateb i: </translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
@@ -10271,12 +10282,12 @@ cyn y gallwch wneud sylw</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Wedi&apos;i gyfyngu i aelodau&apos;r cylch </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Dim ond nodau ffrindiau yn y grŵp </translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10532,12 +10543,12 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="-855"/>
         <source>(Latest) </source>
-        <translation type="unfinished">(Latest)</translation>
+        <translation type="unfinished">(Diweddaraf) </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>(Old) </source>
-        <translation type="unfinished">(Old)</translation>
+        <translation type="unfinished">(Hen) </translation>
     </message>
     <message>
         <location line="+406"/>
@@ -10582,7 +10593,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.ui" line="+41"/>
         <source>By </source>
-        <translation type="unfinished">By</translation>
+        <translation type="unfinished">By </translation>
     </message>
 </context>
 <context>
@@ -10804,13 +10815,13 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+39"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Dim ond nodau ffrindiau yn y grŵp </translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation type="unfinished">Failed to Prepare Group MetaData:</translation>
+        <translation type="unfinished">Methu paratoi metaddata&apos;r grŵp: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10886,7 +10897,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation type="unfinished">Restricted node group</translation>
+        <translation type="unfinished">Grŵp nodau cyfyngedig </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -11226,7 +11237,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation type="unfinished">Total identities:</translation>
+        <translation type="unfinished">Cyfanswm hunaniaethau: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11246,7 +11257,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation type="unfinished">Last used (hours ago):</translation>
+        <translation type="unfinished">Defnyddiwyd ddiwethaf (oriau&apos;n ôl): </translation>
     </message>
     <message>
         <location line="+104"/>
@@ -11256,7 +11267,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : ID gwasanaeth =</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11340,7 +11351,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation type="unfinished">(No Peer information available)</translation>
+        <translation type="unfinished"> (Dim gwybodaeth am y cymar ar gael)</translation>
     </message>
 </context>
 <context>
@@ -11408,7 +11419,7 @@ Mae&apos;r neges hon ar goll. Dylech ei dderbyn yn ddiweddarach.</translation>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation type="unfinished">Number of messages</translation>
+        <translation type="unfinished">Nifer y negeseuon </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11849,8 +11860,9 @@ p, li { white-space: pre-wrap; }
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation type="unfinished">Open Source cross-platform, 
-private and secure decentralized communication platform.</translation>
+        <translation type="unfinished">Cod Agored, traws-blatfform, 
+platfform cyfathrebu datganoledig preifat a diogel.
+</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -12137,7 +12149,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-134"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [heb ei wirio]</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -12197,12 +12209,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> cadarnhaol </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negyddol </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12513,12 +12525,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"/>
         <source>Circle ID: </source>
-        <translation type="unfinished">Circle ID:</translation>
+        <translation type="unfinished">ID y cylch: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Visibility: </source>
-        <translation type="unfinished">Visibility:</translation>
+        <translation type="unfinished">Gwelededd: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12528,7 +12540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only visible to full members of circle </source>
-        <translation type="unfinished">Only visible to full members of circle</translation>
+        <translation type="unfinished">Dim ond yn weladwy i aelodau llawn y cylch </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12538,7 +12550,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Your role: </source>
-        <translation type="unfinished">Your role:</translation>
+        <translation type="unfinished">Eich rôl: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12553,7 +12565,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation type="unfinished">Distribution:</translation>
+        <translation type="unfinished">Dosbarthiad: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12573,7 +12585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Your status: </source>
-        <translation type="unfinished">Your status:</translation>
+        <translation type="unfinished">Eich statws: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12588,12 +12600,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+110"/>
         <source>Identity ID: </source>
-        <translation type="unfinished">Identity ID:</translation>
+        <translation type="unfinished">ID hunaniaeth: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Statws: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12671,7 +12683,7 @@ p, li { white-space: pre-wrap; }
         <location line="+26"/>
         <location line="+2"/>
         <source>for identity </source>
-        <translation type="unfinished">for identity</translation>
+        <translation type="unfinished">ar gyfer hunaniaeth </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -12689,9 +12701,10 @@ p, li { white-space: pre-wrap; }
 This identity has a unsecure fingerprint (It&apos;s probably quite old).
 You should get rid of it now and use a new one.
 These identities will soon be not supported anymore.</source>
-        <translation type="unfinished">This identity has a unsecure fingerprint (It&apos;s probably quite old).
-You should get rid of it now and use a new one.
-These identities will soon be not supported anymore.</translation>
+        <translation type="unfinished">
+Mae gan yr hunaniaeth hon ôl bys ansicr (mae&apos;n debyg ei bod yn eithaf hen).
+Dylech gael gwared arni nawr a defnyddio un newydd.
+Cyn bo hir ni fydd hunaniaethau o&apos;r fath yn cael eu cefnogi mwyach.</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -12703,7 +12716,7 @@ These identities will soon be not supported anymore.</translation>
         <location line="-124"/>
         <location line="+1"/>
         <source>Unverified signature from node </source>
-        <translation type="unfinished">Unverified signature from node</translation>
+        <translation type="unfinished">Llofnod heb ei wirio gan nod </translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12714,7 +12727,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+83"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [heb ei wirio]</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -12744,7 +12757,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation type="unfinished">GxsMail author</translation>
+        <translation type="unfinished">Awdur GxsMail </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12858,12 +12871,12 @@ Ni ellir dadwneud hyn.</translation>
     <message>
         <location line="+1440"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> cadarnhaol </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negyddol </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14593,7 +14606,7 @@ Ydych chi eisiau cadw neges ?</translation>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Maint ffont lleiaf </translation>
     </message>
     <message>
         <location line="+16"/>
@@ -14849,7 +14862,7 @@ Ydych chi eisiau cadw neges ?</translation>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15603,8 +15616,10 @@ Nodiadau: Bydd copi wrth gefn o&apos;ch hen gylch allweddi.
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation type="unfinished">%1 keys have been deleted from your keyring. 
-For security, your keyring was previously backed-up to file</translation>
+        <translation type="unfinished">Mae %1 allwedd wedi&apos;u dileu o&apos;ch cylch allweddi. 
+Er diogelwch, cafodd eich cylch allweddi ei wneud wrth gefn yn gyntaf i&apos;r ffeil 
+
+</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15820,7 +15835,7 @@ Gwall a adroddwyd:</translation>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation type="unfinished">Remove from group</translation>
+        <translation type="unfinished">Tynnu o grŵp </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -15897,20 +15912,23 @@ Gwall a adroddwyd:</translation>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Mae eich rhestr ffrindiau wedi&apos;i chadw yn:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(cofiwch nad yw&apos;r ffeil wedi&apos;i hamgryptio!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Mewnforiwyd eich rhestr ffrindiau o:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -15921,13 +15939,15 @@ Gwall a adroddwyd:</translation>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+ni ychwanegwyd o leiaf un cymar</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+ni ychwanegwyd o leiaf un cymar at grŵp</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -15955,13 +15975,15 @@ at least one peer was not added to a group</source>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Nid oes modd ysgrifennu i&apos;r ffeil!
+</translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Nid oes modd darllen y ffeil!
+</translation>
     </message>
 </context>
 <context>
@@ -16530,7 +16552,7 @@ p, li { white-space: pre-wrap; }
         <location line="+14"/>
         <location line="+10"/>
         <source> kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation type="unfinished"> kB/s</translation>
     </message>
     <message>
         <location filename="../gui/connect/PGPKeyDialog.cpp" line="+133"/>
@@ -16557,13 +16579,15 @@ p, li { white-space: pre-wrap; }
         <location line="+17"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Rhybudd: Yn eich dewisiadau Trosglwyddo Ffeiliau, rydych wedi gosod llwytho i lawr uniongyrchol i Ie.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Rhybudd: Yn eich dewisiadau Trosglwyddo Ffeiliau, rydych wedi gosod llwytho i lawr uniongyrchol i Na.</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -16706,7 +16730,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Ymddiriedaeth: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16951,7 +16975,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+3"/>
         <location line="+16"/>
         <source> days</source>
-        <translation type="unfinished">days</translation>
+        <translation type="unfinished"> diwrnod</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -17048,7 +17072,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation type="unfinished">Photo</translation>
+        <translation type="unfinished">Llun </translation>
     </message>
     <message>
         <location line="+30"/>
@@ -17409,7 +17433,7 @@ yn gofyn am ei olygu!</translation>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation type="unfinished">Play</translation>
+        <translation type="unfinished">Chwarae </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -17607,7 +17631,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>File name: </source>
-        <translation type="unfinished">File name:</translation>
+        <translation type="unfinished">Enw ffeil: </translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17617,7 +17641,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Statws: </translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginItem.cpp" line="+37"/>
@@ -17931,7 +17955,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Sylwadau </translation>
     </message>
     <message>
         <location line="+67"/>
@@ -18311,7 +18335,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Sylwadau </translation>
     </message>
     <message>
         <location line="+18"/>
@@ -18542,7 +18566,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Wedi&apos;i gyfyngu i aelodau&apos;r cylch </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18772,7 +18796,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Nid oedd modd creu&apos;r ddolen: </translation>
     </message>
     <message>
         <location line="+318"/>
@@ -18857,7 +18881,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Wedi&apos;i gyfyngu i aelodau&apos;r cylch </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18877,7 +18901,7 @@ Defnyddiwch ddelwedd animeiddiedig lai neu ddelwedd statig yn lle hynny.</transl
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation type="unfinished">Error occured while voting:</translation>
+        <translation type="unfinished">Digwyddodd gwall wrth bleidleisio: </translation>
     </message>
 </context>
 <context>
@@ -19441,7 +19465,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation type="unfinished">Response Sentiment:</translation>
+        <translation type="unfinished">Teimlad yr ymateb: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -19509,7 +19533,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation type="unfinished">Post</translation>
+        <translation type="unfinished">Neges </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19633,7 +19657,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation type="unfinished">for response statistics</translation>
+        <translation type="unfinished"> ar gyfer ystadegau ymateb </translation>
     </message>
     <message>
         <location line="+56"/>
@@ -19916,13 +19940,14 @@ p, li { white-space: pre-wrap; }
         <source>Click to add this RetroShare cert to your PGP keyring
 and open the Make Friend Wizard.
 </source>
-        <translation type="unfinished">Click to add this RetroShare cert to your PGP keyring
-and open the Make Friend Wizard.</translation>
+        <translation type="unfinished">Cliciwch i ychwanegu&apos;r dystysgrif RetroShare hon at eich cylch allweddi PGP
+ac agor y Dewin Gwneud Ffrind.
+</translation>
     </message>
     <message>
         <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
-        <translation type="unfinished">Warning: Retroshare is about to ask your system to open this file.</translation>
+        <translation type="unfinished">Rhybudd: Mae Retroshare ar fin gofyn i&apos;ch system agor y ffeil hon. </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20233,7 +20258,9 @@ Bydd y nodau &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; yn cael eu di
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation type="unfinished">Tor cannot be started on your system:</translation>
+        <translation type="unfinished">Nid oes modd cychwyn Tor ar eich system: 
+
+</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -20270,16 +20297,18 @@ Y gwall a adroddwyd yw:</translation>
         <source>Another RetroShare using the same profile is already running on your system. Please close that instance first
  Lock file:
 </source>
-        <translation type="unfinished">Another RetroShare using the same profile is already running on your system. Please close that instance first
- Lock file:</translation>
+        <translation type="unfinished">Mae RetroShare arall sy&apos;n defnyddio&apos;r un proffil eisoes yn rhedeg ar eich system. Caewch yr enghraifft honno yn gyntaf
+ Ffeil clo:
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unexpected error occurred when Retroshare tried to acquire the single instance lock
  Lock file:
 </source>
-        <translation type="unfinished">An unexpected error occurred when Retroshare tried to acquire the single instance lock
- Lock file:</translation>
+        <translation type="unfinished">Digwyddodd gwall annisgwyl pan geisiodd Retroshare gael y clo enghraifft sengl
+ Ffeil clo:
+</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -20472,7 +20501,8 @@ Y gwall a adroddwyd yw:</translation>
         <location line="+4"/>
         <source>
 Security: no anonymous IDs</source>
-        <translation type="unfinished">Security: no anonymous IDs</translation>
+        <translation type="unfinished">
+Diogelwch: dim ID-au dienw</translation>
     </message>
     <message>
         <location line="+766"/>
@@ -21086,18 +21116,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>Choose your download speed limit: </source>
-        <translation type="unfinished">Choose your download speed limit:</translation>
+        <translation type="unfinished">Dewiswch eich terfyn cyflymder llwytho i lawr: </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+35"/>
         <source> KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation type="unfinished"> KB/s</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Choose your upload speed limit: </source>
-        <translation type="unfinished">Choose your upload speed limit:</translation>
+        <translation type="unfinished">Dewiswch eich terfyn cyflymder llwytho i fyny: </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -21826,7 +21856,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation type="unfinished">[no title]</translation>
+        <translation type="unfinished"> [dim teitl]</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -21885,7 +21915,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only </source>
-        <translation type="unfinished">Only</translation>
+        <translation type="unfinished">Dim ond </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -22614,12 +22644,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation type="unfinished">Profile ID</translation>
+        <translation type="unfinished">ID proffil </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation type="unfinished">(Not yet validated)</translation>
+        <translation type="unfinished"> (Heb ei ddilysu eto)</translation>
     </message>
 </context>
 <context>
@@ -22813,14 +22843,16 @@ yn atal y neges rhag cael ei hanfon ymlaen at eich ffrindiau.</translation>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation type="unfinished">This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</translation>
+        <translation type="unfinished">
+Mae gan yr hunaniaeth hon ôl bys ansicr ac nid yw&apos;n cael ei chefnogi mwyach (mae&apos;n debyg ei bod yn eithaf hen).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation type="unfinished">You should stop using it and create a new one.
+        <translation type="unfinished">
+Dylech roi&apos;r gorau i&apos;w defnyddio a chreu un newydd.
 .</translation>
     </message>
     <message>
@@ -23292,7 +23324,7 @@ a phwyswch &quot;diweddaru&quot; er mwyn trwsio hyn.</translation>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation type="unfinished">Obtained via</translation>
+        <translation type="unfinished">Cafwyd drwy </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23468,7 +23500,7 @@ a phwyswch &quot;diweddaru&quot; er mwyn trwsio hyn.</translation>
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Ymddiriedaeth: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23540,7 +23572,7 @@ a phwyswch &quot;diweddaru&quot; er mwyn trwsio hyn.</translation>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation type="unfinished">Profile ID:</translation>
+        <translation type="unfinished">ID proffil: </translation>
     </message>
     <message>
         <location line="+24"/>
@@ -23739,7 +23771,10 @@ y tu ôl i wal dân neu VPN.</translation>
 
 List of found external IP:
 </source>
-        <translation type="unfinished">List of found external IP:</translation>
+        <translation type="unfinished">
+
+Rhestr o gyfeiriadau IP allanol a ganfuwyd:
+</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -23764,7 +23799,7 @@ List of found external IP:
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation type="unfinished">Points at:</translation>
+        <translation type="unfinished">Yn pwyntio at: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23818,34 +23853,40 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation type="unfinished">RetroShare uses SAMv3 to set up a %1 tunnel at %2:%3
+        <translation type="unfinished">Mae RetroShare yn defnyddio SAMv3 i osod twnnel %1 yn %2:%3
 (id: %4)
 
-When changing options use the buttons at the bottom to restart SAMv3.</translation>
+Wrth newid dewisiadau, defnyddiwch y botymau ar y gwaelod i ailgychwyn SAMv3.
+
+</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation type="unfinished">Offline, no SAM session is established yet.</translation>
+        <translation type="unfinished">All-lein, nid oes sesiwn SAM wedi&apos;i sefydlu eto.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation type="unfinished">SAM is trying to establish a session ... this can take some time.</translation>
+        <translation type="unfinished">Mae SAM yn ceisio sefydlu sesiwn ... gall hyn gymryd peth amser.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation type="unfinished">SAM session established! Now setting up a forward session ...</translation>
+        <translation type="unfinished">Sesiwn SAM wedi&apos;i sefydlu! Nawr yn gosod sesiwn anfon ymlaen ...
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation type="unfinished">Online, SAM is working as exptected</translation>
+        <translation type="unfinished">Ar-lein, mae SAM yn gweithio fel y disgwylir
+</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -23924,7 +23965,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation>
     <message>
         <location line="-625"/>
         <source>Download limit (KB/s) </source>
-        <translation type="unfinished">Download limit (KB/s)</translation>
+        <translation type="unfinished">Terfyn llwytho i lawr (KB/s) </translation>
     </message>
     <message>
         <location line="+33"/>
@@ -23934,7 +23975,7 @@ Gwiriwch eich porthladdoedd hefyd!</translation>
     <message>
         <location line="-20"/>
         <source>Upload limit (KB/s) </source>
-        <translation type="unfinished">Upload limit (KB/s)</translation>
+        <translation type="unfinished">Terfyn llwytho i fyny (KB/s) </translation>
     </message>
     <message>
         <location line="+239"/>
@@ -24257,7 +24298,7 @@ Os oes gennych broblemau&apos;n cysylltu dros Tor, gwiriwch logiau Tor hefyd.</t
     <message>
         <location line="-74"/>
         <source>  IPs</source>
-        <translation type="unfinished">IPs</translation>
+        <translation type="unfinished">  IP-au</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -25119,7 +25160,7 @@ Gellir dychwelyd y dewis hwn mewn gosodiadau.</translation>
  Your PGP password will not be stored.
 
 This choice can be reverted in settings.</source>
-        <translation type="unfinished">Bydd y cyfrinair i&apos;ch tystysgrif SSL (eich nod) yn cael ei storio wedi&apos;i amgryptio yn y ffeil allweddi/help.dta. Nid yw hyn yn ddiogel. 
+        <translation type="unfinished">Bydd y cyfrinair i&apos;ch tystysgrif SSL (eich nod) yn cael ei storio wedi&apos;i amgryptio yn y ffeil keys/help.dta. Nid yw hyn yn ddiogel. 
 
  Ni fydd eich cyfrinair PGP yn cael ei storio.
 
@@ -26131,7 +26172,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+18"/>
         <source>Auto-check shared directories every </source>
-        <translation type="unfinished">Auto-check shared directories every</translation>
+        <translation type="unfinished">Gwirio cyfeiriaduron a rennir yn awtomatig bob </translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26141,7 +26182,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source> minute(s)</source>
-        <translation type="unfinished">minute(s)</translation>
+        <translation type="unfinished"> munud</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -26232,7 +26273,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation type="unfinished">days (0 = forever)</translation>
+        <translation type="unfinished"> diwrnod (0 = am byth)</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26318,7 +26359,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source> MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -27712,7 +27753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>Cancel </source>
-        <translation type="unfinished">Cancel</translation>
+        <translation type="unfinished">Diddymu </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28161,7 +28202,7 @@ Ceisiwch eto yn nes ymlaen.</translation>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation type="unfinished">(Inactive)</translation>
+        <translation type="unfinished"> (Anweithredol)</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -28334,12 +28375,12 @@ Ceisiwch eto yn nes ymlaen.</translation>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation type="unfinished">Show Posts from</translation>
+        <translation type="unfinished">Dangos negeseuon gan </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation type="unfinished">All Time</translation>
+        <translation type="unfinished"> Pob Amser</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -28538,7 +28579,7 @@ Ceisiwch eto yn nes ymlaen.</translation>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28791,38 +28832,38 @@ Ceisiwch eto yn nes ymlaen.</translation>
         <location line="+2"/>
         <source> B</source>
         <comment>bytes</comment>
-        <translation type="unfinished">B</translation>
+        <translation type="unfinished"> B</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> KB</source>
         <comment>kilobytes (1024 bytes)</comment>
-        <translation type="unfinished">KB</translation>
+        <translation type="unfinished"> KB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> MB</source>
         <comment>megabytes (1024 kilobytes)</comment>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> GB</source>
         <comment>gigabytes (1024 megabytes)</comment>
-        <translation type="unfinished">GB</translation>
+        <translation type="unfinished"> GB</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+7"/>
         <source> TB</source>
         <comment>terabytes (1024 gigabytes)</comment>
-        <translation type="unfinished">TB</translation>
+        <translation type="unfinished"> TB</translation>
     </message>
     <message>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation type="unfinished">PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28899,7 +28940,7 @@ Ceisiwch eto yn nes ymlaen.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation type="unfinished">Do you accept connections signed by this profile?</translation>
+        <translation type="unfinished"> Ydych chi&apos;n derbyn cysylltiadau wedi&apos;u llofnodi gan y proffil hwn?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -29025,8 +29066,8 @@ Ceisiwch eto yn nes ymlaen.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation type="unfinished">has authenticated you. 
-Right-click and select &apos;make friend&apos; to be able to connect.</translation>
+        <translation type="unfinished"> wedi&apos;ch dilysu. 
+Cliciwch y botwm de a dewis &apos;gwneud ffrind&apos; i allu cysylltu.</translation>
     </message>
 </context>
 <context>

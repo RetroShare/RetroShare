@@ -371,7 +371,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>(Needs restart)</source>
-        <translation type="unfinished"> (다시 시작 필요)</translation>
+        <translation type="unfinished">(다시 시작 필요)</translation>
     </message>
     <message>
         <location line="+24"/>
