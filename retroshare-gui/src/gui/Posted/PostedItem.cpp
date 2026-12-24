@@ -499,6 +499,15 @@ void PostedItem::fill()
 	RsReputationLevel overall_reputation = rsReputations->overallReputationLevel(mPost.mMeta.mAuthorId);
 	bool redacted = (overall_reputation == RsReputationLevel::LOCALLY_NEGATIVE);
 
+	/* Same thumbnail size and behaviour for every branch below (banned author included) */
+	{
+		int desired_height = ui->voteDownButton->height() + ui->voteUpButton->height() + ui->scoreLabel->height();
+		int desired_width =  16/9.0 * desired_height;
+
+		ui->thumbnailLabel->setFixedSize(desired_width,desired_height);
+		ui->thumbnailLabel->setEnableZoom(false);
+	}
+
 	if(redacted) {
 		ui->expandButton->setDisabled(true);
 		ui->commentButton->setDisabled(true);
@@ -518,10 +527,6 @@ void PostedItem::fill()
 		QPixmap sqpixmap2 = FilesDefs::getPixmapFromQtResourcePath(":/images/thumb-default.png");
 
 		mInFill = true;
-        int desired_height = ui->voteDownButton->height() + ui->voteUpButton->height() + ui->scoreLabel->height();
-        int desired_width =  16/9.0 * desired_height; //sqpixmap2.width()*desired_height/(float)sqpixmap2.height();
-
-        ui->thumbnailLabel->setFixedSize(desired_width,desired_height);
 
 		QDateTime qtime = DateTime::DateTimeFromTime_t(mPost.mMeta.mPublishTs);
 		QString timestamp = DateTime::formatDateTime(qtime);
@@ -586,7 +591,6 @@ void PostedItem::fill()
 //			QPixmap sqpixmap = pixmap.scaled(desired_width,desired_height, Qt::KeepAspectRatioByExpanding, Qt::SmoothTransformation);
             ui->thumbnailLabel->setPicture(pixmap);
 			ui->thumbnailLabel->setToolTip(tr("Click to view Picture"));
-            ui->thumbnailLabel->setEnableZoom(false);
 
             QPixmap scaledpixmap;
             if(pixmap.width() > 800){
@@ -598,12 +602,12 @@ void PostedItem::fill()
 		else if (urlOkay && (mPost.mImage.mData == NULL))
 		{
 			ui->expandButton->setDisabled(true);
-			ui->thumbnailLabel->setPixmap(FilesDefs::getPixmapFromQtResourcePath(LINK_IMAGE));
+			ui->thumbnailLabel->setPicture(FilesDefs::getPixmapFromQtResourcePath(LINK_IMAGE));
 		}
 		else
 		{
 			ui->expandButton->setDisabled(true);
-			ui->thumbnailLabel->setPixmap(sqpixmap2);
+			ui->thumbnailLabel->setPicture(sqpixmap2);
 		}
 	}
 
