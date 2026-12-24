@@ -16336,7 +16336,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;警告: この動作モードではトンネルサービスが無効になります。リモートチャットは匿名でなくなり、ファイルを匿名でダウンロードできず、メールサービスも遅くなります。&lt;/p&gt;&lt;p&gt;この状態は再起動後も保持されるので、変更したことを忘れないでください!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;警告: この動作モードではトンネルサービスが無効になります。つまり、リモートチャットも匿名でのファイルダウンロードも使用できなくなり、メールサービスも遅くなります。&lt;/p&gt;&lt;p&gt;この状態は再起動後も保持されるので、変更したことを忘れないでください!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>

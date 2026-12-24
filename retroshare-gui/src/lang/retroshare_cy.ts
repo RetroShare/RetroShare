@@ -3406,7 +3406,7 @@ Cliciwch ddwywaith arno i ychwanegu ei enw at y testun.</translation>
     <message>
         <location line="-30"/>
         <source>Authenticate friend (Sign PGP Key)</source>
-        <translation type="unfinished">Ffrind dilys (Arwyddwch Allwedd PGP)</translation>
+        <translation type="unfinished">Dilysu ffrind (Llofnodi Allwedd PGP)</translation>
     </message>
     <message>
         <location line="-694"/>
@@ -15591,11 +15591,11 @@ Do you want to delete them permanently ?
 
 Notes: Your old keyring will be backed up.
     The removal may fail when running multiple Retroshare instances on the same machine.</source>
-        <translation type="unfinished">Nid yw&apos;r bysellau dethol isod wedi cael eu defnyddio yn y 3 mis diwethaf. 
+        <translation type="unfinished">Nid yw&apos;r allweddi dethol isod wedi cael eu defnyddio yn y 3 mis diwethaf. 
 Ydych chi am eu dileu yn barhaol ? 
 
 Nodiadau: Bydd copi wrth gefn o&apos;ch hen gylch allweddi.
-    Efallai y bydd y dileu yn methu wrth redeg sawl achos Retroshare ar yr un peiriant.</translation>
+    Efallai y bydd y dileu yn methu wrth redeg sawl enghraifft o Retroshare ar yr un peiriant.</translation>
     </message>
     <message>
         <location line="+28"/>
@@ -16592,7 +16592,7 @@ Rhybudd: Yn eich dewisiadau Trosglwyddo Ffeiliau, rydych wedi gosod llwytho i la
     <message>
         <location line="+57"/>
         <source>The trust level is a way to express your own trust in this key. It is not used by the software nor shared, but can be useful to you in order to remember good/bad keys.</source>
-        <translation type="unfinished">Mae lefel yr ymddiriedolaeth yn ffordd o fynegi eich ymddiriedaeth eich hun yn yr allwedd hon. Nid yw&apos;n cael ei ddefnyddio gan y meddalwedd na&apos;i rannu, ond gall fod yn ddefnyddiol i chi er mwyn cofio allweddi da/drwg.</translation>
+        <translation type="unfinished">Mae lefel yr ymddiriedaeth yn ffordd o fynegi eich ymddiriedaeth eich hun yn yr allwedd hon. Nid yw&apos;n cael ei ddefnyddio gan y meddalwedd na&apos;i rannu, ond gall fod yn ddefnyddiol i chi er mwyn cofio allweddi da/drwg.</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23891,7 +23891,7 @@ Wrth newid dewisiadau, defnyddiwch y botymau ar y gwaelod i ailgychwyn SAMv3.
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation type="unfinished">Mae&apos;ch allwedd yn defnyddio %1 ar gyfer arwyddo a %2 ar gyfer cript</translation>
+        <translation type="unfinished">Mae&apos;ch allwedd yn defnyddio %1 ar gyfer llofnodi a %2 ar gyfer amgryptio</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -27609,7 +27609,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>Please set a passphrase to proect the access to the WEB interface.</source>
-        <translation type="unfinished">Gosodwch gyfrinair i ragfynegi mynediad i&apos;r rhyngwyneb WEB.</translation>
+        <translation type="unfinished">Gosodwch gyfrinair i ddiogelu mynediad i&apos;r rhyngwyneb WEB.</translation>
     </message>
     <message>
         <location line="+43"/>

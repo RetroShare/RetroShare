@@ -3406,7 +3406,7 @@ Ikklikkja darbtejn fuqu biex iżżid ismu fit-test.</translation>
     <message>
         <location line="-30"/>
         <source>Authenticate friend (Sign PGP Key)</source>
-        <translation type="unfinished">Awtentika ħabib (Ffirma PGP Key)</translation>
+        <translation type="unfinished">Awtentika ħabib (Iffirma ċ-ċavetta PGP)</translation>
     </message>
     <message>
         <location line="-694"/>
@@ -7230,7 +7230,7 @@ mill-inqas peer wieħed ma ġiex miżjud ma&apos; grupp</translation>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation type="unfinished">Il-passphrase tal-profil tiegħek hija nieqsa. Jekk jogħġbok daħħal huwa fil-qasam hawn taħt qabel ma tattiva s-server tal-ħabib.</translation>
+        <translation type="unfinished">Il-passphrase tal-profil tiegħek hija nieqsa. Jekk jogħġbok daħħalha fil-qasam hawn taħt qabel ma tattiva s-server tal-ħbieb.</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -14546,7 +14546,7 @@ Trid tiffranka l-messaġġ?</translation>
     <message>
         <location line="+8"/>
         <source>Accept encrypted distant messages from</source>
-        <translation type="unfinished">Aċċetta messaġġi encrypted bogħod minn</translation>
+        <translation type="unfinished">Aċċetta messaġġi kriptati mill-bogħod minn</translation>
     </message>
     <message>
         <location line="-145"/>
@@ -15594,7 +15594,7 @@ Notes: Your old keyring will be backed up.
         <translation type="unfinished">Iċ-ċwievet magħżula hawn taħt ma ntużawx f&apos;dawn l-aħħar 3 xhur. 
 Trid tħassarhom b&apos;mod permanenti? 
 
-Noti: Iċ-ċwievet il-qadim tiegħek se jkun appoġġjat.
+Noti: Se ssir kopja ta&apos; riżerva taċ-ċurkett taċ-ċwievet il-qadim tiegħek.
     It-tneħħija tista&apos; tfalli meta tħaddem istanzi ta&apos; Retroshare multipli fuq l-istess magna.</translation>
     </message>
     <message>
@@ -23891,7 +23891,7 @@ Meta tbiddel l-għażliet, uża l-buttuni fil-qiegħ biex terġa&apos; tibda SAM
     <message>
         <location line="+41"/>
         <source>You key uses %1 for signing and %2 for crypto</source>
-        <translation type="unfinished">You key juża %1 għall-iffirmar u %2 għall-kripto</translation>
+        <translation type="unfinished">Iċ-ċavetta tiegħek tuża %1 għall-iffirmar u %2 għall-kriptaġġ</translation>
     </message>
     <message>
         <location line="+42"/>
@@ -25164,7 +25164,7 @@ This choice can be reverted in settings.</source>
 
  Il-password tal-PGP tiegħek mhux se tinħażen.
 
-Din l-għażla tista &apos;tiġi lura fis-settings.</translation>
+Din l-għażla tista&apos; titreġġa&apos; lura fis-settings.</translation>
     </message>
 </context>
 <context>
@@ -26714,7 +26714,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+301"/>
         <source>Anonymous end-to-end encrypted tunnel 0x</source>
-        <translation type="unfinished">Mina kodifikata minn tarf sa tarf anonima 0x</translation>
+        <translation type="unfinished">Mina anonima kriptata minn tarf sa tarf 0x</translation>
     </message>
     <message>
         <location line="+1"/>

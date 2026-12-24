@@ -16336,7 +16336,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;경고: 이 작동 모드는 터널링 서비스를 끕니다. 원격 대화는 익명이 아니게 되고, 파일을 익명으로 다운로드할 수 없으며, 메일 서비스가 느려집니다.&lt;/p&gt;&lt;p&gt;이 상태는 재시작 후에도 유지되므로 변경했다는 사실을 잊지 마세요!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;경고: 이 작동 모드는 터널링 서비스를 끕니다. 즉, 원격 대화와 익명 파일 다운로드를 사용할 수 없으며, 메일 서비스가 느려집니다.&lt;/p&gt;&lt;p&gt;이 상태는 재시작 후에도 유지되므로 변경했다는 사실을 잊지 마세요!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -26379,7 +26379,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">차단된 파일이 있는 친구 노드 신뢰</translation>
+        <translation type="unfinished">차단 파일에 대해 친구 노드 신뢰</translation>
     </message>
     <message>
         <location line="-129"/>

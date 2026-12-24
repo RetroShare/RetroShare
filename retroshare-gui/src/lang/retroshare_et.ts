@@ -16336,7 +16336,7 @@ vähemalt üht partnerit ei lisatud gruppi</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Hoiatus: see töörežiim keelab tunneliteenuse. See tähendab, et kaugvestlus pole anonüümne, faile ei saa anonüümselt alla laadida ja postiteenus on aeglasem.&lt;/p&gt;&lt;p&gt;See olek salvestatakse pärast taaskäivitamist, seega ära unusta, et seda muutsid!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Hoiatus: see töörežiim keelab tunneliteenuse. See tähendab, et sa ei saa kasutada kaugvestlust ega anonüümselt faile alla laadida ning postiteenus on aeglasem.&lt;/p&gt;&lt;p&gt;See olek salvestatakse pärast taaskäivitamist, seega ära unusta, et seda muutsid!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>

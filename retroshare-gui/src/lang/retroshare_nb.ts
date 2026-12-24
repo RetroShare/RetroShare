@@ -3406,7 +3406,7 @@ Dobbeltklikk på den for å legge til navnet i teksten.</translation>
     <message>
         <location line="-30"/>
         <source>Authenticate friend (Sign PGP Key)</source>
-        <translation type="unfinished">Autentiser venn (Sign PGP-nøkkel)</translation>
+        <translation type="unfinished">Autentiser venn (signer PGP-nøkkel)</translation>
     </message>
     <message>
         <location line="-694"/>
@@ -7230,7 +7230,7 @@ minst én node ble ikke lagt til i en gruppe</translation>
     <message>
         <location line="+0"/>
         <source>Your profile passphrase is missing. Please enter is in the field below before enabling the friend server.</source>
-        <translation type="unfinished">Profilpassordet ditt mangler. Vennligst skriv inn er i feltet nedenfor før du aktiverer venneserveren.</translation>
+        <translation type="unfinished">Profilpassordet ditt mangler. Vennligst skriv det inn i feltet nedenfor før du aktiverer venneserveren.</translation>
     </message>
     <message>
         <location line="+50"/>
@@ -12075,7 +12075,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Auto-Ban all identities signed by the same node</source>
-        <translation type="unfinished">Auto-Ban alle identiteter signert av samme node</translation>
+        <translation type="unfinished">Utesteng automatisk alle identiteter signert av samme node</translation>
     </message>
     <message>
         <location line="+83"/>
@@ -16336,7 +16336,7 @@ minst én node ble ikke lagt til i en gruppe</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Advarsel: Denne driftsmodusen deaktiverer tunneltjenesten. Det betyr at du kan bruke fjernchat, men ikke laste ned filer anonymt, og e-posttjenesten blir tregere.&lt;/p&gt;&lt;p&gt;Denne tilstanden lagres etter omstart, så ikke glem at du har endret den!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Advarsel: Denne driftsmodusen deaktiverer tunneltjenesten. Det betyr at du ikke kan bruke fjernchat eller laste ned filer anonymt, og e-posttjenesten blir tregere.&lt;/p&gt;&lt;p&gt;Denne tilstanden lagres etter omstart, så ikke glem at du har endret den!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -22677,7 +22677,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Please enter your Retroshare passphrase</source>
-        <translation type="unfinished">Vennligst skriv inn din Retroshare-passord</translation>
+        <translation type="unfinished">Vennligst skriv inn ditt Retroshare-passord</translation>
     </message>
     <message>
         <location line="+59"/>
@@ -24216,7 +24216,7 @@ Hvis du har problemer med å koble til via Tor, sjekk også Tor-loggene.</transl
     <message>
         <location line="+270"/>
         <source>Warning: This bandwidth adds up to the max bandwidth.</source>
-        <translation type="unfinished">Advarsel: Denne båndbredden legger opp til maksimal båndbredde.</translation>
+        <translation type="unfinished">Advarsel: Denne båndbredden kommer i tillegg til maksimal båndbredde.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -24401,7 +24401,7 @@ Hvis du har problemer med å koble til via Tor, sjekk også Tor-loggene.</transl
     <message>
         <location line="+25"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This led turns green only if you launch an active test using the above button. &lt;/p&gt;&lt;p&gt;When it does, it means that your hidden node can be reached from anywhere, using the Tor (resp. I2P) &lt;/p&gt;&lt;p&gt;network. Congratulations!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Denne lampen blir bare grønn hvis du starter en aktiv test med knappen ovenfor. &lt;/p&gt;&lt;p&gt;Når den gjør det, betyr det at den skjulte noden din kan nås fra hvor som helst via Tor-nettverket (eller I2P-nettverket) &lt;/p&gt;&lt;p&gt;. Gratulerer!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="unfinished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Denne lampen blir bare grønn hvis du starter en aktiv test med knappen ovenfor. &lt;/p&gt;&lt;p&gt;Når den gjør det, betyr det at den skjulte noden din kan nås fra hvor som helst via Tor-nettverket (eller I2P-nettverket). &lt;/p&gt;&lt;p&gt;Gratulerer!&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26379,7 +26379,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+12"/>
         <source>Trust friend nodes with banned files</source>
-        <translation type="unfinished">Stol på vennnoder med forbudte filer</translation>
+        <translation type="unfinished">Stol på vennenoder med forbudte filer</translation>
     </message>
     <message>
         <location line="-129"/>
@@ -28955,7 +28955,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+3"/>
         <source>Did that peer sign your own profile PGP key</source>
-        <translation type="unfinished">Signerte den kollegaen din egen profil PGP-nøkkel</translation>
+        <translation type="unfinished">Har den noden signert PGP-nøkkelen til din egen profil</translation>
     </message>
     <message>
         <location line="+3"/>

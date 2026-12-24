@@ -21690,7 +21690,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Anonymous routing. Used by file transfers and file search,&lt;br&gt; distant chat, distant mail and distant channels/etc sync</source>
-        <translation type="unfinished">Anonymní směrování. Používá přenos a vyhledávání souborů,&lt;br&gt; vzdálený chat, vzdálená pošta a synchronizace vzdálených kanálů atd.</translation>
+        <translation type="unfinished">Anonymní směrování. Používají ho přenosy a vyhledávání souborů,&lt;br&gt; vzdálený chat, vzdálená pošta a synchronizace vzdálených kanálů atd.</translation>
     </message>
     <message>
         <location line="+1"/>
