@@ -16336,7 +16336,7 @@ aspoň jeden peer nebol pridaný do skupiny</translation>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Upozornenie: Tento prevádzkový režim vypína tunelovaciu službu. Vzdialený chat nebude anonymný, súbory nebude možné sťahovať anonymne a poštová služba bude pomalšia.&lt;/p&gt;&lt;p&gt;Tento stav sa zachová aj po reštarte, preto nezabudnite, že ste ho zmenili!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Upozornenie: Tento prevádzkový režim vypína tunelovaciu službu. Znamená to, že nemôžete používať vzdialený chat ani anonymne sťahovať súbory a poštová služba bude pomalšia.&lt;/p&gt;&lt;p&gt;Tento stav sa zachová aj po reštarte, preto nezabudnite, že ste ho zmenili!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>

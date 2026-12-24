@@ -110,7 +110,8 @@
         <location line="+1"/>
         <source>Sorry, can&apos;t determine system default command for this file
 </source>
-        <translation type="unfinished">Sorry, can&apos;t determine system default command for this file</translation>
+        <translation type="unfinished">Beklager, kan ikke finne systemets standardkommando for denne filen
+</translation>
     </message>
 </context>
 <context>
@@ -465,7 +466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Minste skriftstørrelse </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -590,8 +591,8 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Warning: The services here are experimental. Please help us test them. 
- But Remember: Any data here *WILL* be lost when we upgrade the protocols.</translation>
+        <translation type="unfinished"> Advarsel: Tjenestene her er eksperimentelle. Hjelp oss gjerne å teste dem. 
+ Men husk: Alle data her *VIL* gå tapt når vi oppgraderer protokollene.</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+22"/>
@@ -1093,7 +1094,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentarer </translation>
     </message>
     <message>
         <location line="+106"/>
@@ -1220,7 +1221,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.cpp" line="+106"/>
         <source>The name of this peer.</source>
-        <translation type="unfinished">Navnet på denne jevnaldrende.</translation>
+        <translation type="unfinished">Navnet på denne noden.</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -1290,7 +1291,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Aggregated data for active peers. Note: Total In/Out also include traffic from past peers.</source>
-        <translation type="unfinished">Aggregerte data for aktive jevnaldrende. Merk: Totalt inn/ut inkluderer også trafikk fra tidligere jevnaldrende.</translation>
+        <translation type="unfinished">Samlede data for aktive noder. Merk: Totalt inn/ut inkluderer også trafikk fra tidligere noder.</translation>
     </message>
     <message>
         <location filename="../gui/statistics/BwCtrlWindow.ui" line="-74"/>
@@ -1568,7 +1569,7 @@ inn i bildet, slik at
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation type="unfinished">New Comment from</translation>
+        <translation type="unfinished">Ny kommentar fra </translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1656,7 +1657,7 @@ inn i bildet, slik at
     <message>
         <location line="+2"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekunder</translation>
     </message>
     <message>
         <location line="-566"/>
@@ -2892,23 +2893,24 @@ etter HTML-konvertering.</translation>
     <message>
         <location line="-870"/>
         <source>Person id: </source>
-        <translation type="unfinished">Person id:</translation>
+        <translation type="unfinished">Person-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation type="unfinished">Double click on it to add his name on text writer.</translation>
+        <translation type="unfinished">
+Dobbeltklikk på den for å legge til navnet i teksten.</translation>
     </message>
     <message>
         <location line="+471"/>
         <source> Unsigned</source>
-        <translation type="unfinished">Unsigned</translation>
+        <translation type="unfinished"> Usignert</translation>
     </message>
     <message>
         <location line="+351"/>
         <source> items found.</source>
-        <translation type="unfinished">items found.</translation>
+        <translation type="unfinished"> elementer funnet.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2954,7 +2956,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/Circles/CirclesDialog.ui" line="+118"/>
         <source>Showing details: </source>
-        <translation type="unfinished">Showing details:</translation>
+        <translation type="unfinished">Viser detaljer: </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3318,7 +3320,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+120"/>
         <source>RetroShare is better with Friends </source>
-        <translation type="unfinished">RetroShare is better with Friends</translation>
+        <translation type="unfinished">RetroShare er bedre med venner </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3484,7 +3486,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="-153"/>
         <source>This peer is already on your friend list. Adding it might just set it&apos;s ip address.</source>
-        <translation type="unfinished">Denne jevnaldrende er allerede på vennelisten din. Hvis du legger den til, kan det hende at dens ip-adresse.</translation>
+        <translation type="unfinished">Denne noden er allerede på vennelisten din. Å legge den til kan bare oppdatere IP-adressen dens.</translation>
     </message>
     <message>
         <location line="+432"/>
@@ -3551,13 +3553,15 @@ Double click on it to add his name on text writer.</source>
         <location line="+26"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Advarsel: I filoverføringsinnstillingene har du satt direkte nedlasting til Ja.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Advarsel: I filoverføringsinnstillingene har du satt direkte nedlasting til Nei.</translation>
     </message>
     <message>
         <location line="+134"/>
@@ -3706,10 +3710,10 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
 This might be useful for sending
 distant messages to this peer
 even if you don&apos;t make friends.</source>
-        <translation type="unfinished">Kryss av for å legge til nøkkelen til nøkkelringen
-Dette kan være nyttig for sending
-fjernmeldinger til denne jevnaldrende
-selv om du ikke får venner.</translation>
+        <translation type="unfinished">Kryss av for å legge nøkkelen til nøkkelringen
+Dette kan være nyttig for å sende
+fjernmeldinger til denne noden
+selv om dere ikke er venner.</translation>
     </message>
     <message>
         <location line="-220"/>
@@ -3782,7 +3786,7 @@ selv om du ikke får venner.</translation>
     <message>
         <location line="-145"/>
         <source>Network </source>
-        <translation type="unfinished">Network</translation>
+        <translation type="unfinished">Nettverk </translation>
     </message>
     <message>
         <location line="+152"/>
@@ -4099,12 +4103,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>     - You are not connected to the Internet</source>
-        <translation type="unfinished">- You are not connected to the Internet</translation>
+        <translation type="unfinished">     - Du er ikke koblet til Internett</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>     - You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</source>
-        <translation type="unfinished">- You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</translation>
+        <translation type="unfinished">     - Du mangler DHT-oppstartsfilen (bdboot.txt), eller den er utdatert</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4440,7 +4444,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>Remove </source>
-        <translation type="unfinished">Remove</translation>
+        <translation type="unfinished">Fjern </translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-804"/>
@@ -5365,7 +5369,7 @@ og bruk importknappen for å laste den</translation>
     <message>
         <location line="+14"/>
         <source>No peer found in DHT</source>
-        <translation type="unfinished">Ingen jevnaldrende funnet i DHT</translation>
+        <translation type="unfinished">Ingen node funnet i DHT</translation>
     </message>
 </context>
 <context>
@@ -6228,7 +6232,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+188"/>
         <source> Friend Help</source>
-        <translation type="unfinished">Friend Help</translation>
+        <translation type="unfinished"> Hjelp for venner</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6413,17 +6417,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>C </source>
-        <translation type="unfinished">C</translation>
+        <translation type="unfinished">C </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation type="unfinished">APK</translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation type="unfinished">DLL</translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6912,20 +6916,23 @@ p, li { white-space: pre-wrap; }
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Vennelisten din er lagret i:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(husk at filen er ukryptert!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Vennelisten din ble importert fra:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -6936,13 +6943,15 @@ p, li { white-space: pre-wrap; }
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+minst én node ble ikke lagt til</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+minst én node ble ikke lagt til i en gruppe</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6970,13 +6979,15 @@ at least one peer was not added to a group</source>
         <location line="-111"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Filen kan ikke skrives til!
+</translation>
     </message>
     <message>
         <location line="+112"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Filen kan ikke leses!
+</translation>
     </message>
     <message>
         <location line="+285"/>
@@ -7169,7 +7180,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation type="unfinished">Friends to request:</translation>
+        <translation type="unfinished">Venner å be om: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7917,7 +7928,7 @@ og bruk importknappen for å laste den</translation>
     <message>
         <location line="+12"/>
         <source>For Advanced Users </source>
-        <translation type="unfinished">For Advanced Users</translation>
+        <translation type="unfinished">For avanserte brukere </translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7992,7 +8003,7 @@ og bruk importknappen for å laste den</translation>
     <message>
         <location line="+3"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekunder</translation>
     </message>
     <message>
         <location filename="../gui/settings/GeneralPage.cpp" line="+60"/>
@@ -8068,7 +8079,7 @@ og bruk importknappen for å laste den</translation>
     <message>
         <location line="+23"/>
         <source> Add Friends </source>
-        <translation type="unfinished">Add Friends</translation>
+        <translation type="unfinished"> Legg til venner </translation>
     </message>
     <message>
         <location line="+53"/>
@@ -8421,7 +8432,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-97"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : Tjeneste-ID =</translation>
     </message>
 </context>
 <context>
@@ -9045,12 +9056,12 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation type="unfinished">Publish permission received for channel:</translation>
+        <translation type="unfinished">Publiseringstillatelse mottatt for kanal: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation type="unfinished">New Channel:</translation>
+        <translation type="unfinished">Ny kanal: </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9406,7 +9417,7 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Lenken kunne ikke opprettes: </translation>
     </message>
     <message>
         <location line="+49"/>
@@ -9511,7 +9522,7 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Begrenset til medlemmer av sirkelen </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9650,12 +9661,12 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation type="unfinished">has left this circle.</translation>
+        <translation type="unfinished"> har forlatt denne sirkelen.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished">which you invited, has joined this circle you&apos;re administrating.</translation>
+        <translation type="unfinished"> som du inviterte, har blitt med i sirkelen du administrerer.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9665,7 +9676,7 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation type="unfinished">has joined this circle.</translation>
+        <translation type="unfinished"> har blitt med i denne sirkelen.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -9825,7 +9836,7 @@ og trykk &quot;Oppdater&quot; for å signere den på nytt i det nye formatet.</t
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation type="unfinished">Error while voting:</translation>
+        <translation type="unfinished">Feil under stemmegivning: </translation>
     </message>
 </context>
 <context>
@@ -10024,7 +10035,7 @@ før du kan kommentere</translation>
         <location filename="../gui/feeds/GxsForumMsgItem.ui" line="+207"/>
         <location line="+331"/>
         <source>Subject: </source>
-        <translation type="unfinished">Subject:</translation>
+        <translation type="unfinished">Emne: </translation>
     </message>
     <message>
         <location line="-286"/>
@@ -10055,7 +10066,7 @@ før du kan kommentere</translation>
     <message>
         <location line="+68"/>
         <source>In Reply to: </source>
-        <translation type="unfinished">In Reply to:</translation>
+        <translation type="unfinished">Svar på: </translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
@@ -10271,12 +10282,12 @@ før du kan kommentere</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Begrenset til medlemmer av sirkelen </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Bare vennenoder i gruppen </translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10532,12 +10543,12 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="-855"/>
         <source>(Latest) </source>
-        <translation type="unfinished">(Latest)</translation>
+        <translation type="unfinished">(Nyeste) </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>(Old) </source>
-        <translation type="unfinished">(Old)</translation>
+        <translation type="unfinished">(Gammel) </translation>
     </message>
     <message>
         <location line="+406"/>
@@ -10582,7 +10593,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.ui" line="+41"/>
         <source>By </source>
-        <translation type="unfinished">By</translation>
+        <translation type="unfinished">By </translation>
     </message>
 </context>
 <context>
@@ -10804,13 +10815,13 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+39"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Bare vennenoder i gruppen </translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation type="unfinished">Failed to Prepare Group MetaData:</translation>
+        <translation type="unfinished">Kunne ikke klargjøre gruppens metadata: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10886,7 +10897,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation type="unfinished">Restricted node group</translation>
+        <translation type="unfinished">Begrenset nodegruppe </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -11226,7 +11237,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation type="unfinished">Total identities:</translation>
+        <translation type="unfinished">Totalt antall identiteter: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11246,7 +11257,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation type="unfinished">Last used (hours ago):</translation>
+        <translation type="unfinished">Sist brukt (timer siden): </translation>
     </message>
     <message>
         <location line="+104"/>
@@ -11256,7 +11267,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : Tjeneste-ID =</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11300,7 +11311,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation type="unfinished">(No Peer information available)</translation>
+        <translation type="unfinished"> (Ingen nodeinformasjon tilgjengelig)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
@@ -11408,7 +11419,7 @@ Denne meldingen mangler. Du bør motta den senere.</translation>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation type="unfinished">Number of messages</translation>
+        <translation type="unfinished">Antall meldinger </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11834,8 +11845,9 @@ p, li { white-space: pre-wrap; }
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation type="unfinished">Open Source cross-platform, 
-private and secure decentralized communication platform.</translation>
+        <translation type="unfinished">Åpen kildekode, for flere plattformer, 
+privat og sikker desentralisert kommunikasjonsplattform.
+</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -12137,7 +12149,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-134"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [ikke verifisert]</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -12197,12 +12209,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> positiv </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negativ </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12386,12 +12398,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+5"/>
         <source>Chat with this peer</source>
-        <translation type="unfinished">Chat med denne jevnaldrende</translation>
+        <translation type="unfinished">Chat med denne noden</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Launches a distant chat with this peer</source>
-        <translation type="unfinished">Starter en fjern chat med denne jevnaldrende</translation>
+        <translation type="unfinished">Starter en fjernchat med denne noden</translation>
     </message>
     <message>
         <location line="-491"/>
@@ -12513,12 +12525,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"/>
         <source>Circle ID: </source>
-        <translation type="unfinished">Circle ID:</translation>
+        <translation type="unfinished">Sirkel-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Visibility: </source>
-        <translation type="unfinished">Visibility:</translation>
+        <translation type="unfinished">Synlighet: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12528,7 +12540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only visible to full members of circle </source>
-        <translation type="unfinished">Only visible to full members of circle</translation>
+        <translation type="unfinished">Bare synlig for fullverdige medlemmer av sirkelen </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12538,7 +12550,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Your role: </source>
-        <translation type="unfinished">Your role:</translation>
+        <translation type="unfinished">Din rolle: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12553,7 +12565,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation type="unfinished">Distribution:</translation>
+        <translation type="unfinished">Distribusjon: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12573,7 +12585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Your status: </source>
-        <translation type="unfinished">Your status:</translation>
+        <translation type="unfinished">Din status: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12588,12 +12600,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+110"/>
         <source>Identity ID: </source>
-        <translation type="unfinished">Identity ID:</translation>
+        <translation type="unfinished">Identitets-ID: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12671,7 +12683,7 @@ p, li { white-space: pre-wrap; }
         <location line="+26"/>
         <location line="+2"/>
         <source>for identity </source>
-        <translation type="unfinished">for identity</translation>
+        <translation type="unfinished">for identitet </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -12689,9 +12701,10 @@ p, li { white-space: pre-wrap; }
 This identity has a unsecure fingerprint (It&apos;s probably quite old).
 You should get rid of it now and use a new one.
 These identities will soon be not supported anymore.</source>
-        <translation type="unfinished">This identity has a unsecure fingerprint (It&apos;s probably quite old).
-You should get rid of it now and use a new one.
-These identities will soon be not supported anymore.</translation>
+        <translation type="unfinished">
+Denne identiteten har et usikkert fingeravtrykk (den er sannsynligvis ganske gammel).
+Du bør kvitte deg med den nå og bruke en ny.
+Slike identiteter vil snart ikke lenger bli støttet.</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -12703,7 +12716,7 @@ These identities will soon be not supported anymore.</translation>
         <location line="-124"/>
         <location line="+1"/>
         <source>Unverified signature from node </source>
-        <translation type="unfinished">Unverified signature from node</translation>
+        <translation type="unfinished">Uverifisert signatur fra node </translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12714,7 +12727,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+83"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [ikke verifisert]</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -12744,7 +12757,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation type="unfinished">GxsMail author</translation>
+        <translation type="unfinished">GxsMail-forfatter </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12831,12 +12844,12 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+1440"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> positiv </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negativ </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -14505,7 +14518,7 @@ Vil du lagre meldingen?</translation>
     <message>
         <location line="-146"/>
         <source>Please create an identity to sign distant messages, or remove the distant peers from the destination list.</source>
-        <translation type="unfinished">Opprett en identitet for å signere fjernmeldinger, eller fjern de fjerntliggende jevnaldrende fra destinasjonslisten.</translation>
+        <translation type="unfinished">Opprett en identitet for å signere fjernmeldinger, eller fjern de fjerne nodene fra mottakerlisten.</translation>
     </message>
     <message>
         <location line="+148"/>
@@ -14593,7 +14606,7 @@ Vil du lagre meldingen?</translation>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Minste skriftstørrelse </translation>
     </message>
     <message>
         <location line="+16"/>
@@ -14849,7 +14862,7 @@ Vil du lagre meldingen?</translation>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15588,8 +15601,8 @@ Merknader: Din gamle nøkkelring vil bli sikkerhetskopiert.
         <location line="+28"/>
         <source>You have selected %1 accepted peers among others,
  Are you sure you want to un-friend them?</source>
-        <translation type="unfinished">Du har valgt % 1 aksepterte jevnaldrende blant andre,
- Er du sikker på at du vil fjerne vennen med dem?</translation>
+        <translation type="unfinished">Du har valgt %1 godkjente noder blant andre,
+ Er du sikker på at du vil fjerne dem som venner?</translation>
     </message>
     <message>
         <location line="+26"/>
@@ -15603,8 +15616,10 @@ Merknader: Din gamle nøkkelring vil bli sikkerhetskopiert.
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation type="unfinished">%1 keys have been deleted from your keyring. 
-For security, your keyring was previously backed-up to file</translation>
+        <translation type="unfinished">%1 nøkler er slettet fra nøkkelringen din. 
+Av sikkerhetshensyn ble nøkkelringen din først sikkerhetskopiert til filen 
+
+</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15820,7 +15835,7 @@ Rapportert feil:</translation>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation type="unfinished">Remove from group</translation>
+        <translation type="unfinished">Fjern fra gruppe </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -15897,20 +15912,23 @@ Rapportert feil:</translation>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Vennelisten din er lagret i:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(husk at filen er ukryptert!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Vennelisten din ble importert fra:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -15921,13 +15939,15 @@ Rapportert feil:</translation>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+minst én node ble ikke lagt til</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+minst én node ble ikke lagt til i en gruppe</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -15955,13 +15975,15 @@ at least one peer was not added to a group</source>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Filen kan ikke skrives til!
+</translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Filen kan ikke leses!
+</translation>
     </message>
 </context>
 <context>
@@ -16530,7 +16552,7 @@ p, li { white-space: pre-wrap; }
         <location line="+14"/>
         <location line="+10"/>
         <source> kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation type="unfinished"> kB/s</translation>
     </message>
     <message>
         <location filename="../gui/connect/PGPKeyDialog.cpp" line="+133"/>
@@ -16557,13 +16579,15 @@ p, li { white-space: pre-wrap; }
         <location line="+17"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Advarsel: I filoverføringsinnstillingene har du satt direkte nedlasting til Ja.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Advarsel: I filoverføringsinnstillingene har du satt direkte nedlasting til Nei.</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -16573,22 +16597,22 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+7"/>
         <source>Your trust in this peer is ultimate</source>
-        <translation type="unfinished">Din tillit til denne jevnaldrende er ultimat</translation>
+        <translation type="unfinished">Din tillit til denne noden er ubegrenset</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your trust in this peer is full.</source>
-        <translation type="unfinished">Din tillit til denne jevnaldrende er full.</translation>
+        <translation type="unfinished">Din tillit til denne noden er full.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your trust in this peer is marginal.</source>
-        <translation type="unfinished">Din tillit til denne jevnaldrende er marginal.</translation>
+        <translation type="unfinished">Din tillit til denne noden er marginal.</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Your trust in this peer is none.</source>
-        <translation type="unfinished">Din tillit til denne jevnaldrende er ingen.</translation>
+        <translation type="unfinished">Du har ingen tillit til denne noden.</translation>
     </message>
     <message>
         <location line="+11"/>
@@ -16706,7 +16730,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Tillit: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16772,7 +16796,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+26"/>
         <location line="+2"/>
         <source>Unknown peer</source>
-        <translation type="unfinished">Ukjent jevnaldrende</translation>
+        <translation type="unfinished">Ukjent node</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -16951,7 +16975,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+3"/>
         <location line="+16"/>
         <source> days</source>
-        <translation type="unfinished">days</translation>
+        <translation type="unfinished"> dager</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -17124,7 +17148,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation type="unfinished">Photo</translation>
+        <translation type="unfinished">Bilde </translation>
     </message>
     <message>
         <location line="+30"/>
@@ -17409,7 +17433,7 @@ ber om å redigere den!</translation>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation type="unfinished">Play</translation>
+        <translation type="unfinished">Spill av </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -17607,7 +17631,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>File name: </source>
-        <translation type="unfinished">File name:</translation>
+        <translation type="unfinished">Filnavn: </translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17617,7 +17641,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginItem.cpp" line="+37"/>
@@ -17827,7 +17851,7 @@ p, li { white-space: pre-wrap; }
         <location line="+3"/>
         <location line="+2"/>
         <source>The distant peer refuses distant chat.</source>
-        <translation type="unfinished">Den fjerne jevnaldrende nekter fjernprat.</translation>
+        <translation type="unfinished">Den fjerne noden avviser fjernchat.</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -17931,7 +17955,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentarer </translation>
     </message>
     <message>
         <location line="+67"/>
@@ -18311,7 +18335,7 @@ Bruk et mindre animert bilde eller et statisk bilde i stedet.</translation>
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kommentarer </translation>
     </message>
     <message>
         <location line="+18"/>
@@ -18552,7 +18576,7 @@ Bruk et mindre animert bilde eller et statisk bilde i stedet.</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Begrenset til medlemmer av sirkelen </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18772,7 +18796,7 @@ Bruk et mindre animert bilde eller et statisk bilde i stedet.</translation>
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Lenken kunne ikke opprettes: </translation>
     </message>
     <message>
         <location line="+318"/>
@@ -18857,7 +18881,7 @@ Bruk et mindre animert bilde eller et statisk bilde i stedet.</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Begrenset til medlemmer av sirkelen </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18877,7 +18901,7 @@ Bruk et mindre animert bilde eller et statisk bilde i stedet.</translation>
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation type="unfinished">Error occured while voting:</translation>
+        <translation type="unfinished">Det oppstod en feil under stemmegivningen: </translation>
     </message>
 </context>
 <context>
@@ -19451,7 +19475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation type="unfinished">Response Sentiment:</translation>
+        <translation type="unfinished">Svarstemning: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -19509,7 +19533,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation type="unfinished">Post</translation>
+        <translation type="unfinished">Innlegg </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19633,7 +19657,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation type="unfinished">for response statistics</translation>
+        <translation type="unfinished"> for svarstatistikk </translation>
     </message>
     <message>
         <location line="+56"/>
@@ -19916,13 +19940,14 @@ p, li { white-space: pre-wrap; }
         <source>Click to add this RetroShare cert to your PGP keyring
 and open the Make Friend Wizard.
 </source>
-        <translation type="unfinished">Click to add this RetroShare cert to your PGP keyring
-and open the Make Friend Wizard.</translation>
+        <translation type="unfinished">Klikk for å legge til dette RetroShare-sertifikatet i PGP-nøkkelringen din
+og åpne veiviseren for å bli venner.
+</translation>
     </message>
     <message>
         <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
-        <translation type="unfinished">Warning: Retroshare is about to ask your system to open this file.</translation>
+        <translation type="unfinished">Advarsel: Retroshare er i ferd med å be systemet ditt om å åpne denne filen. </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20233,7 +20258,9 @@ Tegnene &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; vil bli erstattet 
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation type="unfinished">Tor cannot be started on your system:</translation>
+        <translation type="unfinished">Tor kan ikke startes på systemet ditt: 
+
+</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -20270,16 +20297,18 @@ Feilen som er rapportert er:&quot;</translation>
         <source>Another RetroShare using the same profile is already running on your system. Please close that instance first
  Lock file:
 </source>
-        <translation type="unfinished">Another RetroShare using the same profile is already running on your system. Please close that instance first
- Lock file:</translation>
+        <translation type="unfinished">En annen RetroShare med samme profil kjører allerede på systemet ditt. Lukk den først
+ Låsefil:
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unexpected error occurred when Retroshare tried to acquire the single instance lock
  Lock file:
 </source>
-        <translation type="unfinished">An unexpected error occurred when Retroshare tried to acquire the single instance lock
- Lock file:</translation>
+        <translation type="unfinished">Det oppstod en uventet feil da Retroshare prøvde å få enkeltinstanslåsen
+ Låsefil:
+</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -20304,7 +20333,7 @@ Feilen som er rapportert er:&quot;</translation>
     <message>
         <location filename="../gui/chat/PopupDistantChatDialog.cpp" line="-67"/>
         <source>Distant peer has closed the chat</source>
-        <translation type="unfinished">Fjerne jevnaldrende har lukket chatten</translation>
+        <translation type="unfinished">Den fjerne noden har lukket chatten</translation>
     </message>
     <message>
         <location line="+13"/>
@@ -20472,7 +20501,8 @@ Feilen som er rapportert er:&quot;</translation>
         <location line="+4"/>
         <source>
 Security: no anonymous IDs</source>
-        <translation type="unfinished">Security: no anonymous IDs</translation>
+        <translation type="unfinished">
+Sikkerhet: ingen anonyme ID-er</translation>
     </message>
     <message>
         <location line="+766"/>
@@ -20931,7 +20961,7 @@ Security: no anonymous IDs</source>
     <message>
         <location line="+1"/>
         <source>Requesting peers</source>
-        <translation type="unfinished">Ber om jevnaldrende</translation>
+        <translation type="unfinished">Noder som ber om</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -21007,7 +21037,7 @@ Security: no anonymous IDs</source>
     <message>
         <location filename="../gui/People/IdentityItem.cpp" line="+1"/>
         <source>Chat this peer</source>
-        <translation type="unfinished">Chat denne jevnaldrende</translation>
+        <translation type="unfinished">Chat med denne noden</translation>
     </message>
 </context>
 <context>
@@ -21086,18 +21116,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>Choose your download speed limit: </source>
-        <translation type="unfinished">Choose your download speed limit:</translation>
+        <translation type="unfinished">Velg grense for nedlastingshastighet: </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+35"/>
         <source> KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation type="unfinished"> KB/s</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Choose your upload speed limit: </source>
-        <translation type="unfinished">Choose your upload speed limit:</translation>
+        <translation type="unfinished">Velg grense for opplastingshastighet: </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -21619,7 +21649,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+0"/>
         <source>Disabled for this peer</source>
-        <translation type="unfinished">Deaktivert for denne jevnaldrende</translation>
+        <translation type="unfinished">Deaktivert for denne noden</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -21659,7 +21689,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+1"/>
         <source>Checks if peers alive</source>
-        <translation type="unfinished">Sjekker om jevnaldrende er i live</translation>
+        <translation type="unfinished">Sjekker om noder er i live</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -21826,7 +21856,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation type="unfinished">[no title]</translation>
+        <translation type="unfinished"> [ingen tittel]</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -21885,7 +21915,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only </source>
-        <translation type="unfinished">Only</translation>
+        <translation type="unfinished">Bare </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -22614,12 +22644,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation type="unfinished">Profile ID</translation>
+        <translation type="unfinished">Profil-ID </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation type="unfinished">(Not yet validated)</translation>
+        <translation type="unfinished"> (Ikke validert ennå)</translation>
     </message>
 </context>
 <context>
@@ -22813,14 +22843,16 @@ forhindrer at meldingen videresendes til vennene dine.</translation>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation type="unfinished">This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</translation>
+        <translation type="unfinished">
+Denne identiteten har et usikkert fingeravtrykk og støttes ikke lenger (den er sannsynligvis ganske gammel).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation type="unfinished">You should stop using it and create a new one.
+        <translation type="unfinished">
+Du bør slutte å bruke den og opprette en ny.
 .</translation>
     </message>
     <message>
@@ -23292,7 +23324,7 @@ og trykk &quot;oppdater&quot; for å fikse dette.</translation>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation type="unfinished">Obtained via</translation>
+        <translation type="unfinished">Hentet via </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23468,7 +23500,7 @@ og trykk &quot;oppdater&quot; for å fikse dette.</translation>
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Tillit: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23540,7 +23572,7 @@ og trykk &quot;oppdater&quot; for å fikse dette.</translation>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation type="unfinished">Profile ID:</translation>
+        <translation type="unfinished">Profil-ID: </translation>
     </message>
     <message>
         <location line="+24"/>
@@ -23550,7 +23582,7 @@ og trykk &quot;oppdater&quot; for å fikse dette.</translation>
     <message>
         <location line="+7"/>
         <source>An unknown peer</source>
-        <translation type="unfinished">En ukjent jevnaldrende</translation>
+        <translation type="unfinished">En ukjent node</translation>
     </message>
     <message>
         <location line="+98"/>
@@ -23565,7 +23597,7 @@ og trykk &quot;oppdater&quot; for å fikse dette.</translation>
     <message>
         <location line="-236"/>
         <source>Certificate has wrong signature!! This peer is not who he claims to be.</source>
-        <translation type="unfinished">Sertifikatet har feil signatur!! Denne jevnaldrende er ikke den han utgir seg for å være.</translation>
+        <translation type="unfinished">Sertifikatet har feil signatur!! Denne noden er ikke den den utgir seg for å være.</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -23739,7 +23771,10 @@ bak en brannmur eller en VPN.</translation>
 
 List of found external IP:
 </source>
-        <translation type="unfinished">List of found external IP:</translation>
+        <translation type="unfinished">
+
+Liste over funnet eksterne IP-adresser:
+</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -23764,7 +23799,7 @@ List of found external IP:
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation type="unfinished">Points at:</translation>
+        <translation type="unfinished">Peker på: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23818,34 +23853,40 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation type="unfinished">RetroShare uses SAMv3 to set up a %1 tunnel at %2:%3
+        <translation type="unfinished">RetroShare bruker SAMv3 til å sette opp en %1-tunnel på %2:%3
 (id: %4)
 
-When changing options use the buttons at the bottom to restart SAMv3.</translation>
+Når du endrer innstillinger, bruk knappene nederst for å starte SAMv3 på nytt.
+
+</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation type="unfinished">Offline, no SAM session is established yet.</translation>
+        <translation type="unfinished">Frakoblet, ingen SAM-økt er opprettet ennå.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation type="unfinished">SAM is trying to establish a session ... this can take some time.</translation>
+        <translation type="unfinished">SAM prøver å opprette en økt ... dette kan ta litt tid.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation type="unfinished">SAM session established! Now setting up a forward session ...</translation>
+        <translation type="unfinished">SAM-økt opprettet! Setter nå opp en videresendingsøkt ...
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation type="unfinished">Online, SAM is working as exptected</translation>
+        <translation type="unfinished">Tilkoblet, SAM fungerer som forventet
+</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -23924,7 +23965,7 @@ Sjekk også portene dine!</translation>
     <message>
         <location line="-625"/>
         <source>Download limit (KB/s) </source>
-        <translation type="unfinished">Download limit (KB/s)</translation>
+        <translation type="unfinished">Nedlastingsgrense (KB/s) </translation>
     </message>
     <message>
         <location line="+33"/>
@@ -23934,7 +23975,7 @@ Sjekk også portene dine!</translation>
     <message>
         <location line="-20"/>
         <source>Upload limit (KB/s) </source>
-        <translation type="unfinished">Upload limit (KB/s)</translation>
+        <translation type="unfinished">Opplastingsgrense (KB/s) </translation>
     </message>
     <message>
         <location line="+239"/>
@@ -24262,7 +24303,7 @@ Hvis du har problemer med å koble til via Tor, sjekk også Tor-loggene.</transl
     <message>
         <location line="-74"/>
         <source>  IPs</source>
-        <translation type="unfinished">IPs</translation>
+        <translation type="unfinished">  IP-er</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -24558,7 +24599,7 @@ Hvis du har problemer med å koble til via Tor, sjekk også Tor-loggene.</transl
     <message>
         <location filename="../gui/gxs/GxsGroupShareKey.ui" line="+77"/>
         <source>check peers you would like to share private publish key with</source>
-        <translation type="unfinished">sjekk jevnaldrende du vil dele den private publiseringsnøkkelen med</translation>
+        <translation type="unfinished">kryss av for nodene du vil dele den private publiseringsnøkkelen med</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -24762,7 +24803,7 @@ Velg vennene du vil dele kanalen din med.</translation>
     <message>
         <location line="+8"/>
         <source>Show only files and folders that have been successfully uploaded to other peers</source>
-        <translation type="unfinished">Vis bare filer og mapper som har blitt lastet opp til andre jevnaldrende</translation>
+        <translation type="unfinished">Vis bare filer og mapper som er lastet opp til andre noder</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -26131,7 +26172,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Auto-check shared directories every </source>
-        <translation type="unfinished">Auto-check shared directories every</translation>
+        <translation type="unfinished">Kontroller delte mapper automatisk hvert </translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26141,7 +26182,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source> minute(s)</source>
-        <translation type="unfinished">minute(s)</translation>
+        <translation type="unfinished"> minutt(er)</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -26232,7 +26273,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation type="unfinished">days (0 = forever)</translation>
+        <translation type="unfinished"> dager (0 = for alltid)</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26313,7 +26354,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source> MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -27139,7 +27180,7 @@ p, li { white-space: pre-wrap; }
         <location line="+0"/>
         <location line="+3"/>
         <source>peers, including him(her)self.</source>
-        <translation type="unfinished">jevnaldrende, inkludert ham(henne) selv.</translation>
+        <translation type="unfinished">noder, inkludert seg selv.</translation>
     </message>
     <message>
         <location line="+0"/>
@@ -27149,7 +27190,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+36"/>
         <source>Showing: peers connected to</source>
-        <translation type="unfinished">Viser: jevnaldrende knyttet til</translation>
+        <translation type="unfinished">Viser: noder koblet til</translation>
     </message>
 </context>
 <context>
@@ -27712,7 +27753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>Cancel </source>
-        <translation type="unfinished">Cancel</translation>
+        <translation type="unfinished">Avbryt </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28161,7 +28202,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation type="unfinished">(Inactive)</translation>
+        <translation type="unfinished"> (Inaktiv)</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -28334,12 +28375,12 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation type="unfinished">Show Posts from</translation>
+        <translation type="unfinished">Vis innlegg fra </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation type="unfinished">All Time</translation>
+        <translation type="unfinished"> Hele tiden</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -28538,7 +28579,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28791,38 +28832,38 @@ Vennligst prøv igjen senere.</translation>
         <location line="+2"/>
         <source> B</source>
         <comment>bytes</comment>
-        <translation type="unfinished">B</translation>
+        <translation type="unfinished"> B</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> KB</source>
         <comment>kilobytes (1024 bytes)</comment>
-        <translation type="unfinished">KB</translation>
+        <translation type="unfinished"> KB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> MB</source>
         <comment>megabytes (1024 kilobytes)</comment>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> GB</source>
         <comment>gigabytes (1024 megabytes)</comment>
-        <translation type="unfinished">GB</translation>
+        <translation type="unfinished"> GB</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+7"/>
         <source> TB</source>
         <comment>terabytes (1024 gigabytes)</comment>
-        <translation type="unfinished">TB</translation>
+        <translation type="unfinished"> TB</translation>
     </message>
     <message>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation type="unfinished">PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28899,7 +28940,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation type="unfinished">Do you accept connections signed by this profile?</translation>
+        <translation type="unfinished"> Godtar du tilkoblinger signert av denne profilen?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28944,7 +28985,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+3"/>
         <source>Has signed your key?</source>
-        <translation type="unfinished">Har du signert nøkkelen din?</translation>
+        <translation type="unfinished">Har signert nøkkelen din?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -28964,7 +29005,7 @@ Vennligst prøv igjen senere.</translation>
     <message>
         <location line="+5"/>
         <source>Marginally trusted peer</source>
-        <translation type="unfinished">Marginalt betrodd jevnaldrende</translation>
+        <translation type="unfinished">Node med marginal tillit</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -29025,8 +29066,8 @@ Vennligst prøv igjen senere.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation type="unfinished">has authenticated you. 
-Right-click and select &apos;make friend&apos; to be able to connect.</translation>
+        <translation type="unfinished"> har autentisert deg. 
+Høyreklikk og velg «bli venn» for å kunne koble til.</translation>
     </message>
 </context>
 <context>

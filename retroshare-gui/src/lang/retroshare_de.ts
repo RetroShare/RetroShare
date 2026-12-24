@@ -466,7 +466,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Mindestschriftgröße</translation>
+        <translation type="unfinished">Mindestschriftgröße </translation>
     </message>
     <message>
         <location line="+48"/>

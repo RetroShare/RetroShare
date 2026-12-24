@@ -110,7 +110,8 @@
         <location line="+1"/>
         <source>Sorry, can&apos;t determine system default command for this file
 </source>
-        <translation type="unfinished">Sorry, can&apos;t determine system default command for this file</translation>
+        <translation type="unfinished">Skużani, ma jistax jiġi determinat il-kmand awtomatiku tas-sistema għal dan il-fajl
+</translation>
     </message>
 </context>
 <context>
@@ -460,12 +461,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+40"/>
         <source>Fonts</source>
-        <translation type="unfinished">Fonts</translation>
+        <translation type="unfinished">Tipi tal-ittri</translation>
     </message>
     <message>
         <location line="+8"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Daqs minimu tat-tipa </translation>
     </message>
     <message>
         <location line="+48"/>
@@ -590,8 +591,8 @@ p, li { white-space: pre-wrap; }
         <location line="+140"/>
         <source> Warning: The services here are experimental. Please help us test them. 
  But Remember: Any data here *WILL* be lost when we upgrade the protocols.</source>
-        <translation type="unfinished">Warning: The services here are experimental. Please help us test them. 
- But Remember: Any data here *WILL* be lost when we upgrade the protocols.</translation>
+        <translation type="unfinished"> Twissija: Is-servizzi hawn huma sperimentali. Jekk jogħġbok għinna nittestjawhom. 
+ Imma ftakar: Kull data hawn *SE* tintilef meta naġġornaw il-protokolli.</translation>
     </message>
     <message>
         <location filename="../gui/unfinished/ApplicationWindow.cpp" line="+22"/>
@@ -1093,7 +1094,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+4"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kummenti </translation>
     </message>
     <message>
         <location line="+106"/>
@@ -1358,7 +1359,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Default</source>
-        <translation type="unfinished">Default</translation>
+        <translation type="unfinished">Prestabbilit</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -1568,7 +1569,7 @@ fl-immaġini, sabiex
     <message>
         <location line="-24"/>
         <source>New Comment from </source>
-        <translation type="unfinished">New Comment from</translation>
+        <translation type="unfinished">Kumment ġdid minn </translation>
     </message>
     <message>
         <location line="+80"/>
@@ -1656,7 +1657,7 @@ fl-immaġini, sabiex
     <message>
         <location line="+2"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekondi</translation>
     </message>
     <message>
         <location line="-566"/>
@@ -2329,7 +2330,7 @@ Ikklikkja darbtejn fuq chat room biex tidħol u tiċċettja.</translation>
     <message>
         <location line="+175"/>
         <source>Fonts</source>
-        <translation type="unfinished">Fonts</translation>
+        <translation type="unfinished">Tipi tal-ittri</translation>
     </message>
     <message>
         <location line="+92"/>
@@ -2892,23 +2893,24 @@ wara l-konverżjoni HTML.</translation>
     <message>
         <location line="-870"/>
         <source>Person id: </source>
-        <translation type="unfinished">Person id:</translation>
+        <translation type="unfinished">ID tal-persuna: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 Double click on it to add his name on text writer.</source>
-        <translation type="unfinished">Double click on it to add his name on text writer.</translation>
+        <translation type="unfinished">
+Ikklikkja darbtejn fuqu biex iżżid ismu fit-test.</translation>
     </message>
     <message>
         <location line="+471"/>
         <source> Unsigned</source>
-        <translation type="unfinished">Unsigned</translation>
+        <translation type="unfinished"> Mhux iffirmat</translation>
     </message>
     <message>
         <location line="+351"/>
         <source> items found.</source>
-        <translation type="unfinished">items found.</translation>
+        <translation type="unfinished"> oġġetti nstabu.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -2954,7 +2956,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location filename="../gui/Circles/CirclesDialog.ui" line="+118"/>
         <source>Showing details: </source>
-        <translation type="unfinished">Showing details:</translation>
+        <translation type="unfinished">Qed jintwerew id-dettalji: </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -3318,7 +3320,7 @@ Double click on it to add his name on text writer.</source>
     <message>
         <location line="+120"/>
         <source>RetroShare is better with Friends </source>
-        <translation type="unfinished">RetroShare is better with Friends</translation>
+        <translation type="unfinished">RetroShare huwa aħjar mal-Ħbieb </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -3551,13 +3553,15 @@ Double click on it to add his name on text writer.</source>
         <location line="+26"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Twissija: Fl-għażliet tat-Trasferiment tal-Fajls, issettjajt it-tniżżil dirett għal Iva.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Twissija: Fl-għażliet tat-Trasferiment tal-Fajls, issettjajt it-tniżżil dirett għal Le.</translation>
     </message>
     <message>
         <location line="+134"/>
@@ -3638,7 +3642,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+0"/>
         <source>Signature failed. Uncheck the key signature box if you want to make friends without signing the friends&apos; certificate</source>
-        <translation type="unfinished">Il-firma falliet. Iċċekkja l-kaxxa tal-firma taċ-ċavetta jekk trid tagħmel ħbieb mingħajr ma tiffirma ċ-ċertifikat tal-ħbieb</translation>
+        <translation type="unfinished">Il-firma falliet. Neħħi l-marka mill-kaxxa tal-firma taċ-ċavetta jekk trid tagħmel ħbieb mingħajr ma tiffirma ċ-ċertifikat tal-ħbieb</translation>
     </message>
     <message>
         <location line="+132"/>
@@ -3782,7 +3786,7 @@ anke jekk ma tagħmilx ħbieb.</translation>
     <message>
         <location line="-145"/>
         <source>Network </source>
-        <translation type="unfinished">Network</translation>
+        <translation type="unfinished">Netwerk </translation>
     </message>
     <message>
         <location line="+152"/>
@@ -3877,7 +3881,7 @@ p, li { white-space: pre-wrap; }
         <location line="-25"/>
         <location line="+28"/>
         <source>Offline</source>
-        <translation type="unfinished">Offline</translation>
+        <translation type="unfinished">Offlajn</translation>
     </message>
     <message>
         <location line="-25"/>
@@ -4099,12 +4103,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>     - You are not connected to the Internet</source>
-        <translation type="unfinished">- You are not connected to the Internet</translation>
+        <translation type="unfinished">     - M&apos;intix imqabbad mal-Internet</translation>
     </message>
     <message>
         <location line="+2"/>
         <source>     - You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</source>
-        <translation type="unfinished">- You have a missing or out-of-date DHT bootstrap file (bdboot.txt)</translation>
+        <translation type="unfinished">     - Il-fajl tal-bidu tad-DHT (bdboot.txt) huwa nieqes jew skadut</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -4440,7 +4444,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+14"/>
         <source>Remove </source>
-        <translation type="unfinished">Remove</translation>
+        <translation type="unfinished">Neħħi </translation>
     </message>
     <message>
         <location filename="../gui/Circles/CreateCircleDialog.cpp" line="-804"/>
@@ -5650,7 +5654,7 @@ u uża l-buttuna tal-importazzjoni biex tgħabbiha</translation>
     <message>
         <location line="+3"/>
         <source>Offline</source>
-        <translation type="unfinished">Offline</translation>
+        <translation type="unfinished">Offlajn</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -5795,7 +5799,7 @@ u uża l-buttuna tal-importazzjoni biex tgħabbiha</translation>
     <message>
         <location line="+3"/>
         <source>offline</source>
-        <translation type="unfinished">offline</translation>
+        <translation type="unfinished">offlajn</translation>
     </message>
     <message>
         <location line="+4"/>
@@ -5805,7 +5809,7 @@ u uża l-buttuna tal-importazzjoni biex tgħabbiha</translation>
     <message>
         <location line="+4"/>
         <source>ONLINE</source>
-        <translation type="unfinished">ONLINE</translation>
+        <translation type="unfinished">ONLAJN</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -5954,12 +5958,12 @@ u uża l-buttuna tal-importazzjoni biex tgħabbiha</translation>
     <message>
         <location line="+24"/>
         <source>Online:</source>
-        <translation type="unfinished">Online:</translation>
+        <translation type="unfinished">Onlajn:</translation>
     </message>
     <message>
         <location line="+24"/>
         <source>Offline:</source>
-        <translation type="unfinished">Offline:</translation>
+        <translation type="unfinished">Offlajn:</translation>
     </message>
     <message>
         <location line="+24"/>
@@ -6228,7 +6232,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+188"/>
         <source> Friend Help</source>
-        <translation type="unfinished">Friend Help</translation>
+        <translation type="unfinished"> Għajnuna dwar il-Ħbieb</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -6413,17 +6417,17 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>C </source>
-        <translation type="unfinished">C</translation>
+        <translation type="unfinished">C </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>APK </source>
-        <translation type="unfinished">APK</translation>
+        <translation type="unfinished">APK </translation>
     </message>
     <message>
         <location line="+2"/>
         <source>DLL </source>
-        <translation type="unfinished">DLL</translation>
+        <translation type="unfinished">DLL </translation>
     </message>
 </context>
 <context>
@@ -6912,20 +6916,23 @@ p, li { white-space: pre-wrap; }
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Il-lista tal-ħbieb tiegħek hija maħżuna f&apos;:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(ftakar li l-fajl mhuwiex kriptat!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Il-lista tal-ħbieb tiegħek ġiet importata minn:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -6936,13 +6943,15 @@ p, li { white-space: pre-wrap; }
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+mill-inqas peer wieħed ma ġiex miżjud</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+mill-inqas peer wieħed ma ġiex miżjud ma&apos; grupp</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -6970,13 +6979,15 @@ at least one peer was not added to a group</source>
         <location line="-111"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Il-fajl ma jistax jinkiteb!
+</translation>
     </message>
     <message>
         <location line="+112"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Il-fajl ma jistax jinqara!
+</translation>
     </message>
     <message>
         <location line="+285"/>
@@ -7169,7 +7180,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+20"/>
         <source>Friends to request: </source>
-        <translation type="unfinished">Friends to request:</translation>
+        <translation type="unfinished">Ħbieb li għandhom jintalbu: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -7549,7 +7560,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/GenCertDialog.cpp" line="+174"/>
         <source>Password</source>
-        <translation type="unfinished">Password</translation>
+        <translation type="unfinished">Kelma tal-aċċess</translation>
     </message>
     <message>
         <location line="+163"/>
@@ -7917,7 +7928,7 @@ u uża l-buttuna ta &apos;importazzjoni biex tagħbijaha</translation>
     <message>
         <location line="+12"/>
         <source>For Advanced Users </source>
-        <translation type="unfinished">For Advanced Users</translation>
+        <translation type="unfinished">Għal Utenti Avvanzati </translation>
     </message>
     <message>
         <location line="+6"/>
@@ -7992,7 +8003,7 @@ u uża l-buttuna ta &apos;importazzjoni biex tagħbijaha</translation>
     <message>
         <location line="+3"/>
         <source> seconds</source>
-        <translation type="unfinished">seconds</translation>
+        <translation type="unfinished"> sekondi</translation>
     </message>
     <message>
         <location filename="../gui/settings/GeneralPage.cpp" line="+60"/>
@@ -8068,7 +8079,7 @@ u uża l-buttuna ta &apos;importazzjoni biex tagħbijaha</translation>
     <message>
         <location line="+23"/>
         <source> Add Friends </source>
-        <translation type="unfinished">Add Friends</translation>
+        <translation type="unfinished"> Żid Ħbieb </translation>
     </message>
     <message>
         <location line="+53"/>
@@ -8421,7 +8432,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-97"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : ID tas-servizz =</translation>
     </message>
 </context>
 <context>
@@ -9045,12 +9056,12 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+100"/>
         <source>Publish permission received for channel: </source>
-        <translation type="unfinished">Publish permission received for channel:</translation>
+        <translation type="unfinished">Ġiet riċevuta permess ta&apos; pubblikazzjoni għall-kanal: </translation>
     </message>
     <message>
         <location line="+3"/>
         <source>New Channel: </source>
-        <translation type="unfinished">New Channel:</translation>
+        <translation type="unfinished">Kanal ġdid: </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -9406,7 +9417,7 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+0"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Ma setgħetx tinħoloq il-link: </translation>
     </message>
     <message>
         <location line="+49"/>
@@ -9511,7 +9522,7 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Ristrett għall-membri taċ-ċirku </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9650,12 +9661,12 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+8"/>
         <source> has left this circle.</source>
-        <translation type="unfinished">has left this circle.</translation>
+        <translation type="unfinished"> telaq minn dan iċ-ċirku.</translation>
     </message>
     <message>
         <location line="+11"/>
         <source> which you invited, has joined this circle you&apos;re administrating.</source>
-        <translation type="unfinished">which you invited, has joined this circle you&apos;re administrating.</translation>
+        <translation type="unfinished"> li stidint, ingħaqad ma&apos; dan iċ-ċirku li qed tamministra.</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -9665,7 +9676,7 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+6"/>
         <source> has joined this circle.</source>
-        <translation type="unfinished">has joined this circle.</translation>
+        <translation type="unfinished"> ingħaqad ma&apos; dan iċ-ċirku.</translation>
     </message>
     <message>
         <location line="+10"/>
@@ -9825,7 +9836,7 @@ u agħfas &quot;Aġġorna&quot; biex tiffirmah mill-ġdid fil-format il-ġdid.</
     <message>
         <location line="+0"/>
         <source>Error while voting: </source>
-        <translation type="unfinished">Error while voting:</translation>
+        <translation type="unfinished">Żball waqt il-votazzjoni: </translation>
     </message>
 </context>
 <context>
@@ -10024,7 +10035,7 @@ qabel ma tkun tista’ tikkummenta</translation>
         <location filename="../gui/feeds/GxsForumMsgItem.ui" line="+207"/>
         <location line="+331"/>
         <source>Subject: </source>
-        <translation type="unfinished">Subject:</translation>
+        <translation type="unfinished">Suġġett: </translation>
     </message>
     <message>
         <location line="-286"/>
@@ -10055,7 +10066,7 @@ qabel ma tkun tista’ tikkummenta</translation>
     <message>
         <location line="+68"/>
         <source>In Reply to: </source>
-        <translation type="unfinished">In Reply to:</translation>
+        <translation type="unfinished">Bi tweġiba għal: </translation>
     </message>
     <message>
         <location filename="../gui/feeds/GxsForumMsgItem.cpp" line="-263"/>
@@ -10271,12 +10282,12 @@ qabel ma tkun tista’ tikkummenta</translation>
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Ristrett għall-membri taċ-ċirku </translation>
     </message>
     <message>
         <location line="+5"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Nodi ta&apos; ħbieb fil-grupp biss </translation>
     </message>
     <message>
         <location line="+11"/>
@@ -10532,12 +10543,12 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="-855"/>
         <source>(Latest) </source>
-        <translation type="unfinished">(Latest)</translation>
+        <translation type="unfinished">(L-Aħħar) </translation>
     </message>
     <message>
         <location line="+0"/>
         <source>(Old) </source>
-        <translation type="unfinished">(Old)</translation>
+        <translation type="unfinished">(Antik) </translation>
     </message>
     <message>
         <location line="+406"/>
@@ -10582,7 +10593,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location filename="../gui/gxsforums/GxsForumThreadWidget.ui" line="+41"/>
         <source>By </source>
-        <translation type="unfinished">By</translation>
+        <translation type="unfinished">By </translation>
     </message>
 </context>
 <context>
@@ -10804,13 +10815,13 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+39"/>
         <source>Only friends nodes in group </source>
-        <translation type="unfinished">Only friends nodes in group</translation>
+        <translation type="unfinished">Nodi ta&apos; ħbieb fil-grupp biss </translation>
     </message>
     <message>
         <location line="+83"/>
         <location line="+85"/>
         <source>Failed to Prepare Group MetaData: </source>
-        <translation type="unfinished">Failed to Prepare Group MetaData:</translation>
+        <translation type="unfinished">Ma rnexxiex tiġi ppreparata l-metadata tal-grupp: </translation>
     </message>
     <message>
         <location line="-9"/>
@@ -10886,7 +10897,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+3"/>
         <source>Restricted node group </source>
-        <translation type="unfinished">Restricted node group</translation>
+        <translation type="unfinished">Grupp ta&apos; nodi ristrett </translation>
     </message>
     <message>
         <location line="-154"/>
@@ -10911,7 +10922,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+74"/>
         <source>Re&amp;quired</source>
-        <translation type="unfinished">Me&amp;htie;a</translation>
+        <translation type="unfinished">&amp;Meħtieġa</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11226,7 +11237,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location filename="../gui/statistics/GxsIdStatistics.cpp" line="+280"/>
         <source>Total identities: </source>
-        <translation type="unfinished">Total identities:</translation>
+        <translation type="unfinished">Total ta&apos; identitajiet: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -11246,7 +11257,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+39"/>
         <source>Last used (hours ago): </source>
-        <translation type="unfinished">Last used (hours ago):</translation>
+        <translation type="unfinished">L-aħħar użat (sigħat ilu): </translation>
     </message>
     <message>
         <location line="+104"/>
@@ -11256,7 +11267,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+7"/>
         <source> : Service ID =</source>
-        <translation type="unfinished">: Service ID =</translation>
+        <translation type="unfinished"> : ID tas-servizz =</translation>
     </message>
     <message>
         <location line="+14"/>
@@ -11300,7 +11311,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+42"/>
         <source> (No Peer information available)</source>
-        <translation type="unfinished">(No Peer information available)</translation>
+        <translation type="unfinished"> (L-ebda informazzjoni dwar il-peer disponibbli)</translation>
     </message>
     <message>
         <location filename="../gui/statistics/GxsNetTunnelsDialog.ui" line="+14"/>
@@ -11408,7 +11419,7 @@ Dan il-messaġġ huwa nieqes. Għandek tirċieviha aktar tard.</translation>
     <message>
         <location line="+5"/>
         <source>Number of messages </source>
-        <translation type="unfinished">Number of messages</translation>
+        <translation type="unfinished">Numru ta&apos; messaġġi </translation>
     </message>
     <message>
         <location line="-51"/>
@@ -11834,8 +11845,9 @@ p, li { white-space: pre-wrap; }
         <source>Open Source cross-platform, 
 private and secure decentralized communication platform.
 </source>
-        <translation type="unfinished">Open Source cross-platform, 
-private and secure decentralized communication platform.</translation>
+        <translation type="unfinished">Open Source, għal diversi pjattaformi, 
+pjattaforma ta&apos; komunikazzjoni deċentralizzata privata u sigura.
+</translation>
     </message>
     <message>
         <location line="+60"/>
@@ -12137,7 +12149,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/Identity/IdDetailsDialog.cpp" line="-134"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [mhux ivverifikat]</translation>
     </message>
     <message>
         <location line="+34"/>
@@ -12197,12 +12209,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+15"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> pożittiv </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negattiv </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12513,12 +12525,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+39"/>
         <source>Circle ID: </source>
-        <translation type="unfinished">Circle ID:</translation>
+        <translation type="unfinished">ID taċ-ċirku: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Visibility: </source>
-        <translation type="unfinished">Visibility:</translation>
+        <translation type="unfinished">Viżibilità: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12528,7 +12540,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only visible to full members of circle </source>
-        <translation type="unfinished">Only visible to full members of circle</translation>
+        <translation type="unfinished">Viżibbli biss għall-membri sħaħ taċ-ċirku </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12538,7 +12550,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Your role: </source>
-        <translation type="unfinished">Your role:</translation>
+        <translation type="unfinished">Ir-rwol tiegħek: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12553,7 +12565,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Distribution: </source>
-        <translation type="unfinished">Distribution:</translation>
+        <translation type="unfinished">Distribuzzjoni: </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12573,7 +12585,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Your status: </source>
-        <translation type="unfinished">Your status:</translation>
+        <translation type="unfinished">L-istatus tiegħek: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12588,12 +12600,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+110"/>
         <source>Identity ID: </source>
-        <translation type="unfinished">Identity ID:</translation>
+        <translation type="unfinished">ID tal-identità: </translation>
     </message>
     <message>
         <location line="+1"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12671,7 +12683,7 @@ p, li { white-space: pre-wrap; }
         <location line="+26"/>
         <location line="+2"/>
         <source>for identity </source>
-        <translation type="unfinished">for identity</translation>
+        <translation type="unfinished">għall-identità </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -12689,9 +12701,10 @@ p, li { white-space: pre-wrap; }
 This identity has a unsecure fingerprint (It&apos;s probably quite old).
 You should get rid of it now and use a new one.
 These identities will soon be not supported anymore.</source>
-        <translation type="unfinished">This identity has a unsecure fingerprint (It&apos;s probably quite old).
-You should get rid of it now and use a new one.
-These identities will soon be not supported anymore.</translation>
+        <translation type="unfinished">
+Din l-identità għandha marka tas-swaba&apos; mhux sigura (probabbilment hija pjuttost qadima).
+Għandek teħles minnha issa u tuża waħda ġdida.
+Dawn l-identitajiet dalwaqt mhux se jibqgħu appoġġjati.</translation>
     </message>
     <message>
         <location line="+39"/>
@@ -12703,7 +12716,7 @@ These identities will soon be not supported anymore.</translation>
         <location line="-124"/>
         <location line="+1"/>
         <source>Unverified signature from node </source>
-        <translation type="unfinished">Unverified signature from node</translation>
+        <translation type="unfinished">Firma mhux ivverifikata min-nodu </translation>
     </message>
     <message>
         <location line="+4"/>
@@ -12714,7 +12727,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+83"/>
         <source> [unverified]</source>
-        <translation type="unfinished">[unverified]</translation>
+        <translation type="unfinished"> [mhux ivverifikat]</translation>
     </message>
     <message>
         <location line="+67"/>
@@ -12744,7 +12757,7 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+3"/>
         <source>GxsMail author </source>
-        <translation type="unfinished">GxsMail author</translation>
+        <translation type="unfinished">Awtur tal-GxsMail </translation>
     </message>
     <message>
         <location line="+2"/>
@@ -12831,12 +12844,12 @@ These identities will soon be not supported anymore.</translation>
     <message>
         <location line="+1440"/>
         <source> positive </source>
-        <translation type="unfinished">positive</translation>
+        <translation type="unfinished"> pożittiv </translation>
     </message>
     <message>
         <location line="+1"/>
         <source> negative </source>
-        <translation type="unfinished">negative</translation>
+        <translation type="unfinished"> negattiv </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -12950,7 +12963,7 @@ These identities will soon be not supported anymore.</translation>
         <source>Do you really want to delete this identity?
 This cannot be undone.</source>
         <translation type="unfinished">Verament trid tħassar din l-identità?
-Dan ma jistax jitneħħa.</translation>
+Din l-azzjoni ma tistax titreġġa&apos; lura.</translation>
     </message>
     <message>
         <location line="+47"/>
@@ -14583,17 +14596,17 @@ Trid tiffranka l-messaġġ?</translation>
     <message>
         <location line="+7"/>
         <source>Default</source>
-        <translation type="unfinished">Default</translation>
+        <translation type="unfinished">Prestabbilit</translation>
     </message>
     <message>
         <location line="+51"/>
         <source>Fonts</source>
-        <translation type="unfinished">Fonts</translation>
+        <translation type="unfinished">Tipi tal-ittri</translation>
     </message>
     <message>
         <location line="+11"/>
         <source>Minimum font size </source>
-        <translation type="unfinished">Minimum font size</translation>
+        <translation type="unfinished">Daqs minimu tat-tipa </translation>
     </message>
     <message>
         <location line="+16"/>
@@ -14849,7 +14862,7 @@ Trid tiffranka l-messaġġ?</translation>
     <message>
         <location line="+17"/>
         <source>%1 (%2) </source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation type="unfinished">%1 (%2) </translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15010,14 +15023,14 @@ Trid tiffranka l-messaġġ?</translation>
         <location filename="../gui/msgs/MessagesDialog.cpp" line="+1160"/>
         <location line="+10"/>
         <source>Inbox</source>
-        <translation type="unfinished">Inbox</translation>
+        <translation type="unfinished">Kaxxa tad-dħul</translation>
     </message>
     <message>
         <location line="+9"/>
         <location filename="../gui/msgs/MessagesDialog.cpp" line="+13"/>
         <location line="+8"/>
         <source>Outbox</source>
-        <translation type="unfinished">Outbox</translation>
+        <translation type="unfinished">Kaxxa tal-ħruġ</translation>
     </message>
     <message>
         <location line="+9"/>
@@ -15438,7 +15451,7 @@ Trid tiffranka l-messaġġ?</translation>
     <message>
         <location line="+7"/>
         <source>Offline</source>
-        <translation type="unfinished">Offline</translation>
+        <translation type="unfinished">Offlajn</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15603,8 +15616,10 @@ Noti: Iċ-ċwievet il-qadim tiegħek se jkun appoġġjat.
 For security, your keyring was previously backed-up to file 
 
 </source>
-        <translation type="unfinished">%1 keys have been deleted from your keyring. 
-For security, your keyring was previously backed-up to file</translation>
+        <translation type="unfinished">%1 ċwievet tħassru mill-keyring tiegħek. 
+Għal raġunijiet ta&apos; sigurtà, il-keyring tiegħek ġie kkupjat qabel fil-fajl 
+
+</translation>
     </message>
     <message>
         <location line="+8"/>
@@ -15820,7 +15835,7 @@ Reported error:</source>
     <message>
         <location line="+19"/>
         <source>Remove from group </source>
-        <translation type="unfinished">Remove from group</translation>
+        <translation type="unfinished">Neħħi mill-grupp </translation>
     </message>
     <message>
         <location line="+5"/>
@@ -15897,20 +15912,23 @@ Reported error:</source>
         <location line="-17"/>
         <source>Your friendlist is stored at:
 </source>
-        <translation type="unfinished">Your friendlist is stored at:</translation>
+        <translation type="unfinished">Il-lista tal-ħbieb tiegħek hija maħżuna f&apos;:
+</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 (keep in mind that the file is unencrypted!)</source>
-        <translation type="unfinished">(keep in mind that the file is unencrypted!)</translation>
+        <translation type="unfinished">
+(ftakar li l-fajl mhuwiex kriptat!)</translation>
     </message>
     <message>
         <location line="+17"/>
         <location line="+7"/>
         <source>Your friendlist was imported from:
 </source>
-        <translation type="unfinished">Your friendlist was imported from:</translation>
+        <translation type="unfinished">Il-lista tal-ħbieb tiegħek ġiet importata minn:
+</translation>
     </message>
     <message>
         <location line="-1"/>
@@ -15921,13 +15939,15 @@ Reported error:</source>
         <location line="+2"/>
         <source>
 at least one peer was not added</source>
-        <translation type="unfinished">at least one peer was not added</translation>
+        <translation type="unfinished">
+mill-inqas peer wieħed ma ġiex miżjud</translation>
     </message>
     <message>
         <location line="+1"/>
         <source>
 at least one peer was not added to a group</source>
-        <translation type="unfinished">at least one peer was not added to a group</translation>
+        <translation type="unfinished">
+mill-inqas peer wieħed ma ġiex miżjud ma&apos; grupp</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -15955,13 +15975,15 @@ at least one peer was not added to a group</source>
         <location line="-119"/>
         <source>File is not writeable!
 </source>
-        <translation type="unfinished">File is not writeable!</translation>
+        <translation type="unfinished">Il-fajl ma jistax jinkiteb!
+</translation>
     </message>
     <message>
         <location line="+120"/>
         <source>File is not readable!
 </source>
-        <translation type="unfinished">File is not readable!</translation>
+        <translation type="unfinished">Il-fajl ma jistax jinqara!
+</translation>
     </message>
 </context>
 <context>
@@ -16530,7 +16552,7 @@ p, li { white-space: pre-wrap; }
         <location line="+14"/>
         <location line="+10"/>
         <source> kB/s</source>
-        <translation type="unfinished">kB/s</translation>
+        <translation type="unfinished"> kB/s</translation>
     </message>
     <message>
         <location filename="../gui/connect/PGPKeyDialog.cpp" line="+133"/>
@@ -16557,13 +16579,15 @@ p, li { white-space: pre-wrap; }
         <location line="+17"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to Yes.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to Yes.</translation>
+        <translation type="unfinished">
+Twissija: Fl-għażliet tat-Trasferiment tal-Fajls, issettjajt it-tniżżil dirett għal Iva.</translation>
     </message>
     <message>
         <location line="+4"/>
         <source>
 Warning: In your File-Transfer option, you select allow direct download to No.</source>
-        <translation type="unfinished">Warning: In your File-Transfer option, you select allow direct download to No.</translation>
+        <translation type="unfinished">
+Twissija: Fl-għażliet tat-Trasferiment tal-Fajls, issettjajt it-tniżżil dirett għal Le.</translation>
     </message>
     <message>
         <location line="+57"/>
@@ -16706,7 +16730,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Fiduċja: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -16951,7 +16975,7 @@ Warning: In your File-Transfer option, you select allow direct download to No.</
         <location line="+3"/>
         <location line="+16"/>
         <source> days</source>
-        <translation type="unfinished">days</translation>
+        <translation type="unfinished"> jiem</translation>
     </message>
     <message>
         <location line="-3"/>
@@ -17124,7 +17148,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+17"/>
         <source>Photo </source>
-        <translation type="unfinished">Photo</translation>
+        <translation type="unfinished">Ritratt </translation>
     </message>
     <message>
         <location line="+30"/>
@@ -17409,7 +17433,7 @@ titlob biex teditjah!</translation>
     <message>
         <location line="+7"/>
         <source>Play </source>
-        <translation type="unfinished">Play</translation>
+        <translation type="unfinished">Ħaddem </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -17607,7 +17631,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+24"/>
         <source>File name: </source>
-        <translation type="unfinished">File name:</translation>
+        <translation type="unfinished">Isem il-fajl: </translation>
     </message>
     <message>
         <location line="+23"/>
@@ -17617,7 +17641,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+23"/>
         <source>Status: </source>
-        <translation type="unfinished">Status:</translation>
+        <translation type="unfinished">Status: </translation>
     </message>
     <message>
         <location filename="../gui/settings/PluginItem.cpp" line="+37"/>
@@ -17931,7 +17955,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="-262"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kummenti </translation>
     </message>
     <message>
         <location line="+67"/>
@@ -18311,7 +18335,7 @@ Jekk jogħġbok uża immaġini animata iżgħar jew immaġni statika minflok.</t
     <message>
         <location line="-151"/>
         <source>Comments </source>
-        <translation type="unfinished">Comments</translation>
+        <translation type="unfinished">Kummenti </translation>
     </message>
     <message>
         <location line="+18"/>
@@ -18552,7 +18576,7 @@ Jekk jogħġbok uża immaġini animata iżgħar jew immaġni statika minflok.</t
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Ristrett għall-membri taċ-ċirku </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18772,7 +18796,7 @@ Jekk jogħġbok uża immaġini animata iżgħar jew immaġni statika minflok.</t
         <location line="-32"/>
         <location line="+32"/>
         <source>Link could not be created: </source>
-        <translation type="unfinished">Link could not be created:</translation>
+        <translation type="unfinished">Ma setgħetx tinħoloq il-link: </translation>
     </message>
     <message>
         <location line="+318"/>
@@ -18857,7 +18881,7 @@ Jekk jogħġbok uża immaġini animata iżgħar jew immaġni statika minflok.</t
     <message>
         <location line="+2"/>
         <source>Restricted to members of circle </source>
-        <translation type="unfinished">Restricted to members of circle</translation>
+        <translation type="unfinished">Ristrett għall-membri taċ-ċirku </translation>
     </message>
     <message>
         <location line="+3"/>
@@ -18877,7 +18901,7 @@ Jekk jogħġbok uża immaġini animata iżgħar jew immaġni statika minflok.</t
     <message>
         <location line="+0"/>
         <source>Error occured while voting: </source>
-        <translation type="unfinished">Error occured while voting:</translation>
+        <translation type="unfinished">Seħħ żball waqt il-votazzjoni: </translation>
     </message>
 </context>
 <context>
@@ -19451,7 +19475,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source>Response Sentiment: </source>
-        <translation type="unfinished">Response Sentiment:</translation>
+        <translation type="unfinished">Sentiment tat-tweġiba: </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -19509,7 +19533,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+36"/>
         <source>Post </source>
-        <translation type="unfinished">Post</translation>
+        <translation type="unfinished">Post </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -19633,7 +19657,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+20"/>
         <source> for response statistics </source>
-        <translation type="unfinished">for response statistics</translation>
+        <translation type="unfinished"> għall-istatistika tat-tweġibiet </translation>
     </message>
     <message>
         <location line="+56"/>
@@ -19916,13 +19940,14 @@ p, li { white-space: pre-wrap; }
         <source>Click to add this RetroShare cert to your PGP keyring
 and open the Make Friend Wizard.
 </source>
-        <translation type="unfinished">Click to add this RetroShare cert to your PGP keyring
-and open the Make Friend Wizard.</translation>
+        <translation type="unfinished">Ikklikkja biex iżżid dan iċ-ċertifikat RetroShare mal-keyring PGP tiegħek
+u tiftaħ il-Wizard biex Tagħmel Ħabib.
+</translation>
     </message>
     <message>
         <location line="+806"/>
         <source>Warning: Retroshare is about to ask your system to open this file. </source>
-        <translation type="unfinished">Warning: Retroshare is about to ask your system to open this file.</translation>
+        <translation type="unfinished">Twissija: Retroshare se jitlob lis-sistema tiegħek tiftaħ dan il-fajl. </translation>
     </message>
     <message>
         <location line="+1"/>
@@ -20233,7 +20258,9 @@ Il-karattri &lt;b&gt;&quot;,|,/,\,&amp;lt;,&amp;gt;,*,?&lt;/b&gt; se jiġu sosti
         <source>Tor cannot be started on your system: 
 
 </source>
-        <translation type="unfinished">Tor cannot be started on your system:</translation>
+        <translation type="unfinished">Tor ma jistax jinbeda fis-sistema tiegħek: 
+
+</translation>
     </message>
     <message>
         <location line="+16"/>
@@ -20270,16 +20297,18 @@ L-iżball irrappurtat huwa:&quot;</translation>
         <source>Another RetroShare using the same profile is already running on your system. Please close that instance first
  Lock file:
 </source>
-        <translation type="unfinished">Another RetroShare using the same profile is already running on your system. Please close that instance first
- Lock file:</translation>
+        <translation type="unfinished">RetroShare ieħor li juża l-istess profil diġà qed jaħdem fis-sistema tiegħek. Jekk jogħġbok agħlaq dik l-istanza l-ewwel
+ Fajl tas-serratura:
+</translation>
     </message>
     <message>
         <location line="+7"/>
         <source>An unexpected error occurred when Retroshare tried to acquire the single instance lock
  Lock file:
 </source>
-        <translation type="unfinished">An unexpected error occurred when Retroshare tried to acquire the single instance lock
- Lock file:</translation>
+        <translation type="unfinished">Seħħ żball mhux mistenni meta Retroshare ipprova jikseb is-serratura tal-istanza waħda
+ Fajl tas-serratura:
+</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -20472,7 +20501,8 @@ L-iżball irrappurtat huwa:&quot;</translation>
         <location line="+4"/>
         <source>
 Security: no anonymous IDs</source>
-        <translation type="unfinished">Security: no anonymous IDs</translation>
+        <translation type="unfinished">
+Sigurtà: l-ebda ID anonima</translation>
     </message>
     <message>
         <location line="+766"/>
@@ -21086,18 +21116,18 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+13"/>
         <source>Choose your download speed limit: </source>
-        <translation type="unfinished">Choose your download speed limit:</translation>
+        <translation type="unfinished">Agħżel il-limitu tal-veloċità tat-tniżżil: </translation>
     </message>
     <message>
         <location line="+3"/>
         <location line="+35"/>
         <source> KB/s</source>
-        <translation type="unfinished">KB/s</translation>
+        <translation type="unfinished"> KB/s</translation>
     </message>
     <message>
         <location line="-3"/>
         <source>Choose your upload speed limit: </source>
-        <translation type="unfinished">Choose your upload speed limit:</translation>
+        <translation type="unfinished">Agħżel il-limitu tal-veloċità tal-ittellgħar: </translation>
     </message>
     <message>
         <location line="+27"/>
@@ -21826,7 +21856,7 @@ p, li { white-space: pre-wrap; }
         <location line="+19"/>
         <location line="+25"/>
         <source> [no title]</source>
-        <translation type="unfinished">[no title]</translation>
+        <translation type="unfinished"> [l-ebda titlu]</translation>
     </message>
     <message>
         <location line="-15"/>
@@ -21885,7 +21915,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+2"/>
         <source>Only </source>
-        <translation type="unfinished">Only</translation>
+        <translation type="unfinished">Biss </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -22614,12 +22644,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+895"/>
         <source>Profile ID </source>
-        <translation type="unfinished">Profile ID</translation>
+        <translation type="unfinished">ID tal-profil </translation>
     </message>
     <message>
         <location line="+0"/>
         <source> (Not yet validated)</source>
-        <translation type="unfinished">(Not yet validated)</translation>
+        <translation type="unfinished"> (Għadu mhux ivvalidat)</translation>
     </message>
 </context>
 <context>
@@ -22813,14 +22843,16 @@ jipprevjeni li l-messaġġ jintbagħat lill-ħbieb tiegħek.</translation>
         <location line="+137"/>
         <source>
 This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</source>
-        <translation type="unfinished">This identity has a insecure fingerprint is not supported anymore (It&apos;s probably quite old).</translation>
+        <translation type="unfinished">
+Din l-identità għandha marka tas-swaba&apos; mhux sigura u m&apos;għadhiex appoġġjata (probabbilment hija pjuttost qadima).</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>
 You should stop using it and create a new one.
 .</source>
-        <translation type="unfinished">You should stop using it and create a new one.
+        <translation type="unfinished">
+Għandek tieqaf tużaha u toħloq waħda ġdida.
 .</translation>
     </message>
     <message>
@@ -23292,7 +23324,7 @@ u agħfas &quot;aġġornament&quot; sabiex tirranġa dan.</translation>
     <message>
         <location line="+211"/>
         <source>Obtained via </source>
-        <translation type="unfinished">Obtained via</translation>
+        <translation type="unfinished">Miksub permezz ta&apos; </translation>
     </message>
     <message>
         <location line="+194"/>
@@ -23468,7 +23500,7 @@ u agħfas &quot;aġġornament&quot; sabiex tirranġa dan.</translation>
     <message>
         <location line="+19"/>
         <source>Trust: </source>
-        <translation type="unfinished">Trust:</translation>
+        <translation type="unfinished">Fiduċja: </translation>
     </message>
     <message>
         <location line="+13"/>
@@ -23540,7 +23572,7 @@ u agħfas &quot;aġġornament&quot; sabiex tirranġa dan.</translation>
     <message>
         <location line="+0"/>
         <source>Profile ID: </source>
-        <translation type="unfinished">Profile ID:</translation>
+        <translation type="unfinished">ID tal-profil: </translation>
     </message>
     <message>
         <location line="+24"/>
@@ -23739,7 +23771,10 @@ wara firewall jew VPN.</translation>
 
 List of found external IP:
 </source>
-        <translation type="unfinished">List of found external IP:</translation>
+        <translation type="unfinished">
+
+Lista tal-indirizzi IP esterni li nstabu:
+</translation>
     </message>
     <message>
         <location line="+197"/>
@@ -23764,7 +23799,7 @@ List of found external IP:
     <message>
         <location line="+3"/>
         <source>Points at: </source>
-        <translation type="unfinished">Points at:</translation>
+        <translation type="unfinished">Jipponta lejn: </translation>
     </message>
     <message>
         <location line="+7"/>
@@ -23818,34 +23853,40 @@ List of found external IP:
 When changing options use the buttons at the bottom to restart SAMv3.
 
 </source>
-        <translation type="unfinished">RetroShare uses SAMv3 to set up a %1 tunnel at %2:%3
+        <translation type="unfinished">RetroShare juża SAMv3 biex iwaqqaf mina %1 f&apos;%2:%3
 (id: %4)
 
-When changing options use the buttons at the bottom to restart SAMv3.</translation>
+Meta tbiddel l-għażliet, uża l-buttuni fil-qiegħ biex terġa&apos; tibda SAMv3.
+
+</translation>
     </message>
     <message>
         <location line="+19"/>
         <source>Offline, no SAM session is established yet.
 </source>
-        <translation type="unfinished">Offline, no SAM session is established yet.</translation>
+        <translation type="unfinished">Offline, għadha ma ġiet stabbilita l-ebda sessjoni SAM.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM is trying to establish a session ... this can take some time.
 </source>
-        <translation type="unfinished">SAM is trying to establish a session ... this can take some time.</translation>
+        <translation type="unfinished">SAM qed jipprova jistabbilixxi sessjoni ... dan jista&apos; jieħu ftit ħin.
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>SAM session established! Now setting up a forward session ...
 </source>
-        <translation type="unfinished">SAM session established! Now setting up a forward session ...</translation>
+        <translation type="unfinished">Is-sessjoni SAM ġiet stabbilita! Issa qed titwaqqaf sessjoni ta&apos; forwarding ...
+</translation>
     </message>
     <message>
         <location line="+10"/>
         <source>Online, SAM is working as exptected
 </source>
-        <translation type="unfinished">Online, SAM is working as exptected</translation>
+        <translation type="unfinished">Online, SAM qed jaħdem kif mistenni
+</translation>
     </message>
     <message>
         <location line="+41"/>
@@ -23924,7 +23965,7 @@ Iċċekkja wkoll il-portijiet tiegħek!</translation>
     <message>
         <location line="-625"/>
         <source>Download limit (KB/s) </source>
-        <translation type="unfinished">Download limit (KB/s)</translation>
+        <translation type="unfinished">Limitu tat-tniżżil (KB/s) </translation>
     </message>
     <message>
         <location line="+33"/>
@@ -23934,7 +23975,7 @@ Iċċekkja wkoll il-portijiet tiegħek!</translation>
     <message>
         <location line="-20"/>
         <source>Upload limit (KB/s) </source>
-        <translation type="unfinished">Upload limit (KB/s)</translation>
+        <translation type="unfinished">Limitu tal-ittellgħar (KB/s) </translation>
     </message>
     <message>
         <location line="+239"/>
@@ -24262,7 +24303,7 @@ Jekk għandek problemi biex tikkonnettja permezz ta&apos; Tor iċċekkja wkoll i
     <message>
         <location line="-74"/>
         <source>  IPs</source>
-        <translation type="unfinished">IPs</translation>
+        <translation type="unfinished">  IPs</translation>
     </message>
     <message>
         <location line="+29"/>
@@ -24990,7 +25031,7 @@ Agħżel il-Ħbieb li magħhom trid taqsam il-Kanal tiegħek.</translation>
     <message>
         <location filename="../gui/settings/SoundPage.ui" line="-7"/>
         <source>Default</source>
-        <translation type="unfinished">Default</translation>
+        <translation type="unfinished">Prestabbilit</translation>
     </message>
 </context>
 <context>
@@ -25030,7 +25071,7 @@ Agħżel il-Ħbieb li magħhom trid taqsam il-Kanal tiegħek.</translation>
         <location line="+268"/>
         <location filename="../gui/StartDialog.cpp" line="+100"/>
         <source>Password</source>
-        <translation type="unfinished">Password</translation>
+        <translation type="unfinished">Kelma tal-aċċess</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -25428,7 +25469,7 @@ Din l-għażla tista &apos;tiġi lura fis-settings.</translation>
         <location filename="../gui/common/StatusDefs.cpp" line="+32"/>
         <location line="+125"/>
         <source>Offline</source>
-        <translation type="unfinished">Offline</translation>
+        <translation type="unfinished">Offlajn</translation>
     </message>
     <message>
         <location line="-123"/>
@@ -25443,7 +25484,7 @@ Din l-għażla tista &apos;tiġi lura fis-settings.</translation>
     <message>
         <location line="+2"/>
         <source>Online</source>
-        <translation type="unfinished">Online</translation>
+        <translation type="unfinished">Onlajn</translation>
     </message>
     <message>
         <location line="+2"/>
@@ -26021,7 +26062,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Tor offline</source>
-        <translation type="unfinished">Tor offline</translation>
+        <translation type="unfinished">Tor offlajn</translation>
     </message>
     <message>
         <location line="+1"/>
@@ -26131,7 +26172,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+41"/>
         <source>Auto-check shared directories every </source>
-        <translation type="unfinished">Auto-check shared directories every</translation>
+        <translation type="unfinished">Iċċekkja d-direttorji kondiviżi awtomatikament kull </translation>
     </message>
     <message>
         <location line="+10"/>
@@ -26141,7 +26182,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source> minute(s)</source>
-        <translation type="unfinished">minute(s)</translation>
+        <translation type="unfinished"> minuta/i</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -26232,7 +26273,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+7"/>
         <source> days (0 = forever)</source>
-        <translation type="unfinished">days (0 = forever)</translation>
+        <translation type="unfinished"> jiem (0 = għal dejjem)</translation>
     </message>
     <message>
         <location line="+12"/>
@@ -26313,7 +26354,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+11"/>
         <source> MB</source>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+38"/>
@@ -27523,7 +27564,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+8"/>
         <source>Password:</source>
-        <translation type="unfinished">Password:</translation>
+        <translation type="unfinished">Kelma tal-aċċess:</translation>
     </message>
     <message>
         <location line="+7"/>
@@ -27712,7 +27753,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+33"/>
         <source>Cancel </source>
-        <translation type="unfinished">Cancel</translation>
+        <translation type="unfinished">Ikkanċella </translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28161,7 +28202,7 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
     <message>
         <location line="+30"/>
         <source> (Inactive)</source>
-        <translation type="unfinished">(Inactive)</translation>
+        <translation type="unfinished"> (Inattiv)</translation>
     </message>
     <message>
         <location line="+32"/>
@@ -28289,7 +28330,7 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
     <message>
         <location line="+33"/>
         <source>Settings</source>
-        <translation type="unfinished">Settings</translation>
+        <translation type="unfinished">Issettjar</translation>
     </message>
     <message>
         <location line="+48"/>
@@ -28334,12 +28375,12 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
     <message>
         <location line="+26"/>
         <source>Show Posts from </source>
-        <translation type="unfinished">Show Posts from</translation>
+        <translation type="unfinished">Uri l-postijiet minn </translation>
     </message>
     <message>
         <location line="+14"/>
         <source> All Time</source>
-        <translation type="unfinished">All Time</translation>
+        <translation type="unfinished"> Il-Ħin Kollu</translation>
     </message>
     <message>
         <location line="+5"/>
@@ -28538,7 +28579,7 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
     <message>
         <location line="+29"/>
         <source> GxsIdLabel</source>
-        <translation type="unfinished">GxsIdLabel</translation>
+        <translation type="unfinished"> GxsIdLabel</translation>
     </message>
     <message>
         <location line="+20"/>
@@ -28791,38 +28832,38 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
         <location line="+2"/>
         <source> B</source>
         <comment>bytes</comment>
-        <translation type="unfinished">B</translation>
+        <translation type="unfinished"> B</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> KB</source>
         <comment>kilobytes (1024 bytes)</comment>
-        <translation type="unfinished">KB</translation>
+        <translation type="unfinished"> KB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> MB</source>
         <comment>megabytes (1024 kilobytes)</comment>
-        <translation type="unfinished">MB</translation>
+        <translation type="unfinished"> MB</translation>
     </message>
     <message>
         <location line="+0"/>
         <source> GB</source>
         <comment>gigabytes (1024 megabytes)</comment>
-        <translation type="unfinished">GB</translation>
+        <translation type="unfinished"> GB</translation>
     </message>
     <message>
         <location line="+0"/>
         <location line="+7"/>
         <source> TB</source>
         <comment>terabytes (1024 gigabytes)</comment>
-        <translation type="unfinished">TB</translation>
+        <translation type="unfinished"> TB</translation>
     </message>
     <message>
         <location line="-7"/>
         <source> PB</source>
         <comment>petabytes (1024 terabytes)</comment>
-        <translation type="unfinished">PB</translation>
+        <translation type="unfinished"> PB</translation>
     </message>
     <message>
         <location line="+145"/>
@@ -28899,7 +28940,7 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
     <message>
         <location filename="../gui/NetworkDialog/pgpid_item_model.cpp" line="+48"/>
         <source> Do you accept connections signed by this profile?</source>
-        <translation type="unfinished">Do you accept connections signed by this profile?</translation>
+        <translation type="unfinished"> Taċċetta konnessjonijiet iffirmati minn dan il-profil?</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -29025,8 +29066,8 @@ Jekk jogħġbok erġa&apos; pprova aktar tard.</translation>
         <location line="+7"/>
         <source> has authenticated you. 
 Right-click and select &apos;make friend&apos; to be able to connect.</source>
-        <translation type="unfinished">has authenticated you. 
-Right-click and select &apos;make friend&apos; to be able to connect.</translation>
+        <translation type="unfinished"> awtentikak. 
+Ikklikkja bil-lemin u agħżel &apos;agħmel ħabib&apos; biex tkun tista&apos; tikkonnettja.</translation>
     </message>
 </context>
 <context>

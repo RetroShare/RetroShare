@@ -16336,7 +16336,7 @@ at least one peer was not added to a group</source>
     <message>
         <location line="+44"/>
         <source>&lt;p&gt;Warning: This Operating mode disables the tunneling service. This means you can use distant chat not anonymously download files and the mail service will be slower.&lt;/p&gt;&lt;p&gt;This state will be saved after restart, so do not forget that you changed it!&lt;/p&gt;</source>
-        <translation type="unfinished">&lt;p&gt;Упозорење: Овај радни режим искључује услугу тунеловања. То значи да удаљено ћаскање неће бити анонимно, датотеке се неће моћи анонимно преузимати, а услуга поште биће спорија.&lt;/p&gt;&lt;p&gt;Ово стање ће бити сачувано и после поновног покретања, зато не заборавите да сте га променили!&lt;/p&gt;</translation>
+        <translation type="unfinished">&lt;p&gt;Упозорење: Овај радни режим искључује услугу тунеловања. То значи да не можете користити удаљено ћаскање ни анонимно преузимати датотеке, а услуга поште биће спорија.&lt;/p&gt;&lt;p&gt;Ово стање ће бити сачувано и после поновног покретања, зато не заборавите да сте га променили!&lt;/p&gt;</translation>
     </message>
     <message>
         <location line="+4"/>
