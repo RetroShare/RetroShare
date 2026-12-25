@@ -58,6 +58,8 @@
 #include <iostream>
 #include <algorithm>
 
+#include <QPointer>
+
 //#define DEBUG_FORUMS
 
 /* Images for context menu icons */
@@ -1701,28 +1703,34 @@ void GxsForumThreadWidget::async_msg_action(const MsgMethod &action)
         return;
     }
 
-    RsThread::async([this,action]()
+    // The forum tab can be closed, and this widget deleted, while the post loads: the worker uses copies of
+    // the ids, and the result goes back through qApp and is dropped when the widget is gone.
+    const RsGxsGroupId forumId = groupId();
+    const RsGxsMessageId threadId = mThreadId;
+    QPointer<GxsForumThreadWidget> self(this);
+
+    RsThread::async([self,forumId,threadId,action]()
     {
         // 1 - get message data from p3GxsForums
 
 #ifdef DEBUG_FORUMS
-        std::cerr << "Retrieving post data for post " << mThreadId << std::endl;
+        std::cerr << "Retrieving post data for post " << threadId << std::endl;
 #endif
 
         std::set<RsGxsMessageId> msgs_to_request ;
         std::vector<RsGxsForumMsg> msgs;
 
-        msgs_to_request.insert(mThreadId);
+        msgs_to_request.insert(threadId);
 
-        if(!rsGxsForums->getForumContent(groupId(),msgs_to_request,msgs))
+        if(!rsGxsForums->getForumContent(forumId,msgs_to_request,msgs))
         {
-            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve forum message info for forum " << groupId() << " and thread " << mThreadId << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve forum message info for forum " << forumId << " and thread " << threadId << std::endl;
             return;
         }
 
         if(msgs.size() != 1)
         {
-            std::cerr << __PRETTY_FUNCTION__ << " more than 1 or no msgs selected in forum " << groupId() << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " more than 1 or no msgs selected in forum " << forumId << std::endl;
             return;
         }
 
@@ -1732,15 +1740,18 @@ void GxsForumThreadWidget::async_msg_action(const MsgMethod &action)
 
         // 3 - update the model in the UI thread.
 
-        RsQThreadUtils::postToObject( [msg,action,this]()
+        RsQThreadUtils::postToObject( [msg,action,self]()
         {
             /* Here it goes any code you want to be executed on the Qt Gui
              * thread, for example to update the data model with new information
              * after a blocking call to RetroShare API complete */
 
-            (this->*action)(msg);
+            if(!self)
+                return;
 
-        }, this );
+            (self.data()->*action)(msg);
+
+        }, qApp );
 
     });
 }
@@ -2023,20 +2034,25 @@ void GxsForumThreadWidget::updateGroupData()
     if(mThreadId.isNull())
         setForumDescriptionLoading();
 
-    RsThread::async([this]()
+    // The forum tab can be closed, and this widget deleted, while the forum loads: the worker uses a copy
+    // of the forum id, and the result goes back through qApp and is dropped when the widget is gone.
+    const RsGxsGroupId forumId = groupId();
+    QPointer<GxsForumThreadWidget> self(this);
+
+    RsThread::async([self,forumId]()
     {
         // 1 - get message data from p3GxsForums
 
         std::list<RsGxsGroupId> forumIds;
         std::vector<RsGxsForumGroup> groups;
 
-        forumIds.push_back(groupId());
+        forumIds.push_back(forumId);
         bool success = false;
 
         if(!rsGxsForums->getForumsInfo(forumIds,groups))
-            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve forum group info for forum " << groupId() << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve forum group info for forum " << forumId << std::endl;
         else if(groups.size() != 1)
-            std::cerr << __PRETTY_FUNCTION__ << " obtained more than one group info for forum " << groupId() << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " obtained more than one group info for forum " << forumId << std::endl;
         else
             success = true;
 
@@ -2048,37 +2064,45 @@ void GxsForumThreadWidget::updateGroupData()
 
             // 3 - update the model in the UI thread.
 
-            RsQThreadUtils::postToObject( [group,this]()
+            RsQThreadUtils::postToObject( [group,self]()
             {
                 /* Here it goes any code you want to be executed on the Qt Gui
              * thread, for example to update the data model with new information
              * after a blocking call to RetroShare API complete */
 
-                mForumGroup = group;
+                if(!self)
+                    return;
+
+                self->mForumGroup = group;
 
                 // Only clear the selected thread if we actually changed forums.
                 // When refreshing the same forum (e.g. new message event),
                 // we want to keep the currently selected post visible.
-                if(group.mMeta.mGroupId != mThreadModel->currentGroupId())
-                    mThreadId.clear();
+                if(group.mMeta.mGroupId != self->mThreadModel->currentGroupId())
+                    self->mThreadId.clear();
 
-                ui->threadTreeWidget->setColumnHidden(RsGxsForumModel::COLUMN_THREAD_DISTRIBUTION, !IS_GROUP_PGP_KNOWN_AUTHED(mForumGroup.mMeta.mSignFlags) && !(IS_GROUP_PGP_AUTHED(mForumGroup.mMeta.mSignFlags)));
-                ui->subscribeToolButton->setHidden(IS_GROUP_SUBSCRIBED(mForumGroup.mMeta.mSubscribeFlags)) ;
+                self->ui->threadTreeWidget->setColumnHidden(RsGxsForumModel::COLUMN_THREAD_DISTRIBUTION, !IS_GROUP_PGP_KNOWN_AUTHED(self->mForumGroup.mMeta.mSignFlags) && !(IS_GROUP_PGP_AUTHED(self->mForumGroup.mMeta.mSignFlags)));
+                self->ui->subscribeToolButton->setHidden(IS_GROUP_SUBSCRIBED(self->mForumGroup.mMeta.mSubscribeFlags)) ;
 
-                updateForumDescription(true);
+                self->updateForumDescription(true);
 
-                emit groupChanged(this);		// signals the parent widget to e.g. update the group tab name
+                emit self->groupChanged(self.data());		// signals the parent widget to e.g. update the group tab name
 
-            }, this );
+            }, qApp );
         }
         else
-            RsQThreadUtils::postToObject( [this]() { updateForumDescription(false); },this);
+            RsQThreadUtils::postToObject( [self]() { if(self) self->updateForumDescription(false); }, qApp);
     });
 }
 
 void GxsForumThreadWidget::updateMessageData(const RsGxsMessageId& msgId)
 {
-    RsThread::async([msgId,this]()
+    // The forum tab can be closed, and this widget deleted, while the post loads: the worker uses a copy
+    // of the forum id, and the result goes back through qApp and is dropped when the widget is gone.
+    const RsGxsGroupId forumId = groupId();
+    QPointer<GxsForumThreadWidget> self(this);
+
+    RsThread::async([msgId,forumId,self]()
     {
         // 1 - get message data from p3GxsForums
 
@@ -2092,9 +2116,9 @@ void GxsForumThreadWidget::updateMessageData(const RsGxsMessageId& msgId)
         msgs_to_request.insert(msgId);
         QString error_string;
 
-        if(!rsGxsForums->getForumContent(groupId(),msgs_to_request,msgs))
+        if(!rsGxsForums->getForumContent(forumId,msgs_to_request,msgs))
         {
-            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve message info for forum " << groupId() << " and MsgId " << msgId << std::endl;
+            std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve message info for forum " << forumId << " and MsgId " << msgId << std::endl;
             error_string = tr("Failed to retrieve this message. Is the database currently overloaded?");
         }
 
@@ -2121,20 +2145,23 @@ void GxsForumThreadWidget::updateMessageData(const RsGxsMessageId& msgId)
 
             // 3 - update the model in the UI thread.
 
-            RsQThreadUtils::postToObject( [msg,this]()
+            RsQThreadUtils::postToObject( [msg,self]()
             {
                 /* Here it goes any code you want to be executed on the Qt Gui
              * thread, for example to update the data model with new information
              * after a blocking call to RetroShare API complete */
 
-                insertMessageData(msg);
+                if(!self)
+                    return;
 
-                ui->threadTreeWidget->setColumnHidden(RsGxsForumModel::COLUMN_THREAD_DISTRIBUTION, !IS_GROUP_PGP_KNOWN_AUTHED(mForumGroup.mMeta.mSignFlags) && !(IS_GROUP_PGP_AUTHED(mForumGroup.mMeta.mSignFlags)));
-                ui->subscribeToolButton->setHidden(IS_GROUP_SUBSCRIBED(mForumGroup.mMeta.mSubscribeFlags)) ;
-            }, this );
+                self->insertMessageData(msg);
+
+                self->ui->threadTreeWidget->setColumnHidden(RsGxsForumModel::COLUMN_THREAD_DISTRIBUTION, !IS_GROUP_PGP_KNOWN_AUTHED(self->mForumGroup.mMeta.mSignFlags) && !(IS_GROUP_PGP_AUTHED(self->mForumGroup.mMeta.mSignFlags)));
+                self->ui->subscribeToolButton->setHidden(IS_GROUP_SUBSCRIBED(self->mForumGroup.mMeta.mSubscribeFlags)) ;
+            }, qApp );
         }
         else
-            RsQThreadUtils::postToObject( [error_string,this](){ setMessageLoadingError(error_string); } );
+            RsQThreadUtils::postToObject( [error_string,self](){ if(self) self->setMessageLoadingError(error_string); }, qApp );
     });
 }
 
