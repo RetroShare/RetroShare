@@ -8455,7 +8455,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/GroupDefs.cpp" line="+38"/>
         <source>Friends</source>
-        <translation>Kontakter</translation>
+        <translation type="unfinished">Vänner</translation>
     </message>
     <message>
         <location line="+3"/>
