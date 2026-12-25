@@ -8456,12 +8456,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location filename="../gui/common/GroupDefs.cpp" line="+38"/>
         <source>Friends</source>
-        <translation type="unfinished">朋友們</translation>
+        <translation type="unfinished">好友</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Family</source>
-        <translation type="unfinished">家庭</translation>
+        <translation type="unfinished">家人</translation>
     </message>
     <message>
         <location line="+3"/>
@@ -8471,12 +8471,12 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Other Contacts</source>
-        <translation type="unfinished">其他聯絡方式</translation>
+        <translation type="unfinished">其他聯絡人</translation>
     </message>
     <message>
         <location line="+3"/>
         <source>Favorites</source>
-        <translation type="unfinished">收藏夾</translation>
+        <translation type="unfinished">我的最愛</translation>
     </message>
 </context>
 <context>

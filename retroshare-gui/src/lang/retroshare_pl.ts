@@ -8471,7 +8471,7 @@ p, li { white-space: pre-wrap; }
     <message>
         <location line="+3"/>
         <source>Other Contacts</source>
-        <translation>Inne Kontakry</translation>
+        <translation type="unfinished">Inne kontakty</translation>
     </message>
     <message>
         <location line="+3"/>
