@@ -58,11 +58,20 @@ LanguageSupport::languages()
     languages.insert("pl",    "Polski");
     //languages.insert("pt",    "Portuguese");
     languages.insert("ru",    QString::fromUtf8("\320\240\321\203\321\201\321\201\320\272\320\270\320\271"));
-    //languages.insert("sl",    "slovenian");
+    languages.insert("sl",    "Slovenščina");
     //languages.insert("sr",    "Serbian");
     languages.insert("sv",    "Svenska");
     languages.insert("tr",    QString::fromUtf8("T\303\274rk\303\247e"));
     languages.insert("zh_CN", QString::fromUtf8("\347\256\200\344\275\223\345\255\227"));
+    languages.insert("nb", "Norsk bokmål");
+    languages.insert("hr", "Hrvatski");
+    languages.insert("et", "Eesti");
+    languages.insert("ga", "Gaeilge");
+    languages.insert("lv", "Latviešu");
+    languages.insert("lt", "Lietuvių");
+    languages.insert("mt", "Malti");
+    languages.insert("ro", "Română");
+    languages.insert("sk", "Slovenčina");
     //languages.insert("zh_TW", QString::fromUtf8("\347\260\241\351\253\224\345\255\227"));
   }
   return languages;
@@ -92,11 +101,20 @@ LanguageSupport::locales()
     locales.insert("pl", QLocale(QLocale::Polish, QLocale::Poland));
     //locales.insert("pt", QLocale(QLocale::Portuguese, QLocale::Brazil));
     locales.insert("ru", QLocale(QLocale::Russian, QLocale::RussianFederation));
-    //locales.insert("sl", QLocale(QLocale::Slovenian, QLocale::Slovenia));
+    locales.insert("sl", QLocale(QLocale::Slovenian, QLocale::Slovenia));
     //locales.insert("sr", QLocale(QLocale::Serbian, QLocale::SerbiaAndMontenegro));
     locales.insert("sv", QLocale(QLocale::Swedish, QLocale::Sweden));     
     locales.insert("tr", QLocale(QLocale::Turkish, QLocale::Turkey));
     locales.insert("zh", QLocale(QLocale::Chinese, QLocale::China));
+    locales.insert("nb", QLocale(QLocale::NorwegianBokmal, QLocale::Norway));
+    locales.insert("hr", QLocale(QLocale::Croatian, QLocale::Croatia));
+    locales.insert("et", QLocale(QLocale::Estonian, QLocale::Estonia));
+    locales.insert("ga", QLocale(QLocale::Irish, QLocale::Ireland));
+    locales.insert("lv", QLocale(QLocale::Latvian, QLocale::Latvia));
+    locales.insert("lt", QLocale(QLocale::Lithuanian, QLocale::Lithuania));
+    locales.insert("mt", QLocale(QLocale::Maltese, QLocale::Malta));
+    locales.insert("ro", QLocale(QLocale::Romanian, QLocale::Romania));
+    locales.insert("sk", QLocale(QLocale::Slovak, QLocale::Slovakia));
   }
   return locales;
 }

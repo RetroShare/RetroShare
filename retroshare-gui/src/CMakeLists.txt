@@ -771,6 +771,15 @@ if(RS_UNFINISHED_TRANSLATIONS)
 		src/lang/retroshare_sl.ts 
 		src/lang/retroshare_sr.ts 
 		src/lang/retroshare_zh_TW.ts
+		src/lang/retroshare_hr.ts
+		src/lang/retroshare_et.ts
+		src/lang/retroshare_ga.ts
+		src/lang/retroshare_lv.ts
+		src/lang/retroshare_lt.ts
+		src/lang/retroshare_mt.ts
+		src/lang/retroshare_ro.ts
+		src/lang/retroshare_sk.ts
+		src/lang/retroshare_nb.ts
 		)
 endif(RS_UNFINISHED_TRANSLATIONS)
 
