@@ -29,6 +29,7 @@
 #include "gui/common/StatusDefs.h"
 #include "gui/common/FilesDefs.h"
 #include "gui/common/AvatarDefs.h"
+#include "gui/common/GroupDefs.h"
 #include "util/HandleRichText.h"
 #include "util/DateTime.h"
 #include "gui/common/FriendListModel.h"
@@ -702,9 +703,9 @@ QVariant RsFriendListModel::displayRole(const EntryIndex& e, int col) const
 #endif
 
 					if(!group->child_profile_indices.empty())
-						return QVariant(QString::fromUtf8(group->group_info.name.c_str())+" (" + QString::number(nb_online) + "/" + QString::number(group->child_profile_indices.size()) + ")");
+						return QVariant(GroupDefs::name(group->group_info)+" (" + QString::number(nb_online) + "/" + QString::number(group->child_profile_indices.size()) + ")");
 					else
-						return QVariant(QString::fromUtf8(group->group_info.name.c_str()));
+						return QVariant(GroupDefs::name(group->group_info));
 
                 case COLUMN_THREAD_ID:  return QVariant(QString::fromStdString(group->group_info.id.toStdString()));
 
