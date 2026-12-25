@@ -22,6 +22,7 @@
 #include <QMenu>
 #include <QSignalMapper>
 #include <QPainter>
+#include <QPointer>
 #include <QClipboard>
 #include <QMessageBox>
 
@@ -592,37 +593,45 @@ void PostedListWidgetWithModel::updateGroupData()
 	if(groupId().isNull())
 		return;
 
-	RsThread::async([this]()
+	// The board tab can be closed, and this widget deleted, while the board loads: the worker uses a copy of
+	// the board id, and the result goes back through qApp and is dropped when the widget is gone.
+	const RsGxsGroupId grpId = groupId();
+	QPointer<PostedListWidgetWithModel> self(this);
+
+	RsThread::async([self, grpId]()
 	{
 		std::vector<RsPostedGroup> groups;
 
-		if(!rsPosted->getBoardsInfo(std::list<RsGxsGroupId>{ groupId() }, groups))
+		if(!rsPosted->getBoardsInfo(std::list<RsGxsGroupId>{ grpId }, groups))
 		{
-			std::cerr << __PRETTY_FUNCTION__ << " failed to get boards group value for group: " << groupId() << std::endl;
+			std::cerr << __PRETTY_FUNCTION__ << " failed to get boards group value for group: " << grpId << std::endl;
 			return;
 		}
 
 		if(groups.size() != 1)
 		{
-			RsErr() << __PRETTY_FUNCTION__ << " cannot retrieve posted group data for group ID " << groupId() << ": ERROR." << std::endl;
+			RsErr() << __PRETTY_FUNCTION__ << " cannot retrieve posted group data for group ID " << grpId << ": ERROR." << std::endl;
 			return;
 		}
 
-		RsQThreadUtils::postToObject( [this,groups]()
+		RsQThreadUtils::postToObject( [self,groups]()
         {
-            bool group_changed = (groups[0].mMeta.mGroupId!=mGroup.mMeta.mGroupId);
+            if(!self)
+                return;
 
-            mGroup = groups[0];
-			mPostedPostsModel->updateBoard(groupId());
+            bool group_changed = (groups[0].mMeta.mGroupId!=self->mGroup.mMeta.mGroupId);
 
-            insertBoardDetails(mGroup);
+            self->mGroup = groups[0];
+			self->mPostedPostsModel->updateBoard(self->groupId());
+
+            self->insertBoardDetails(self->mGroup);
 
             if(group_changed)
-                while(ui->tabWidget->widget(2) != nullptr)
-                    tabCloseRequested(2);
+                while(self->ui->tabWidget->widget(2) != nullptr)
+                    self->tabCloseRequested(2);
 
-            emit groupDataLoaded();
-            emit groupChanged(this);		// signals the parent widget to e.g. update the group tab name
+            emit self->groupDataLoaded();
+            emit self->groupChanged(self.data());		// signals the parent widget to e.g. update the group tab name
         } );
 	});
 }
