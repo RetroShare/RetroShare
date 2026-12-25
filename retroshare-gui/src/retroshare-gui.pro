@@ -372,6 +372,7 @@ HEADERS +=  rshare.h \
             retroshare-gui/configpage.h \
             retroshare-gui/RsAutoUpdatePage.h \
             retroshare-gui/mainpage.h \
+            retroshare-gui/RsStatisticsPagePlugin.h \
             gui/RsGUIEventManager.h \
             control/bandwidthevent.h \
             control/eventtype.h \

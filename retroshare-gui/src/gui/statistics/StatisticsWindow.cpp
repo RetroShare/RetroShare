@@ -31,6 +31,7 @@
 #include <time.h>
 
 #include "retroshare-gui/RsAutoUpdatePage.h"
+#include "retroshare-gui/RsStatisticsPagePlugin.h"
 #include "retroshare/rsconfig.h"
 #include "retroshare/rspeers.h"
 #include <retroshare/rsplugin.h>
@@ -183,30 +184,29 @@ void StatisticsWindow::initStackedPage()
                    action = createPageAction(FilesDefs::getIconFromQtResourcePath(IMAGE_DHT), tr("DHT"), grp));
 	}
 	
-   /*std::cerr << "Looking for interfaces in existing plugins:" << std::endl;
-	 for(int i = 0;i<rsPlugins->nbPlugins();++i)
-	 {
-		 QIcon icon ;
+  /* Add the pages of plugins that explicitly provide one for this window */
+  for(int i = 0;i<rsPlugins->nbPlugins();++i)
+  {
+	RsPlugin *plugin = rsPlugins->plugin(i);
+	RsStatisticsPagePlugin *statisticsPlugin = dynamic_cast<RsStatisticsPagePlugin*>(plugin);
 
-		 if(rsPlugins->plugin(i) != NULL && rsPlugins->plugin(i)->qt_page() != NULL)
-		 {
-			 if(rsPlugins->plugin(i)->qt_icon() != NULL)
-				 icon = *rsPlugins->plugin(i)->qt_icon() ;
-			 else
-                 icon = FilesDefs::getIconFromQtResourcePath(":images/extension_48.png") ;
+	if(statisticsPlugin == NULL)
+		continue;
 
-			 std::cerr << "  Addign widget page for plugin " << rsPlugins->plugin(i)->getPluginName() << std::endl;
-			 MainPage *pluginPage = rsPlugins->plugin(i)->qt_page();
-			 QAction *pluginAction = createPageAction(icon, QString::fromUtf8(rsPlugins->plugin(i)->getPluginName().c_str()), grp);
-			 ui->stackPages->add(pluginPage, pluginAction);
-			 //notify.push_back(QPair<MainPage*, QAction*>(pluginPage, pluginAction));
-		 }
-		 else if(rsPlugins->plugin(i) == NULL)
-			 std::cerr << "  No plugin object !" << std::endl;
-		 else
-			 std::cerr << "  No plugin page !" << std::endl;
+	MainPage *pluginPage = statisticsPlugin->qt_statistics_page();
 
-	 } */                                                    
+	if(pluginPage == NULL)
+		continue;
+
+	QIcon icon;
+	if(plugin->qt_icon() != NULL)
+		icon = *plugin->qt_icon();
+	else
+		icon = FilesDefs::getIconFromQtResourcePath(":images/extension_48.png");
+
+	ui->stackPages->add(pluginPage,
+	                 action = createPageAction(icon, QString::fromUtf8(plugin->getPluginName().c_str()), grp));
+  }
 
   /* Create the toolbar */
   ui->toolBar->addActions(grp->actions());

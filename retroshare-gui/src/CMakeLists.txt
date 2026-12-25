@@ -418,6 +418,7 @@ list(
 	src/retroshare-gui/configpage.h 
 	src/retroshare-gui/RsAutoUpdatePage.h 
 	src/retroshare-gui/mainpage.h 
+	src/retroshare-gui/RsStatisticsPagePlugin.h 
 
 	src/control/bandwidthevent.h 
 	src/control/eventtype.h 
