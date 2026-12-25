@@ -18,6 +18,7 @@
  *                                                                             *
  *******************************************************************************/
 #include <QDateTime>
+#include <QPointer>
 
 #include "IdDetailsDialog.h"
 #include "ui_IdDetailsDialog.h"
@@ -348,37 +349,45 @@ void IdDetailsDialog::loadIdentity()
 
 	mStateHelper->setLoading(IDDETAILSDIALOG_IDDETAILS, true);
 
-	RsThread::async([this]()
+	// The dialog deletes itself when closed, possibly while the identity loads: the worker uses a copy
+	// of the id, and the result goes back through qApp and is dropped when the dialog is gone.
+	const RsGxsGroupId id(mId);
+	QPointer<IdDetailsDialog> self(this);
+
+	RsThread::async([id, self]()
 	{
 #ifdef ID_DEBUG
-        std::cerr << "Retrieving post data for identity " << mThreadId << std::endl;
+        std::cerr << "Retrieving post data for identity " << id << std::endl;
 #endif
 
-        std::set<RsGxsId> ids( { RsGxsId(mId) } ) ;
+        std::set<RsGxsId> ids( { RsGxsId(id) } ) ;
         std::vector<RsGxsIdGroup> ids_data;
 
 		if(!rsIdentity->getIdentitiesInfo(ids,ids_data))
 		{
-			std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve identities group info for id " << mId << std::endl;
+			std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve identities group info for id " << id << std::endl;
 			return;
         }
 
         if(ids_data.size() != 1)
 		{
-			std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve exactly one group info for id " << mId << std::endl;
+			std::cerr << __PRETTY_FUNCTION__ << " failed to retrieve exactly one group info for id " << id << std::endl;
 			return;
         }
         RsGxsIdGroup group(ids_data[0]);
 
-        RsQThreadUtils::postToObject( [group,this]()
+        RsQThreadUtils::postToObject( [group,self]()
 		{
 			/* Here it goes any code you want to be executed on the Qt Gui
 			 * thread, for example to update the data model with new information
 			 * after a blocking call to RetroShare API complete */
 
-            loadIdentity(group);
+			if(!self)
+				return;
 
-		}, this );
+            self->loadIdentity(group);
+
+		}, qApp );
 	});
 
 }
