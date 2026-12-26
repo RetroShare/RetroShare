@@ -1052,6 +1052,12 @@ void FriendSelectionWidget::itemChanged(QTreeWidgetItem *item, int column)
 	}
 }
 
+void FriendSelectionWidget::clearFilters()
+{
+	ui->filterLineEdit->clear();
+	mActionFilterConnected->setChecked(false);
+}
+
 void FriendSelectionWidget::filterItems(const QString& text)
 {
 	ui->friendList->filterItems(COLUMN_NAME, text);

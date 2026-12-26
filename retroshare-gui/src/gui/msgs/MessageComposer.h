@@ -181,6 +181,9 @@ private:
     static QString getRecipientEmailAddress(const RsPeerId& id,const RsPeerDetails& detail) ;
 
     void addContact(enumType type);
+    void saveRecipientList();
+    void selectRecipientList(const QStringList& members);
+    void deleteRecipientList();
     void setTextColor(const QColor& col) ;
     void setupFileActions();
     void setupEditActions();
