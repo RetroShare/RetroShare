@@ -37,6 +37,9 @@
 #include <QTextStream>
 #include <QScrollBar>
 #include <QActionGroup>
+#include <QInputDialog>
+#include <QMenu>
+#include <QPushButton>
 
 #include <algorithm>
 
@@ -211,6 +214,29 @@ MessageComposer::MessageComposer(QWidget *parent, Qt::WindowFlags flags)
     connect(QApplication::clipboard(), SIGNAL(dataChanged()), this, SLOT(clipboardDataChanged()));
     
     connect(ui.filterComboBox, SIGNAL(currentIndexChanged(int)), this, SLOT(filterComboBoxChanged(int)));
+
+    auto listsButton = new QPushButton(tr("Recipient lists"), this);
+    auto listsMenu = new QMenu(listsButton);
+    listsButton->setMenu(listsMenu);
+    ui.addButtonVLayout->insertWidget(0, listsButton);
+    connect(listsMenu, &QMenu::aboutToShow, this, [this, listsMenu]() {
+        listsMenu->clear();
+        listsMenu->addAction(tr("Save selected people..."), this, &MessageComposer::saveRecipientList);
+        const QVariantMap lists = Settings->valueFromGroup("MessageComposer", "RecipientLists").toMap();
+        if (lists.isEmpty())
+            return;
+
+        listsMenu->addAction(tr("Delete list..."), this, &MessageComposer::deleteRecipientList);
+        listsMenu->addSeparator();
+        for (auto it = lists.cbegin(); it != lists.cend(); ++it) {
+            const QStringList members = it.value().toStringList();
+            QString label = it.key();
+            auto action = listsMenu->addAction(label.replace("&", "&&"));
+            connect(action, &QAction::triggered, this, [this, members]() {
+                selectRecipientList(members);
+            });
+        }
+    });
 
     connect(ui.addToButton, SIGNAL(clicked()), this, SLOT(addTo()));
     connect(ui.addCcButton, SIGNAL(clicked()), this, SLOT(addCc()));
@@ -2683,6 +2709,69 @@ void MessageComposer::fileHashingFinished(QList<HashedFile> hashedFiles)
     ui.actionSend->setEnabled(true);
     ui.hashBox->hide();
     ui.msgFileList->show();
+}
+
+void MessageComposer::saveRecipientList()
+{
+    std::set<RsGxsId> ids;
+    ui.friendSelectionWidget->selectedIds<RsGxsId,FriendSelectionWidget::IDTYPE_GXS>(ids, false);
+    std::set<RsPeerId> nodes;
+    ui.friendSelectionWidget->selectedIds<RsPeerId,FriendSelectionWidget::IDTYPE_SSL>(nodes, false);
+    if (ids.empty() || !nodes.empty()) {
+        QMessageBox::information(this, tr("Recipient lists"),
+                tr("Select only people from All people or My contacts first."));
+        return;
+    }
+
+    QVariantMap lists = Settings->valueFromGroup("MessageComposer", "RecipientLists").toMap();
+    QStringList names = lists.keys();
+    names.prepend(QString());
+    bool accepted = false;
+    const QString name = QInputDialog::getItem(this, tr("Save recipient list"),
+            tr("List name:"), names, 0, true, &accepted).trimmed();
+    if (!accepted || name.isEmpty())
+        return;
+
+    if (lists.contains(name) && QMessageBox::question(this, tr("Save recipient list"),
+            tr("Replace the members of this list with the selected people?"),
+            QMessageBox::Yes | QMessageBox::No, QMessageBox::No) != QMessageBox::Yes)
+        return;
+
+    QStringList members;
+    for (const auto& id : ids)
+        members.append(QString::fromStdString(id.toStdString()));
+    lists.insert(name, members);
+    Settings->setValueToGroup("MessageComposer", "RecipientLists", lists);
+}
+
+void MessageComposer::selectRecipientList(const QStringList& members)
+{
+    // Show the selection for review before the sender chooses To, Cc or Bcc.
+    ui.filterComboBox->setCurrentIndex(0);
+    ui.friendSelectionWidget->clearFilters();
+    std::set<std::string> ids;
+    for (const QString& member : members)
+        ids.insert(member.toStdString());
+    ui.friendSelectionWidget->setSelectedIdsFromString(FriendSelectionWidget::IDTYPE_GXS, ids, false);
+
+    std::set<RsGxsId> selected;
+    ui.friendSelectionWidget->selectedIds<RsGxsId,FriendSelectionWidget::IDTYPE_GXS>(selected, false);
+    if (selected.size() != ids.size())
+        QMessageBox::warning(this, tr("Recipient lists"),
+                tr("Some people in this list are unavailable. Check the selection before adding recipients."));
+}
+
+void MessageComposer::deleteRecipientList()
+{
+    QVariantMap lists = Settings->valueFromGroup("MessageComposer", "RecipientLists").toMap();
+    bool accepted = false;
+    const QString name = QInputDialog::getItem(this, tr("Delete recipient list"),
+            tr("List to delete:"), lists.keys(), 0, false, &accepted);
+    if (!accepted || name.isEmpty())
+        return;
+
+    lists.remove(name);
+    Settings->setValueToGroup("MessageComposer", "RecipientLists", lists);
 }
 
 void MessageComposer::addContact(enumType type)

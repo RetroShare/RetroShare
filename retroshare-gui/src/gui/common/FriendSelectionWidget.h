@@ -83,6 +83,7 @@ public:
 
 	bool isSortByState();
 	bool isFilterConnected();
+	void clearFilters();
 
 	void loadIdentities();
 	int selectedItemCount();
