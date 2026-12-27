@@ -223,14 +223,6 @@ void GlobalRouterStatistics::updateContent()
     }
 }
 
-void GlobalRouterStatistics::personDetails()
-{
-    QTreeWidgetItem *item = treeWidget->currentItem();
-
-    if (item)
-        showIdDetails(item->text(COL_DESTINATION));
-}
-
 GlobalRouterStatisticsWidget::GlobalRouterStatisticsWidget(QWidget *parent)
 	: QWidget(parent)
 {
