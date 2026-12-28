@@ -23,6 +23,8 @@
 
 #include <map>
 
+#include <QPointer>
+
 #include <QStyledItemDelegate>
 
 #include "retroshare/rsposted.h"
@@ -153,6 +155,7 @@ private slots:
 	void filterItems(QString s);
 	void updateShowLabel();
 	void handleViewGallery(const RsGxsMessageId& startMsgId);
+    void editPost();
 
 public slots:
 	void handlePostsTreeSizeChange(QSize size);
@@ -165,6 +168,9 @@ private:
 
 	void insertBoardDetails(const RsPostedGroup &group);
 	void handleEvent_main_thread(std::shared_ptr<const RsEvent> event);
+
+private:
+    QPointer<QDialog> mEditDialog;
 
 private:
     RsPostedGroup mGroup;

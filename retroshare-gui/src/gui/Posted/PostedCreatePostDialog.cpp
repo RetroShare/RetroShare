@@ -45,6 +45,7 @@
 #include <gui/RetroShareLink.h>
 #include <util/imageutil.h>
 #include "gui/common/FilesDefs.h"
+#include "gui/gxs/GxsIdDetails.h"
 
 /* View Page */
 #define VIEW_POST   0
@@ -56,9 +57,9 @@
 
 const int MAXMESSAGESIZE = 199000;
 
-PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGroupId& grpId, const RsGxsId& default_author, QWidget *parent):
+PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGroupId& grpId, const RsGxsId& default_author, const RsGxsMessageId& existing_post, QWidget *parent):
 	QDialog(parent, Qt::WindowSystemMenuHint | Qt::WindowTitleHint | Qt::WindowMinimizeButtonHint | Qt::WindowMaximizeButtonHint | Qt::WindowCloseButtonHint),
-	mPosted(posted), mGrpId(grpId),
+	mPosted(posted), mGrpId(grpId), mOrigPostId(existing_post),
 	ui(new Ui::PostedCreatePostDialog)
 {
 	ui->setupUi(this);
@@ -70,7 +71,12 @@ PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGrou
 	connect(ui->RichTextEditWidget, SIGNAL(textSizeOk(bool)),ui->postButton, SLOT(setEnabled(bool)));
 
 	ui->headerFrame->setHeaderImage(FilesDefs::getPixmapFromQtResourcePath(":/icons/png/postedlinks.png"));
-	ui->headerFrame->setHeaderText(tr("Create a new Post"));
+	if(!mOrigPostId.isNull()) {
+		ui->headerFrame->setHeaderText(tr("Edit Post"));
+		ui->postButton->setText(tr("Update"));
+	} else {
+		ui->headerFrame->setHeaderText(tr("Create a new Post"));
+	}
 
 	setAttribute ( Qt::WA_DeleteOnClose, true );
 
@@ -108,6 +114,56 @@ PostedCreatePostDialog::PostedCreatePostDialog(RsPosted *posted, const RsGxsGrou
 
         // should we save the ID in the settings here? I'm not sure we want this.
     }
+
+    if(!mOrigPostId.isNull()) {
+        loadOriginalPostInfo();
+    }
+}
+
+void PostedCreatePostDialog::loadOriginalPostInfo()
+{
+    QPointer<PostedCreatePostDialog> self(this);
+    RsGxsGroupId grpId = mGrpId;
+    RsGxsMessageId origPostId = mOrigPostId;
+    RsPosted *postedService = mPosted ? mPosted : rsPosted;
+
+    RsThread::async([self, grpId, origPostId, postedService]() {
+        std::vector<RsPostedPost> posts;
+        std::vector<RsGxsComment> comments;
+        std::vector<RsGxsVote> votes;
+
+        if(!postedService || !postedService->getBoardContent(grpId, std::set<RsGxsMessageId>({origPostId}), posts, comments, votes) || posts.size() != 1) {
+            std::cerr << "PostedCreatePostDialog::loadOriginalPostInfo: cannot get post data for board " << grpId << " and post " << origPostId << std::endl;
+            return;
+        }
+
+        RsQThreadUtils::postToObject([self, grpId, origPostId, posts]() {
+            if(!self) {
+                return;
+            }
+
+            const RsPostedPost& post = posts[0];
+            if(post.mMeta.mGroupId != grpId || post.mMeta.mMsgId != origPostId) {
+                std::cerr << "PostedCreatePostDialog::loadOriginalPostInfo() ERROR INVALID post ID or board ID" << std::endl;
+                return;
+            }
+
+            self->ui->titleEdit->setText(QString::fromUtf8(post.mMeta.mMsgName.c_str()));
+            self->ui->RichTextEditWidget->setText(QString::fromUtf8(post.mNotes.c_str()));
+            self->ui->linkEdit->setText(QString::fromUtf8(post.mLink.c_str()));
+
+            if(post.mImage.mData != NULL && post.mImage.mSize > 0) {
+                QPixmap pixmap;
+                GxsIdDetails::loadPixmapFromData(post.mImage.mData, post.mImage.mSize, pixmap, GxsIdDetails::ORIGINAL);
+                self->ui->imageLabel->setPixmap(pixmap);
+                self->ui->stackedWidgetPicture->setCurrentIndex(IMG_PICTURE);
+                self->ui->removeButton->show();
+
+                self->imagebytes.clear();
+                self->imagebytes.append(reinterpret_cast<const char*>(post.mImage.mData), static_cast<int>(post.mImage.mSize));
+            }
+        }, self.data());
+    });
 }
 
 PostedCreatePostDialog::~PostedCreatePostDialog()
@@ -164,6 +220,23 @@ void PostedCreatePostDialog::createPost()
 	RsPostedPost post;
 	post.mMeta.mGroupId = mGrpId;
 	post.mLink = std::string(ui->linkEdit->text().toUtf8());
+
+	std::string title = ui->titleEdit->text().toStdString();
+ 	std::string notes;
+	if(!ui->RichTextEditWidget->toPlainText().trimmed().isEmpty()) {
+		notes = ui->RichTextEditWidget->toHtml().toStdString();
+	}
+    
+	// >>> ADDED: Parse link as RsUrl to satisfy the restored createPostV2 signature
+	std::string linkStr = ui->linkEdit->text().toStdString();
+	RsUrl link;
+	link.fromString(linkStr);
+    // <<< END ADDED
+
+	RsGxsImage image;
+	if(imagebytes.size() > 0) {
+		image.copy((uint8_t *) imagebytes.data(), imagebytes.size());
+	}
 	
 	if(!ui->RichTextEditWidget->toPlainText().trimmed().isEmpty()) {
 		QString text;
@@ -187,23 +260,34 @@ void PostedCreatePostDialog::createPost()
 		return;
 	}
 
-    // The worker does not use the dialog; `self` is checked on the GUI thread.
     QPointer<PostedCreatePostDialog> self(this);
+    RsGxsGroupId grpIdCopy = mGrpId;
+    RsGxsMessageId origIdCopy = mOrigPostId;
+    RsPosted *postedService = mPosted ? mPosted : rsPosted;
 
-    RsThread::async([self,post]()
-    {
+    RsThread::async([self, postedService, grpIdCopy, title, link, notes, authorId, image, origIdCopy]() {
         RsGxsMessageId post_id;
+        std::string error_message;
 
-        bool res = rsPosted->createPost(post,post_id);
+        // >>> MODIFIED: Use createPostV2 instead of createPost, passing origId and capturing error_message
+        bool res = postedService && postedService->createPostV2(grpIdCopy, title, link, notes, authorId, image, origIdCopy, post_id, error_message);
+        // <<< END MODIFIED
 
-        RsQThreadUtils::postToObject( [res,self]()
-        {
-            if(!res)
-                QMessageBox::information(nullptr,tr("Error while creating post"),tr("An error occurred while creating the post."));
-
-            if(self)
+        RsQThreadUtils::postToObject([self, res, error_message]() {
+            if(!res) {
+                // >>> MODIFIED: Show the specific error_message from the backend instead of a generic one
+                QString errorMsg = QString::fromStdString(error_message);
+                if(errorMsg.isEmpty()) {
+                    errorMsg = tr("An error occurred while processing the post.");
+                }
+                QMessageBox::critical(nullptr, tr("Error"), errorMsg);
+                // <<< END MODIFIED
+                return;
+            }
+            if(self) {
                 self->accept();
-        }, qApp );
+            }
+        }, qApp);
     });
 }
 
