@@ -18,13 +18,98 @@
  *                                                                             *
  *******************************************************************************/
 
+#include <QApplication>
+#include <QIconEngine>
 #include <QMenu>
+#include <QPainter>
 #include <QToolBar>
 #include <QToolButton>
 
 #include "UserNotify.h"
 #include "rshare.h"
+#include "gui/RsGUIEventManager.h"
 #include "gui/settings/rsharesettings.h"
+
+namespace
+{
+
+/* Icon with the number of new items in a badge at the bottom right corner.
+ * The badge is painted at the requested size, so it stays sharp when the icon size or the DPI changes. */
+class BadgeIconEngine : public QIconEngine
+{
+public:
+	BadgeIconEngine(const QIcon &icon, unsigned int count)
+	    : mIcon(icon), mText(count > 99 ? QString("99+") : QString::number(count)) {}
+
+	QIconEngine *clone() const override { return new BadgeIconEngine(*this); }
+
+	// Report the size of the plain icon, so that items don't change their size when the badge appears.
+	QSize actualSize(const QSize &size, QIcon::Mode mode, QIcon::State state) override
+	{
+		return mIcon.actualSize(size, mode, state);
+	}
+
+	QPixmap pixmap(const QSize &size, QIcon::Mode mode, QIcon::State state) override
+	{
+		QPixmap result(size);
+		result.fill(Qt::transparent);
+		QPainter painter(&result);
+		paint(&painter, QRect(QPoint(0, 0), size), mode, state);
+		return result;
+	}
+
+	void paint(QPainter *painter, const QRect &rect, QIcon::Mode mode, QIcon::State state) override
+	{
+		mIcon.paint(painter, rect, Qt::AlignCenter, mode, state);
+
+		// The icon can be smaller than the requested size, keep the badge attached to it.
+		QRectF iconRect(QPointF(0, 0), mIcon.actualSize(rect.size(), mode, state));
+		iconRect.moveCenter(QRectF(rect).center());
+		const qreal size = qMin(iconRect.width(), iconRect.height());
+		if (size <= 0)
+			return;
+
+		const bool showText = size >= 16; // smaller icons only get a dot
+		const qreal border = qMax(1.0, size / 32);
+		const qreal height = qMax(size * 0.5, qMin(size * 0.65, 12.0));
+		qreal width = height;
+
+		QFont font = QApplication::font();
+		font.setBold(true);
+		font.setPixelSize(qMax(1, qRound(height * 0.7)));
+
+		if (showText) {
+			const qreal maxTextWidth = iconRect.width() - 2 * border;
+			while (font.pixelSize() > 6 && QFontMetricsF(font).boundingRect(mText).width() > maxTextWidth)
+				font.setPixelSize(font.pixelSize() - 1);
+
+			width = qBound(height, QFontMetricsF(font).boundingRect(mText).width() + height * 0.45, iconRect.width());
+		}
+
+		// The border is painted half outside of the rect.
+		const QRectF badge(iconRect.right() - width + border / 2, iconRect.bottom() - height + border / 2, width - border, height - border);
+
+		painter->save();
+		painter->setRenderHint(QPainter::Antialiasing);
+		painter->setPen(QPen(Qt::white, border));
+		painter->setBrush(QColor(0xE2, 0x1D, 0x3A)); // same red as the text counter
+		painter->drawRoundedRect(badge, badge.height() / 2, badge.height() / 2);
+
+		if (showText) {
+			// Center the visible digits, Qt::AlignCenter would include the unused descent.
+			const QRectF textRect = QFontMetricsF(font).tightBoundingRect(mText);
+			painter->setFont(font);
+			painter->drawText(badge.center() - textRect.center(), mText);
+		}
+		painter->restore();
+	}
+
+private:
+	QIcon mIcon;
+	QString mText;
+};
+
+} // namespace
 
 UserNotify::UserNotify(QObject *parent)
     : QObject(parent)
@@ -34,6 +119,9 @@ UserNotify::UserNotify(QObject *parent)
     , mLastBlinking(false)
 {
 	connect(rApp, SIGNAL(blink(bool)), this, SLOT(blink(bool)));
+
+	/* The counter style or the tool button style may have changed */
+	connect(RsGUIEventManager::getInstance(), &RsGUIEventManager::settingsChanged, this, &UserNotify::update);
 }
 
 UserNotify::~UserNotify()
@@ -159,19 +247,25 @@ void UserNotify::update()
 {
 	unsigned int count = getNewCount();
 
-	if (mMainAction) {
-		mMainAction->setIcon(getMainIcon(count > 0));
+	const QIcon icon = getMainIcon(count > 0);
 
-		if(count > 0)
-		{
-			mMainAction->setText(QString("%1 (%2)").arg(mButtonText).arg(count));
-			mMainAction->setToolTip(QString("%1 (%2)").arg(mButtonText, getNotifyMessage(count > 1).arg(count) ));
-		}
-		else
-		{
-			mMainAction->setText(mButtonText);
-			mMainAction->setToolTip(mButtonText);
-		}
+	/* The number is either shown in a badge on the icon or in the text.
+	 * Without a visible icon there is no place for a badge, so the text is used. */
+	const bool useBadge = Settings->getNotifyCounterStyle() == RshareSettings::NotifyCounter_Badge && !icon.isNull();
+	const bool buttonHasIcon = Settings->getToolButtonStyle() != Qt::ToolButtonTextOnly;
+	const bool buttonBadge = count > 0 && useBadge && buttonHasIcon;
+	const bool buttonText = count > 0 && !buttonBadge;
+	const bool listBadge = count > 0 && useBadge;
+	const bool listText = count > 0 && !listBadge;
+
+	const QIcon badgeIcon = listBadge ? QIcon(new BadgeIconEngine(icon, count)) : icon;
+	const QString counterText = QString("%1 (%2)").arg(mButtonText).arg(count);
+	const QString counterToolTip = (count > 0) ? QString("%1 (%2)").arg(mButtonText, getNotifyMessage(count > 1).arg(count)) : mButtonText;
+
+	if (mMainAction) {
+		mMainAction->setIcon(buttonBadge ? badgeIcon : icon);
+		mMainAction->setText(buttonText ? counterText : mButtonText);
+		mMainAction->setToolTip(counterToolTip);
 
 		QFont font = mMainAction->font();
 		font.setBold(count > 0);
@@ -179,15 +273,17 @@ void UserNotify::update()
 	}
 
 	if (mListItem) {
-		mListItem->setIcon(getMainIcon(count > 0));
-		mListItem->setText((count > 0) ? QString("%1 (%2)").arg(mButtonText).arg(count) : mButtonText);
+		mListItem->setIcon(badgeIcon);
+		mListItem->setText(listText ? counterText : mButtonText);
+		// The badge is limited to 99+, show the exact number in the tooltip.
+		mListItem->setToolTip(listBadge ? counterToolTip : QString());
 
 		QFont font = mListItem->font();
 		font.setBold(count > 0);
 		mListItem->setFont(font);
 	}
 	if (mMainToolButton) {
-		mMainToolButton->setStyleSheet((count > 0) ? "QToolButton { color: #E21D3A; }" : "");
+		mMainToolButton->setStyleSheet(buttonText ? "QToolButton { color: #E21D3A; }" : "");
 
 		QFont font = mMainToolButton->font();
 		font.setBold(count > 0);
