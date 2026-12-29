@@ -1,66 +1,8 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="80" height="80" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <defs/>
+    <path fill="#d66060" stroke="none" d="M 24 12 C 24 18.627417 18.627417 24 12 24 C 5.372583 24 0 18.627417 0 12 C -0 5.372583 5.372583 0 12 0 C 18.627417 0 24 5.372583 24 12 Z"/>
+    <g>
+        <path fill="#ffffff" stroke="none" d="M 10.5 16.938671 L 10.5 18.25703 L 9.228516 18.25703 Q 7.951172 18.25703 7.3652344 17.741405 Q 6.779297 17.22578 6.779297 16.094921 L 6.779297 14.969921 Q 6.779297 14.091015 6.462891 13.748242 Q 6.1464844 13.405468 5.314453 13.405468 L 4.9570313 13.405468 L 4.9570313 12.098827 L 5.314453 12.098827 Q 6.1464844 12.098827 6.462891 11.758984 Q 6.779297 11.41914 6.779297 10.540234 L 6.779297 9.339062 Q 6.779297 8.208202 7.3652344 7.695507 Q 7.951172 7.1828117 9.228516 7.1828117 L 10.5 7.1828117 L 10.5 8.501171 L 10.095703 8.501171 Q 9.269531 8.501171 9.020508 8.756054 Q 8.771484 9.010937 8.771484 9.842968 L 8.771484 10.815623 Q 8.771484 11.735545 8.5078125 12.151563 Q 8.244141 12.567577 7.5996094 12.714062 Q 8.25 12.872265 8.510742 13.2882805 Q 8.771484 13.704296 8.771484 14.618359 L 8.771484 15.591015 Q 8.771484 16.428905 9.020508 16.683788 Q 9.269531 16.938671 10.095703 16.938671 L 10.5 16.938671 Z M 13.5 16.938671 L 13.910157 16.938671 Q 14.730469 16.938671 14.979492 16.683788 Q 15.228516 16.428905 15.228516 15.591015 L 15.228516 14.618359 Q 15.228516 13.704296 15.492187 13.2882805 Q 15.755859 12.872265 16.40625 12.714062 Q 15.755859 12.567577 15.492187 12.151563 Q 15.228516 11.735545 15.228516 10.815623 L 15.228516 9.842968 Q 15.228516 9.010937 14.979492 8.756054 Q 14.730469 8.501171 13.910157 8.501171 L 13.5 8.501171 L 13.5 7.1828117 L 14.771484 7.1828117 Q 16.048828 7.1828117 16.634766 7.695507 Q 17.220703 8.208202 17.220703 9.339062 L 17.220703 10.540234 Q 17.220703 11.41914 17.53711 11.758984 Q 17.853516 12.098827 18.685547 12.098827 L 19.042969 12.098827 L 19.042969 13.405468 L 18.685547 13.405468 Q 17.853516 13.405468 17.53711 13.748242 Q 17.220703 14.091015 17.220703 14.969921 L 17.220703 16.094921 Q 17.220703 17.22578 16.634766 17.741405 Q 16.048828 18.25703 14.771484 18.25703 L 13.5 18.25703 L 13.5 16.938671 Z"/>
+    </g>
+</svg>
 
-<svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   id="svg4155"
-   version="1.1"
-   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
-   xml:space="preserve"
-   width="80"
-   height="80"
-   viewBox="0 0 80 80"
-   sodipodi:docname="jasonapi.svg"
-   inkscape:export-filename="C:\Users\ProBook\Documents\GitHub\RetroShare\retroshare-gui\src\gui\icons\png\Jasonapi.png"
-   inkscape:export-xdpi="153"
-   inkscape:export-ydpi="153"><metadata
-     id="metadata4161"><rdf:RDF><cc:Work
-         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title /></cc:Work></rdf:RDF></metadata><defs
-     id="defs4159" /><sodipodi:namedview
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1"
-     objecttolerance="10"
-     gridtolerance="10"
-     guidetolerance="10"
-     inkscape:pageopacity="0"
-     inkscape:pageshadow="2"
-     inkscape:window-width="1366"
-     inkscape:window-height="705"
-     id="namedview4157"
-     showgrid="false"
-     inkscape:zoom="5.11875"
-     inkscape:cx="9.5726496"
-     inkscape:cy="37.585459"
-     inkscape:window-x="-8"
-     inkscape:window-y="-8"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="g4163" /><g
-     id="g4163"
-     inkscape:groupmode="layer"
-     inkscape:label="ink_ext_XXXXXX"
-     transform="matrix(1.25,0,0,-1.25,0,80)"><path
-   inkscape:connector-curvature="0"
-   id="path4167"
-   style="fill:#d35f5f;fill-opacity:1;fill-rule:nonzero;stroke:none"
-   d="M 64,32 C 64,14.327 49.673,0 32,0 14.327,0 0,14.327 0,32 0,49.673 14.327,64 32,64 49.673,64 64,49.673 64,32" /><text
-   xml:space="preserve"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:40.35216522px;line-height:1.25;font-family:'Book Antiqua';-inkscape-font-specification:'Book Antiqua';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.0088042"
-   x="12.92034"
-   y="-20.568951"
-   id="text818"
-   transform="scale(0.98956621,-1.0105438)"><tspan
-     sodipodi:role="line"
-     id="tspan816"
-     x="12.92034"
-     y="-20.568951"
-     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Book Antiqua';-inkscape-font-specification:'Book Antiqua';fill:#ffffff;stroke-width:1.0088042">JA</tspan></text>
-
-</g></svg>
