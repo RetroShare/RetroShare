@@ -693,13 +693,10 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        plugins/FeedReader/gui/images/FeedMsgUnread.png
        plugins/FeedReader/gui/images/FeedNewOverlay.png
        plugins/FeedReader/gui/images/FeedProcessOverlay.png
-       plugins/FeedReader/gui/images/Folder.png
-       plugins/FeedReader/gui/images/FolderAdd.png
        plugins/FeedReader/gui/images/Link.png
        plugins/FeedReader/gui/images/Root.png
        retroshare-gui/src/gui/PhotoShare/images/album_create_64.png
        retroshare-gui/src/gui/PhotoShare/images/album_default_128.png
-       retroshare-gui/src/gui/PhotoShare/images/album_subscribe.png
        retroshare-gui/src/gui/PhotoShare/images/album_unsubscribe.png
        retroshare-gui/src/gui/PhotoShare/images/friends_album_48.png
        retroshare-gui/src/gui/PhotoShare/images/kview_24.png
@@ -719,45 +716,27 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        retroshare-gui/src/gui/images/avatar_refused.png
        retroshare-gui/src/gui/images/avatar_request.png
        retroshare-gui/src/gui/images/avatar_request_unknown.png
-       retroshare-gui/src/gui/images/blue_lock.png
-       retroshare-gui/src/gui/images/blue_lock_open.png
        retroshare-gui/src/gui/images/closehover.png
        retroshare-gui/src/gui/images/closenormal.png
        retroshare-gui/src/gui/images/closepressed.png
        retroshare-gui/src/gui/images/connect_creating.png
-       retroshare-gui/src/gui/images/copy.png
-       retroshare-gui/src/gui/images/copyrslink.png
-       retroshare-gui/src/gui/images/decrypt-mail.png
-       retroshare-gui/src/gui/images/deleteall.png
        retroshare-gui/src/gui/images/denied16.png
        retroshare-gui/src/gui/images/dht32.png
-       retroshare-gui/src/gui/images/directoryadd_24x24_shadow.png
-       retroshare-gui/src/gui/images/directoryselect_24x24_shadow.png
-       retroshare-gui/src/gui/images/download.png
        retroshare-gui/src/gui/images/edit_add24.png
        retroshare-gui/src/gui/images/edit_remove24.png
-       retroshare-gui/src/gui/images/filecomments.png
-       retroshare-gui/src/gui/images/fileinfo.png
-       retroshare-gui/src/gui/images/fileopen.png
-       retroshare-gui/src/gui/images/filepriority.png
        retroshare-gui/src/gui/images/fileshare64.png
-       retroshare-gui/src/gui/images/find-16.png
-       retroshare-gui/src/gui/images/find.png
        retroshare-gui/src/gui/images/firewall_24.png
        retroshare-gui/src/gui/images/folder-draft.png
        retroshare-gui/src/gui/images/folder-draft24-pressed.png
        retroshare-gui/src/gui/images/folder-inbox-new.png
        retroshare-gui/src/gui/images/folder-inbox.png
        retroshare-gui/src/gui/images/folder-outbox.png
-       retroshare-gui/src/gui/images/folder-trash.png
        retroshare-gui/src/gui/images/folder16.png
        retroshare-gui/src/gui/images/folder_green.png
        retroshare-gui/src/gui/images/folder_grey.png
        retroshare-gui/src/gui/images/folder_inbox64.png
        retroshare-gui/src/gui/images/folder_red.png
        retroshare-gui/src/gui/images/folder_yellow.png
-       retroshare-gui/src/gui/images/foldermail.png
-       retroshare-gui/src/gui/images/folderopen.png
        retroshare-gui/src/gui/images/global_switch_off.png
        retroshare-gui/src/gui/images/global_switch_on.png
        retroshare-gui/src/gui/images/highlight.png
@@ -765,34 +744,22 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        retroshare-gui/src/gui/images/info16.png
        retroshare-gui/src/gui/images/informations_24x24.png
        retroshare-gui/src/gui/images/kalarm.png
-       retroshare-gui/src/gui/images/message-news.png
        retroshare-gui/src/gui/images/message-state-new.png
        retroshare-gui/src/gui/images/mute-off-16.png
        retroshare-gui/src/gui/images/mute-on-16.png
        retroshare-gui/src/gui/images/no_avatar_70.png
        retroshare-gui/src/gui/images/no_avatar_background.png
-       retroshare-gui/src/gui/images/pasterslink.png
-       retroshare-gui/src/gui/images/priorityauto.png
        retroshare-gui/src/gui/images/priorityhigh.png
        retroshare-gui/src/gui/images/prioritylow.png
        retroshare-gui/src/gui/images/prioritynormal.png
-       retroshare-gui/src/gui/images/priorityquestion.png
        retroshare-gui/src/gui/images/redled.png
-       retroshare-gui/src/gui/images/save24.png
        retroshare-gui/src/gui/images/star-off-16.png
        retroshare-gui/src/gui/images/status_unknown.png
        retroshare-gui/src/gui/images/streaming.png
        retroshare-gui/src/gui/images/switch11.png
        retroshare-gui/src/gui/images/tags/dev-patcher.png
-       retroshare-gui/src/gui/images/tags/pgp-unknown.png
        retroshare-gui/src/gui/images/toasterDisable.png
        retroshare-gui/src/gui/images/toasterEnable.png
-       retroshare-gui/src/gui/images/up.png
-       retroshare-gui/src/gui/images/up0down0.png
-       retroshare-gui/src/gui/images/up0down1.png
-       retroshare-gui/src/gui/images/up1down0.png
-       retroshare-gui/src/gui/images/up1down1.png
-       retroshare-gui/src/gui/images/uploads.png
        retroshare-gui/src/gui/images/user/add_group22.png
        retroshare-gui/src/gui/images/user/add_user16.png
        retroshare-gui/src/gui/images/user/add_user24.png
@@ -867,11 +834,9 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/icons/bandwidth128.png
        retroshare-gui/src/gui/icons/board.png
        retroshare-gui/src/gui/icons/cancel.svg
-       retroshare-gui/src/gui/icons/channel.png
        retroshare-gui/src/gui/icons/collections.png
        retroshare-gui/src/gui/icons/connection.svg
        retroshare-gui/src/gui/icons/feeds_board.png
-       retroshare-gui/src/gui/icons/feeds_channel.png
        retroshare-gui/src/gui/icons/feeds_forum.png
        retroshare-gui/src/gui/icons/feeds_forum_default.png
        retroshare-gui/src/gui/icons/filetype/any.svg
@@ -887,7 +852,6 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/icons/filetype/patch.svg
        retroshare-gui/src/gui/icons/filetype/pdf.svg
        retroshare-gui/src/gui/icons/filetype/program.svg
-       retroshare-gui/src/gui/icons/filetype/video.svg
        retroshare-gui/src/gui/icons/folder-account.svg
        retroshare-gui/src/gui/icons/folder.png
        retroshare-gui/src/gui/icons/folderopen.png
@@ -932,11 +896,8 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/icons/png/attachements.png
        retroshare-gui/src/gui/icons/png/bandwidth.png
        retroshare-gui/src/gui/icons/png/cancel.png
-       retroshare-gui/src/gui/icons/png/channel.png
        retroshare-gui/src/gui/icons/png/chat-bubble-notify.png
        retroshare-gui/src/gui/icons/png/chat-bubble.png
-       retroshare-gui/src/gui/icons/png/circles-green.png
-       retroshare-gui/src/gui/icons/png/circles-notify.png
        retroshare-gui/src/gui/icons/png/comment.png
        retroshare-gui/src/gui/icons/png/copy.png
        retroshare-gui/src/gui/icons/png/correct.png
@@ -966,7 +927,6 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/icons/png/network-puplic.png
        retroshare-gui/src/gui/icons/png/new.png
        retroshare-gui/src/gui/icons/png/newsfeed2.png
-       retroshare-gui/src/gui/icons/png/next-unread.png
        retroshare-gui/src/gui/icons/png/options2.png
        retroshare-gui/src/gui/icons/png/pencil-edit-button.png
        retroshare-gui/src/gui/icons/png/person.png
@@ -993,7 +953,6 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/icons/png/wire-notify.png
        retroshare-gui/src/gui/icons/search_red_128.png
        retroshare-gui/src/gui/icons/settings/appearance.svg
-       retroshare-gui/src/gui/icons/settings/channels.svg
        retroshare-gui/src/gui/icons/settings/chat.svg
        retroshare-gui/src/gui/icons/settings/filesharing.svg
        retroshare-gui/src/gui/icons/settings/forums.svg
@@ -1052,20 +1011,15 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/images/admin-16.png
        retroshare-gui/src/gui/images/admin-24.png
        retroshare-gui/src/gui/images/anonymous_128_blue.png
-       retroshare-gui/src/gui/images/chat.png
        retroshare-gui/src/gui/images/extension_32.png
        retroshare-gui/src/gui/images/extension_48.png
-       retroshare-gui/src/gui/images/feedback_arrow.png
-       retroshare-gui/src/gui/images/hide_toolbox_frame.png
        retroshare-gui/src/gui/images/junk.png
        retroshare-gui/src/gui/images/junk_off.png
        retroshare-gui/src/gui/images/junk_on.png
-       retroshare-gui/src/gui/images/list_bullet_arrow.png
        retroshare-gui/src/gui/images/message-state-header.png
        retroshare-gui/src/gui/images/pause.png
        retroshare-gui/src/gui/images/pin32.png
        retroshare-gui/src/gui/images/resume.png
-       retroshare-gui/src/gui/images/show_toolbox_frame.png
        retroshare-gui/src/gui/images/start.png
        retroshare-gui/src/gui/images/startall.png
        retroshare-gui/src/gui/images/thumb-default-video.png
@@ -1076,7 +1030,6 @@ Comment: Material Design Icons (pictogrammers.com/library/mdi), recoloured, some
 
 Files: plugins/FeedReader/gui/images/FeedAdd.png
        retroshare-gui/src/gui/images/disabled_plugin_48.png
-       retroshare-gui/src/gui/images/preview.png
 Copyright: Pictogrammers and contributors, Google LLC
            Everaldo Coelho and the Crystal Project team
 License: Apache-2.0 AND LGPL-2.0-or-later
@@ -1113,7 +1066,10 @@ Copyright: 2013, Panayiotis Lipiridis
 License: MIT
 Comment: flag-icons (github.com/lipis/flag-icons).
 
-Files: plugins/VOIP/gui/images/video-icon-big.png
+Files: plugins/FeedReader/gui/images/Folder.png
+       plugins/FeedReader/gui/images/FolderAdd.png
+       plugins/VOIP/gui/images/video-icon-big.png
+       retroshare-gui/src/gui/PhotoShare/images/album_subscribe.png
        retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/Posted/images/photo.png
        retroshare-gui/src/gui/icons/GRouter128.png
@@ -1127,18 +1083,25 @@ Files: plugins/VOIP/gui/images/video-icon-big.png
        retroshare-gui/src/gui/icons/bullet_grey_128.png
        retroshare-gui/src/gui/icons/bullet_red_128.png
        retroshare-gui/src/gui/icons/bullet_yellow_128.png
+       retroshare-gui/src/gui/icons/channel.png
+       retroshare-gui/src/gui/icons/feeds_channel.png
        retroshare-gui/src/gui/icons/filetype/collection.svg
        retroshare-gui/src/gui/icons/filetype/picture.svg
        retroshare-gui/src/gui/icons/global_switch_off_128.png
        retroshare-gui/src/gui/icons/global_switch_on_128.png
        retroshare-gui/src/gui/icons/i2p-128.png
        retroshare-gui/src/gui/icons/no-tor.png
+       retroshare-gui/src/gui/icons/png/channel.png
        retroshare-gui/src/gui/icons/png/chats-private.png
        retroshare-gui/src/gui/icons/png/chats-signed.png
        retroshare-gui/src/gui/icons/png/chats.png
+       retroshare-gui/src/gui/icons/png/circles-green.png
+       retroshare-gui/src/gui/icons/png/circles-notify.png
        retroshare-gui/src/gui/icons/png/menu.png
        retroshare-gui/src/gui/icons/png/network2.png
+       retroshare-gui/src/gui/icons/png/next-unread.png
        retroshare-gui/src/gui/icons/png/photo.png
+       retroshare-gui/src/gui/icons/settings/channels.svg
        retroshare-gui/src/gui/icons/settings/jasonapi.svg
        retroshare-gui/src/gui/icons/svg/listlayout.svg
        retroshare-gui/src/gui/icons/svg/picture.svg
@@ -1164,11 +1127,31 @@ Files: plugins/VOIP/gui/images/video-icon-big.png
        retroshare-gui/src/gui/images/avatarstatus-bg-online-116.png
        retroshare-gui/src/gui/images/blank_128_blue.png
        retroshare-gui/src/gui/images/blank_128_green.png
+       retroshare-gui/src/gui/images/blue_lock.png
+       retroshare-gui/src/gui/images/blue_lock_open.png
        retroshare-gui/src/gui/images/browsable_128_blue.png
        retroshare-gui/src/gui/images/browsable_128_green.png
        retroshare-gui/src/gui/images/btn_blue.png
        retroshare-gui/src/gui/images/btn_blue_hover.png
+       retroshare-gui/src/gui/images/chat.png
+       retroshare-gui/src/gui/images/copy.png
+       retroshare-gui/src/gui/images/copyrslink.png
+       retroshare-gui/src/gui/images/decrypt-mail.png
+       retroshare-gui/src/gui/images/deleteall.png
+       retroshare-gui/src/gui/images/directoryadd_24x24_shadow.png
+       retroshare-gui/src/gui/images/directoryselect_24x24_shadow.png
+       retroshare-gui/src/gui/images/download.png
+       retroshare-gui/src/gui/images/feedback_arrow.png
+       retroshare-gui/src/gui/images/filecomments.png
+       retroshare-gui/src/gui/images/fileinfo.png
+       retroshare-gui/src/gui/images/fileopen.png
+       retroshare-gui/src/gui/images/filepriority.png
+       retroshare-gui/src/gui/images/find-16.png
+       retroshare-gui/src/gui/images/find.png
        retroshare-gui/src/gui/images/folder-sent.png
+       retroshare-gui/src/gui/images/folder-trash.png
+       retroshare-gui/src/gui/images/foldermail.png
+       retroshare-gui/src/gui/images/folderopen.png
        retroshare-gui/src/gui/images/graph-checking.png
        retroshare-gui/src/gui/images/graph-downloaded.png
        retroshare-gui/src/gui/images/graph-downloading.png
@@ -1176,6 +1159,7 @@ Files: plugins/VOIP/gui/images/video-icon-big.png
        retroshare-gui/src/gui/images/graph-line.png
        retroshare-gui/src/gui/images/graph-notdownload.png
        retroshare-gui/src/gui/images/grayled.png
+       retroshare-gui/src/gui/images/hide_toolbox_frame.png
        retroshare-gui/src/gui/images/hot_0.png
        retroshare-gui/src/gui/images/hot_1.png
        retroshare-gui/src/gui/images/hot_2.png
@@ -1184,16 +1168,31 @@ Files: plugins/VOIP/gui/images/video-icon-big.png
        retroshare-gui/src/gui/images/hot_5.png
        retroshare-gui/src/gui/images/ledoff1.png
        retroshare-gui/src/gui/images/ledon1.png
+       retroshare-gui/src/gui/images/list_bullet_arrow.png
        retroshare-gui/src/gui/images/loader/circleball-16.gif
        retroshare-gui/src/gui/images/loader/indicator-16.gif
        retroshare-gui/src/gui/images/logo/background.png
        retroshare-gui/src/gui/images/logo/background_lessblue.png
        retroshare-gui/src/gui/images/message-mail-read.png
        retroshare-gui/src/gui/images/message-mail.png
+       retroshare-gui/src/gui/images/message-news.png
        retroshare-gui/src/gui/images/message-state-read.png
        retroshare-gui/src/gui/images/message-state-unread.png
        retroshare-gui/src/gui/images/orange-bubble-64.png
+       retroshare-gui/src/gui/images/pasterslink.png
+       retroshare-gui/src/gui/images/preview.png
+       retroshare-gui/src/gui/images/priorityauto.png
+       retroshare-gui/src/gui/images/priorityquestion.png
+       retroshare-gui/src/gui/images/save24.png
+       retroshare-gui/src/gui/images/show_toolbox_frame.png
        retroshare-gui/src/gui/images/stop.png
+       retroshare-gui/src/gui/images/tags/pgp-unknown.png
+       retroshare-gui/src/gui/images/up.png
+       retroshare-gui/src/gui/images/up0down0.png
+       retroshare-gui/src/gui/images/up0down1.png
+       retroshare-gui/src/gui/images/up1down0.png
+       retroshare-gui/src/gui/images/up1down1.png
+       retroshare-gui/src/gui/images/uploads.png
        retroshare-gui/src/gui/images/white-bubble-64.png
        retroshare-gui/src/gui/images/yellowled.png
 Copyright: 2026, Retroshare Team <contact@retroshare.cc>
@@ -1203,6 +1202,7 @@ Comment: drawn for RetroShare.
 Files: retroshare-gui/src/gui/icons/biohazard_red.png
        retroshare-gui/src/gui/icons/biohazard_yellow.png
        retroshare-gui/src/gui/icons/bullet_green_yellow_star_128.png
+       retroshare-gui/src/gui/icons/filetype/video.svg
        retroshare-gui/src/gui/icons/groups/blue.svg
        retroshare-gui/src/gui/icons/groups/colored.svg
        retroshare-gui/src/gui/icons/groups/green.svg
