@@ -506,6 +506,10 @@ Files: retroshare-gui/src/gui/icons/png/channels.png
        retroshare-gui/src/gui/icons/svg/posted.svg
        retroshare-gui/src/gui/icons/svg/posted-notify.svg
        retroshare-gui/src/gui/icons/svg/upload.svg
+       retroshare-gui/src/gui/icons/feeds_channel.png
+       retroshare-gui/src/gui/icons/png/channel.png
+       retroshare-gui/src/gui/icons/settings/channels.svg
+       retroshare-gui/src/gui/icons/channel.png
 Copyright: Freepik (www.flaticon.com)
            Eleonor Wang (www.flaticon.com/authors/eleonor-wang)
            defnax
@@ -1083,15 +1087,12 @@ Files: plugins/FeedReader/gui/images/Folder.png
        retroshare-gui/src/gui/icons/bullet_grey_128.png
        retroshare-gui/src/gui/icons/bullet_red_128.png
        retroshare-gui/src/gui/icons/bullet_yellow_128.png
-       retroshare-gui/src/gui/icons/channel.png
-       retroshare-gui/src/gui/icons/feeds_channel.png
        retroshare-gui/src/gui/icons/filetype/collection.svg
        retroshare-gui/src/gui/icons/filetype/picture.svg
        retroshare-gui/src/gui/icons/global_switch_off_128.png
        retroshare-gui/src/gui/icons/global_switch_on_128.png
        retroshare-gui/src/gui/icons/i2p-128.png
        retroshare-gui/src/gui/icons/no-tor.png
-       retroshare-gui/src/gui/icons/png/channel.png
        retroshare-gui/src/gui/icons/png/chats-private.png
        retroshare-gui/src/gui/icons/png/chats-signed.png
        retroshare-gui/src/gui/icons/png/chats.png
@@ -1101,7 +1102,6 @@ Files: plugins/FeedReader/gui/images/Folder.png
        retroshare-gui/src/gui/icons/png/network2.png
        retroshare-gui/src/gui/icons/png/next-unread.png
        retroshare-gui/src/gui/icons/png/photo.png
-       retroshare-gui/src/gui/icons/settings/channels.svg
        retroshare-gui/src/gui/icons/settings/jasonapi.svg
        retroshare-gui/src/gui/icons/svg/listlayout.svg
        retroshare-gui/src/gui/icons/svg/picture.svg
