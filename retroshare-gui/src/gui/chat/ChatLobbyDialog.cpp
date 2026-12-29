@@ -24,6 +24,7 @@
 #include <QMessageBox>
 #include <QWidgetAction>
 #include <QActionGroup>
+#include <QEvent>
 
 #include "ChatLobbyDialog.h"
 
@@ -63,6 +64,32 @@
 const static uint32_t timeToInactivity = 60 * 10;   // in seconds
 const static uint32_t timeToInactivity2 = 60 * 5;   // in seconds
 
+namespace
+{
+class ParticipantToolbarAlignment : public QObject
+{
+public:
+	ParticipantToolbarAlignment(QWidget *chatToolbar, QWidget *participantToolbar)
+	    : QObject(participantToolbar), mParticipantToolbar(participantToolbar)
+	{
+		chatToolbar->installEventFilter(this);
+		mParticipantToolbar->setFixedHeight(chatToolbar->sizeHint().height());
+	}
+
+protected:
+	bool eventFilter(QObject *object, QEvent *event) override
+	{
+		if (event->type() == QEvent::Resize || event->type() == QEvent::Show)
+			mParticipantToolbar->setFixedHeight(
+			        static_cast<QWidget *>(object)->height());
+		return QObject::eventFilter(object, event);
+	}
+
+private:
+	QWidget *mParticipantToolbar;
+};
+}
+
 /** Default constructor */
 ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::WindowFlags flags)
         : ChatDialog(parent, flags), lobbyId(lid), mWindowedSetted(false), mPCWindow(nullptr),
@@ -82,10 +109,7 @@ ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::Wi
 	connect(ui.filterLineEdit, SIGNAL(textChanged(QString)), this, SLOT(filterChanged(QString)));
 
 		int S = QFontMetricsF(font()).height() ;
-    ui.participantsList->setIconSize(QSize(1.4*S,1.4*S));
-
     ui.participantsList->setColumnCount(COLUMN_COUNT);
-    ui.participantsList->setColumnWidth(COLUMN_ICON, 1.7*S);
     ui.participantsList->setColumnHidden(COLUMN_ACTIVITY,true);
     ui.participantsList->setColumnHidden(COLUMN_ID,true);
 
@@ -211,10 +235,47 @@ ChatLobbyDialog::ChatLobbyDialog(const ChatLobbyId& lid, QWidget *parent, Qt::Wi
 
 	getChatWidget()->addTitleBarWidget(unsubscribeButton) ;
 
-	mFontSizeHandler.registerFontSize(ui.participantsList);
+	// Both panels use the same spacing below their toolbars. Keep their
+	// toolbar heights equal so the participant list starts at the chat area.
+	ui.toolBarFrame_HL->setAlignment(Qt::AlignVCenter);
+	new ParticipantToolbarAlignment(getChatWidget()->getTitleBar(), ui.toolBarFrame);
+
+	// Status icons are smaller than the avatars. The avatars are drawn again at the new font size,
+	// at once when the room is shown, else when it is shown next.
+	mFontSizeHandler.registerFontSize(ui.participantsList, 1.0f,
+	        [this](QAbstractItemView *view, int) {
+		        ui.participantsList->setColumnWidth(
+		                COLUMN_ICON, qRound(QFontMetricsF(view->font()).height() * 1.3));
+		        if (isVisible())
+			        updateParticipantAvatars();
+		        else if (ui.participantsList->topLevelItemCount() > 0)
+			        mAvatarsToRedraw = true;
+	        });
     
     mEventHandlerId_identity = 0; // Initialize
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) { RsQThreadUtils::postToObject([=](){ handleIdentityEvent(event); }, this); }, mEventHandlerId_identity, RsEventType::GXS_IDENTITY );
+}
+
+void ChatLobbyDialog::showEvent(QShowEvent *event)
+{
+	ChatDialog::showEvent(event);
+
+	if (mAvatarsToRedraw)
+		updateParticipantAvatars();
+}
+
+void ChatLobbyDialog::updateParticipantAvatars()
+{
+	mAvatarsToRedraw = false;
+
+	// An update can change the name of a participant, hence the order of the list: take all of them first
+	QList<GxsIdRSTreeWidgetItem*> items;
+	for (int i = 0; i < ui.participantsList->topLevelItemCount(); ++i)
+		if (auto *item = dynamic_cast<GxsIdRSTreeWidgetItem*>(ui.participantsList->topLevelItem(i)))
+			items.push_back(item);
+
+	for (GxsIdRSTreeWidgetItem *item : items)
+		item->forceUpdate();
 }
 
 void ChatLobbyDialog::leaveLobby()
@@ -618,13 +679,14 @@ void ChatLobbyDialog::updateParticipantsList()
                 // TE: Add Wigdet to participantsList with Checkbox, to mute Participant
 
                 widgetitem = new GxsIdRSTreeWidgetItem(mParticipantCompareRole,GxsIdDetails::ICON_TYPE_AVATAR);
-                widgetitem->setId(it2->first,COLUMN_NAME, true) ;
                 //widgetitem->setText(COLUMN_NAME, participant);
                 // set activity time to the oast so that the peer is marked as inactive
                 widgetitem->setText(COLUMN_ACTIVITY,QString::number(time(NULL) - timeToInactivity));
                 widgetitem->setText(COLUMN_ID,QString::fromStdString(it2->first.toStdString()));
 
                 ui.participantsList->addTopLevelItem(widgetitem);
+                // Once in the list, so that the avatar gets the size of the list font
+                widgetitem->setId(it2->first,COLUMN_NAME, true) ;
             }
             else
                 widgetitem = dynamic_cast<GxsIdRSTreeWidgetItem*>(qlFoundParticipants.at(0));

@@ -1400,7 +1400,10 @@ void GxsIdDetails::GenerateCombinedPixmap(QPixmap &pixmap, const QList<QIcon> &i
 		return;
 	}
 
-	pixmap = QPixmap(iconSize * count, iconSize);
+	// Draw at the resolution of the screen, so that the icons stay sharp on HiDPI screens
+	const qreal dpr = qApp->devicePixelRatio();
+	pixmap = QPixmap(qRound(iconSize * count * dpr), qRound(iconSize * dpr));
+	pixmap.setDevicePixelRatio(dpr);
 	pixmap.fill(Qt::transparent);
 	QPainter painter(&pixmap);
 
