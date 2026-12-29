@@ -7,13 +7,11 @@
     <file>images/filmcam.png</file>
     <file>images/fullscreen.png</file>
     <file>images/fullscreen_arrows.png</file>
-    <file>images/microphone.png</file>
     <file>images/microphone_mute.png</file>
     <file>images/phone.png</file>
     <file>images/phone_hangup.png</file>
     <file>images/speaker.png</file>
     <file>images/speaker_mute.png</file>
-    <file>images/webcam.png</file>
     <file>images/video-icon-big.png</file>
   </qresource>
 </RCC>

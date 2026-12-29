@@ -32,6 +32,8 @@
 #include "gui/common/GroupDefs.h"
 #include "rshare.h"
 
+#include <QPointer>
+
 #include <retroshare/rspeers.h>
 #include <retroshare/rsstatus.h>
 
@@ -127,10 +129,10 @@ FriendSelectionWidget::FriendSelectionWidget(QWidget *parent)
 
     mEventHandlerId_identities = 0;
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) {
-        RsQThreadUtils::postToObject( [this,event]() { handleEvent_main_thread(event); }) ;}, mEventHandlerId_identities, RsEventType::GXS_IDENTITY );
+        RsQThreadUtils::postToObject( [this,event]() { handleEvent_main_thread(event); }, this) ;}, mEventHandlerId_identities, RsEventType::GXS_IDENTITY );
     mEventHandlerId_peers = 0;
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) {
-        RsQThreadUtils::postToObject( [this,event]() { handleEvent_main_thread(event); }) ;}, mEventHandlerId_peers, RsEventType::FRIEND_LIST );
+        RsQThreadUtils::postToObject( [this,event]() { handleEvent_main_thread(event); }, this) ;}, mEventHandlerId_peers, RsEventType::FRIEND_LIST );
 
     mFontSizeHandler.registerFontSize(ui->friendList);
 }
@@ -292,7 +294,11 @@ void FriendSelectionWidget::loadIdentities()
 {
 	// store all IDs locally, and call fillList() ;
 
-	RsThread::async([this]()
+	// The widget can be closed, and deleted, while the identities load: the result goes back through qApp
+	// and is dropped when the widget is gone.
+	QPointer<FriendSelectionWidget> self(this);
+
+	RsThread::async([self]()
 	{
         std::list<RsGroupMetaData> ids_meta;
 
@@ -307,16 +313,19 @@ void FriendSelectionWidget::loadIdentities()
         for(auto& meta: ids_meta)
             ids->push_back(meta.mGroupId);
 
-        RsQThreadUtils::postToObject( [ids, this]()
+        RsQThreadUtils::postToObject( [ids, self]()
 		{
 			// We do that is the GUI thread. Dont try it on another thread!
-			gxsIds = *ids;
-			/* TODO: To furter optimize away a copy gxsIds could be a unique_ptr
-			 * too */
-			fillList();
+			if(self)
+			{
+				self->gxsIds = *ids;
+				/* TODO: To furter optimize away a copy gxsIds could be a unique_ptr
+				 * too */
+				self->fillList();
+			}
 
             delete ids;
-		}, this );
+		} );
 	});
 }
 

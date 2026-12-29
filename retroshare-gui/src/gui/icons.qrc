@@ -1,6 +1,5 @@
 <RCC>
     <qresource prefix="/">
-        <file>icons/onion.png</file>
         <file>icons/svg/threaded-view.svg</file>
         <file>icons/svg/flat-view.svg</file>
         <file>icons/svg/lastpost-view.svg</file>
@@ -12,20 +11,10 @@
         <file>icons/svg/ratio-16-9.svg</file>
         <file>icons/svg/randomness.svg</file>
         <file>icons/svg/password.svg</file>
-        <file>icons/svg/display_options.svg</file>
         <file>icons/svg/listlayout.svg</file>
         <file>icons/svg/gridlayout.svg</file>
         <file>icons/svg/people2.svg</file>
-        <file>icons/stars/star0.png</file>
-        <file>icons/stars/star1.png</file>
-        <file>icons/stars/star2.png</file>
-        <file>icons/stars/star3.png</file>
-        <file>icons/stars/star4.png</file>
-        <file>icons/stars/star5.png</file>
-        <file>icons/add_user_256.png</file>
         <file>icons/anonymous_blue_128.png</file>
-        <file>icons/anonymous_green_128.png</file>
-        <file>icons/aol.png</file>
         <file>icons/transport128.png</file>
         <file>icons/bandwidth128.png</file>
         <file>icons/RTT128.png</file>
@@ -53,12 +42,10 @@
         <file>icons/feeds_channel.png</file>
         <file>icons/feeds_forum.png</file>
         <file>icons/feeds_forum_default.png</file>
-        <file>icons/friends_128.png</file>
         <file>icons/folder.png</file>
         <file>icons/folderopen.png</file>
         <file>icons/global_switch_off_128.png</file>
         <file>icons/global_switch_on_128.png</file>
-        <file>icons/gmail.png</file>
         <file>icons/help_128.png</file>
         <file>icons/help_64.png</file>
         <file>icons/identities.png</file>
@@ -69,8 +56,6 @@
         <file>icons/logo_128.png</file>
         <file>icons/logo_1_connected_128.png</file>
         <file>icons/logo_2_connected_128.png</file>
-        <file>icons/outlook.png</file>
-        <file>icons/question.png</file>
         <file>icons/ssl.png</file>
         <file>icons/plugins_128.png</file>
         <file>icons/png/add.png</file>
@@ -78,8 +63,6 @@
         <file>icons/png/anonymous.png</file>
         <file>icons/png/attach-image.png</file>
         <file>icons/png/attach.png</file>
-        <file>icons/png/arrow.png</file>
-        <file>icons/png/cert.png</file>
         <file>icons/png/channels-notify.png</file>
         <file>icons/png/channels.png</file>
         <file>icons/png/chat-bubble-notify.png</file>
@@ -89,7 +72,6 @@
         <file>icons/png/circles.png</file>
         <file>icons/png/digital-key.png</file>
         <file>icons/png/dock.png</file>
-        <file>icons/png/empty-circle.png</file>
         <file>icons/png/enter.png</file>
         <file>icons/png/exit.png</file>
         <file>icons/png/feedreader-notify.png</file>
@@ -107,15 +89,12 @@
         <file>icons/png/home.png</file>
         <file>icons/png/info.png</file>
         <file>icons/png/invite.png</file>
-        <file>icons/png/keyring.png</file>
         <file>icons/png/leave.png</file>
         <file>icons/png/leave2.png</file>
         <file>icons/png/messages-notify.png</file>
         <file>icons/png/messages.png</file>
         <file>icons/png/menu.png</file>
         <file>icons/png/microphone_mute.png</file>
-        <file>icons/png/microphone.png</file>
-        <file>icons/png/netgraph.png</file>
         <file>icons/png/netgraph2.png</file>
         <file>icons/png/network-notify.png</file>
         <file>icons/png/network.png</file>
@@ -134,9 +113,7 @@
         <file>icons/png/posted.png</file>
         <file>icons/png/profile.png</file>
         <file>icons/png/search.png</file>
-        <file>icons/png/send-message-blocked.png</file>
         <file>icons/png/send-message.png</file>
-        <file>icons/png/settings.png</file>
         <file>icons/png/smiley.png</file>
         <file>icons/png/speaker_mute.png</file>
         <file>icons/png/speaker.png</file>
@@ -155,35 +132,26 @@
         <file>icons/settings/appearance.svg</file>
         <file>icons/settings/channels.svg</file>
         <file>icons/settings/chat.svg</file>
-        <file>icons/settings/directories.svg</file>
         <file>icons/settings/filesharing.svg</file>
         <file>icons/settings/forums.svg</file>
         <file>icons/settings/general.svg</file>
         <file>icons/settings/jasonapi.svg</file>
         <file>icons/settings/messages.svg</file>
-        <file>icons/settings/network.svg</file>
         <file>icons/settings/notify.svg</file>
         <file>icons/settings/people.svg</file>
         <file>icons/settings/permissions.svg</file>
         <file>icons/settings/plugins.svg</file>
         <file>icons/settings/posted.svg</file>
         <file>icons/settings/profile.svg</file>
-        <file>icons/settings/server.svg</file>
         <file>icons/settings/sound.svg</file>
         <file>icons/settings/webinterface.svg</file>
         <file>icons/star_overlay_128.png</file>
-        <file>icons/svg/add.svg</file>
-        <file>icons/svg/attach-image.svg</file>
-        <file>icons/svg/attach.svg</file>
         <file>icons/svg/channels-notify.svg</file>
         <file>icons/svg/channels.svg</file>
-        <file>icons/svg/chat-bubble-notify.svg</file>
-        <file>icons/svg/chat-bubble.svg</file>
         <file>icons/svg/chat-lobbies-notify.svg</file>
         <file>icons/svg/chat-lobbies.svg</file>
         <file>icons/svg/circles.svg</file>
         <file>icons/svg/download.svg</file>
-        <file>icons/svg/empty-circle.svg</file>
         <file>icons/svg/exit-red.svg</file>
         <file>icons/svg/exit.svg</file>
         <file>icons/svg/feedreader-notify.svg</file>
@@ -192,23 +160,14 @@
         <file>icons/svg/filesharing.svg</file>
         <file>icons/svg/folders1.svg</file>
         <file>icons/svg/folders.svg</file>
-        <file>icons/svg/font.svg</file>
         <file>icons/svg/forums-notify.svg</file>
         <file>icons/svg/forums.svg</file>
-        <file>icons/svg/fullscreen_arrows.svg</file>
-        <file>icons/svg/highlight.svg</file>
         <file>icons/svg/info.svg</file>
-        <file>icons/svg/invite.svg</file>
         <file>icons/svg/keyring.svg</file>
-        <file>icons/svg/leave.svg</file>
         <file>icons/svg/magnifying-glass.svg</file>
         <file>icons/svg/messages-notify.svg</file>
         <file>icons/svg/messages.svg</file>
-        <file>icons/svg/microphone_mute.svg</file>
-        <file>icons/svg/microphone.svg</file>
-        <file>icons/svg/netgraph.svg</file>
         <file>icons/svg/network-notify.svg</file>
-        <file>icons/svg/network-puplic.svg</file>
         <file>icons/svg/network.svg</file>
         <file>icons/svg/newsfeed-notify.svg</file>
         <file>icons/svg/newsfeed.svg</file>
@@ -218,29 +177,10 @@
         <file>icons/svg/people-notify.svg</file>
         <file>icons/svg/people.svg</file>
         <file>icons/svg/person.svg</file>
-        <file>icons/svg/phone_hangup.svg</file>
-        <file>icons/svg/phone.svg</file>
         <file>icons/svg/posted-notify.svg</file>
         <file>icons/svg/posted.svg</file>
-        <file>icons/svg/profile.svg</file>
-        <file>icons/svg/retroshare-info.svg</file>
-        <file>icons/svg/retroshare-splash.svg</file>
-        <file>icons/svg/retroshare-symbol_black_bg.svg</file>
-        <file>icons/svg/retroshare-symbol_gradients.svg</file>
-        <file>icons/svg/retroshare-symbol-minimal.svg</file>
-        <file>icons/svg/search.svg</file>
-        <file>icons/svg/send-message-blocked.svg</file>
-        <file>icons/svg/send-message.svg</file>
-        <file>icons/svg/settings.svg</file>
         <file>icons/svg/share.svg</file>
-        <file>icons/svg/smiley.svg</file>
-        <file>icons/svg/speaker_mute.svg</file>
-        <file>icons/svg/speaker.svg</file>
-        <file>icons/svg/thumbs-down.svg</file>
-        <file>icons/svg/thumbs-neutral.svg</file>
-        <file>icons/svg/thumbs-up.svg</file>
         <file>icons/svg/upload.svg</file>
-        <file>icons/svg/video.svg</file>
         <file>icons/switch00_128.png</file>
         <file>icons/switch01_128.png</file>
         <file>icons/switch10_128.png</file>
@@ -254,7 +194,6 @@
         <file>icons/tor-off.png</file>
         <file>icons/tor-on.png</file>
         <file>icons/no-tor.png</file>
-        <file>icons/tor-starting.png</file>
         <file>icons/tor-stopping.png</file>
         <file>icons/i2p-128.png</file>
         <file>icons/user-away_64.png</file>
@@ -265,8 +204,6 @@
         <file>icons/void_128.png</file>
         <file>icons/warning_red_128.png</file>
         <file>icons/warning_yellow_128.png</file>
-        <file>icons/yahoo.png</file>
-        <file>icons/yandex.png</file>
         <file>icons/png/markdown-mark.png</file>
         <file>icons/board.png</file>
         <file>icons/channel.png</file>
@@ -275,10 +212,8 @@
         <file>icons/no_avatar.png</file>
         <file>icons/no_avatar_square.png</file>
         <file>icons/png/channel.png</file>
-        <file>icons/png/circles-black.png</file>
         <file>icons/png/circles-gray.png</file>
         <file>icons/png/circles-notify.png</file>
-        <file>icons/png/circles-red.png</file>
         <file>icons/png/circles-green.png</file>
         <file>icons/png/forums-default.png</file>
         <file>icons/png/forums-signed.png</file>
@@ -309,7 +244,6 @@
         <file>icons/png/exit2.png</file>
         <file>icons/png/wiki.png</file>
         <file>icons/png/wiki-notify.png</file>
-        <file>icons/svg/addstickers.svg</file>
         <file>icons/png/addstickers.png</file>
         <file>icons/textedit/bold.png</file>
         <file>icons/textedit/bullet-list.png</file>
@@ -364,7 +298,6 @@
         <file>icons/groups/blue.svg</file>
         <file>icons/groups/colored.svg</file>
         <file>icons/groups/green.svg</file>
-        <file>icons/groups/indigo.svg</file>
         <file>icons/groups/pink.svg</file>
         <file>icons/groups/purple.svg</file>
         <file>icons/groups/red.svg</file>

@@ -3,41 +3,1233 @@ Upstream-Name: RetroShare
 Upstream-Contact: RetroShare Team <contact@retroshare.cc>
 
 Files: *
-Copyright: 2004-2019, Retroshare Team <contact@retroshare.cc>
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+
+Files: tests/unittests/libretroshare/dbase/*
+       tests/unittests/libretroshare/serialiser/rsconfigitem_test.cc
+       tests/unittests/libretroshare/serialiser/rsgrouteritem_test.cc
+       tests/unittests/libretroshare/serialiser/rsphotoitem_test.cc
+Copyright: 2004-2014, Robert Fernie
+License: LGPL-2.0-only
+
+Files: tests/test_JSON_API_DirDetails_handle_correct_64bit_integer_type.sh
+       build_scripts/OBS/prepare_source_tarball.sh
+Copyright: Retroshare Team <contact@retroshare.cc>
 License: AGPL-3.0-only
 
+Files: build_scripts/Windows/installer/lang/ts/xsltproc.exe
+       build_scripts/Windows-msys2/installer/lang/ts/xsltproc.exe
+Copyright: Daniel Veillard and libxslt contributors
+License: MIT
+Comment: prebuilt libxslt binary used by the Windows installer scripts.
+
+Files: libretroshare/*
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-only
+
+Files: libretroshare/src/*
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+License: LGPL-3.0-or-later
+
+Files: libretroshare/src/deep_search/*
+       libretroshare/src/jsonapi/*
+       libretroshare/misc/Android/*
+Copyright: 2018-2023, Gioacchino Mazzurco <gio@retroshare.cc>
+License: AGPL-3.0-only
+
+Files: libretroshare/src/content_search/*
+Copyright: 2018-2023, Gioacchino Mazzurco <gio@retroshare.cc>
+           2026, jolavillette
+License: AGPL-3.0-only
+
+Files: libretroshare/src/retroshare/rsgxstrans.h
+Copyright: 2016-2019, Gioacchino Mazzurco <gio@retroshare.cc>
+License: LGPL-3.0-only
+
+Files: libretroshare/src/util/rsurl.*
+       libretroshare/src/rs_android/retroshareserviceandroid.*
+       libretroshare/src/rs_android/org/retroshare/service/*
+       libretroshare/src/jsonapi/method-wrapper-template.cpp.tmpl
+       libretroshare/tests/*
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+           2016-2023, Gioacchino Mazzurco <gio@retroshare.cc>
+License: AGPL-3.0-or-later
+
+Files: libretroshare/tests/test_JSON_API_DirDetails_handle_correct_64bit_integer_type.sh
+Copyright: Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-only
+
+Files: libretroshare/src/rs_android/ScopedFd.h
+       libretroshare/src/rs_android/LocalArray.h
+       libretroshare/src/rs_android/ifaddrs-android.h
+Copyright: 2009, The Android Open Source Project
+License: Apache-2.0
+
+Files: libretroshare/src/tests/*
+       libretroshare/src/unfinished/*
+       libretroshare/tests/unittests/libretroshare/dbase/*
+       libretroshare/tests/unittests/libretroshare/serialiser/rsconfigitem_test.cc
+       libretroshare/tests/unittests/libretroshare/serialiser/rsgrouteritem_test.cc
+       libretroshare/tests/unittests/libretroshare/serialiser/rsphotoitem_test.cc
+Copyright: 2004-2014, Robert Fernie
+License: LGPL-2.0-only
+
+Files: libretroshare/src/tests/network_simulator/gui/*
+Copyright: 2011, Retroshare Team <contact@retroshare.cc>
+License: GPL-2.0-or-later
+
+Files: libretroshare/src/tor/*
+Copyright: 2014, John Brooks <john.brooks@dereferenced.net>
+License: BSD-3-Clause
+
+Files: libretroshare/src/tor/TorTypes.h
+       libretroshare/src/tor/bytearray.h
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+License: LGPL-3.0-or-later
+
+Files: libretroshare/gradle/wrapper/*
+       libretroshare/gradlew
+       libretroshare/gradlew.bat
+Copyright: Gradle, Inc.
+License: Apache-2.0
+
+Files: libretroshare/CMakeLists.txt
+       libretroshare/build.gradle
+       libretroshare/src/CMakeLists.txt
+       libretroshare/src/Doxyfile
+       libretroshare/src/jsonapi/README.adoc
+       libretroshare/src/libretroshare.pro
+       libretroshare/src/use_libretroshare.pri
+Copyright: 2004-2024, Retroshare Team <contact@retroshare.cc>
+           2021-2026, Gioacchino Mazzurco <gio@retroshare.cc>
+License: CC0-1.0
+Comment: build files and notes that carry their own SPDX tag.
+
+Files: libretroshare/.github/workflows/*
+Copyright: Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+
+Files: libretroshare/README.asciidoc
+       libretroshare/misc/Android/README.asciidoc
+Copyright: 2018-2026, Gioacchino Mazzurco <gio@retroshare.cc>
+           2022, Retroshare Team <contact@retroshare.cc>
+License: CC-BY-SA-4.0
+
 Files: libbitdht/*
+Copyright: 2004-2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+
+Files: libbitdht/src/tests/*
+Copyright: 2010, Robert Fernie
+License: LGPL-3.0-only
+
+Files: libbitdht/src/example/*
+Copyright: 2009-2010, Robert Fernie
+License: LGPL-2.0-only
+
+Files: libbitdht/CMakeLists.txt
+       libbitdht/src/README.txt
+Copyright: 2004-2022, Retroshare Team <contact@retroshare.cc>
+           2021-2022, Gioacchino Mazzurco <gio@retroshare.cc>
+License: CC0-1.0
+Comment: build files and notes that carry their own SPDX tag.
+
+Files: libbitdht/src/libbitdht.pro
+       libbitdht/src/use_libbitdht.pri
 Copyright: 2004-2019, Retroshare Team <contact@retroshare.cc>
 License: LGPL-3.0-or-later
 
 Files: openpgpsdk/*
 Copyright: 2005-2008, Ben Laurie
            2005-2008, Rachel Willmer
-           2008-2019, Retroshare Team <contact@retroshare.cc>
+           2008-2022, Retroshare Team <contact@retroshare.cc>
 License: Apache-2.0
 
-Files: libretroshare/*
+Files: openpgpsdk/CMakeLists.txt
+       openpgpsdk/src/openpgpsdk.pro
+       openpgpsdk/src/use_openpgpsdk.pri
 Copyright: 2004-2019, Retroshare Team <contact@retroshare.cc>
-License: LGPL-3.0-or-later
-
-Files: libretroshare/src/deep_search/*
-Copyright: 2018-2019, Gioacchino Mazzurco <gio@eigenlab.org>
-License: AGPL-3.0-only
+           2021, Gioacchino Mazzurco <gio@eigenlab.org>
+License: CC0-1.0
+Comment: build files that carry their own SPDX tag.
 
 Files: jsonapi-generator/*
-       libretroshare/src/jsonapi/*
 Copyright: 2018-2019, Gioacchino Mazzurco <gio@eigenlab.org>
 License: AGPL-3.0-or-later
 
-Files: retroshare-gui/*
-Copyright: 2004-2019, Retroshare Team <contact@retroshare.cc>
-License: GPL-3.0-or-later
+Files: retroshare-gui/src/gui/unfinished/*
+       retroshare-gui/src/Unused/*
+Copyright: 2006-2008, crypton
+           2008, Robert Fernie
+           2008, defnax
+License: GPL-2.0-or-later
 
-Files: retroshare-gui/src/TorControl/
-Copyright: 2014, John Brooks <john.brooks@dereferenced.net>
-License: BSD-3-Clause
+Files: retroshare-gui/src/gui/unfinished/ApplicationWindow.*
+Copyright: 2006, Crypton <retroshare.project@gmail.com>
+License: AGPL-3.0-or-later
+
+Files: retroshare-gui/src/gui/WikiPoos/WikiDialog.cpp
+Copyright: 2012, Robert Fernie
+License: LGPL-2.1-only
+
+Files: retroshare-gui/src/gui/help/authors.html
+       retroshare-gui/src/gui/help/licence.html
+       retroshare-gui/src/gui/help/thanks.html
+       retroshare-gui/src/gui/help/content/contents.dtd
+       retroshare-gui/src/gui/help/content/de/*
+       retroshare-gui/src/gui/help/content/en/*
+Copyright: 2006-2012, Retroshare Team <contact@retroshare.cc>
+           2008, defnax
+           2008, Matt Edman, Justin Hipple
+License: GPL-2.0-or-later
+Comment: help pages and their table of contents, started from the help
+ system of Vidalia.
 
 Files: retroshare-gui/src/gui/common/PictureFlow.*
-       retroshare-gui/src/qss/qdarkstyle.qss
-Copyright: 2013, Jeff Weinstein <jeff.weinstein@gmail.com>
+Copyright: 2007-2008, Ariya Hidayat <ariya@kde.org>
 License: MIT
+
+Files: retroshare-gui/src/cmark_export.h
+       retroshare-gui/src/cmark_version.h
+       retroshare-gui/src/config.h
+Copyright: 2014, John MacFarlane
+License: BSD-2-Clause
+Comment: configuration headers of cmark 0.28.0, see supportlibs/cmark.
+
+Files: retroshare-gui/src/gui/common/MacDockIconHandler.*
+Copyright: 2011-2019, The Bitcoin Core developers
+License: MIT
+
+Files: retroshare-gui/src/gui/emojione/*
+Copyright: 2016, Emoji One, Inc.
+License: CC-BY-4.0
+Comment: EmojiOne 2.2.7 artwork (npm emojione@2.2.7) and its category icons,
+ see retroshare-gui/src/gui/emojione/LICENSE.md. EmojiOne 3.0 and later are
+ not free and must not be added.
+
+Files: retroshare-gui/src/gui/emojione/1F394.png
+       retroshare-gui/src/gui/emojione/1F395.png
+       retroshare-gui/src/gui/emojione/1F398.png
+       retroshare-gui/src/gui/emojione/1F39C.png
+       retroshare-gui/src/gui/emojione/1F39D.png
+       retroshare-gui/src/gui/emojione/1F3F1.png
+       retroshare-gui/src/gui/emojione/1F3F2.png
+       retroshare-gui/src/gui/emojione/1F3F6.png
+       retroshare-gui/src/gui/emojione/1F4FE.png
+       retroshare-gui/src/gui/emojione/1F546.png
+       retroshare-gui/src/gui/emojione/1F547.png
+       retroshare-gui/src/gui/emojione/1F548.png
+       retroshare-gui/src/gui/emojione/1F568.png
+       retroshare-gui/src/gui/emojione/1F569.png
+       retroshare-gui/src/gui/emojione/1F56A.png
+       retroshare-gui/src/gui/emojione/1F56B.png
+       retroshare-gui/src/gui/emojione/1F56C.png
+       retroshare-gui/src/gui/emojione/1F56D.png
+       retroshare-gui/src/gui/emojione/1F56E.png
+       retroshare-gui/src/gui/emojione/1F571.png
+       retroshare-gui/src/gui/emojione/1F572.png
+       retroshare-gui/src/gui/emojione/1F57B.png
+       retroshare-gui/src/gui/emojione/1F57E.png
+       retroshare-gui/src/gui/emojione/1F57F.png
+       retroshare-gui/src/gui/emojione/1F581.png
+       retroshare-gui/src/gui/emojione/1F582.png
+       retroshare-gui/src/gui/emojione/1F583.png
+       retroshare-gui/src/gui/emojione/1F585.png
+       retroshare-gui/src/gui/emojione/1F586.png
+       retroshare-gui/src/gui/emojione/1F588.png
+       retroshare-gui/src/gui/emojione/1F589.png
+       retroshare-gui/src/gui/emojione/1F58E.png
+       retroshare-gui/src/gui/emojione/1F58F.png
+       retroshare-gui/src/gui/emojione/1F591.png
+       retroshare-gui/src/gui/emojione/1F592.png
+       retroshare-gui/src/gui/emojione/1F593.png
+       retroshare-gui/src/gui/emojione/1F594.png
+       retroshare-gui/src/gui/emojione/1F597.png
+       retroshare-gui/src/gui/emojione/1F598.png
+       retroshare-gui/src/gui/emojione/1F599.png
+       retroshare-gui/src/gui/emojione/1F59E.png
+       retroshare-gui/src/gui/emojione/1F59F.png
+       retroshare-gui/src/gui/emojione/1F5A6.png
+       retroshare-gui/src/gui/emojione/1F5A7.png
+       retroshare-gui/src/gui/emojione/1F5A9.png
+       retroshare-gui/src/gui/emojione/1F5AA.png
+       retroshare-gui/src/gui/emojione/1F5AB.png
+       retroshare-gui/src/gui/emojione/1F5AD.png
+       retroshare-gui/src/gui/emojione/1F5AE.png
+       retroshare-gui/src/gui/emojione/1F5AF.png
+       retroshare-gui/src/gui/emojione/1F5B3.png
+       retroshare-gui/src/gui/emojione/1F5B4.png
+       retroshare-gui/src/gui/emojione/1F5B8.png
+       retroshare-gui/src/gui/emojione/1F5B9.png
+       retroshare-gui/src/gui/emojione/1F5BD.png
+       retroshare-gui/src/gui/emojione/1F5BE.png
+       retroshare-gui/src/gui/emojione/1F5C0.png
+       retroshare-gui/src/gui/emojione/1F5C1.png
+       retroshare-gui/src/gui/emojione/1F5C6.png
+       retroshare-gui/src/gui/emojione/1F5C7.png
+       retroshare-gui/src/gui/emojione/1F5C9.png
+       retroshare-gui/src/gui/emojione/1F5CA.png
+       retroshare-gui/src/gui/emojione/1F5CE.png
+       retroshare-gui/src/gui/emojione/1F5CF.png
+       retroshare-gui/src/gui/emojione/1F5D0.png
+       retroshare-gui/src/gui/emojione/1F5D4.png
+       retroshare-gui/src/gui/emojione/1F5D8.png
+       retroshare-gui/src/gui/emojione/1F5D9.png
+       retroshare-gui/src/gui/emojione/1F5E0.png
+       retroshare-gui/src/gui/emojione/1F5E2.png
+       retroshare-gui/src/gui/emojione/1F5E9.png
+       retroshare-gui/src/gui/emojione/1F5EA.png
+       retroshare-gui/src/gui/emojione/1F5EB.png
+       retroshare-gui/src/gui/emojione/1F5EC.png
+       retroshare-gui/src/gui/emojione/1F5ED.png
+       retroshare-gui/src/gui/emojione/1F5EE.png
+       retroshare-gui/src/gui/emojione/1F5F0.png
+       retroshare-gui/src/gui/emojione/1F5F1.png
+       retroshare-gui/src/gui/emojione/1F5F2.png
+       retroshare-gui/src/gui/emojione/1F5F4.png
+       retroshare-gui/src/gui/emojione/1F5F5.png
+       retroshare-gui/src/gui/emojione/1F5F8.png
+       retroshare-gui/src/gui/emojione/1F5F9.png
+       retroshare-gui/src/gui/emojione/1F6C6.png
+       retroshare-gui/src/gui/emojione/1F6C7.png
+       retroshare-gui/src/gui/emojione/1F6C8.png
+       retroshare-gui/src/gui/emojione/1F6C9.png
+       retroshare-gui/src/gui/emojione/1F6CA.png
+       retroshare-gui/src/gui/emojione/1F6E6.png
+       retroshare-gui/src/gui/emojione/1F6E7.png
+       retroshare-gui/src/gui/emojione/1F6E8.png
+       retroshare-gui/src/gui/emojione/1F6EA.png
+       retroshare-gui/src/gui/emojione/1F6F1.png
+       retroshare-gui/src/gui/emojione/1F6F2.png
+Copyright: 2015, Emoji One, Inc.
+License: CC-BY-SA-4.0
+Comment: the 27x27 symbol images of the EmojiOne set added in December 2015.
+
+Files: retroshare-gui/src/gui/emojione/LICENSE.md
+       retroshare-gui/src/gui/emojione/emotes.acs
+       retroshare-gui/src/gui/emojione/theme
+Copyright: 2015-2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+
+Files: retroshare-gui/src/gui/qss/stylesheet/Standard_Dark.qss
+       retroshare-gui/src/gui/qss/stylesheet/Standard_Light.qss
+       retroshare-gui/src/gui/qss/stylesheet/qdarkstyle/*
+Copyright: 2013-2019, Colin Duquesnoy
+           2019, Daniel Cosmo Pizetta
+License: MIT
+Comment: derived from QDarkStyleSheet v3.0.2.
+
+Files: retroshare-gui/src/gui/qss/stylesheet/qdarkstyle/dark/rc/*
+       retroshare-gui/src/gui/qss/stylesheet/qdarkstyle/light/rc/*
+Copyright: 2013-2019, Colin Duquesnoy
+           2019, Daniel Cosmo Pizetta
+License: CC-BY-4.0
+Comment: QDarkStyleSheet v3.0.2 images.
+
+Files: retroshare-gui/src/gui/TheWire/images/external-link.svg
+       retroshare-gui/src/gui/TheWire/images/link.svg
+Copyright: 2013-2017, Cole Bennett
+License: MIT
+Comment: Feather icons, recoloured.
+
+Files: retroshare-gui/src/gui/icons/help_64.png
+Copyright: Yan Shuangchun
+License: LGPL-2.0-or-later
+Comment: Torchlight icon set; its source states LGPL without a version.
+
+Files: plugins/VOIP/gui/images/deafened_self.svg
+       plugins/VOIP/gui/images/muted_self.svg
+       plugins/VOIP/gui/images/self_undeafened.svg
+       plugins/VOIP/gui/images/talking_off.svg
+       plugins/VOIP/gui/images/talking_on.svg
+Copyright: Martin Skilnand, Mumble team
+License: BSD-3-Clause
+Comment: from Mumble.
+
+Files: retroshare-gui/src/gui/PhotoShare/images/kuickshow.png
+       retroshare-gui/src/gui/icons/flag-green.png
+       retroshare-gui/src/gui/icons/help_128.png
+       retroshare-gui/src/gui/icons/information_128.png
+       retroshare-gui/src/gui/icons/internet_128.png
+       retroshare-gui/src/gui/icons/plugins_128.png
+       retroshare-gui/src/gui/icons/quit_128.png
+       retroshare-gui/src/gui/icons/security_high_128.png
+       retroshare-gui/src/gui/icons/security_low_128.png
+       retroshare-gui/src/gui/icons/security_medium_128.png
+       retroshare-gui/src/gui/icons/system_128.png
+       retroshare-gui/src/gui/icons/user-away-extended_64.png
+       retroshare-gui/src/gui/icons/user-away_64.png
+       retroshare-gui/src/gui/icons/user-busy_64.png
+       retroshare-gui/src/gui/icons/user-offline_64.png
+       retroshare-gui/src/gui/icons/user-online_64.png
+       retroshare-gui/src/gui/images/document-edit-sign.png
+       retroshare-gui/src/gui/images/document_save.png
+       retroshare-gui/src/gui/images/edit-clear-history.png
+       retroshare-gui/src/gui/images/filetype-association.png
+       retroshare-gui/src/gui/images/go-bottom.png
+       retroshare-gui/src/gui/images/go-down.png
+       retroshare-gui/src/gui/images/go-top.png
+       retroshare-gui/src/gui/images/go-up.png
+       retroshare-gui/src/gui/images/im-user-away.png
+       retroshare-gui/src/gui/images/im-user-busy.png
+       retroshare-gui/src/gui/images/im-user-offline.png
+       retroshare-gui/src/gui/images/im-user.png
+       retroshare-gui/src/gui/images/mail-encrypted-full.png
+       retroshare-gui/src/gui/images/mail-signature-unknown.png
+       retroshare-gui/src/gui/images/mail-signed-full.png
+       retroshare-gui/src/gui/images/mail-signed.png
+       retroshare-gui/src/gui/images/office-chart-area-stacked.png
+       retroshare-gui/src/gui/images/office-chart-line.png
+       retroshare-gui/src/gui/images/player_play.png
+       retroshare-gui/src/gui/images/tags/dev-ambassador.png
+       retroshare-gui/src/gui/images/tags/dev-translator.png
+       retroshare-gui/src/gui/images/tags/developer.png
+       retroshare-gui/src/gui/images/tools_wizard.png
+Copyright: 2007, David Vignoni, Nuno Pinheiro, Kenneth Wimer, David Miller, Johann Ollivier Lapeyre, Riccardo Iaconelli
+           KDE Oxygen artists
+License: LGPL-3.0-or-later
+Comment: Oxygen icon theme; identical (or a resize) of the Debian oxygen-icon-theme files.
+
+Files: retroshare-gui/src/gui/images/delete.png
+       retroshare-gui/src/gui/images/diskSave.png
+       retroshare-gui/src/gui/images/reset.png
+Copyright: 2002, KDE Artists
+License: LGPL-2.1-only
+Comment: KDE 3 Crystal SVG icons (kdelibs 3.5).
+
+Files: plugins/FeedReader/gui/images/FeedProcess.png
+       plugins/FeedReader/gui/images/Update.png
+       retroshare-gui/src/gui/images/sort_decrease.png
+       retroshare-gui/src/gui/images/sort_incr.png
+       retroshare-gui/src/gui/images/update.png
+Copyright: 2002-2008, KDE Artists, Everaldo Coelho
+License: GPL-2.0-or-later
+Comment: KDE 3 kdeartwork icon themes (kdeclassic, kids).
+
+Files: retroshare-gui/src/gui/images/star-on-16.png
+Copyright: elementary and Xfce artists
+License: GPL-3.0-or-later
+Comment: elementary-xfce icon theme.
+
+Files: retroshare-gui/src/gui/images/emblem-web.png
+Copyright: GNOME Project
+License: GPL-2.0-or-later
+Comment: GNOME icon theme.
+
+Files: retroshare-gui/src/sounds/chat1.wav
+       retroshare-gui/src/sounds/chat2.wav
+       retroshare-gui/src/sounds/ft_complete.wav
+       retroshare-gui/src/sounds/ft_incoming.wav
+       retroshare-gui/src/sounds/offline.wav
+       retroshare-gui/src/sounds/online2.wav
+       retroshare-gui/src/sounds/send2.wav
+Copyright: 2001-2008, Justin Karneges and the Psi developers
+License: GPL-2.0-or-later
+Comment: sounds of the Psi chat client, identical sample for sample.
+
+Files: retroshare-gui/src/sounds/alert.wav
+       retroshare-gui/src/sounds/online1.wav
+       retroshare-gui/src/sounds/receive.wav
+       retroshare-gui/src/sounds/send1.wav
+Copyright: Pidgin developers
+License: GPL-2.0-or-later
+Comment: sounds of Pidgin (alert, login, receive, send), identical sample for sample.
+
+Files: retroshare-gui/src/sounds/incomingchat.wav
+       plugins/VOIP/gui/sounds/incomingcall.wav
+       plugins/VOIP/gui/sounds/outgoingcall.wav
+Copyright: Damien Sandras <dsandras@seconix.com>
+License: GPL-2.0-or-later
+Comment: freedesktop.org sound theme 0.8 (message-new-instant,
+ phone-incoming-call, phone-outgoing-calling), converted to WAV.
+
+Files: retroshare-gui/src/gui/icons/png/channels.png
+       retroshare-gui/src/gui/icons/png/channels-notify.png
+       retroshare-gui/src/gui/icons/png/chat-lobbies.png
+       retroshare-gui/src/gui/icons/png/chat-lobbies-notify.png
+       retroshare-gui/src/gui/icons/png/circles.png
+       retroshare-gui/src/gui/icons/png/circles-gray.png
+       retroshare-gui/src/gui/icons/png/exit.png
+       retroshare-gui/src/gui/icons/png/filesharing.png
+       retroshare-gui/src/gui/icons/png/filesharing-notify.png
+       retroshare-gui/src/gui/icons/png/forums.png
+       retroshare-gui/src/gui/icons/png/forums-notify.png
+       retroshare-gui/src/gui/icons/png/forums-newpost.png
+       retroshare-gui/src/gui/icons/png/forums-nopost.png
+       retroshare-gui/src/gui/icons/png/forums-red.png
+       retroshare-gui/src/gui/icons/png/info.png
+       retroshare-gui/src/gui/icons/png/messages.png
+       retroshare-gui/src/gui/icons/png/messages-notify.png
+       retroshare-gui/src/gui/icons/png/network.png
+       retroshare-gui/src/gui/icons/png/network-notify.png
+       retroshare-gui/src/gui/icons/png/newsfeed.png
+       retroshare-gui/src/gui/icons/png/newsfeed-notify.png
+       retroshare-gui/src/gui/icons/png/options.png
+       retroshare-gui/src/gui/icons/png/people.png
+       retroshare-gui/src/gui/icons/png/people-notify.png
+       retroshare-gui/src/gui/icons/png/posted.png
+       retroshare-gui/src/gui/icons/png/posted-notify.png
+       retroshare-gui/src/gui/icons/svg/channels.svg
+       retroshare-gui/src/gui/icons/svg/channels-notify.svg
+       retroshare-gui/src/gui/icons/svg/chat-lobbies.svg
+       retroshare-gui/src/gui/icons/svg/chat-lobbies-notify.svg
+       retroshare-gui/src/gui/icons/svg/circles.svg
+       retroshare-gui/src/gui/icons/svg/circles-gray.svg
+       retroshare-gui/src/gui/icons/svg/download.svg
+       retroshare-gui/src/gui/icons/svg/exit.svg
+       retroshare-gui/src/gui/icons/svg/exit-red.svg
+       retroshare-gui/src/gui/icons/svg/filesharing.svg
+       retroshare-gui/src/gui/icons/svg/filesharing-notify.svg
+       retroshare-gui/src/gui/icons/svg/folders.svg
+       retroshare-gui/src/gui/icons/svg/folders1.svg
+       retroshare-gui/src/gui/icons/svg/forums.svg
+       retroshare-gui/src/gui/icons/svg/forums-notify.svg
+       retroshare-gui/src/gui/icons/svg/forums-newpost.svg
+       retroshare-gui/src/gui/icons/svg/forums-nopost.svg
+       retroshare-gui/src/gui/icons/svg/forums-red.svg
+       retroshare-gui/src/gui/icons/svg/info.svg
+       retroshare-gui/src/gui/icons/svg/magnifying-glass.svg
+       retroshare-gui/src/gui/icons/svg/messages.svg
+       retroshare-gui/src/gui/icons/svg/messages-notify.svg
+       retroshare-gui/src/gui/icons/svg/network.svg
+       retroshare-gui/src/gui/icons/svg/network-notify.svg
+       retroshare-gui/src/gui/icons/svg/newsfeed.svg
+       retroshare-gui/src/gui/icons/svg/newsfeed-notify.svg
+       retroshare-gui/src/gui/icons/svg/options.svg
+       retroshare-gui/src/gui/icons/svg/people.svg
+       retroshare-gui/src/gui/icons/svg/people-notify.svg
+       retroshare-gui/src/gui/icons/svg/posted.svg
+       retroshare-gui/src/gui/icons/svg/posted-notify.svg
+       retroshare-gui/src/gui/icons/svg/upload.svg
+       retroshare-gui/src/gui/icons/feeds_channel.png
+       retroshare-gui/src/gui/icons/png/channel.png
+       retroshare-gui/src/gui/icons/settings/channels.svg
+       retroshare-gui/src/gui/icons/channel.png
+Copyright: Freepik (www.flaticon.com)
+           Eleonor Wang (www.flaticon.com/authors/eleonor-wang)
+           defnax
+License: CC-BY-3.0
+Comment: the symbols are Flaticon icons by Freepik and Eleonor Wang, credited
+ "licensed by CC 3.0 BY" in gui/help/licence.html when they were added
+ (6682a7a49, 5241a7d4c, 2016); circles (45198121f, 2016) belongs to the same
+ set, and circles-gray and forums-newpost/nopost/red (2018-19) are recolours.
+ The coloured discs are defnax's own work (RetroShare#3342).
+
+Files: retroshare-gui/src/gui/icons/svg/flame.svg
+       retroshare-gui/src/gui/icons/png/flame.png
+       retroshare-gui/src/gui/icons/svg/design.svg
+Copyright: Google LLC
+License: Apache-2.0
+Comment: Material Icons "whatshot" and "display_settings"
+ (google/material-design-icons 10ecc147), recoloured, as of the icon
+ replacement PR (fix/replace-untraced-icons).
+
+Files: retroshare-gui/src/gui/icons/png/markdown-mark.png
+Copyright: Dustin Curtis
+License: CC0-1.0
+Comment: the Markdown Mark (github.com/dcurtis/markdown-mark), dedicated to
+ the public domain; the 2017 file is identical to its png/1664x1024.png.
+
+Files: retroshare-gui/src/gui/icons/png/feed-other.png
+       retroshare-gui/src/gui/icons/png/feed-popular.png
+       retroshare-gui/src/gui/icons/png/feed-subscribed.png
+       retroshare-gui/src/gui/icons/png/feedreader.png
+       retroshare-gui/src/gui/icons/png/feedreader-notify.png
+       retroshare-gui/src/gui/icons/svg/feed-other.svg
+       retroshare-gui/src/gui/icons/svg/feed-popular.svg
+       retroshare-gui/src/gui/icons/svg/feed-subscribed.svg
+       retroshare-gui/src/gui/icons/svg/feedreader.svg
+       retroshare-gui/src/gui/icons/svg/feedreader-notify.svg
+       plugins/FeedReader/gui/images/FeedReader.png
+       plugins/FeedReader/gui/images/feedreader-notify.png
+Copyright: Mozilla Foundation
+           defnax
+License: GPL-2.0-or-later
+Comment: the feed symbol is the Mozilla feed icon (Wikimedia Commons
+ File:Generic_Feed-icon.svg), tri-licensed GPL-2.0-or-later, LGPL-2.1-or-later
+ or MPL-1.1, used here under GPL-2.0-or-later; the coloured disc is
+ defnax's own work (RetroShare#3342).
+
+Files: plugins/FeedReader/interface/rsFeedReader.h
+Copyright: 2012, Thunder
+License: GPL-2.0-or-later
+
+Files: retroshare-webui/webui-src/app/mithril.js
+Copyright: 2017, Leo Horie and Mithril contributors
+License: MIT
+
+Files: retroshare-webui/webui-src/app/channels/sha1.js
+Copyright: 2014-2017, Chen, Yi-Cyuan <emn178@gmail.com>
+License: MIT
+
+Files: retroshare-webui/webui-src/app/scss/vendors/*
+Copyright: Fonticons, Inc.
+License: MIT
+Comment: Font Awesome Free 5.9.0 stylesheets.
+
+Files: retroshare-webui/webui-src/assets/webfonts/fa-solid-900.*
+Copyright: Fonticons, Inc.
+License: OFL-1.1
+Comment: Font Awesome Free 5.9.0 font.
+
+Files: retroshare-webui/webui-src/assets/webfonts/Roboto-*
+Copyright: 2011, Google Inc.
+License: Apache-2.0
+
+Files: supportlibs/pegmarkdown/*
+Copyright: 2008-2011, John MacFarlane
+           2011, Fletcher T. Penney
+License: GPL-2.0-or-later OR MIT
+
+Files: supportlibs/cmark/*
+Copyright: 2014, John MacFarlane
+License: BSD-2-Clause
+Comment: some files are MIT and the CommonMark spec (test/spec.txt) is
+ CC-BY-SA-4.0; see supportlibs/cmark/COPYING.
+
+Files: supportlibs/cmark/FindAsan.cmake
+Copyright: 2013, Matthew Arsenault
+License: MIT
+
+Files: supportlibs/cmark/bench/statistics.py
+Copyright: 2013, Steven D'Aprano
+License: Apache-2.0
+
+Files: supportlibs/restbed/*
+Copyright: 2013-2025, Corvusoft Limited
+License: AGPL-3.0-or-later
+
+Files: supportlibs/udp-discovery-cpp/*
+Copyright: 2017, Dmitrii Tokarev
+License: MIT
+
+Files: supportlibs/libsam3/*
+Copyright: 2023, I2P
+License: MIT
+
+Files: supportlibs/libsam3/src/ext/*
+Copyright: 2009-2012, Nick Mathewson
+License: BSD-3-Clause
+
+Files: supportlibs/librnp/*
+Copyright: 2017-2021, Ribose Inc.
+License: BSD-2-Clause
+Comment: some components carry other permissive licences (BSD-3-Clause,
+ Apache-2.0, MIT); see supportlibs/librnp/LICENSE.md.
+
+Files: supportlibs/librnp/src/lib/pgp-key.*
+       supportlibs/librnp/src/lib/crypto/symmetric.h
+Copyright: 2017-2021, Ribose Inc.
+           2009, The NetBSD Foundation, Inc.
+           2005-2008, Nominet UK
+License: BSD-2-Clause AND Apache-2.0
+
+Files: supportlibs/librnp/src/libsexpp/*
+Copyright: 2021-2022, Ribose Inc.
+           1997, Ronald L. Rivest, Butler Lampson
+           1997, MIT Laboratory for Computer Science
+License: MIT
+
+Files: supportlibs/rapidjson/*
+Copyright: 2015, THL A29 Limited, a Tencent company, and Milo Yip
+License: MIT
+
+Files: supportlibs/rapidjson/include/rapidjson/msinttypes/*
+       supportlibs/rapidjson/thirdparty/gtest/*
+Copyright: 2006-2013, Alexander Chemeris
+           2008, Google Inc.
+License: BSD-3-Clause
+
+Files: supportlibs/rapidjson/thirdparty/gtest/googletest/scripts/upload.py
+       supportlibs/rapidjson/thirdparty/gtest/googlemock/scripts/upload.py
+       supportlibs/rapidjson/thirdparty/gtest/googlemock/scripts/generator/*
+Copyright: 2007, Neal Norwitz
+           2007-2009, Google Inc.
+License: Apache-2.0
+
+Files: supportlibs/rapidjson/bin/jsonchecker/*
+Copyright: 2002, JSON.org
+License: JSON
+
+Files: supportlibs/jni.hpp/*
+Copyright: 2016, Mapbox
+License: ISC
+
+Files: supportlibs/jni.hpp/test/android/*
+Copyright: 2006, The Android Open Source Project
+License: Apache-2.0
+
+Files: supportlibs/jni.hpp/test/openjdk/*
+Copyright: 1996-2013, Oracle and/or its affiliates
+License: GPL-2.0-only WITH Classpath-exception-2.0
+
+Files: .gitignore
+       .travis.yml
+       jsonapi-generator/README.adoc
+       data/cc.retroshare.RetroShare.metainfo.xml
+       jsonapi-generator/src/jsonapi-generator.pro
+       retroshare-service/CMakeLists.txt
+Copyright: 2004-2024, Retroshare Team <contact@retroshare.cc>
+           2021-2026, Gioacchino Mazzurco <gio@retroshare.cc>
+License: CC0-1.0
+Comment: build files and notes that carry their own SPDX tag.
+
+Files: RetroShare.pro
+       retroshare.pri
+Copyright: 2004-2019, Retroshare Team <contact@retroshare.cc>
+License: LGPL-3.0-or-later
+
+Files: retroshare-service/src/retroshare-service.inkscape.svg
+       retroshare-service/src/retroshare-service.inkscape.svg.license
+Copyright: 2018-2026, Gioacchino Mazzurco <gio@retroshare.cc>
+           2022, Retroshare Team <contact@retroshare.cc>
+License: CC-BY-SA-4.0
+
+Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
+       plugins/FeedReader/gui/images/FeedMsgDelete.png
+       plugins/FeedReader/gui/images/FeedMsgRead.png
+       plugins/FeedReader/gui/images/FeedMsgReadAll.png
+       plugins/FeedReader/gui/images/FeedMsgUnread.png
+       plugins/FeedReader/gui/images/FeedNewOverlay.png
+       plugins/FeedReader/gui/images/FeedProcessOverlay.png
+       plugins/FeedReader/gui/images/Link.png
+       plugins/FeedReader/gui/images/Root.png
+       retroshare-gui/src/gui/PhotoShare/images/album_create_64.png
+       retroshare-gui/src/gui/PhotoShare/images/album_default_128.png
+       retroshare-gui/src/gui/PhotoShare/images/album_unsubscribe.png
+       retroshare-gui/src/gui/PhotoShare/images/friends_album_48.png
+       retroshare-gui/src/gui/PhotoShare/images/kview_24.png
+       retroshare-gui/src/gui/PhotoShare/images/kview_64.png
+       retroshare-gui/src/gui/PhotoShare/images/my_album_48.png
+       retroshare-gui/src/gui/PhotoShare/images/subscribed_album_48.png
+       retroshare-gui/src/gui/icons/avatar_128.png
+       retroshare-gui/src/gui/icons/avatar_grey_128.png
+       retroshare-gui/src/gui/icons/star_overlay_128.png
+       retroshare-gui/src/gui/icons/switch00_128.png
+       retroshare-gui/src/gui/icons/switch01_128.png
+       retroshare-gui/src/gui/icons/switch10_128.png
+       retroshare-gui/src/gui/icons/switch11_128.png
+       retroshare-gui/src/gui/icons/warning_red_128.png
+       retroshare-gui/src/gui/icons/warning_yellow_128.png
+       retroshare-gui/src/gui/images/accepted16.png
+       retroshare-gui/src/gui/images/avatar_refused.png
+       retroshare-gui/src/gui/images/avatar_request.png
+       retroshare-gui/src/gui/images/avatar_request_unknown.png
+       retroshare-gui/src/gui/images/closehover.png
+       retroshare-gui/src/gui/images/closenormal.png
+       retroshare-gui/src/gui/images/closepressed.png
+       retroshare-gui/src/gui/images/connect_creating.png
+       retroshare-gui/src/gui/images/denied16.png
+       retroshare-gui/src/gui/images/dht32.png
+       retroshare-gui/src/gui/images/edit_add24.png
+       retroshare-gui/src/gui/images/edit_remove24.png
+       retroshare-gui/src/gui/images/fileshare64.png
+       retroshare-gui/src/gui/images/firewall_24.png
+       retroshare-gui/src/gui/images/folder-draft.png
+       retroshare-gui/src/gui/images/folder-draft24-pressed.png
+       retroshare-gui/src/gui/images/folder-inbox-new.png
+       retroshare-gui/src/gui/images/folder-inbox.png
+       retroshare-gui/src/gui/images/folder-outbox.png
+       retroshare-gui/src/gui/images/folder16.png
+       retroshare-gui/src/gui/images/folder_green.png
+       retroshare-gui/src/gui/images/folder_grey.png
+       retroshare-gui/src/gui/images/folder_inbox64.png
+       retroshare-gui/src/gui/images/folder_red.png
+       retroshare-gui/src/gui/images/folder_yellow.png
+       retroshare-gui/src/gui/images/global_switch_off.png
+       retroshare-gui/src/gui/images/global_switch_on.png
+       retroshare-gui/src/gui/images/highlight.png
+       retroshare-gui/src/gui/images/imageblocked_24.png
+       retroshare-gui/src/gui/images/info16.png
+       retroshare-gui/src/gui/images/informations_24x24.png
+       retroshare-gui/src/gui/images/kalarm.png
+       retroshare-gui/src/gui/images/message-state-new.png
+       retroshare-gui/src/gui/images/mute-off-16.png
+       retroshare-gui/src/gui/images/mute-on-16.png
+       retroshare-gui/src/gui/images/no_avatar_70.png
+       retroshare-gui/src/gui/images/no_avatar_background.png
+       retroshare-gui/src/gui/images/priorityhigh.png
+       retroshare-gui/src/gui/images/prioritylow.png
+       retroshare-gui/src/gui/images/prioritynormal.png
+       retroshare-gui/src/gui/images/redled.png
+       retroshare-gui/src/gui/images/star-off-16.png
+       retroshare-gui/src/gui/images/status_unknown.png
+       retroshare-gui/src/gui/images/streaming.png
+       retroshare-gui/src/gui/images/switch11.png
+       retroshare-gui/src/gui/images/tags/dev-patcher.png
+       retroshare-gui/src/gui/images/toasterDisable.png
+       retroshare-gui/src/gui/images/toasterEnable.png
+       retroshare-gui/src/gui/images/user/add_group22.png
+       retroshare-gui/src/gui/images/user/add_user16.png
+       retroshare-gui/src/gui/images/user/add_user24.png
+       retroshare-gui/src/gui/images/user/add_user48.png
+       retroshare-gui/src/gui/images/user/agt_forum24.png
+       retroshare-gui/src/gui/images/user/agt_forum64.png
+       retroshare-gui/src/gui/images/user/deny_user48.png
+       retroshare-gui/src/gui/images/user/friend_suggestion16.png
+       retroshare-gui/src/gui/images/user/friends24.png
+       retroshare-gui/src/gui/images/user/group16.png
+       retroshare-gui/src/gui/images/user/group24.png
+       retroshare-gui/src/gui/images/user/identity24.png
+       retroshare-gui/src/gui/images/user/identity24busy.png
+       retroshare-gui/src/gui/images/user/identityavaiblecyan24.png
+       retroshare-gui/src/gui/images/user/identityinfo64.png
+       retroshare-gui/src/gui/images/user/identityoffline24.png
+       retroshare-gui/src/gui/images/user/invite24.png
+       retroshare-gui/src/gui/images/user/personal128.png
+       retroshare-gui/src/gui/images/user/personal64.png
+       retroshare-gui/src/gui/images/user/remove_user24.png
+       retroshare-gui/src/gui/images/user/servicepermissions64.png
+       retroshare-gui/src/gui/images/user/user_request48.png
+Copyright: Everaldo Coelho and the Crystal Project team
+License: LGPL-2.0-or-later
+Comment: Crystal Project icons (www.everaldo.com), resized, some of them recoloured
+ or combined; the source states LGPL without a version.
+
+Files: retroshare-gui/src/gui/icons/security_low_off_128.png
+       retroshare-gui/src/gui/images/im-user-inactive.png
+Copyright: 2007, KDE Oxygen artists
+License: LGPL-3.0-or-later
+Comment: Oxygen icons, recoloured.
+
+Files: plugins/FeedReader/gui/images/Feed.png
+       plugins/VOIP/gui/images/chat-bubble.png
+       plugins/VOIP/gui/images/filmcam-off.png
+       plugins/VOIP/gui/images/filmcam.png
+       plugins/VOIP/gui/images/fullscreen.png
+       plugins/VOIP/gui/images/fullscreen_arrows.png
+       plugins/VOIP/gui/images/microphone_mute.png
+       plugins/VOIP/gui/images/phone.png
+       plugins/VOIP/gui/images/phone_hangup.png
+       plugins/VOIP/gui/images/speaker.png
+       plugins/VOIP/gui/images/speaker_mute.png
+       retroshare-gui/src/gui/Posted/images/card.png
+       retroshare-gui/src/gui/Posted/images/comments.png
+       retroshare-gui/src/gui/Posted/images/comments_blue.png
+       retroshare-gui/src/gui/Posted/images/decrease.png
+       retroshare-gui/src/gui/Posted/images/down-arrow.png
+       retroshare-gui/src/gui/Posted/images/expand.png
+       retroshare-gui/src/gui/Posted/images/link.png
+       retroshare-gui/src/gui/Posted/images/notes.png
+       retroshare-gui/src/gui/Posted/images/post.png
+       retroshare-gui/src/gui/Posted/images/share.png
+       retroshare-gui/src/gui/Posted/images/thumb-blocked.png
+       retroshare-gui/src/gui/Posted/images/thumb-default.png
+       retroshare-gui/src/gui/Posted/images/thumb-link.png
+       retroshare-gui/src/gui/Posted/images/trashcan.png
+       retroshare-gui/src/gui/Posted/images/up-arrow.png
+       retroshare-gui/src/gui/Posted/images/write.png
+       retroshare-gui/src/gui/TheWire/images/compose.png
+       retroshare-gui/src/gui/TheWire/images/invite.png
+       retroshare-gui/src/gui/TheWire/images/like.png
+       retroshare-gui/src/gui/TheWire/images/reply.png
+       retroshare-gui/src/gui/TheWire/images/retweet.png
+       retroshare-gui/src/gui/WikiPoos/images/addpage.png
+       retroshare-gui/src/gui/WikiPoos/images/editpage.png
+       retroshare-gui/src/gui/WikiPoos/images/reload.png
+       retroshare-gui/src/gui/icons/DHT128.png
+       retroshare-gui/src/gui/icons/RTT128.png
+       retroshare-gui/src/gui/icons/anonymous_blue_128.png
+       retroshare-gui/src/gui/icons/bandwidth128.png
+       retroshare-gui/src/gui/icons/board.png
+       retroshare-gui/src/gui/icons/cancel.svg
+       retroshare-gui/src/gui/icons/collections.png
+       retroshare-gui/src/gui/icons/connection.svg
+       retroshare-gui/src/gui/icons/feeds_board.png
+       retroshare-gui/src/gui/icons/feeds_forum.png
+       retroshare-gui/src/gui/icons/feeds_forum_default.png
+       retroshare-gui/src/gui/icons/filetype/any.svg
+       retroshare-gui/src/gui/icons/filetype/apk.svg
+       retroshare-gui/src/gui/icons/filetype/archive.svg
+       retroshare-gui/src/gui/icons/filetype/audio.svg
+       retroshare-gui/src/gui/icons/filetype/c.svg
+       retroshare-gui/src/gui/icons/filetype/cpp.svg
+       retroshare-gui/src/gui/icons/filetype/dll.svg
+       retroshare-gui/src/gui/icons/filetype/document.svg
+       retroshare-gui/src/gui/icons/filetype/h.svg
+       retroshare-gui/src/gui/icons/filetype/img.svg
+       retroshare-gui/src/gui/icons/filetype/patch.svg
+       retroshare-gui/src/gui/icons/filetype/pdf.svg
+       retroshare-gui/src/gui/icons/filetype/program.svg
+       retroshare-gui/src/gui/icons/folder-account.svg
+       retroshare-gui/src/gui/icons/folder.png
+       retroshare-gui/src/gui/icons/folderopen.png
+       retroshare-gui/src/gui/icons/fullscreen-exit.png
+       retroshare-gui/src/gui/icons/fullscreen.png
+       retroshare-gui/src/gui/icons/identities.png
+       retroshare-gui/src/gui/icons/invite64.png
+       retroshare-gui/src/gui/icons/mail/attach16.png
+       retroshare-gui/src/gui/icons/mail/attach24.png
+       retroshare-gui/src/gui/icons/mail/compose.png
+       retroshare-gui/src/gui/icons/mail/contacts.png
+       retroshare-gui/src/gui/icons/mail/delete.png
+       retroshare-gui/src/gui/icons/mail/downloadall.png
+       retroshare-gui/src/gui/icons/mail/filter24.png
+       retroshare-gui/src/gui/icons/mail/foward.png
+       retroshare-gui/src/gui/icons/mail/quote.png
+       retroshare-gui/src/gui/icons/mail/reply-all.png
+       retroshare-gui/src/gui/icons/mail/reply.png
+       retroshare-gui/src/gui/icons/mail/save.png
+       retroshare-gui/src/gui/icons/mail/send.png
+       retroshare-gui/src/gui/icons/mail/tags.png
+       retroshare-gui/src/gui/icons/mail/write-mail.png
+       retroshare-gui/src/gui/icons/minus.svg
+       retroshare-gui/src/gui/icons/newtab.svg
+       retroshare-gui/src/gui/icons/newwindow.svg
+       retroshare-gui/src/gui/icons/no_avatar.png
+       retroshare-gui/src/gui/icons/no_avatar_square.png
+       retroshare-gui/src/gui/icons/notification.png
+       retroshare-gui/src/gui/icons/notification.svg
+       retroshare-gui/src/gui/icons/person.png
+       retroshare-gui/src/gui/icons/plus.svg
+       retroshare-gui/src/gui/icons/png/add-file.png
+       retroshare-gui/src/gui/icons/png/add-identity.png
+       retroshare-gui/src/gui/icons/png/add-image.png
+       retroshare-gui/src/gui/icons/png/add.png
+       retroshare-gui/src/gui/icons/png/addstickers.png
+       retroshare-gui/src/gui/icons/png/anonymous.png
+       retroshare-gui/src/gui/icons/png/arrow-left.png
+       retroshare-gui/src/gui/icons/png/arrow-right.png
+       retroshare-gui/src/gui/icons/png/attach-image.png
+       retroshare-gui/src/gui/icons/png/attach.png
+       retroshare-gui/src/gui/icons/png/attachements.png
+       retroshare-gui/src/gui/icons/png/bandwidth.png
+       retroshare-gui/src/gui/icons/png/cancel.png
+       retroshare-gui/src/gui/icons/png/chat-bubble-notify.png
+       retroshare-gui/src/gui/icons/png/chat-bubble.png
+       retroshare-gui/src/gui/icons/png/comment.png
+       retroshare-gui/src/gui/icons/png/copy.png
+       retroshare-gui/src/gui/icons/png/correct.png
+       retroshare-gui/src/gui/icons/png/digital-key.png
+       retroshare-gui/src/gui/icons/png/dock.png
+       retroshare-gui/src/gui/icons/png/down-arrow.png
+       retroshare-gui/src/gui/icons/png/download.png
+       retroshare-gui/src/gui/icons/png/enter.png
+       retroshare-gui/src/gui/icons/png/exit2.png
+       retroshare-gui/src/gui/icons/png/fileshare.png
+       retroshare-gui/src/gui/icons/png/font.png
+       retroshare-gui/src/gui/icons/png/forum.png
+       retroshare-gui/src/gui/icons/png/forums-default.png
+       retroshare-gui/src/gui/icons/png/forums-signed.png
+       retroshare-gui/src/gui/icons/png/fullscreen_arrows.png
+       retroshare-gui/src/gui/icons/png/help.png
+       retroshare-gui/src/gui/icons/png/highlight.png
+       retroshare-gui/src/gui/icons/png/history-clock-blue.png
+       retroshare-gui/src/gui/icons/png/history-clock-white.png
+       retroshare-gui/src/gui/icons/png/home.png
+       retroshare-gui/src/gui/icons/png/invite.png
+       retroshare-gui/src/gui/icons/png/leave.png
+       retroshare-gui/src/gui/icons/png/leave2.png
+       retroshare-gui/src/gui/icons/png/message.png
+       retroshare-gui/src/gui/icons/png/microphone_mute.png
+       retroshare-gui/src/gui/icons/png/netgraph2.png
+       retroshare-gui/src/gui/icons/png/network-puplic.png
+       retroshare-gui/src/gui/icons/png/new.png
+       retroshare-gui/src/gui/icons/png/newsfeed2.png
+       retroshare-gui/src/gui/icons/png/options2.png
+       retroshare-gui/src/gui/icons/png/pencil-edit-button.png
+       retroshare-gui/src/gui/icons/png/person.png
+       retroshare-gui/src/gui/icons/png/phone.png
+       retroshare-gui/src/gui/icons/png/phone_hangup.png
+       retroshare-gui/src/gui/icons/png/play.png
+       retroshare-gui/src/gui/icons/png/postedlinks.png
+       retroshare-gui/src/gui/icons/png/profile.png
+       retroshare-gui/src/gui/icons/png/search.png
+       retroshare-gui/src/gui/icons/png/send-message.png
+       retroshare-gui/src/gui/icons/png/smiley.png
+       retroshare-gui/src/gui/icons/png/speaker.png
+       retroshare-gui/src/gui/icons/png/speaker_mute.png
+       retroshare-gui/src/gui/icons/png/thumbs-down.png
+       retroshare-gui/src/gui/icons/png/thumbs-up.png
+       retroshare-gui/src/gui/icons/png/top.png
+       retroshare-gui/src/gui/icons/png/typing.png
+       retroshare-gui/src/gui/icons/png/undock.png
+       retroshare-gui/src/gui/icons/png/up-arrow.png
+       retroshare-gui/src/gui/icons/png/video.png
+       retroshare-gui/src/gui/icons/png/wiki-notify.png
+       retroshare-gui/src/gui/icons/png/wiki.png
+       retroshare-gui/src/gui/icons/png/wire-circle.png
+       retroshare-gui/src/gui/icons/png/wire-notify.png
+       retroshare-gui/src/gui/icons/search_red_128.png
+       retroshare-gui/src/gui/icons/settings/appearance.svg
+       retroshare-gui/src/gui/icons/settings/chat.svg
+       retroshare-gui/src/gui/icons/settings/filesharing.svg
+       retroshare-gui/src/gui/icons/settings/forums.svg
+       retroshare-gui/src/gui/icons/settings/general.svg
+       retroshare-gui/src/gui/icons/settings/messages.svg
+       retroshare-gui/src/gui/icons/settings/notify.svg
+       retroshare-gui/src/gui/icons/settings/permissions.svg
+       retroshare-gui/src/gui/icons/settings/plugins.svg
+       retroshare-gui/src/gui/icons/settings/posted.svg
+       retroshare-gui/src/gui/icons/settings/profile.svg
+       retroshare-gui/src/gui/icons/settings/sound.svg
+       retroshare-gui/src/gui/icons/settings/webinterface.svg
+       retroshare-gui/src/gui/icons/ssl.png
+       retroshare-gui/src/gui/icons/svg/calendar-blank.svg
+       retroshare-gui/src/gui/icons/svg/calendar-month.svg
+       retroshare-gui/src/gui/icons/svg/calendar-today.svg
+       retroshare-gui/src/gui/icons/svg/calendar-week.svg
+       retroshare-gui/src/gui/icons/svg/flat-view.svg
+       retroshare-gui/src/gui/icons/svg/gridlayout.svg
+       retroshare-gui/src/gui/icons/svg/hidden.svg
+       retroshare-gui/src/gui/icons/svg/keyring.svg
+       retroshare-gui/src/gui/icons/svg/lastpost-view.svg
+       retroshare-gui/src/gui/icons/svg/password.svg
+       retroshare-gui/src/gui/icons/svg/paste.svg
+       retroshare-gui/src/gui/icons/svg/paste_image.svg
+       retroshare-gui/src/gui/icons/svg/person.svg
+       retroshare-gui/src/gui/icons/svg/randomness.svg
+       retroshare-gui/src/gui/icons/svg/ratio-auto.svg
+       retroshare-gui/src/gui/icons/svg/refresh.svg
+       retroshare-gui/src/gui/icons/svg/share.svg
+       retroshare-gui/src/gui/icons/svg/threaded-view.svg
+       retroshare-gui/src/gui/icons/textedit/align.png
+       retroshare-gui/src/gui/icons/textedit/bold.png
+       retroshare-gui/src/gui/icons/textedit/bullet-list.png
+       retroshare-gui/src/gui/icons/textedit/code.png
+       retroshare-gui/src/gui/icons/textedit/copy.png
+       retroshare-gui/src/gui/icons/textedit/cut.png
+       retroshare-gui/src/gui/icons/textedit/font-decrease.png
+       retroshare-gui/src/gui/icons/textedit/font-increase.png
+       retroshare-gui/src/gui/icons/textedit/left-indent.png
+       retroshare-gui/src/gui/icons/textedit/link.png
+       retroshare-gui/src/gui/icons/textedit/numberd-list.png
+       retroshare-gui/src/gui/icons/textedit/paste.png
+       retroshare-gui/src/gui/icons/textedit/redo.png
+       retroshare-gui/src/gui/icons/textedit/right-indent.png
+       retroshare-gui/src/gui/icons/textedit/settings.png
+       retroshare-gui/src/gui/icons/textedit/smile.png
+       retroshare-gui/src/gui/icons/textedit/strikethrough.png
+       retroshare-gui/src/gui/icons/textedit/underline.png
+       retroshare-gui/src/gui/icons/textedit/undo.png
+       retroshare-gui/src/gui/icons/transport128.png
+       retroshare-gui/src/gui/icons/turtle128.png
+       retroshare-gui/src/gui/icons/wiki.png
+       retroshare-gui/src/gui/icons/wire-circle.png
+       retroshare-gui/src/gui/icons/wire.png
+       retroshare-gui/src/gui/images/admin-16.png
+       retroshare-gui/src/gui/images/admin-24.png
+       retroshare-gui/src/gui/images/anonymous_128_blue.png
+       retroshare-gui/src/gui/images/extension_32.png
+       retroshare-gui/src/gui/images/extension_48.png
+       retroshare-gui/src/gui/images/junk.png
+       retroshare-gui/src/gui/images/junk_off.png
+       retroshare-gui/src/gui/images/junk_on.png
+       retroshare-gui/src/gui/images/message-state-header.png
+       retroshare-gui/src/gui/images/pause.png
+       retroshare-gui/src/gui/images/pin32.png
+       retroshare-gui/src/gui/images/resume.png
+       retroshare-gui/src/gui/images/start.png
+       retroshare-gui/src/gui/images/startall.png
+       retroshare-gui/src/gui/images/thumb-default-video.png
+Copyright: Pictogrammers and contributors, Google LLC
+License: Apache-2.0
+Comment: Material Design Icons (pictogrammers.com/library/mdi), recoloured, some
+ of them shaded.
+
+Files: plugins/FeedReader/gui/images/FeedAdd.png
+       retroshare-gui/src/gui/images/disabled_plugin_48.png
+Copyright: Pictogrammers and contributors, Google LLC
+           Everaldo Coelho and the Crystal Project team
+License: Apache-2.0 AND LGPL-2.0-or-later
+Comment: Material Design Icons, recoloured and shaded, with a mark of Crystal Project.
+
+Files: retroshare-gui/src/gui/images/flags/af.png
+       retroshare-gui/src/gui/images/flags/bg.png
+       retroshare-gui/src/gui/images/flags/ca_ES.png
+       retroshare-gui/src/gui/images/flags/cn.png
+       retroshare-gui/src/gui/images/flags/cs.png
+       retroshare-gui/src/gui/images/flags/da.png
+       retroshare-gui/src/gui/images/flags/de.png
+       retroshare-gui/src/gui/images/flags/dk.png
+       retroshare-gui/src/gui/images/flags/el.png
+       retroshare-gui/src/gui/images/flags/en.png
+       retroshare-gui/src/gui/images/flags/es.png
+       retroshare-gui/src/gui/images/flags/fi.png
+       retroshare-gui/src/gui/images/flags/fr.png
+       retroshare-gui/src/gui/images/flags/hu.png
+       retroshare-gui/src/gui/images/flags/it.png
+       retroshare-gui/src/gui/images/flags/ja_JP.png
+       retroshare-gui/src/gui/images/flags/ko.png
+       retroshare-gui/src/gui/images/flags/nl.png
+       retroshare-gui/src/gui/images/flags/pl.png
+       retroshare-gui/src/gui/images/flags/pt.png
+       retroshare-gui/src/gui/images/flags/ru.png
+       retroshare-gui/src/gui/images/flags/se.png
+       retroshare-gui/src/gui/images/flags/sl.png
+       retroshare-gui/src/gui/images/flags/sv.png
+       retroshare-gui/src/gui/images/flags/tr.png
+       retroshare-gui/src/gui/images/flags/zh_CN.png
+       retroshare-gui/src/gui/images/flags/zh_TW.png
+Copyright: 2013, Panayiotis Lipiridis
+License: MIT
+Comment: flag-icons (github.com/lipis/flag-icons).
+
+Files: plugins/FeedReader/gui/images/Folder.png
+       plugins/FeedReader/gui/images/FolderAdd.png
+       plugins/VOIP/gui/images/video-icon-big.png
+       retroshare-gui/src/gui/PhotoShare/images/album_subscribe.png
+       retroshare-gui/src/gui/Posted/images/classic.png
+       retroshare-gui/src/gui/Posted/images/photo.png
+       retroshare-gui/src/gui/icons/GRouter128.png
+       retroshare-gui/src/gui/icons/blank_blue_128.png
+       retroshare-gui/src/gui/icons/blank_green_128.png
+       retroshare-gui/src/gui/icons/blank_red_128.png
+       retroshare-gui/src/gui/icons/browsable_blue_128.png
+       retroshare-gui/src/gui/icons/browsable_green_128.png
+       retroshare-gui/src/gui/icons/bullet_blue_128.png
+       retroshare-gui/src/gui/icons/bullet_green_128.png
+       retroshare-gui/src/gui/icons/bullet_grey_128.png
+       retroshare-gui/src/gui/icons/bullet_red_128.png
+       retroshare-gui/src/gui/icons/bullet_yellow_128.png
+       retroshare-gui/src/gui/icons/filetype/collection.svg
+       retroshare-gui/src/gui/icons/filetype/picture.svg
+       retroshare-gui/src/gui/icons/global_switch_off_128.png
+       retroshare-gui/src/gui/icons/global_switch_on_128.png
+       retroshare-gui/src/gui/icons/i2p-128.png
+       retroshare-gui/src/gui/icons/no-tor.png
+       retroshare-gui/src/gui/icons/png/chats-private.png
+       retroshare-gui/src/gui/icons/png/chats-signed.png
+       retroshare-gui/src/gui/icons/png/chats.png
+       retroshare-gui/src/gui/icons/png/circles-green.png
+       retroshare-gui/src/gui/icons/png/circles-notify.png
+       retroshare-gui/src/gui/icons/png/menu.png
+       retroshare-gui/src/gui/icons/png/network2.png
+       retroshare-gui/src/gui/icons/png/next-unread.png
+       retroshare-gui/src/gui/icons/png/photo.png
+       retroshare-gui/src/gui/icons/settings/jasonapi.svg
+       retroshare-gui/src/gui/icons/svg/listlayout.svg
+       retroshare-gui/src/gui/icons/svg/picture.svg
+       retroshare-gui/src/gui/icons/svg/ratio-1-1.svg
+       retroshare-gui/src/gui/icons/svg/ratio-16-9.svg
+       retroshare-gui/src/gui/icons/svg/ratio-3-4.svg
+       retroshare-gui/src/gui/icons/textedit/italic.png
+       retroshare-gui/src/gui/icons/textedit/photo-of-a-landscape.png
+       retroshare-gui/src/gui/icons/tile_checking_48.png
+       retroshare-gui/src/gui/icons/tile_downloaded_48.png
+       retroshare-gui/src/gui/icons/tile_downloading_48.png
+       retroshare-gui/src/gui/icons/tile_inactive_48.png
+       retroshare-gui/src/gui/icons/tor-logo.png
+       retroshare-gui/src/gui/icons/tor-on.png
+       retroshare-gui/src/gui/icons/tor-stopping.png
+       retroshare-gui/src/gui/images/SimpleText.png
+       retroshare-gui/src/gui/images/SmileyText.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-116.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-away-116.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-busy-116.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-idle-116.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-offline-116.png
+       retroshare-gui/src/gui/images/avatarstatus-bg-online-116.png
+       retroshare-gui/src/gui/images/blank_128_blue.png
+       retroshare-gui/src/gui/images/blank_128_green.png
+       retroshare-gui/src/gui/images/blue_lock.png
+       retroshare-gui/src/gui/images/blue_lock_open.png
+       retroshare-gui/src/gui/images/browsable_128_blue.png
+       retroshare-gui/src/gui/images/browsable_128_green.png
+       retroshare-gui/src/gui/images/btn_blue.png
+       retroshare-gui/src/gui/images/btn_blue_hover.png
+       retroshare-gui/src/gui/images/chat.png
+       retroshare-gui/src/gui/images/copy.png
+       retroshare-gui/src/gui/images/copyrslink.png
+       retroshare-gui/src/gui/images/decrypt-mail.png
+       retroshare-gui/src/gui/images/deleteall.png
+       retroshare-gui/src/gui/images/directoryadd_24x24_shadow.png
+       retroshare-gui/src/gui/images/directoryselect_24x24_shadow.png
+       retroshare-gui/src/gui/images/download.png
+       retroshare-gui/src/gui/images/feedback_arrow.png
+       retroshare-gui/src/gui/images/filecomments.png
+       retroshare-gui/src/gui/images/fileinfo.png
+       retroshare-gui/src/gui/images/fileopen.png
+       retroshare-gui/src/gui/images/filepriority.png
+       retroshare-gui/src/gui/images/find-16.png
+       retroshare-gui/src/gui/images/find.png
+       retroshare-gui/src/gui/images/folder-sent.png
+       retroshare-gui/src/gui/images/folder-trash.png
+       retroshare-gui/src/gui/images/foldermail.png
+       retroshare-gui/src/gui/images/folderopen.png
+       retroshare-gui/src/gui/images/graph-checking.png
+       retroshare-gui/src/gui/images/graph-downloaded.png
+       retroshare-gui/src/gui/images/graph-downloading.png
+       retroshare-gui/src/gui/images/graph-line-inverted.png
+       retroshare-gui/src/gui/images/graph-line.png
+       retroshare-gui/src/gui/images/graph-notdownload.png
+       retroshare-gui/src/gui/images/grayled.png
+       retroshare-gui/src/gui/images/hide_toolbox_frame.png
+       retroshare-gui/src/gui/images/hot_0.png
+       retroshare-gui/src/gui/images/hot_1.png
+       retroshare-gui/src/gui/images/hot_2.png
+       retroshare-gui/src/gui/images/hot_3.png
+       retroshare-gui/src/gui/images/hot_4.png
+       retroshare-gui/src/gui/images/hot_5.png
+       retroshare-gui/src/gui/images/ledoff1.png
+       retroshare-gui/src/gui/images/ledon1.png
+       retroshare-gui/src/gui/images/list_bullet_arrow.png
+       retroshare-gui/src/gui/images/loader/circleball-16.gif
+       retroshare-gui/src/gui/images/loader/indicator-16.gif
+       retroshare-gui/src/gui/images/logo/background.png
+       retroshare-gui/src/gui/images/logo/background_lessblue.png
+       retroshare-gui/src/gui/images/message-mail-read.png
+       retroshare-gui/src/gui/images/message-mail.png
+       retroshare-gui/src/gui/images/message-news.png
+       retroshare-gui/src/gui/images/message-state-read.png
+       retroshare-gui/src/gui/images/message-state-unread.png
+       retroshare-gui/src/gui/images/orange-bubble-64.png
+       retroshare-gui/src/gui/images/pasterslink.png
+       retroshare-gui/src/gui/images/preview.png
+       retroshare-gui/src/gui/images/priorityauto.png
+       retroshare-gui/src/gui/images/priorityquestion.png
+       retroshare-gui/src/gui/images/save24.png
+       retroshare-gui/src/gui/images/show_toolbox_frame.png
+       retroshare-gui/src/gui/images/stop.png
+       retroshare-gui/src/gui/images/tags/pgp-unknown.png
+       retroshare-gui/src/gui/images/up.png
+       retroshare-gui/src/gui/images/up0down0.png
+       retroshare-gui/src/gui/images/up0down1.png
+       retroshare-gui/src/gui/images/up1down0.png
+       retroshare-gui/src/gui/images/up1down1.png
+       retroshare-gui/src/gui/images/uploads.png
+       retroshare-gui/src/gui/images/white-bubble-64.png
+       retroshare-gui/src/gui/images/yellowled.png
+Copyright: 2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+Comment: drawn for RetroShare.
+
+Files: retroshare-gui/src/gui/icons/biohazard_red.png
+       retroshare-gui/src/gui/icons/biohazard_yellow.png
+       retroshare-gui/src/gui/icons/bullet_green_yellow_star_128.png
+       retroshare-gui/src/gui/icons/filetype/video.svg
+       retroshare-gui/src/gui/icons/groups/blue.svg
+       retroshare-gui/src/gui/icons/groups/colored.svg
+       retroshare-gui/src/gui/icons/groups/green.svg
+       retroshare-gui/src/gui/icons/groups/pink.svg
+       retroshare-gui/src/gui/icons/groups/purple.svg
+       retroshare-gui/src/gui/icons/groups/red.svg
+       retroshare-gui/src/gui/icons/groups/yellow.svg
+       retroshare-gui/src/gui/icons/png/people2.png
+       retroshare-gui/src/gui/icons/png/thumbs-neutral.png
+       retroshare-gui/src/gui/icons/settings/people.svg
+       retroshare-gui/src/gui/icons/svg/people2.svg
+       retroshare-gui/src/gui/icons/tor-off.png
+Copyright: 2026, Retroshare Team <contact@retroshare.cc>
+           Pictogrammers and contributors, Google LLC
+License: AGPL-3.0-or-later AND Apache-2.0
+Comment: drawn for RetroShare with shapes of Material Design Icons.
+
+Files: retroshare-gui/src/gui/images/message-mail-forwarded-read.png
+       retroshare-gui/src/gui/images/message-mail-forwarded.png
+       retroshare-gui/src/gui/images/message-mail-replied-forw-read.png
+       retroshare-gui/src/gui/images/message-mail-replied-forw.png
+       retroshare-gui/src/gui/images/message-mail-replied-read.png
+       retroshare-gui/src/gui/images/message-mail-replied.png
+       retroshare-gui/src/gui/images/user/identity24away.png
+       retroshare-gui/src/gui/images/user/identity24idle.png
+Copyright: 2026, Retroshare Team <contact@retroshare.cc>
+           Everaldo Coelho and the Crystal Project team
+License: AGPL-3.0-or-later AND LGPL-2.0-or-later
+Comment: drawn for RetroShare with parts of Crystal Project icons.
+
+Files: retroshare-gui/src/gui/images/network_map.png
+Copyright: 2017, Cyril Soler <csoler@users.sourceforge.net>
+License: AGPL-3.0-or-later
+Comment: drawn for RetroShare.

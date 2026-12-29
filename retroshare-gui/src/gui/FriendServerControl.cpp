@@ -217,12 +217,6 @@ void FriendServerControl::onOnionPortEdit(int)
 
 void FriendServerControl::onOnionAddressEdit(const QString&)
 {
-    while(mCurrentlyCheckingServerAddress)
-    {
-        std::cerr << "  waiting for free slot" << std::endl;
-        std::this_thread::sleep_for(std::chrono::milliseconds(500));	// wait for ongoing check to finish.
-    }
-
     std::cerr << "Resetting connection proxy timer" << std::endl;
 
     // Setup timer to auto-check the friend server address
@@ -234,6 +228,13 @@ void FriendServerControl::onOnionAddressEdit(const QString&)
 void FriendServerControl::checkServerAddress()
 {
     std::cerr << "In checkServerAddress() ..." << std::endl;
+
+    // One check at a time. Its result is delivered to this thread, which must not wait for it.
+    if(mCurrentlyCheckingServerAddress)
+    {
+        mConnectionCheckTimer->start();
+        return;
+    }
 
     mCurrentlyCheckingServerAddress = true;
 

@@ -20,6 +20,7 @@
 
 #include <QBuffer>
 #include <QMessageBox>
+#include <QPointer>
 #include <QToolTip>
 
 #include "IdEditDialog.h"
@@ -252,13 +253,17 @@ void IdEditDialog::setupExistingId(const RsGxsGroupId& keyId)
 	mIsNew = false;
 	mGroupId.clear();
 
-	RsThread::async([this,keyId]()
+	// The dialog can be cancelled, and deleted, while the identity loads: the result goes back through
+	// qApp and is dropped when the dialog is gone.
+	QPointer<IdEditDialog> self(this);
+
+	RsThread::async([self,keyId]()
 	{
 		std::vector<RsGxsIdGroup> datavector;
 		bool res = rsIdentity->getIdentitiesInfo(
 		            std::set<RsGxsId>({(RsGxsId)keyId}), datavector );
 
-		RsQThreadUtils::postToObject( [this,keyId,res,datavector]()
+		RsQThreadUtils::postToObject( [self,keyId,res,datavector]()
 		{
 			/* Here it goes any code you want to be executed on the Qt Gui
 			 * thread, for example to update the data model with new information
@@ -266,7 +271,10 @@ void IdEditDialog::setupExistingId(const RsGxsGroupId& keyId)
 			 * Qt::QueuedConnection is important!
 			 */
 
-			mStateHelper->setLoading(IDEDITDIALOG_LOADID, false);
+			if(!self)
+				return;
+
+			self->mStateHelper->setLoading(IDEDITDIALOG_LOADID, false);
 
 			/* get details from libretroshare */
 
@@ -274,18 +282,18 @@ void IdEditDialog::setupExistingId(const RsGxsGroupId& keyId)
 			{
 				std::cerr << __PRETTY_FUNCTION__ << " failed to collect group info for identity " << keyId << std::endl;
 
-				ui->lineEdit_KeyId->setText(tr("Error KeyID invalid"));
-				ui->lineEdit_Nickname->setText("");
+				self->ui->lineEdit_KeyId->setText(tr("Error KeyID invalid"));
+				self->ui->lineEdit_Nickname->setText("");
 
-				ui->lineEdit_GpgHash->setText(tr("N/A"));
-				ui->lineEdit_GpgId->setText(tr("N/A"));
-				ui->lineEdit_GpgName->setText(tr("N/A"));
+				self->ui->lineEdit_GpgHash->setText(tr("N/A"));
+				self->ui->lineEdit_GpgId->setText(tr("N/A"));
+				self->ui->lineEdit_GpgName->setText(tr("N/A"));
 				return;
 			}
 
-            loadExistingId(datavector[0]);
+            self->loadExistingId(datavector[0]);
 
-		}, this );
+		}, qApp );
 	});
 
     // force resize of dialog, to hide empty space from the hidden recogn tags area

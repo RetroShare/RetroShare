@@ -75,6 +75,18 @@ void SoundEvents::addEvent(const QString &groupName, const QString &eventName, c
 void SoundManager::create()
 {
 	if (soundManager == NULL) {
+		/* The QSoundEffect of the manager starts Qt Multimedia, whose FFmpeg
+		 * backend opens every hardware video device it knows of to list them,
+		 * CUDA included: on an NVIDIA machine that loads the CUDA and GL drivers
+		 * and their threads, for sounds only, and a fault in one of these threads
+		 * crashes the program. No hardware video devices unless the user names
+		 * some: "," is a list without names (an empty value removes the variable
+		 * on Windows). */
+		if (!qEnvironmentVariableIsSet("QT_FFMPEG_DECODING_HW_DEVICE_TYPES"))
+			qputenv("QT_FFMPEG_DECODING_HW_DEVICE_TYPES", ",");
+		if (!qEnvironmentVariableIsSet("QT_FFMPEG_ENCODING_HW_DEVICE_TYPES"))
+			qputenv("QT_FFMPEG_ENCODING_HW_DEVICE_TYPES", ",");
+
 		soundManager = new SoundManager;
 	}
 }
