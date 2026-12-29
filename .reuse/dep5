@@ -327,10 +327,6 @@ Copyright: 2013-2019, Colin Duquesnoy
 License: CC-BY-4.0
 Comment: QDarkStyleSheet v3.0.2 images.
 
-Files: retroshare-gui/src/gui/images/extension.svg
-Copyright: Andreas Nilsson, Tango Desktop Project
-License: CC-BY-SA-2.0
-
 Files: retroshare-gui/src/gui/TheWire/images/external-link.svg
        retroshare-gui/src/gui/TheWire/images/link.svg
 Copyright: 2013-2017, Cole Bennett
