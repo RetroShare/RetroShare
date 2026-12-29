@@ -15,7 +15,6 @@
         <file>icons/svg/gridlayout.svg</file>
         <file>icons/svg/people2.svg</file>
         <file>icons/anonymous_blue_128.png</file>
-        <file>icons/aol.png</file>
         <file>icons/transport128.png</file>
         <file>icons/bandwidth128.png</file>
         <file>icons/RTT128.png</file>
@@ -47,7 +46,6 @@
         <file>icons/folderopen.png</file>
         <file>icons/global_switch_off_128.png</file>
         <file>icons/global_switch_on_128.png</file>
-        <file>icons/gmail.png</file>
         <file>icons/help_128.png</file>
         <file>icons/help_64.png</file>
         <file>icons/identities.png</file>
@@ -58,7 +56,6 @@
         <file>icons/logo_128.png</file>
         <file>icons/logo_1_connected_128.png</file>
         <file>icons/logo_2_connected_128.png</file>
-        <file>icons/outlook.png</file>
         <file>icons/ssl.png</file>
         <file>icons/plugins_128.png</file>
         <file>icons/png/add.png</file>
@@ -207,8 +204,6 @@
         <file>icons/void_128.png</file>
         <file>icons/warning_red_128.png</file>
         <file>icons/warning_yellow_128.png</file>
-        <file>icons/yahoo.png</file>
-        <file>icons/yandex.png</file>
         <file>icons/png/markdown-mark.png</file>
         <file>icons/board.png</file>
         <file>icons/channel.png</file>

@@ -709,8 +709,6 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        retroshare-gui/src/gui/PhotoShare/images/subscribed_album_48.png
        retroshare-gui/src/gui/icons/avatar_128.png
        retroshare-gui/src/gui/icons/avatar_grey_128.png
-       retroshare-gui/src/gui/icons/browsable_blue_128.png
-       retroshare-gui/src/gui/icons/browsable_green_128.png
        retroshare-gui/src/gui/icons/star_overlay_128.png
        retroshare-gui/src/gui/icons/switch00_128.png
        retroshare-gui/src/gui/icons/switch01_128.png
@@ -724,8 +722,6 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        retroshare-gui/src/gui/images/avatar_request_unknown.png
        retroshare-gui/src/gui/images/blue_lock.png
        retroshare-gui/src/gui/images/blue_lock_open.png
-       retroshare-gui/src/gui/images/browsable_128_blue.png
-       retroshare-gui/src/gui/images/browsable_128_green.png
        retroshare-gui/src/gui/images/closehover.png
        retroshare-gui/src/gui/images/closenormal.png
        retroshare-gui/src/gui/images/closepressed.png
@@ -867,12 +863,9 @@ Files: plugins/FeedReader/gui/images/Feed.png
        retroshare-gui/src/gui/WikiPoos/images/editpage.png
        retroshare-gui/src/gui/WikiPoos/images/reload.png
        retroshare-gui/src/gui/icons/DHT128.png
-       retroshare-gui/src/gui/icons/GRouter128.png
        retroshare-gui/src/gui/icons/RTT128.png
        retroshare-gui/src/gui/icons/anonymous_blue_128.png
        retroshare-gui/src/gui/icons/bandwidth128.png
-       retroshare-gui/src/gui/icons/biohazard_red.png
-       retroshare-gui/src/gui/icons/biohazard_yellow.png
        retroshare-gui/src/gui/icons/board.png
        retroshare-gui/src/gui/icons/cancel.svg
        retroshare-gui/src/gui/icons/channel.png
@@ -1123,10 +1116,12 @@ Comment: flag-icons (github.com/lipis/flag-icons).
 
 Files: retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/Posted/images/photo.png
-       retroshare-gui/src/gui/icons/aol.png
+       retroshare-gui/src/gui/icons/GRouter128.png
        retroshare-gui/src/gui/icons/blank_blue_128.png
        retroshare-gui/src/gui/icons/blank_green_128.png
        retroshare-gui/src/gui/icons/blank_red_128.png
+       retroshare-gui/src/gui/icons/browsable_blue_128.png
+       retroshare-gui/src/gui/icons/browsable_green_128.png
        retroshare-gui/src/gui/icons/bullet_blue_128.png
        retroshare-gui/src/gui/icons/bullet_green_128.png
        retroshare-gui/src/gui/icons/bullet_grey_128.png
@@ -1136,10 +1131,8 @@ Files: retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/icons/filetype/picture.svg
        retroshare-gui/src/gui/icons/global_switch_off_128.png
        retroshare-gui/src/gui/icons/global_switch_on_128.png
-       retroshare-gui/src/gui/icons/gmail.png
        retroshare-gui/src/gui/icons/i2p-128.png
        retroshare-gui/src/gui/icons/no-tor.png
-       retroshare-gui/src/gui/icons/outlook.png
        retroshare-gui/src/gui/icons/png/chats-private.png
        retroshare-gui/src/gui/icons/png/chats-signed.png
        retroshare-gui/src/gui/icons/png/chats.png
@@ -1161,8 +1154,6 @@ Files: retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/icons/tor-logo.png
        retroshare-gui/src/gui/icons/tor-on.png
        retroshare-gui/src/gui/icons/tor-stopping.png
-       retroshare-gui/src/gui/icons/yahoo.png
-       retroshare-gui/src/gui/icons/yandex.png
        retroshare-gui/src/gui/images/SimpleText.png
        retroshare-gui/src/gui/images/SmileyText.png
        retroshare-gui/src/gui/images/avatarstatus-bg-116.png
@@ -1173,6 +1164,8 @@ Files: retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/images/avatarstatus-bg-online-116.png
        retroshare-gui/src/gui/images/blank_128_blue.png
        retroshare-gui/src/gui/images/blank_128_green.png
+       retroshare-gui/src/gui/images/browsable_128_blue.png
+       retroshare-gui/src/gui/images/browsable_128_green.png
        retroshare-gui/src/gui/images/btn_blue.png
        retroshare-gui/src/gui/images/btn_blue_hover.png
        retroshare-gui/src/gui/images/folder-sent.png
@@ -1207,7 +1200,9 @@ Copyright: 2026, Retroshare Team <contact@retroshare.cc>
 License: AGPL-3.0-or-later
 Comment: drawn for RetroShare.
 
-Files: retroshare-gui/src/gui/icons/bullet_green_yellow_star_128.png
+Files: retroshare-gui/src/gui/icons/biohazard_red.png
+       retroshare-gui/src/gui/icons/biohazard_yellow.png
+       retroshare-gui/src/gui/icons/bullet_green_yellow_star_128.png
        retroshare-gui/src/gui/icons/groups/blue.svg
        retroshare-gui/src/gui/icons/groups/colored.svg
        retroshare-gui/src/gui/icons/groups/green.svg

@@ -183,16 +183,6 @@
         <property name="text">
          <string>GMail</string>
         </property>
-        <property name="icon">
-         <iconset resource="../icons.qrc">
-          <normaloff>:/icons/gmail.png</normaloff>:/icons/gmail.png</iconset>
-        </property>
-        <property name="iconSize">
-         <size>
-          <width>32</width>
-          <height>32</height>
-         </size>
-        </property>
         <property name="checkable">
          <bool>false</bool>
         </property>
@@ -202,16 +192,6 @@
        <widget class="QPushButton" name="yahooButton">
         <property name="text">
          <string>Yahoo</string>
-        </property>
-        <property name="icon">
-         <iconset resource="../icons.qrc">
-          <normaloff>:/icons/yahoo.png</normaloff>:/icons/yahoo.png</iconset>
-        </property>
-        <property name="iconSize">
-         <size>
-          <width>32</width>
-          <height>32</height>
-         </size>
         </property>
         <property name="checkable">
          <bool>false</bool>
@@ -223,16 +203,6 @@
         <property name="text">
          <string>Outlook</string>
         </property>
-        <property name="icon">
-         <iconset resource="../icons.qrc">
-          <normaloff>:/icons/outlook.png</normaloff>:/icons/outlook.png</iconset>
-        </property>
-        <property name="iconSize">
-         <size>
-          <width>32</width>
-          <height>32</height>
-         </size>
-        </property>
         <property name="checkable">
          <bool>false</bool>
         </property>
@@ -243,16 +213,6 @@
         <property name="text">
          <string>AOL</string>
         </property>
-        <property name="icon">
-         <iconset resource="../icons.qrc">
-          <normaloff>:/icons/aol.png</normaloff>:/icons/aol.png</iconset>
-        </property>
-        <property name="iconSize">
-         <size>
-          <width>32</width>
-          <height>32</height>
-         </size>
-        </property>
         <property name="checkable">
          <bool>false</bool>
         </property>
@@ -262,16 +222,6 @@
        <widget class="QPushButton" name="yandexButton">
         <property name="text">
          <string>Yandex</string>
-        </property>
-        <property name="icon">
-         <iconset resource="../icons.qrc">
-          <normaloff>:/icons/yandex.png</normaloff>:/icons/yandex.png</iconset>
-        </property>
-        <property name="iconSize">
-         <size>
-          <width>32</width>
-          <height>32</height>
-         </size>
         </property>
         <property name="checkable">
          <bool>false</bool>
