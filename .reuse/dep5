@@ -697,7 +697,6 @@ Files: plugins/FeedReader/gui/images/FeedErrorOverlay.png
        plugins/FeedReader/gui/images/FolderAdd.png
        plugins/FeedReader/gui/images/Link.png
        plugins/FeedReader/gui/images/Root.png
-       plugins/VOIP/gui/images/video-icon-big.png
        retroshare-gui/src/gui/PhotoShare/images/album_create_64.png
        retroshare-gui/src/gui/PhotoShare/images/album_default_128.png
        retroshare-gui/src/gui/PhotoShare/images/album_subscribe.png
@@ -1114,7 +1113,8 @@ Copyright: 2013, Panayiotis Lipiridis
 License: MIT
 Comment: flag-icons (github.com/lipis/flag-icons).
 
-Files: retroshare-gui/src/gui/Posted/images/classic.png
+Files: plugins/VOIP/gui/images/video-icon-big.png
+       retroshare-gui/src/gui/Posted/images/classic.png
        retroshare-gui/src/gui/Posted/images/photo.png
        retroshare-gui/src/gui/icons/GRouter128.png
        retroshare-gui/src/gui/icons/blank_blue_128.png
