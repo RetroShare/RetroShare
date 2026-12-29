@@ -76,6 +76,8 @@ void LineEditClear::resizeEvent(QResizeEvent *)
 	int frameWidth = style()->pixelMetric(QStyle::PM_DefaultFrameWidth);
 	mClearButton->move(rect().right() - frameWidth - sz.width() + 2, (rect().bottom() - sz.height()) / 2 + 2);
 
+	updateFilterButtonGeometry();
+
 //#if QT_VERSION < 0x040700
 #if QT_VERSION < 0x050000//PlaceHolder text only shown when not have focus in Qt4
 	sz = mFilterLabel->sizeHint();
@@ -236,10 +238,29 @@ void LineEditClear::setFilterButtonIcon(const QIcon &icon)
 		mFilterButton->setIcon(icon);
 
 	ensurePolished();
-#if !defined(Q_OS_DARWIN)
-	QFontMetrics fm(this->font());
-	QSize size(QFontMetrics_horizontalAdvance(fm, "___"), fm.height());
-	mFilterButton->setFixedSize(size);
-	mFilterButton->setIconSize(size);
-#endif
+	updateFilterButtonGeometry();
+}
+
+/* Size the filter button from the current height of the line edit (not only
+ * from the font), so the search icon scales with the widget and stays
+ * vertically centered. The extra width is reserved for the popup menu
+ * indicator (see "padding-right: 10px" in the button style sheet). */
+void LineEditClear::updateFilterButtonGeometry()
+{
+	if (!mFilterButton)
+		return;
+
+	const int menuIndicatorWidth = 10;
+	int frameWidth = style()->pixelMetric(QStyle::PM_DefaultFrameWidth);
+	int iconSide = qMax(QFontMetrics(font()).height(), height() - 2 * frameWidth - 4);
+
+	QSize buttonSize(iconSide + menuIndicatorWidth, iconSide);
+	bool changed = (mFilterButton->size() != buttonSize);
+
+	mFilterButton->setIconSize(QSize(iconSide, iconSide));
+	mFilterButton->setFixedSize(buttonSize);
+	mFilterButton->move(frameWidth + 1, (height() - iconSide) / 2);
+
+	if (changed)
+		reposButtons();
 }
