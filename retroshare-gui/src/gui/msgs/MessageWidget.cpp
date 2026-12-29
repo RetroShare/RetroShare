@@ -52,8 +52,8 @@
 #include <retroshare/rsmail.h>
 
 /* Images for context menu icons */
-#define IMAGE_DOWNLOAD         ":/icons/png/download.png"
-#define IMAGE_DOWNLOADALL      ":/icons/mail/downloadall.png"
+#define IMAGE_DOWNLOAD         ":/icons/mail/download.svg"
+#define IMAGE_DOWNLOADALL      ":/icons/mail/download-all.svg"
 
 #define COLUMN_FILE_NAME   0
 #define COLUMN_FILE_SIZE   1
@@ -375,10 +375,10 @@ void MessageWidget::togglefileview(bool noUpdate/*=false*/)
 	*/
 
 	if (ui.expandFilesButton->isChecked()) {
-        ui.expandFilesButton->setIcon(FilesDefs::getIconFromQtResourcePath(QString(":/icons/png/down-arrow.png")));
+        ui.expandFilesButton->setIcon(FilesDefs::getIconFromQtResourcePath(QString(":/icons/mail/expand.svg")));
 		ui.expandFilesButton->setToolTip(tr("Hide the attachment pane"));
 	} else {
-        ui.expandFilesButton->setIcon(FilesDefs::getIconFromQtResourcePath(QString(":/icons/png/up-arrow.png")));
+        ui.expandFilesButton->setIcon(FilesDefs::getIconFromQtResourcePath(QString(":/icons/mail/collapse.svg")));
 		ui.expandFilesButton->setToolTip(tr("Show the attachment pane"));
 	}
 	if (!noUpdate)

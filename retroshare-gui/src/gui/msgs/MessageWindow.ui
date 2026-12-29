@@ -82,7 +82,7 @@
          </property>
          <property name="icon">
           <iconset resource="../icons.qrc">
-           <normaloff>:/icons/mail/compose.png</normaloff>:/icons/mail/compose.png</iconset>
+           <normaloff>:/icons/mail/compose.svg</normaloff>:/icons/mail/compose.svg</iconset>
          </property>
          <property name="iconSize">
           <size>
@@ -128,7 +128,7 @@
          </property>
          <property name="icon">
           <iconset resource="../icons.qrc">
-           <normaloff>:/icons/svg/design.svg</normaloff>:/icons/svg/design.svg</iconset>
+           <normaloff>:/icons/mail/display.svg</normaloff>:/icons/mail/display.svg</iconset>
          </property>
          <property name="iconSize">
           <size>
@@ -157,7 +157,7 @@
          </property>
          <property name="icon">
           <iconset resource="../icons.qrc">
-           <normaloff>:/icons/mail/tags.png</normaloff>:/icons/mail/tags.png</iconset>
+           <normaloff>:/icons/mail/tag.svg</normaloff>:/icons/mail/tag.svg</iconset>
          </property>
          <property name="iconSize">
           <size>

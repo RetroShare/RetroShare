@@ -183,10 +183,10 @@ void MessageWindow::setupFileActions()
 	menuBar()->addMenu(menu);
 
 	actionSaveAs = menu->addAction(tr("Save &As File"));
-    actionPrint = menu->addAction(FilesDefs::getIconFromQtResourcePath(":/images/textedit/fileprint.png"), tr("&Print..."));
+    actionPrint = menu->addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/print.svg"), tr("&Print..."));
 	actionPrint->setShortcut(QKeySequence::Print);
 
-    actionPrintPreview = menu->addAction(FilesDefs::getIconFromQtResourcePath(":/images/textedit/fileprint.png"), tr("Print Preview..."));
+    actionPrintPreview = menu->addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/print.svg"), tr("Print Preview..."));
 
 //	a = new QAction(FilesDefs::getIconFromQtResourcePath(":/images/textedit/exportpdf.png"), tr("&Export PDF..."), this);
 //	a->setShortcut(Qt::CTRL + Qt::Key_D);
