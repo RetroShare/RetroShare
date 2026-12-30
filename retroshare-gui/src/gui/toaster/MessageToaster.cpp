@@ -39,7 +39,7 @@ MessageToaster::MessageToaster(const std::string &peerId, const QString &title, 
 
 	/* set informations */
 	ui.subjectLabel->setText(tr("Sub:") + " " + title);
-	ui.subjectLabel->setToolTip(title);
+	ui.subjectLabel->setToolTip("<qt>" + title.toHtmlEscaped() + "</qt>"); // subject is pure text
 	ui.textLabel->setText(message);
 	ui.textLabel->setToolTip(message);
 
