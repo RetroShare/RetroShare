@@ -312,7 +312,7 @@ MessagesDialog::MessagesDialog(QWidget *parent)
     mTagEventHandlerId = 0;
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) { RsQThreadUtils::postToObject( [this,event]() { handleTagEvent_main_thread(event); }); }, mTagEventHandlerId, RsEventType::MAIL_TAG );
 
-    mFontSizeHandler.registerFontSize(ui.listWidget, 1.5f, [this] (QAbstractItemView*, int fontSize) {
+    mFontSizeHandler.registerFontSize(ui.listWidget, 1.3f, [this] (QAbstractItemView*, int fontSize) {
         // Set new font size on all items
         QList<int> rows;
         rows << ROW_INBOX << ROW_OUTBOX << ROW_DRAFTBOX;
@@ -324,8 +324,8 @@ MessagesDialog::MessagesDialog(QWidget *parent)
             item->setFont(font);
         }
     });
-    mFontSizeHandler.registerFontSize(ui.quickViewWidget, 1.5f);
-    mFontSizeHandler.registerFontSize(ui.messageTreeWidget, 1.5f, [this] (QAbstractItemView *view, int) {
+    mFontSizeHandler.registerFontSize(ui.quickViewWidget, 1.3f);
+    mFontSizeHandler.registerFontSize(ui.messageTreeWidget, 1.3f, [this] (QAbstractItemView *view, int) {
         mMessageModel->setFont(view->font());
     });
 }
@@ -577,7 +577,8 @@ void MessagesDialog::fillQuickView()
 
 	for (tag = tags.types.begin(); tag != tags.types.end(); ++tag) {
 		text = TagDefs::name(tag->first, tag->second.first);
-		QPixmap tagpixmap(16,16);
+		// QIcon only scales pixmaps down, so create it large enough for every font size
+		QPixmap tagpixmap(128,128);
 		tagpixmap.fill(QColor(tag->second.second));
 
 		item = new QListWidgetItem (text, ui.quickViewWidget);
