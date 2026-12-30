@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="#d99a00" fill-opacity="0.22" stroke="#d99a00" stroke-width="1"/><circle cx="5.8" cy="6.4" r="0.95" fill="#d99a00"/><circle cx="10.2" cy="6.4" r="0.95" fill="#d99a00"/><path d="M5 9.5A3.4 3.4 0 0 0 11 9.5" fill="none" stroke="#d99a00" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Mail icon for RetroShare. Original drawing, generated with Claude (AI). -->
+<circle cx="8" cy="8" r="6.5" fill="#d99a00" fill-opacity="0.22" stroke="#d99a00" stroke-width="1"/>
+<circle cx="5.8" cy="6.4" r="0.95" fill="#d99a00"/>
+<circle cx="10.2" cy="6.4" r="0.95" fill="#d99a00"/>
+<path d="M5 9.5A3.4 3.4 0 0 0 11 9.5" fill="none" stroke="#d99a00" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
