@@ -183,30 +183,24 @@ void StatisticsWindow::initStackedPage()
                    action = createPageAction(FilesDefs::getIconFromQtResourcePath(IMAGE_DHT), tr("DHT"), grp));
 	}
 	
-   /*std::cerr << "Looking for interfaces in existing plugins:" << std::endl;
-	 for(int i = 0;i<rsPlugins->nbPlugins();++i)
-	 {
-		 QIcon icon ;
+  /* Add the statistics pages of plugins */
+  for(int i = 0;i<rsPlugins->nbPlugins();++i)
+  {
+	RsPlugin *plugin = rsPlugins->plugin(i);
+	MainPage *pluginPage = (plugin != NULL) ? plugin->qt_statistics_page() : NULL;
 
-		 if(rsPlugins->plugin(i) != NULL && rsPlugins->plugin(i)->qt_page() != NULL)
-		 {
-			 if(rsPlugins->plugin(i)->qt_icon() != NULL)
-				 icon = *rsPlugins->plugin(i)->qt_icon() ;
-			 else
-                 icon = FilesDefs::getIconFromQtResourcePath(":images/extension_48.png") ;
+	if(pluginPage == NULL)
+		continue;
 
-			 std::cerr << "  Addign widget page for plugin " << rsPlugins->plugin(i)->getPluginName() << std::endl;
-			 MainPage *pluginPage = rsPlugins->plugin(i)->qt_page();
-			 QAction *pluginAction = createPageAction(icon, QString::fromUtf8(rsPlugins->plugin(i)->getPluginName().c_str()), grp);
-			 ui->stackPages->add(pluginPage, pluginAction);
-			 //notify.push_back(QPair<MainPage*, QAction*>(pluginPage, pluginAction));
-		 }
-		 else if(rsPlugins->plugin(i) == NULL)
-			 std::cerr << "  No plugin object !" << std::endl;
-		 else
-			 std::cerr << "  No plugin page !" << std::endl;
+	QIcon icon;
+	if(plugin->qt_icon() != NULL)
+		icon = *plugin->qt_icon();
+	else
+		icon = FilesDefs::getIconFromQtResourcePath(":images/extension_48.png");
 
-	 } */                                                    
+	ui->stackPages->add(pluginPage,
+	                 action = createPageAction(icon, QString::fromUtf8(plugin->getPluginName().c_str()), grp));
+  }
 
   /* Create the toolbar */
   ui->toolBar->addActions(grp->actions());
