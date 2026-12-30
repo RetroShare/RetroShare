@@ -544,6 +544,7 @@ list(
 	src/gui/connect/FriendRecommendDialog.h 
 
 	src/gui/msgs/MessagesDialog.h 
+	src/gui/msgs/MessagesDialogHolder.h 
 	src/gui/msgs/MessageInterface.h 
 	src/gui/msgs/MessageComposer.h 
 	src/gui/msgs/MessageWindow.h 
