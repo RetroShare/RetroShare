@@ -28,6 +28,14 @@
 #include <QSoundEffect>
 #endif
 
+/* On Linux, Qt 6 talks to the sound server (PulseAudio or PipeWire) with calls
+ * that wait for its answer without a time limit: see SoundManager::SoundManager(). */
+#if QT_VERSION >= QT_VERSION_CHECK (6, 0, 0) && defined(Q_OS_LINUX)
+#define SOUND_ON_OWN_THREAD
+class QThread;
+class SoundPlayer;
+#endif
+
 #define SOUND_NEW_CHAT_MESSAGE  "NewChatMessage"
 #define SOUND_USER_ONLINE       "User_go_Online"
 #define SOUND_MESSAGE_ARRIVED   "MessageArrived"
@@ -70,6 +78,7 @@ signals:
 
 public:
 	static void create();
+	~SoundManager();
 
 #ifdef Q_OS_LINUX
     static QString soundDetectPlayer();
@@ -96,7 +105,14 @@ public:
 private:
 	SoundManager();
 
-#if QT_VERSION >= QT_VERSION_CHECK (6, 0, 0)
+	static void playExternal(const QString &filename);
+
+#if defined(SOUND_ON_OWN_THREAD)
+	friend class SoundPlayer;
+
+	QThread *mSoundThread;
+	SoundPlayer *mSoundPlayer; // lives on mSoundThread
+#elif QT_VERSION >= QT_VERSION_CHECK (6, 0, 0)
 	QSoundEffect mSoundEffect;
 #endif
 };
