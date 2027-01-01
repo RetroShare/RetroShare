@@ -29,6 +29,12 @@ Short of comprehensive and updated documentation on how to build RetroShare
 in the aim of creating packages for the supported platforms (and more)
 in the [build_scripts](https://github.com/RetroShare/RetroShare/tree/master/build_scripts) directory of this repository.
 
+## Compilation with CMake
+
+Linux, macOS and Windows, with Qt5 or Qt6. Follow this file : [BUILD-cmake](https://github.com/RetroShare/RetroShare/blob/master/BUILD-cmake.md)
+
+It also gives the submodule commands for this build.
+
 ## Compilation on Windows
 Follow this file : [WindowsMSys2_InstallGuide](https://github.com/RetroShare/RetroShare/blob/master/build_scripts/Windows-msys2/WindowsMSys2_InstallGuide.md)
 
