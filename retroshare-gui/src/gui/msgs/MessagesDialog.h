@@ -33,6 +33,7 @@
 
 class RSTreeWidgetItemCompareRole;
 class MessageWidget;
+class MessagesDialogHolder;
 class QTreeWidgetItem;
 class RsMessageModel;
 class MessageSortFilterProxyModel ;
@@ -59,6 +60,10 @@ public:
   QColor textColorInbox() const { return mTextColorInbox; }
 
   void setTextColorInbox(QColor color) { mTextColorInbox = color; }
+
+  // Used by plugins, see MessagesDialogHolder
+  void addPluginButton(QWidget *button);
+  void addPluginTab(QWidget *widget, const QIcon &icon, const QString &title);
 
 protected:
   virtual UserNotify *createUserNotify(QObject *parent) override; //MainPage
@@ -169,6 +174,8 @@ private:
   RsEventsHandlerId_t mTagEventHandlerId;
 
   FontSizeHandler mFontSizeHandler;
+
+  QList<MessagesDialogHolder*> mMessagesDialogHolder;
 };
 
 #endif

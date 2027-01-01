@@ -283,6 +283,30 @@
               <number>3</number>
              </property>
              <item>
+              <widget class="QFrame" name="pluginButtonFrame">
+               <property name="frameShape">
+                <enum>QFrame::NoFrame</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Plain</enum>
+               </property>
+               <layout class="QHBoxLayout" name="pluginButtonFrame_HL">
+                <property name="leftMargin">
+                 <number>0</number>
+                </property>
+                <property name="topMargin">
+                 <number>0</number>
+                </property>
+                <property name="rightMargin">
+                 <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>0</number>
+                </property>
+               </layout>
+              </widget>
+             </item>
+             <item>
               <widget class="QToolButton" name="tagButton">
                <property name="focusPolicy">
                 <enum>Qt::NoFocus</enum>

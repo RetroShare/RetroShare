@@ -26,6 +26,7 @@
 #include <QTimer>
 
 #include "MessagesDialog.h"
+#include "MessagesDialogHolder.h"
 
 #include "gui/common/TagDefs.h"
 #include "gui/common/PeerDefs.h"
@@ -50,6 +51,7 @@
 
 #include <retroshare/rspeers.h>
 #include <retroshare/rsmail.h>
+#include <retroshare/rsplugin.h>
 
 #include <algorithm>
 
@@ -328,6 +330,53 @@ MessagesDialog::MessagesDialog(QWidget *parent)
     mFontSizeHandler.registerFontSize(ui.messageTreeWidget, 1.5f, [this] (QAbstractItemView *view, int) {
         mMessageModel->setFont(view->font());
     });
+
+    /* Add plugin functions */
+    ui.pluginButtonFrame->hide(); // shown with the first plugin button
+
+    int pluginCount = rsPlugins->nbPlugins();
+    for (int i = 0; i < pluginCount; ++i) {
+        RsPlugin *plugin = rsPlugins->plugin(i);
+        if (plugin) {
+            MessagesDialogHolder *messagesDialogHolder = plugin->qt_get_messages_dialog_holder(this);
+            if (messagesDialogHolder) {
+                mMessagesDialogHolder.push_back(messagesDialogHolder);
+            }
+        }
+    }
+}
+
+void MessagesDialogHolder::addButton(QWidget *button)
+{
+    mMessagesDialog->addPluginButton(button);
+}
+
+void MessagesDialogHolder::addTab(QWidget *widget, const QIcon &icon, const QString &title)
+{
+    mMessagesDialog->addPluginTab(widget, icon, title);
+}
+
+void MessagesDialog::addPluginButton(QWidget *button)
+{
+    // same look as the tags button
+    QToolButton *toolButton = qobject_cast<QToolButton*>(button);
+    if (toolButton) {
+        toolButton->setIconSize(ui.tagButton->iconSize());
+        toolButton->setToolButtonStyle(ui.tagButton->toolButtonStyle());
+        toolButton->setAutoRaise(ui.tagButton->autoRaise());
+        toolButton->setFocusPolicy(ui.tagButton->focusPolicy());
+    }
+
+    ui.pluginButtonFrame->layout()->addWidget(button);
+    ui.pluginButtonFrame->show();
+}
+
+void MessagesDialog::addPluginTab(QWidget *widget, const QIcon &icon, const QString &title)
+{
+    if (ui.tabWidget->indexOf(widget) < 0) {
+        ui.tabWidget->addTab(widget, icon, title);
+    }
+    ui.tabWidget->setCurrentWidget(widget);
 }
 
 void MessagesDialog::handleEvent_main_thread(std::shared_ptr<const RsEvent> event)
@@ -439,6 +488,11 @@ MessagesDialog::~MessagesDialog()
 
     rsEvents->unregisterEventsHandler(mEventHandlerId);
     rsEvents->unregisterEventsHandler(mTagEventHandlerId);
+
+    /* Cleanup plugin functions */
+    foreach (MessagesDialogHolder *messagesDialogHolder, mMessagesDialogHolder) {
+        delete(messagesDialogHolder);
+    }
 }
 
 UserNotify *MessagesDialog::createUserNotify(QObject *parent)
@@ -1626,7 +1680,8 @@ void MessagesDialog::connectActions()
 	ui.actionReplyAll->disconnect();
 	ui.actionForward->disconnect();
 
-	if (msgWidget) {
+	// msg is NULL when the current tab was added by a plugin
+	if (msg) {
 		// connect actions
 		msg->connectAction(MessageWidget::ACTION_REPLY, ui.actionReply);
 		msg->connectAction(MessageWidget::ACTION_REPLY_ALL, ui.actionReplyAll);
