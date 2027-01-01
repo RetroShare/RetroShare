@@ -7,4 +7,4 @@ Icon=retroshare-service
 Terminal=false
 Type=Application
 Categories=Network;
-Keywords=P2P;F2F;daemon;server;web interface;
+Keywords=P2P;F2F;daemon;headless;server;web interface;
