@@ -19,6 +19,16 @@
     <file>retroshare_sv.qm</file>
     <file>retroshare_tr.qm</file>
     <file>retroshare_zh_CN.qm</file>
+    <file>retroshare_nb.qm</file>
+    <file>retroshare_hr.qm</file>
+    <file>retroshare_et.qm</file>
+    <file>retroshare_ga.qm</file>
+    <file>retroshare_lv.qm</file>
+    <file>retroshare_lt.qm</file>
+    <file>retroshare_mt.qm</file>
+    <file>retroshare_ro.qm</file>
+    <file>retroshare_sk.qm</file>
+    <file>retroshare_sl.qm</file>
   </qresource>
 </RCC>
 
