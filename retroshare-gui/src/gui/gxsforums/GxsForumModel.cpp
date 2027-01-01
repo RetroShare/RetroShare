@@ -22,6 +22,9 @@
 #include <QFontMetrics>
 #include <QModelIndex>
 #include <QIcon>
+#include <QPointer>
+
+#include <memory>
 
 #include "gui/common/FilesDefs.h"
 #include "util/qtthreadsutils.h"
@@ -801,7 +804,11 @@ void RsGxsForumModel::update_posts(const RsGxsGroupId& group_id)
 	if(group_id.isNull())
 		return;
 
-	RsThread::async([this, group_id]()
+	// The model is deleted with its forum tab, possibly while the posts load: the result goes back through
+	// qApp and is dropped when the model is gone.
+	QPointer<RsGxsForumModel> self(this);
+
+	RsThread::async([self, group_id]()
 	{
 		// 1 - get message data from p3GxsForums
 
@@ -818,8 +825,8 @@ void RsGxsForumModel::update_posts(const RsGxsGroupId& group_id)
 
         // 2 - sort messages into a proper hierarchy
 
-		auto post_versions = new std::map<RsGxsMessageId,std::vector<std::pair<rstime_t, RsGxsMessageId> > >() ;
-        std::vector<ForumPostEntry> *vect = new std::vector<ForumPostEntry>();
+		auto post_versions = std::make_shared<std::map<RsGxsMessageId,std::vector<std::pair<rstime_t, RsGxsMessageId> > > >() ;
+        auto vect = std::make_shared<std::vector<ForumPostEntry> >();
 		RsGxsForumGroup group = groups[0];
 
         if(!rsGxsForums->getForumPostsHierarchy(group,*vect,*post_versions))
@@ -830,7 +837,7 @@ void RsGxsForumModel::update_posts(const RsGxsGroupId& group_id)
 
         // 3 - update the model in the UI thread.
 
-		RsQThreadUtils::postToObject( [group,vect,post_versions,this]()
+		RsQThreadUtils::postToObject( [group,vect,post_versions,self]()
 		{
 			/* Here it goes any code you want to be executed on the Qt Gui
 			 * thread, for example to update the data model with new information
@@ -838,17 +845,16 @@ void RsGxsForumModel::update_posts(const RsGxsGroupId& group_id)
 			 * Qt::QueuedConnection is important!
 			 */
 
+            if(!self)
+                return;
+
             std::vector<ForumModelPostEntry> psts;
             for(const auto& p:*vect)
                 psts.push_back( ForumModelPostEntry(p));
 
-            setPosts(group,psts,*post_versions) ;
+            self->setPosts(group,psts,*post_versions) ;
 
-            delete vect;
-            delete post_versions;
-
-
-		}, this );
+		}, qApp );
 
 	});
 }
