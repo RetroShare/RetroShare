@@ -22,6 +22,7 @@
 #include <QFontMetrics>
 #include <QModelIndex>
 #include <QIcon>
+#include <QPointer>
 
 #include "retroshare/rsgxsflags.h"
 #include "retroshare/rsgxschannels.h"
@@ -575,7 +576,13 @@ void RsGxsChannelPostsModel::update_posts(const RsGxsGroupId& group_id)
 
     MainWindow::getPage(MainWindow::Channels)->setCursor(Qt::WaitCursor) ; // Maybe we should pass that widget when calling update_posts
 
-    RsThread::async([this, group_id]()
+    // The model is deleted with its channel tab, possibly while the posts load, and the user may click another
+    // channel meanwhile: the result goes back through qApp and is dropped when the model is gone or when a later
+    // request is on its way. `this` is only used after that check, on the GUI thread.
+    QPointer<RsGxsChannelPostsModel> self(this);
+    const uint32_t request = ++mLoadRequest;
+
+    RsThread::async([this, self, group_id, request]()
 	{
         // 1 - get message data from p3GxsChannels
 
@@ -618,8 +625,18 @@ void RsGxsChannelPostsModel::update_posts(const RsGxsGroupId& group_id)
 
         // 2 - update the model in the UI thread.
 
-        RsQThreadUtils::postToObject( [group,posts,this]()
+        RsQThreadUtils::postToObject( [group,posts,this,self,request]()
 		{
+            if(!self || request != mLoadRequest)
+            {
+                // The later request resets the wait cursor when it ends; a model that is gone must do it here.
+                if(!self)
+                    MainWindow::getPage(MainWindow::Channels)->setCursor(Qt::ArrowCursor) ;
+
+                delete posts;
+                return;
+            }
+
 			/* Here it goes any code you want to be executed on the Qt Gui
 			 * thread, for example to update the data model with new information
 			 * after a blocking call to RetroShare API complete, note that
@@ -632,7 +649,7 @@ void RsGxsChannelPostsModel::update_posts(const RsGxsGroupId& group_id)
 
             MainWindow::getPage(MainWindow::Channels)->setCursor(Qt::ArrowCursor) ;
 
-        }, this );
+        }, qApp );
 
     });
 }

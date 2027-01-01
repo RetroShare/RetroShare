@@ -258,6 +258,10 @@ private:
     QColor mTextColorNotSubscribed ;
     QColor mTextColorMissing       ;
 
+    // Number of the latest update_posts() request. Loads run in worker threads and can come back in any order
+    // (the user clicks one channel, then another): only the result of the latest request is shown.
+    uint32_t mLoadRequest = 0;
+
     //RsEventsHandlerId_t mEventHandlerId ;
     friend class const_iterator;
 };
