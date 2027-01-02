@@ -364,3 +364,10 @@ StartDialog QPushButton#loadButton:hover {
 	background: transparent;
 	border-image: url(:/images/btn_blue_hover.png) 4;
 }
+/* Group feed logos (channels, forums, boards): the logo is shown whole and centered, so give the
+   free space the same silver gradient as the default feed icons */
+GxsChannelGroupItem ZoomableLabel#logoLabel,
+GxsForumGroupItem ZoomableLabel#forumlogo_label,
+PostedGroupItem ZoomableLabel#logoLabel {
+	background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #A8A8AA, stop:0.5 #CFCFCF, stop:1 #EDEDED);
+}
