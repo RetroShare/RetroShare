@@ -1,15 +1,14 @@
-name: MINGW64 Qt5 Build
+name: UCRT64 Qt5 Build
 
 on:
   push:
-    paths-ignore:
-    - '**/*.md'
-  pull_request:
+    branches:
+    - master
     paths-ignore:
     - '**/*.md'
 
-concurrency:  
-  group: ${{ github.workflow}}-${{ github.head_ref }}  
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -33,7 +32,7 @@ jobs:
       - name: Setup MSYS2
         uses: msys2/setup-msys2@40677d36a502eb2cf0fb808cc9dec31bf6152638 # v2.28.0
         with:
-          msystem: MINGW64
+          msystem: UCRT64
           update: true
           install: >-
             base-devel
@@ -45,18 +44,18 @@ jobs:
             ruby
             doxygen
             cmake
-            mingw-w64-x86_64-toolchain
-            mingw-w64-x86_64-miniupnpc
-            mingw-w64-x86_64-libxslt
-            mingw-w64-x86_64-xapian-core
-            mingw-w64-x86_64-sqlcipher
-            mingw-w64-x86_64-qt5-base
-            mingw-w64-x86_64-qt5-multimedia
-            mingw-w64-x86_64-ccmake
-            mingw-w64-x86_64-rapidjson
-            mingw-w64-x86_64-json-c
-            mingw-w64-x86_64-libbotan
-            mingw-w64-x86_64-asio
+            mingw-w64-ucrt-x86_64-toolchain
+            mingw-w64-ucrt-x86_64-miniupnpc
+            mingw-w64-ucrt-x86_64-libxslt
+            mingw-w64-ucrt-x86_64-xapian-core
+            mingw-w64-ucrt-x86_64-sqlcipher
+            mingw-w64-ucrt-x86_64-qt5-base
+            mingw-w64-ucrt-x86_64-qt5-multimedia
+            mingw-w64-ucrt-x86_64-ccmake
+            mingw-w64-ucrt-x86_64-rapidjson
+            mingw-w64-ucrt-x86_64-json-c
+            mingw-w64-ucrt-x86_64-libbotan
+            mingw-w64-ucrt-x86_64-asio
 
       - name: Checkout submodules
         run: |
