@@ -15,7 +15,7 @@
   </property>
   <property name="windowIcon">
    <iconset resource="../icons.qrc">
-    <normaloff>:/icons/mail/compose.png</normaloff>:/icons/mail/compose.png</iconset>
+    <normaloff>:/icons/mail/compose.svg</normaloff>:/icons/mail/compose.svg</iconset>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QVBoxLayout" name="verticalLayout_3">
@@ -183,7 +183,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/mail/tags.png</normaloff>:/icons/mail/tags.png</iconset>
+                <normaloff>:/icons/mail/tag.svg</normaloff>:/icons/mail/tag.svg</iconset>
               </property>
               <property name="flat">
                <bool>true</bool>
@@ -497,7 +497,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/font-increase.png</normaloff>:/icons/textedit/font-increase.png</iconset>
+                   <normaloff>:/icons/mail/format-font-increase.svg</normaloff>:/icons/mail/format-font-increase.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -529,7 +529,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/font-decrease.png</normaloff>:/icons/textedit/font-decrease.png</iconset>
+                   <normaloff>:/icons/mail/format-font-decrease.svg</normaloff>:/icons/mail/format-font-decrease.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -567,7 +567,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/bold.png</normaloff>:/icons/textedit/bold.png</iconset>
+                   <normaloff>:/icons/mail/format-bold.svg</normaloff>:/icons/mail/format-bold.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -608,7 +608,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/underline.png</normaloff>:/icons/textedit/underline.png</iconset>
+                   <normaloff>:/icons/mail/format-underline.svg</normaloff>:/icons/mail/format-underline.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -649,7 +649,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/italic.png</normaloff>:/icons/textedit/italic.png</iconset>
+                   <normaloff>:/icons/mail/format-italic.svg</normaloff>:/icons/mail/format-italic.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -678,7 +678,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/code.png</normaloff>:/icons/textedit/code.png</iconset>
+                   <normaloff>:/icons/mail/format-code.svg</normaloff>:/icons/mail/format-code.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -698,7 +698,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/numberd-list.png</normaloff>:/icons/textedit/numberd-list.png</iconset>
+                   <normaloff>:/icons/mail/format-list.svg</normaloff>:/icons/mail/format-list.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -742,7 +742,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/align.png</normaloff>:/icons/textedit/align.png</iconset>
+                   <normaloff>:/icons/mail/format-align.svg</normaloff>:/icons/mail/format-align.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -783,7 +783,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/photo-of-a-landscape.png</normaloff>:/icons/textedit/photo-of-a-landscape.png</iconset>
+                   <normaloff>:/icons/mail/insert-image.svg</normaloff>:/icons/mail/insert-image.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -803,7 +803,7 @@
                  </property>
                  <property name="icon">
                   <iconset resource="../icons.qrc">
-                   <normaloff>:/icons/textedit/smile.png</normaloff>:/icons/textedit/smile.png</iconset>
+                   <normaloff>:/icons/mail/insert-smiley.svg</normaloff>:/icons/mail/insert-smiley.svg</iconset>
                  </property>
                  <property name="iconSize">
                   <size>
@@ -959,7 +959,7 @@
                   <string/>
                  </property>
                  <property name="pixmap">
-                  <pixmap resource="../images.qrc">:/images/info16.png</pixmap>
+                  <pixmap resource="../icons.qrc">:/icons/mail/info.svg</pixmap>
                  </property>
                  <property name="alignment">
                   <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
@@ -1140,7 +1140,7 @@ border-image: url(:/images/closepressed.png)
                   <string/>
                  </property>
                  <property name="pixmap">
-                  <pixmap resource="../images.qrc">:/images/info16.png</pixmap>
+                  <pixmap resource="../icons.qrc">:/icons/mail/info.svg</pixmap>
                  </property>
                  <property name="alignment">
                   <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
@@ -1333,7 +1333,7 @@ border-image: url(:/images/closepressed.png)
   <action name="actionSend">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/send.png</normaloff>:/icons/mail/send.png</iconset>
+     <normaloff>:/icons/mail/send.svg</normaloff>:/icons/mail/send.svg</iconset>
    </property>
    <property name="text">
     <string>Send</string>
@@ -1350,7 +1350,7 @@ border-image: url(:/images/closepressed.png)
   <action name="actionContactsView">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/contacts.png</normaloff>:/icons/mail/contacts.png</iconset>
+     <normaloff>:/icons/mail/contacts.svg</normaloff>:/icons/mail/contacts.svg</iconset>
    </property>
    <property name="text">
     <string>Contacts</string>
@@ -1362,7 +1362,7 @@ border-image: url(:/images/closepressed.png)
   <action name="actionSaveas">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/save.png</normaloff>:/icons/mail/save.png</iconset>
+     <normaloff>:/icons/mail/save.svg</normaloff>:/icons/mail/save.svg</iconset>
    </property>
    <property name="text">
     <string>Save</string>
@@ -1374,7 +1374,7 @@ border-image: url(:/images/closepressed.png)
   <action name="actionAttach">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/png/attachements.png</normaloff>:/icons/png/attachements.png</iconset>
+     <normaloff>:/icons/mail/attach.svg</normaloff>:/icons/mail/attach.svg</iconset>
    </property>
    <property name="text">
     <string>Attach</string>
@@ -1389,7 +1389,7 @@ border-image: url(:/images/closepressed.png)
    </property>
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/quote.png</normaloff>:/icons/mail/quote.png</iconset>
+     <normaloff>:/icons/mail/quote.svg</normaloff>:/icons/mail/quote.svg</iconset>
    </property>
    <property name="text">
     <string>Quote</string>

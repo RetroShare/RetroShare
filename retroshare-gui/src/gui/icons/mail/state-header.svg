@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- Mail icon for RetroShare. Original drawing, generated with Claude (AI). -->
+<circle cx="4.3" cy="9" r="2.8" fill="#8790a0" fill-opacity="0.22" stroke="#8790a0" stroke-width="1"/>
+<circle cx="11.7" cy="9" r="2.8" fill="#8790a0" fill-opacity="0.22" stroke="#8790a0" stroke-width="1"/>
+<path d="M7.1 8.6Q8 7.8 8.9 8.6M1.5 8.5L3 4.5M14.5 8.5L13 4.5" fill="none" stroke="#8790a0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -31,7 +31,7 @@
      <widget class="QWidget" name="tab">
       <attribute name="icon">
        <iconset resource="../icons.qrc">
-        <normaloff>:/icons/png/message.png</normaloff>:/icons/png/message.png</iconset>
+        <normaloff>:/icons/mail/mail-unread.svg</normaloff>:/icons/mail/mail-unread.svg</iconset>
       </attribute>
       <attribute name="title">
        <string notr="true">Messages</string>
@@ -108,7 +108,7 @@
                 </property>
                 <property name="icon">
                  <iconset resource="../icons.qrc">
-                  <normaloff>:/icons/mail/compose.png</normaloff>:/icons/mail/compose.png</iconset>
+                  <normaloff>:/icons/mail/compose.svg</normaloff>:/icons/mail/compose.svg</iconset>
                 </property>
                 <property name="iconSize">
                  <size>
@@ -147,8 +147,8 @@
                 <string>Inbox</string>
                </property>
                <property name="icon">
-                <iconset resource="../images.qrc">
-                 <normaloff>:/images/folder-inbox.png</normaloff>:/images/folder-inbox.png</iconset>
+                <iconset resource="../icons.qrc">
+                 <normaloff>:/icons/mail/folder-inbox.svg</normaloff>:/icons/mail/folder-inbox.svg</iconset>
                </property>
               </item>
               <item>
@@ -156,8 +156,8 @@
                 <string>Outbox</string>
                </property>
                <property name="icon">
-                <iconset resource="../images.qrc">
-                 <normaloff>:/images/folder-outbox.png</normaloff>:/images/folder-outbox.png</iconset>
+                <iconset resource="../icons.qrc">
+                 <normaloff>:/icons/mail/folder-outbox.svg</normaloff>:/icons/mail/folder-outbox.svg</iconset>
                </property>
               </item>
               <item>
@@ -165,8 +165,8 @@
                 <string>Draft</string>
                </property>
                <property name="icon">
-                <iconset resource="../images.qrc">
-                 <normaloff>:/images/folder-draft.png</normaloff>:/images/folder-draft.png</iconset>
+                <iconset resource="../icons.qrc">
+                 <normaloff>:/icons/mail/folder-drafts.svg</normaloff>:/icons/mail/folder-drafts.svg</iconset>
                </property>
               </item>
               <item>
@@ -174,8 +174,8 @@
                 <string>Sent</string>
                </property>
                <property name="icon">
-                <iconset resource="../images.qrc">
-                 <normaloff>:/images/folder-sent.png</normaloff>:/images/folder-sent.png</iconset>
+                <iconset resource="../icons.qrc">
+                 <normaloff>:/icons/mail/folder-sent.svg</normaloff>:/icons/mail/folder-sent.svg</iconset>
                </property>
               </item>
               <item>
@@ -183,8 +183,8 @@
                 <string>Trash</string>
                </property>
                <property name="icon">
-                <iconset resource="../images.qrc">
-                 <normaloff>:/images/folder-trash.png</normaloff>:/images/folder-trash.png</iconset>
+                <iconset resource="../icons.qrc">
+                 <normaloff>:/icons/mail/folder-trash.svg</normaloff>:/icons/mail/folder-trash.svg</iconset>
                </property>
               </item>
              </widget>
@@ -217,7 +217,7 @@
                      </size>
                     </property>
                     <property name="pixmap">
-                     <pixmap resource="../icons.qrc">:/icons/mail/filter24.png</pixmap>
+                     <pixmap resource="../icons.qrc">:/icons/mail/filter.svg</pixmap>
                     </property>
                     <property name="scaledContents">
                      <bool>true</bool>
@@ -295,7 +295,7 @@
                </property>
                <property name="icon">
                 <iconset resource="../icons.qrc">
-                 <normaloff>:/icons/mail/tags.png</normaloff>:/icons/mail/tags.png</iconset>
+                 <normaloff>:/icons/mail/tag.svg</normaloff>:/icons/mail/tag.svg</iconset>
                </property>
                <property name="iconSize">
                 <size>
@@ -422,7 +422,7 @@
   <action name="actionForward">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/foward.png</normaloff>:/icons/mail/foward.png</iconset>
+     <normaloff>:/icons/mail/forward.svg</normaloff>:/icons/mail/forward.svg</iconset>
    </property>
    <property name="text">
     <string>Forward Message</string>
@@ -431,7 +431,7 @@
   <action name="actionReplyAll">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/reply-all.png</normaloff>:/icons/mail/reply-all.png</iconset>
+     <normaloff>:/icons/mail/reply-all.svg</normaloff>:/icons/mail/reply-all.svg</iconset>
    </property>
    <property name="text">
     <string>Reply to All</string>
@@ -440,7 +440,7 @@
   <action name="actionReply">
    <property name="icon">
     <iconset resource="../icons.qrc">
-     <normaloff>:/icons/mail/reply.png</normaloff>:/icons/mail/reply.png</iconset>
+     <normaloff>:/icons/mail/reply.svg</normaloff>:/icons/mail/reply.svg</iconset>
    </property>
    <property name="text">
     <string>Reply to Message</string>

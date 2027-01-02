@@ -85,7 +85,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/mail/reply.png</normaloff>:/icons/mail/reply.png</iconset>
+                <normaloff>:/icons/mail/reply.svg</normaloff>:/icons/mail/reply.svg</iconset>
               </property>
               <property name="iconSize">
                <size>
@@ -108,7 +108,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/mail/reply-all.png</normaloff>:/icons/mail/reply-all.png</iconset>
+                <normaloff>:/icons/mail/reply-all.svg</normaloff>:/icons/mail/reply-all.svg</iconset>
               </property>
               <property name="iconSize">
                <size>
@@ -131,7 +131,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/mail/foward.png</normaloff>:/icons/mail/foward.png</iconset>
+                <normaloff>:/icons/mail/forward.svg</normaloff>:/icons/mail/forward.svg</iconset>
               </property>
               <property name="iconSize">
                <size>
@@ -151,7 +151,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/mail/delete.png</normaloff>:/icons/mail/delete.png</iconset>
+                <normaloff>:/icons/mail/delete.svg</normaloff>:/icons/mail/delete.svg</iconset>
               </property>
               <property name="iconSize">
                <size>
@@ -180,7 +180,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/png/options2.png</normaloff>:/icons/png/options2.png</iconset>
+                <normaloff>:/icons/mail/more.svg</normaloff>:/icons/mail/more.svg</iconset>
               </property>
               <property name="iconSize">
                <size>
@@ -294,6 +294,9 @@
               <weight>75</weight>
               <bold>true</bold>
              </font>
+            </property>
+            <property name="textFormat">
+             <enum>Qt::PlainText</enum>
             </property>
             <property name="wordWrap">
              <bool>true</bool>
@@ -569,7 +572,7 @@
               <string/>
              </property>
              <property name="pixmap">
-              <pixmap resource="../images.qrc">:/images/info16.png</pixmap>
+              <pixmap resource="../icons.qrc">:/icons/mail/info.svg</pixmap>
              </property>
              <property name="alignment">
               <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
@@ -644,7 +647,7 @@
                <string/>
               </property>
               <property name="pixmap">
-               <pixmap resource="../icons.qrc">:/icons/mail/attach24.png</pixmap>
+               <pixmap resource="../icons.qrc">:/icons/mail/attach.svg</pixmap>
               </property>
              </widget>
             </item>
@@ -665,7 +668,7 @@
               </property>
               <property name="icon">
                <iconset resource="../icons.qrc">
-                <normaloff>:/icons/png/down-arrow.png</normaloff>:/icons/png/down-arrow.png</iconset>
+                <normaloff>:/icons/mail/expand.svg</normaloff>:/icons/mail/expand.svg</iconset>
               </property>
               <property name="checkable">
                <bool>true</bool>
@@ -738,7 +741,7 @@
             </property>
             <property name="icon">
              <iconset resource="../icons.qrc">
-              <normaloff>:/icons/png/download.png</normaloff>:/icons/png/download.png</iconset>
+              <normaloff>:/icons/mail/download.svg</normaloff>:/icons/mail/download.svg</iconset>
             </property>
            </widget>
           </item>

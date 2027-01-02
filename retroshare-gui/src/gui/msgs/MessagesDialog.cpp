@@ -54,25 +54,25 @@
 #include <algorithm>
 
 /* Images for context menu icons */
-#define IMAGE_MAIL             ":/icons/png/message.png"
-#define IMAGE_MESSAGE          ":/icons/mail/compose.png"
-#define IMAGE_MESSAGEREMOVE    ":/icons/mail/delete.png"
-#define IMAGE_STAR_ON          ":/images/star-on-16.png"
-#define IMAGE_STAR_OFF         ":/images/star-off-16.png"
-#define IMAGE_SYSTEM           ":/icons/notification.png"
+#define IMAGE_MAIL             ":/icons/mail/mail-unread.svg"
+#define IMAGE_MESSAGE          ":/icons/mail/compose.svg"
+#define IMAGE_MESSAGEREMOVE    ":/icons/mail/delete.svg"
+#define IMAGE_STAR_ON          ":/icons/mail/star-on.svg"
+#define IMAGE_STAR_OFF         ":/icons/mail/star-off.svg"
+#define IMAGE_SYSTEM           ":/icons/mail/system.svg"
 #define IMAGE_DECRYPTMESSAGE   ":/images/decrypt-mail.png"
-#define IMAGE_AUTHOR_INFO      ":/images/info16.png"
-#define IMAGE_NOTFICATION      ":/icons/notification.png"
-#define IMAGE_SPAM_ON          ":/images/junk_on.png"
-#define IMAGE_SPAM_OFF         ":/images/junk_off.png"
-#define IMAGE_ATTACHMENTS      ":/icons/mail/attach24.png"
-#define IMAGE_ATTACHMENT      ":/icons/mail/attach16.png"
+#define IMAGE_AUTHOR_INFO      ":/icons/mail/info.svg"
+#define IMAGE_NOTFICATION      ":/icons/mail/system.svg"
+#define IMAGE_SPAM_ON          ":/icons/mail/spam-on.svg"
+#define IMAGE_SPAM_OFF         ":/icons/mail/spam-off.svg"
+#define IMAGE_ATTACHMENTS      ":/icons/mail/attach.svg"
+#define IMAGE_ATTACHMENT      ":/icons/mail/attach.svg"
 
-#define IMAGE_INBOX             ":/images/folder-inbox.png"
-#define IMAGE_OUTBOX            ":/images/folder-outbox.png"
-#define IMAGE_SENT              ":/images/folder-sent.png"
-#define IMAGE_DRAFTS            ":/images/folder-draft.png"
-#define IMAGE_TRASH             ":/images/folder-trash.png"
+#define IMAGE_INBOX             ":/icons/mail/folder-inbox.svg"
+#define IMAGE_OUTBOX            ":/icons/mail/folder-outbox.svg"
+#define IMAGE_SENT              ":/icons/mail/folder-sent.svg"
+#define IMAGE_DRAFTS            ":/icons/mail/folder-drafts.svg"
+#define IMAGE_TRASH             ":/icons/mail/folder-trash.svg"
 #define IMAGE_FOLDER            ":/images/foldermail.png"
 
 #define ROLE_QUICKVIEW_TYPE Qt::UserRole
@@ -170,6 +170,7 @@ MessagesDialog::MessagesDialog(QWidget *parent)
 
     RSElidedItemDelegate *itemDelegate = new RSElidedItemDelegate(this);
     itemDelegate->setSpacing(QSize(0, 2));
+    itemDelegate->setOnlyPlainText(true); // subject is pure text, never parse it as HTML
     ui.messageTreeWidget->setItemDelegateForColumn(RsMessageModel::COLUMN_THREAD_SUBJECT,itemDelegate);
 
     ui.messageTreeWidget->setItemDelegateForColumn(RsMessageModel::COLUMN_THREAD_AUTHOR,new GxsIdTreeItemDelegate()) ;
@@ -312,7 +313,7 @@ MessagesDialog::MessagesDialog(QWidget *parent)
     mTagEventHandlerId = 0;
     rsEvents->registerEventsHandler( [this](std::shared_ptr<const RsEvent> event) { RsQThreadUtils::postToObject( [this,event]() { handleTagEvent_main_thread(event); }); }, mTagEventHandlerId, RsEventType::MAIL_TAG );
 
-    mFontSizeHandler.registerFontSize(ui.listWidget, 1.5f, [this] (QAbstractItemView*, int fontSize) {
+    mFontSizeHandler.registerFontSize(ui.listWidget, 1.3f, [this] (QAbstractItemView*, int fontSize) {
         // Set new font size on all items
         QList<int> rows;
         rows << ROW_INBOX << ROW_OUTBOX << ROW_DRAFTBOX;
@@ -324,8 +325,8 @@ MessagesDialog::MessagesDialog(QWidget *parent)
             item->setFont(font);
         }
     });
-    mFontSizeHandler.registerFontSize(ui.quickViewWidget, 1.5f);
-    mFontSizeHandler.registerFontSize(ui.messageTreeWidget, 1.5f, [this] (QAbstractItemView *view, int) {
+    mFontSizeHandler.registerFontSize(ui.quickViewWidget, 1.3f);
+    mFontSizeHandler.registerFontSize(ui.messageTreeWidget, 1.3f, [this] (QAbstractItemView *view, int) {
         mMessageModel->setFont(view->font());
     });
 }
@@ -577,7 +578,8 @@ void MessagesDialog::fillQuickView()
 
 	for (tag = tags.types.begin(); tag != tags.types.end(); ++tag) {
 		text = TagDefs::name(tag->first, tag->second.first);
-		QPixmap tagpixmap(16,16);
+		// QIcon only scales pixmaps down, so create it large enough for every font size
+		QPixmap tagpixmap(128,128);
 		tagpixmap.fill(QColor(tag->second.second));
 
 		item = new QListWidgetItem (text, ui.quickViewWidget);
@@ -701,13 +703,13 @@ void MessagesDialog::messageTreeWidgetCustomPopupMenu(QPoint /*point*/)
 
     QMenu contextMnu( this );
 
-    QAction *action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/newwindow.svg"), tr("Open in a new window"), this, SLOT(openAsWindow()));
+    QAction *action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/new-window.svg"), tr("Open in a new window"), this, SLOT(openAsWindow()));
 
     if (nCount != 1) {
         action->setDisabled(true);
     }
 
-    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/newtab.svg"), tr("Open in a new tab"), this, SLOT(openAsTab()));
+    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/new-tab.svg"), tr("Open in a new tab"), this, SLOT(openAsTab()));
     if (nCount != 1) {
         action->setDisabled(true);
     }
@@ -725,12 +727,12 @@ void MessagesDialog::messageTreeWidgetCustomPopupMenu(QPoint /*point*/)
 
     contextMnu.addSeparator();
 
-    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/message-mail-read.png"), tr("Mark as read"), this, SLOT(markAsRead()));
+    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-read.svg"), tr("Mark as read"), this, SLOT(markAsRead()));
     if (itemsUnread.isEmpty()) {
         action->setDisabled(true);
     }
 
-    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/images/message-mail.png"), tr("Mark as unread"), this, SLOT(markAsUnread()));
+    action = contextMnu.addAction(FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-unread.svg"), tr("Mark as unread"), this, SLOT(markAsUnread()));
 
     if (itemsRead.isEmpty()) {
         action->setDisabled(true);
@@ -1413,7 +1415,7 @@ std::cerr << "NewInboxCount = " << newInboxCount << " NewDraftCount = " << newDr
         QFont qf = item->font();
         qf.setBold(true);
         item->setFont(qf);
-        item->setIcon(FilesDefs::getIconFromQtResourcePath(":/images/folder-inbox-new.png"));
+        item->setIcon(FilesDefs::getIconFromQtResourcePath(":/icons/mail/folder-inbox-new.svg"));
         item->setData(Qt::ForegroundRole, mTextColorInbox);
     }
     else
@@ -1423,7 +1425,7 @@ std::cerr << "NewInboxCount = " << newInboxCount << " NewDraftCount = " << newDr
         QFont qf = item->font();
         qf.setBold(false);
         item->setFont(qf);
-        item->setIcon(FilesDefs::getIconFromQtResourcePath(":/images/folder-inbox.png"));
+        item->setIcon(FilesDefs::getIconFromQtResourcePath(":/icons/mail/folder-inbox.svg"));
         item->setData(Qt::ForegroundRole, QVariant());
     }
 

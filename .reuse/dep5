@@ -1233,3 +1233,8 @@ Files: retroshare-gui/src/gui/images/network_map.png
 Copyright: 2017, Cyril Soler <csoler@users.sourceforge.net>
 License: AGPL-3.0-or-later
 Comment: drawn for RetroShare.
+
+Files: retroshare-gui/src/gui/icons/mail/*.svg
+Copyright: 2026, Retroshare Team <contact@retroshare.cc>
+License: AGPL-3.0-or-later
+Comment: drawn for RetroShare, generated with Claude (AI).

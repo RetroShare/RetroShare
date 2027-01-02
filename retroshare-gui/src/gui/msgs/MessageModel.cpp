@@ -42,11 +42,11 @@ using namespace Rs::Mail;
 
 #define IS_MESSAGE_UNREAD(flags) (flags &  (RS_MSG_NEW | RS_MSG_UNREAD_BY_USER))
 
-#define IMAGE_STAR_ON          ":/images/star-on-16.png"
-#define IMAGE_STAR_OFF         ":/images/star-off-16.png"
-#define IMAGE_SPAM             ":/images/junk.png"
-#define IMAGE_SPAM_ON          ":/images/junk_on.png"
-#define IMAGE_SPAM_OFF         ":/images/junk_off.png"
+#define IMAGE_STAR_ON          ":/icons/mail/star-on.svg"
+#define IMAGE_STAR_OFF         ":/icons/mail/star-off.svg"
+#define IMAGE_SPAM             ":/icons/mail/spam-header.svg"
+#define IMAGE_SPAM_ON          ":/icons/mail/spam-on.svg"
+#define IMAGE_SPAM_OFF         ":/icons/mail/spam-off.svg"
 
 std::ostream& operator<<(std::ostream& o, const QModelIndex& i);// defined elsewhere
 
@@ -182,8 +182,8 @@ QVariant RsMessageModel::headerData(int section, Qt::Orientation /*orientation*/
 		{
 		case COLUMN_THREAD_STAR:         return FilesDefs::getIconFromQtResourcePath(IMAGE_STAR_ON);
 		case COLUMN_THREAD_SPAM:         return FilesDefs::getIconFromQtResourcePath(IMAGE_SPAM);
-		case COLUMN_THREAD_READ:         return FilesDefs::getIconFromQtResourcePath(":/images/message-state-header.png");
-		case COLUMN_THREAD_ATTACHMENT:   return FilesDefs::getIconFromQtResourcePath(":/icons/png/attachements.png");
+		case COLUMN_THREAD_READ:         return FilesDefs::getIconFromQtResourcePath(":/icons/mail/state-header.svg");
+		case COLUMN_THREAD_ATTACHMENT:   return FilesDefs::getIconFromQtResourcePath(":/icons/mail/attach.svg");
 		default:
 			return QVariant();
 		}
@@ -624,28 +624,28 @@ QVariant RsMessageModel::decorationRole(const Rs::Mail::MsgInfoSummary& fmpe,int
 	{
 		case COLUMN_THREAD_READ:
 		return (fmpe.msgflags & (RS_MSG_NEW | RS_MSG_UNREAD_BY_USER))
-		        ? FilesDefs::getIconFromQtResourcePath(":/images/message-state-unread.png")
-		        : FilesDefs::getIconFromQtResourcePath(":/images/message-state-read.png");
+		        ? FilesDefs::getIconFromQtResourcePath(":/icons/mail/state-unread.svg")
+		        : FilesDefs::getIconFromQtResourcePath(":/icons/mail/state-read.svg");
 		case COLUMN_THREAD_SUBJECT:
 		{
-			if(fmpe.msgflags & RS_MSG_NEW         )  return FilesDefs::getIconFromQtResourcePath(":/images/message-state-new.png");
-			if(fmpe.msgflags & RS_MSG_USER_REQUEST)  return FilesDefs::getIconFromQtResourcePath(":/images/user/user_request48.png");
-			if(fmpe.msgflags & RS_MSG_FRIEND_RECOMMENDATION) return FilesDefs::getIconFromQtResourcePath(":/images/user/invite24.png");
-			if(fmpe.msgflags & RS_MSG_PUBLISH_KEY) return FilesDefs::getIconFromQtResourcePath(":/images/share-icon-16.png");
+			if(fmpe.msgflags & RS_MSG_NEW         )  return FilesDefs::getIconFromQtResourcePath(":/icons/mail/state-new.svg");
+			if(fmpe.msgflags & RS_MSG_USER_REQUEST)  return FilesDefs::getIconFromQtResourcePath(":/icons/mail/friend-request.svg");
+			if(fmpe.msgflags & RS_MSG_FRIEND_RECOMMENDATION) return FilesDefs::getIconFromQtResourcePath(":/icons/mail/friend-recommendation.svg");
+			if(fmpe.msgflags & RS_MSG_PUBLISH_KEY) return FilesDefs::getIconFromQtResourcePath(":/icons/mail/publish-key.svg");
 
 			if(fmpe.msgflags & RS_MSG_UNREAD_BY_USER)
 			{
-				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_REPLIED)    return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-replied.png");
-				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_FORWARDED)  return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-forwarded.png");
-				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == (RS_MSG_REPLIED | RS_MSG_FORWARDED)) return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-replied-forw.png");
+				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_REPLIED)    return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-replied-unread.svg");
+				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_FORWARDED)  return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-forwarded-unread.svg");
+				if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == (RS_MSG_REPLIED | RS_MSG_FORWARDED)) return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-replied-forwarded-unread.svg");
 
-				return FilesDefs::getIconFromQtResourcePath(":/images/message-mail.png");
+				return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-unread.svg");
 			}
-			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_REPLIED)    return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-replied-read.png");
-			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_FORWARDED)  return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-forwarded-read.png");
-			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == (RS_MSG_REPLIED | RS_MSG_FORWARDED)) return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-replied-forw-read.png");
+			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_REPLIED)    return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-replied-read.svg");
+			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == RS_MSG_FORWARDED)  return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-forwarded-read.svg");
+			if((fmpe.msgflags & (RS_MSG_REPLIED | RS_MSG_FORWARDED)) == (RS_MSG_REPLIED | RS_MSG_FORWARDED)) return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-replied-forwarded-read.svg");
 
-			return FilesDefs::getIconFromQtResourcePath(":/images/message-mail-read.png");
+			return FilesDefs::getIconFromQtResourcePath(":/icons/mail/mail-read.svg");
 		}
 
 		case COLUMN_THREAD_STAR:
